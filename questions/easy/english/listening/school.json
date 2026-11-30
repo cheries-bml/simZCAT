@@ -5,7 +5,7 @@
     "info": "Each listening question has a Listen button. Read the question and options before listening to focus on the key details. Note that the correct answers are not explicitly stated word-for-word in the audio.",
     "author": "Cheries",
     "created": "2026-11-27",
-    "soundpath": "./qsound/intermediate/english/listening/school/",
+    "soundpath": "./qsound/easy/english/listening/school/",
     "config": {
       "show_answer": false,
       "show_explanation": false,
