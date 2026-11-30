@@ -1,0 +1,823 @@
+{
+  "meta": {
+    "title": "Listening: Mobile Gaming",
+    "description": "Listen to short recordings about mobile gaming scenarios and answer the questions. The correct answers require inference and paraphrasing.",
+    "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and not stated word-for-word in the audio.",
+    "author": "Cheries",
+    "created": "2026-12-01",
+    "soundpath": "./qsound/easy/english/listening/mobile_gaming/",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "allow_random": true,
+      "allow_start": true,
+      "allow_end": true,
+      "no_timer": false,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "When does the speaker usually play games?",
+        "passage": "During my daily train ride to work, I usually open a puzzle app to pass the time. It helps me relax before I arrive at the office and start my demanding schedule.",
+        "sound": "mobile_gaming_q1.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Traveling to employment",
+          "correct": true
+        },
+        "B": {
+          "text": "During lunch breaks"
+        },
+        "C": {
+          "text": "After finishing work"
+        },
+        "D": {
+          "text": "While exercising"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: 'During my daily train ride to work...' This describes the period of commuting or traveling to one's place of employment.",
+        "topic": "Listening",
+        "concept": "Listening for inference and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's approach to in-game items?",
+        "passage": "I never spend real money on virtual coins or extra lives. I prefer to earn everything through gameplay, even if it means waiting a few days to unlock the next level.",
+        "sound": "mobile_gaming_q2.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Acquiring items without payment",
+          "correct": true
+        },
+        "B": {
+          "text": "Purchasing premium currency"
+        },
+        "C": {
+          "text": "Trading with other players"
+        },
+        "D": {
+          "text": "Skipping difficult stages"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: 'I never spend real money... I prefer to earn everything through gameplay.' This indicates a free-to-play approach where items are acquired without financial payment.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the main drawback of the new game?",
+        "passage": "My phone always dies quickly when I play that new battle royale game. The graphics are amazing, but the high performance settings consume all the power in just an hour.",
+        "sound": "mobile_gaming_q3.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Poor visual quality"
+        },
+        "B": {
+          "text": "Rapid energy depletion",
+          "correct": true
+        },
+        "C": {
+          "text": "Complicated controls"
+        },
+        "D": {
+          "text": "Frequent crashes"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...dies quickly... consume all the power in just an hour.' This describes rapid battery or energy depletion due to high performance demands.",
+        "topic": "Listening",
+        "concept": "Listening for context clues"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is essential for the speaker's team to succeed?",
+        "passage": "To win the tournament, our squad needs to communicate effectively. We use voice chat to coordinate our attacks and share resources, ensuring everyone survives until the final circle.",
+        "sound": "mobile_gaming_q4.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Individual skill only"
+        },
+        "B": {
+          "text": "Collaborative tactics",
+          "correct": true
+        },
+        "C": {
+          "text": "Expensive equipment"
+        },
+        "D": {
+          "text": "Silent gameplay"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...communicate effectively... coordinate our attacks and share resources.' These actions describe collaborative tactics and working together as a team.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What has been applied to the speaker's device?",
+        "passage": "My parents installed an application that locks my device after two hours of gameplay. I have to finish my homework before I can access my favorite racing simulator again.",
+        "sound": "mobile_gaming_q5.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "A new operating system"
+        },
+        "B": {
+          "text": "Supervised time limits",
+          "correct": true
+        },
+        "C": {
+          "text": "A virus protection tool"
+        },
+        "D": {
+          "text": "An educational program"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...installed an application that locks my device after two hours...' This describes the implementation of supervised time limits or parental controls.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did the speaker download the game beforehand?",
+        "passage": "I downloaded this adventure game before my long flight because there is no internet connection at thirty thousand feet. It is perfect for travelers who want entertainment without Wi-Fi.",
+        "sound": "mobile_gaming_q6.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "To save data costs",
+          "correct": true
+        },
+        "B": {
+          "text": "To avoid multiplayer matches"
+        },
+        "C": {
+          "text": "Because it requires no network",
+          "correct": true
+        },
+        "D": {
+          "text": "To impress other passengers"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...no internet connection... perfect for travelers who want entertainment without Wi-Fi.' This indicates the game has no network requirement and can be played offline.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What happened to the game yesterday?",
+        "passage": "The developers released a major patch yesterday that fixed the annoying glitches and added two new characters. Players are very excited to explore the expanded map and test the new abilities.",
+        "sound": "mobile_gaming_q7.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "It was permanently shut down"
+        },
+        "B": {
+          "text": "It received software enhancements",
+          "correct": true
+        },
+        "C": {
+          "text": "It became unavailable in some regions"
+        },
+        "D": {
+          "text": "It increased its subscription price"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...released a major patch... fixed the annoying glitches and added two new characters.' This describes software enhancements or updates to the game.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's primary objective?",
+        "passage": "She practices every evening to improve her gaming skills. Her ultimate goal is to reach the highest tier in the global leaderboard, which requires winning at least fifty consecutive matches.",
+        "sound": "mobile_gaming_q8.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Making new friends online"
+        },
+        "B": {
+          "text": "Achieving top status",
+          "correct": true
+        },
+        "C": {
+          "text": "Testing new hardware"
+        },
+        "D": {
+          "text": "Creating game content"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...reach the highest tier in the global leaderboard...' This clearly indicates the objective is achieving top status or climbing the competitive ranks.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the speaker view their gaming habit?",
+        "passage": "He doesn't care about winning or losing. He just opens the matching game while waiting for his coffee, tapping the screen to clear colorful blocks for a few minutes of distraction.",
+        "sound": "mobile_gaming_q9.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "A highly competitive endeavor"
+        },
+        "B": {
+          "text": "A casual leisure activity",
+          "correct": true
+        },
+        "C": {
+          "text": "A source of income"
+        },
+        "D": {
+          "text": "A frustrating obligation"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...doesn't care about winning or losing... waiting for his coffee... few minutes of distraction.' This describes a relaxed, casual leisure activity rather than serious competition.",
+        "topic": "Listening",
+        "concept": "Listening for tone and attitude"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did the speaker delete old files?",
+        "passage": "I had to delete all my old photos and videos yesterday. The new open-world role-playing game requires at least ten gigabytes of free space to install and run smoothly.",
+        "sound": "mobile_gaming_q10.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "To protect personal privacy"
+        },
+        "B": {
+          "text": "Due to device memory constraints",
+          "correct": true
+        },
+        "C": {
+          "text": "To speed up the internet connection"
+        },
+        "D": {
+          "text": "Because the files were corrupted"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...requires at least ten gigabytes of free space to install...' Deleting files to make room indicates the speaker is dealing with device memory constraints.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What event is being described?",
+        "passage": "Thousands of fans filled the stadium to watch the professional teams compete. The prize pool was enormous, and the players demonstrated incredible reflexes and strategic thinking on the big screens.",
+        "sound": "mobile_gaming_q11.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "A traditional sports championship"
+        },
+        "B": {
+          "text": "Organized competitive events",
+          "correct": true
+        },
+        "C": {
+          "text": "A technology product launch"
+        },
+        "D": {
+          "text": "A casual community meetup"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...professional teams compete... prize pool was enormous... players demonstrated incredible reflexes.' This describes organized competitive events, commonly known as esports.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What interrupts the speaker's gameplay?",
+        "passage": "Every time I finish a level, a thirty-second video advertisement starts playing. I can pay a small fee to remove these interruptions, but I usually just wait for them to end.",
+        "sound": "mobile_gaming_q12.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Phone calls from friends"
+        },
+        "B": {
+          "text": "Commercial breaks",
+          "correct": true
+        },
+        "C": {
+          "text": "System software updates"
+        },
+        "D": {
+          "text": "Network connection drops"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...a thirty-second video advertisement starts playing.' This refers to commercial breaks or promotional interruptions within the free game.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the speaker prefer to use for better control?",
+        "passage": "The virtual joystick on the screen is a bit unresponsive sometimes. I prefer connecting a physical controller to my device for more precise movements and better overall handling.",
+        "sound": "mobile_gaming_q13.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Voice command software"
+        },
+        "B": {
+          "text": "An external hardware accessory",
+          "correct": true
+        },
+        "C": {
+          "text": "A larger smartphone screen"
+        },
+        "D": {
+          "text": "Motion sensor technology"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...connecting a physical controller to my device...' A physical controller is an external hardware accessory used to improve input precision.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What aspect of the game does the speaker enjoy most?",
+        "passage": "I love sending gifts and hearts to my friends in this farming simulation. It makes the experience much more enjoyable when we can visit each other's virtual farms daily.",
+        "sound": "mobile_gaming_q14.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "The challenging puzzles"
+        },
+        "B": {
+          "text": "The realistic graphics"
+        },
+        "C": {
+          "text": "Social connectivity",
+          "correct": true
+        },
+        "D": {
+          "text": "The competitive leaderboards"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...sending gifts and hearts to my friends... visit each other's virtual farms.' This highlights the enjoyment derived from social connectivity and interacting with others.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What did the speaker spend time doing before the match?",
+        "passage": "Before starting the match, I spent twenty minutes choosing the perfect outfit and hairstyle for my avatar. Looking good is just as important as having strong weapons in this game.",
+        "sound": "mobile_gaming_q15.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Practicing combat moves"
+        },
+        "B": {
+          "text": "Visual modification",
+          "correct": true
+        },
+        "C": {
+          "text": "Reading the game lore"
+        },
+        "D": {
+          "text": "Upgrading character stats"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...choosing the perfect outfit and hairstyle for my avatar.' This activity is best described as visual modification or personalizing one's appearance.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker wear headphones?",
+        "passage": "I always wear my headphones when playing this horror title. The directional audio cues help me hear exactly where the monsters are approaching from in the dark, spooky corridors.",
+        "sound": "mobile_gaming_q16.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "To avoid disturbing neighbors"
+        },
+        "B": {
+          "text": "For auditory awareness",
+          "correct": true
+        },
+        "C": {
+          "text": "To communicate with teammates"
+        },
+        "D": {
+          "text": "To listen to background music"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...directional audio cues help me hear exactly where the monsters are approaching...' This demonstrates the benefit of auditory awareness for spatial location.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the speaker access high-end games?",
+        "passage": "Instead of downloading massive files, I stream the games directly from a remote server. This allows me to play high-end titles on my older, less powerful smartphone easily.",
+        "sound": "mobile_gaming_q17.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "By upgrading their device",
+          "correct": false
+        },
+        "B": {
+          "text": "Through network-based streaming",
+          "correct": true
+        },
+        "C": {
+          "text": "By reducing the game quality"
+        },
+        "D": {
+          "text": "Using an external hard drive"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...stream the games directly from a remote server.' This describes network-based streaming, commonly known as cloud gaming, which bypasses local hardware limitations.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the purpose of the introductory sequence?",
+        "passage": "The introductory sequence teaches you the basic mechanics, like how to jump, attack, and collect items. It is highly recommended for newcomers before they enter the main campaign.",
+        "sound": "mobile_gaming_q18.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "To test the player's reflexes"
+        },
+        "B": {
+          "text": "To provide initial guidance",
+          "correct": true
+        },
+        "C": {
+          "text": "To showcase the final boss"
+        },
+        "D": {
+          "text": "To collect user data"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...teaches you the basic mechanics... highly recommended for newcomers.' This indicates the sequence is designed to provide initial guidance or a tutorial.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What system does the game use for acquiring heroes?",
+        "passage": "I saved my premium currency for months to summon a rare hero. Unfortunately, the random selection system gave me three common characters instead of the one I actually wanted.",
+        "sound": "mobile_gaming_q19.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "A fixed progression path"
+        },
+        "B": {
+          "text": "Probability-based rewards",
+          "correct": true
+        },
+        "C": {
+          "text": "A direct purchase store"
+        },
+        "D": {
+          "text": "A player trading market"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...random selection system gave me three common characters...' This describes probability-based rewards, often referred to as gacha or loot box mechanics.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What feature allows the siblings to play together?",
+        "passage": "My brother plays on his console, and I play on my tablet, but we can still join the same lobby. This feature makes it easy for us to play together.",
+        "sound": "mobile_gaming_q20.mp3"
+      },
+      "options": {
+        "A": {
+          "text": "Local area network only"
+        },
+        "B": {
+          "text": "Multi-device compatibility",
+          "correct": true
+        },
+        "C": {
+          "text": "Virtual reality support"
+        },
+        "D": {
+          "text": "Single-player campaign mode"
+        }
+      },
+      "explanation": {
+        "text": "Transcript: '...plays on his console, and I play on my tablet, but we can still join the same lobby.' This describes multi-device compatibility, also known as cross-platform play.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 45,
+          "easy": 90
+        }
+      }
+    }
+  ]
+}
