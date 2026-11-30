@@ -87,6 +87,7 @@ async function init() {
 
   const allowed = SECTIONS.filter((s) => can(session, data.roles, s.permission));
   document.title = `Dashboard · ${data.config.appName}`;
+  sounds.configure({ leadInMs: data.config.soundLeadInMs });
   const reloadBtn = el("button", {
     type: "button", className: "icon-btn", title: "Reload", "aria-label": "Reload the app",
     onclick: async () => {

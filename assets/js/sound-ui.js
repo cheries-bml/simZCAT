@@ -19,8 +19,9 @@ const MESSAGES = {
 };
 
 /** path: the sound as written in the question file (relative to the page, e.g. "./qsound/easy/q1.mp3"). */
-export function createSoundPlayer(path) {
+export function createSoundPlayer(path, { preload = true } = {}) {
   const url = SoundManager.resolve(path);
+  if (preload) sounds.preload(path); // fetch it now, so it is ready when Listen is pressed
   const bar = el("span", { className: "sound-bar" });
   const time = el("span", { className: "sound-time" });
   const msg = el("span", { className: "sound-msg", role: "status" });

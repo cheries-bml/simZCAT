@@ -392,6 +392,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
   function drawQuestion() {
     const i = r.index, q = test.questions[i], d = q.data || {};
     const sound = E.soundFile(test, q); // null = a regular question, no Listen button
+    const nextSound = test.questions[i + 1] ? E.soundFile(test, test.questions[i + 1]) : null;
+    if (nextSound) sounds.preload(nextSound); // fetched one question ahead
     const flagBtn = el("button", {
       type: "button", className: "chip-btn", textContent: "Flag for review", "aria-pressed": String(r.flagged.has(i)),
       onclick: () => {
@@ -433,7 +435,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
       d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       sound ? createSoundPlayer(sound) : null,
       image(d.image),
-      d.passage ? richText(d.passage, "div", "passage") : null,
+      d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
       d.question ? richText(d.question, "h2", "q-text") : null,
       q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
       r.reveal
@@ -709,7 +711,7 @@ function reviewItem(test, q, i, a, status) {
       el("span", { className: "mark", textContent: { correct: "✓", incorrect: "✗", unanswered: "–" }[status], "aria-label": status }),
       el("span", { textContent: `${i + 1}. ${E.questionTitle(q)}` })),
     el("div", { className: "review-body" },
-      E.soundFile(test, q) ? createSoundPlayer(E.soundFile(test, q)) : null,
+      E.soundFile(test, q) ? createSoundPlayer(E.soundFile(test, q), { preload: false }) : null,
       row("Your answer:", E.userAnswerText(q, a)),
       f.showAnswer ? row("Correct answer:", E.correctAnswerText(q)) : null,
       f.showExplanation && E.hasExplanation(q) ? explanationNode(q.explanation) : null));
