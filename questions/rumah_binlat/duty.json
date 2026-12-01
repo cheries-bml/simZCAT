@@ -21,10 +21,19 @@
         "question": "What is the primary goal of the 'Polmas' approach mentioned in the passage?"
       },
       "options": {
-        "A": { "text": "To increase strict law enforcement operations" },
-        "B": { "text": "To build public trust and ensure social security", "correct": true },
-        "C": { "text": "To reduce the number of police officers on duty" },
-        "D": { "text": "To focus solely on criminal investigations" }
+        "A": {
+          "text": "To increase strict law enforcement operations"
+        },
+        "B": {
+          "text": "To build public trust and ensure social security",
+          "correct": true
+        },
+        "C": {
+          "text": "To reduce the number of police officers on duty"
+        },
+        "D": {
+          "text": "To focus solely on criminal investigations"
+        }
       },
       "explanation": {
         "text": "The passage explicitly states that the 'Polmas' approach aims to build public trust and ensure social security through proactive engagement, rather than just strict law enforcement.",
@@ -40,7 +49,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -52,10 +65,19 @@
         "question": "According to the passage, how has the TNI demonstrated its dedication in recent years?"
       },
       "options": {
-        "A": { "text": "By focusing exclusively on border patrols" },
-        "B": { "text": "By participating actively in natural disaster relief operations", "correct": true },
-        "C": { "text": "By reducing their involvement in civilian matters" },
-        "D": { "text": "By increasing military spending significantly" }
+        "A": {
+          "text": "By focusing exclusively on border patrols"
+        },
+        "B": {
+          "text": "By participating actively in natural disaster relief operations",
+          "correct": true
+        },
+        "C": {
+          "text": "By reducing their involvement in civilian matters"
+        },
+        "D": {
+          "text": "By increasing military spending significantly"
+        }
       },
       "explanation": {
         "text": "The passage highlights that the TNI has played a 'pivotal role in natural disaster relief operations', showcasing their commitment to protecting citizens beyond traditional defense.",
@@ -71,7 +93,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -83,10 +109,19 @@
         "question": "What is a key responsibility of Indonesian Civil Servants (ASN) in the current digital era?"
       },
       "options": {
-        "A": { "text": "Avoiding the use of new technologies" },
-        "B": { "text": "Mastering new technologies to deliver efficient public services", "correct": true },
-        "C": { "text": "Increasing bureaucratic procedures for transparency" },
-        "D": { "text": "Focusing only on traditional administrative tasks" }
+        "A": {
+          "text": "Avoiding the use of new technologies"
+        },
+        "B": {
+          "text": "Mastering new technologies to deliver efficient public services",
+          "correct": true
+        },
+        "C": {
+          "text": "Increasing bureaucratic procedures for transparency"
+        },
+        "D": {
+          "text": "Focusing only on traditional administrative tasks"
+        }
       },
       "explanation": {
         "text": "The passage clearly states that the responsibility of ASN now includes 'mastering new technologies to deliver efficient, transparent, and accessible public services'.",
@@ -102,7 +137,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -114,10 +153,19 @@
         "question": "What is a primary responsibility of the specialized cyber crime units?"
       },
       "options": {
-        "A": { "text": "Patrolling physical city streets" },
-        "B": { "text": "Investigating online fraud and protecting data infrastructure", "correct": true },
-        "C": { "text": "Managing traditional traffic violations" },
-        "D": { "text": "Reducing the national police budget" }
+        "A": {
+          "text": "Patrolling physical city streets"
+        },
+        "B": {
+          "text": "Investigating online fraud and protecting data infrastructure",
+          "correct": true
+        },
+        "C": {
+          "text": "Managing traditional traffic violations"
+        },
+        "D": {
+          "text": "Reducing the national police budget"
+        }
       },
       "explanation": {
         "text": "The passage explicitly lists 'investigating online fraud, protecting national data infrastructure, and educating the public' as the responsibilities of these units.",
@@ -133,7 +181,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -145,10 +197,19 @@
         "question": "What is the main objective of the Minimum Essential Force (MEF) program?"
       },
       "options": {
-        "A": { "text": "To reduce the size of the military" },
-        "B": { "text": "To upgrade defense technology and enhance troop readiness", "correct": true },
-        "C": { "text": "To focus solely on traditional warfare" },
-        "D": { "text": "To decrease international military cooperation" }
+        "A": {
+          "text": "To reduce the size of the military"
+        },
+        "B": {
+          "text": "To upgrade defense technology and enhance troop readiness",
+          "correct": true
+        },
+        "C": {
+          "text": "To focus solely on traditional warfare"
+        },
+        "D": {
+          "text": "To decrease international military cooperation"
+        }
       },
       "explanation": {
         "text": "The passage states that the MEF program aims to 'upgrade defense technology, enhance troop readiness, and ensure the archipelago's sovereignty is protected'.",
@@ -164,7 +225,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -176,10 +241,19 @@
         "question": "How does the merit system improve the Indonesian Civil Service?"
       },
       "options": {
-        "A": { "text": "By prioritizing personal connections" },
-        "B": { "text": "By filling positions based on competence and performance", "correct": true },
-        "C": { "text": "By eliminating performance evaluations" },
-        "D": { "text": "By reducing the number of required qualifications" }
+        "A": {
+          "text": "By prioritizing personal connections"
+        },
+        "B": {
+          "text": "By filling positions based on competence and performance",
+          "correct": true
+        },
+        "C": {
+          "text": "By eliminating performance evaluations"
+        },
+        "D": {
+          "text": "By reducing the number of required qualifications"
+        }
       },
       "explanation": {
         "text": "The passage clearly explains that the merit system ensures positions are filled 'based on competence, qualifications, and performance, rather than personal connections'.",
@@ -195,7 +269,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -208,105 +286,192 @@
       },
       "correction_data": {
         "text": [
-          { "text": "Effective traffic management is a core duty of the Indonesian Police. Officers must ", "clickable": false },
-          { "text": "enforce traffic laws", "clickable": true },
-          { "text": ", ", "clickable": false },
-          { "text": "ensure road safety", "clickable": true },
-          { "text": ", and ", "clickable": false },
-          { "text": "educate drivers", "clickable": true },
-          { "text": ". This dedication prevents accidents and maintains smooth transportation flow in bustling urban areas.", "clickable": false }
+          {
+            "text": "Effective traffic management is a core duty of the Indonesian Police. Officers must ",
+            "clickable": false
+          },
+          {
+            "text": "enforce traffic laws",
+            "clickable": true
+          },
+          {
+            "text": ", ",
+            "clickable": false
+          },
+          {
+            "text": "ensure road safety",
+            "clickable": true
+          },
+          {
+            "text": ", and ",
+            "clickable": false
+          },
+          {
+            "text": "educate drivers",
+            "clickable": true
+          },
+          {
+            "text": ". This dedication prevents accidents and maintains smooth transportation flow in bustling urban areas.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["enforce traffic laws", "ensure road safety", "educate drivers"]
+        "correctAnswers": [
+          "enforce traffic laws",
+          "ensure road safety",
+          "educate drivers"
+        ]
       },
       "explanation": {
-        "text": "The passage explicitly lists three core duties: enforcing traffic laws, ensuring road safety, and educating drivers to prevent accidents.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Specific Duties",
+        "concept": "Detail Extraction",
         "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The phrase 'enforce traffic laws' is directly stated in the text.",
-          "The phrase 'ensure road safety' is explicitly mentioned as a duty."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
       "id": 8,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the Military's border activities.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "The Indonesian Military actively secures borders. Soldiers patrol remote islands and maritime boundaries to prevent smuggling and unauthorized entry. This unwavering dedication safeguards sovereignty and territorial integrity.",
         "question": "Select the phrases that describe the Military's activities at the border."
       },
       "correction_data": {
         "text": [
-          { "text": "The Indonesian Military actively ", "clickable": false },
-          { "text": "secures borders", "clickable": true },
-          { "text": ". Soldiers patrol remote islands and maritime boundaries to ", "clickable": false },
-          { "text": "prevent smuggling", "clickable": true },
-          { "text": " and unauthorized entry. This unwavering dedication ", "clickable": false },
-          { "text": "safeguards sovereignty", "clickable": true },
-          { "text": " and territorial integrity.", "clickable": false }
+          {
+            "text": "The Indonesian Military actively ",
+            "clickable": false
+          },
+          {
+            "text": "secures borders",
+            "clickable": true
+          },
+          {
+            "text": ". Soldiers patrol remote islands and maritime boundaries to ",
+            "clickable": false
+          },
+          {
+            "text": "prevent smuggling",
+            "clickable": true
+          },
+          {
+            "text": " and unauthorized entry. This unwavering dedication ",
+            "clickable": false
+          },
+          {
+            "text": "safeguards sovereignty",
+            "clickable": true
+          },
+          {
+            "text": " and territorial integrity.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["secures borders", "prevent smuggling", "safeguards sovereignty"]
+        "correctAnswers": [
+          "secures borders",
+          "prevent smuggling",
+          "safeguards sovereignty"
+        ]
       },
       "explanation": {
-        "text": "The passage highlights that the Military secures borders, prevents smuggling, and safeguards sovereignty as part of its dedication to territorial integrity.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
         "concept": "Detail Extraction",
-        "formula": "Subject + Action in Text = Correct Clickable Phrase",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text states the Military 'secures borders'.",
-          "The text explicitly mentions the goal to 'prevent smuggling'."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
       "id": 9,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that represent the ethical duties of Civil Servants.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "Indonesian Civil Servants must uphold integrity in their daily duties. They are required to ensure transparent management of public funds and report any fraud. This commitment is crucial for eradicating corruption.",
         "question": "Identify the ethical duties of Indonesian Civil Servants mentioned in the passage."
       },
       "correction_data": {
         "text": [
-          { "text": "Indonesian Civil Servants must ", "clickable": false },
-          { "text": "uphold integrity", "clickable": true },
-          { "text": " in their daily duties. They are required to ensure ", "clickable": false },
-          { "text": "transparent management", "clickable": true },
-          { "text": " of public funds and ", "clickable": false },
-          { "text": "report any fraud", "clickable": true },
-          { "text": ". This commitment is crucial for eradicating corruption.", "clickable": false }
+          {
+            "text": "Indonesian Civil Servants must ",
+            "clickable": false
+          },
+          {
+            "text": "uphold integrity",
+            "clickable": true
+          },
+          {
+            "text": " in their daily duties. They are required to ensure ",
+            "clickable": false
+          },
+          {
+            "text": "transparent management",
+            "clickable": true
+          },
+          {
+            "text": " of public funds and ",
+            "clickable": false
+          },
+          {
+            "text": "report any fraud",
+            "clickable": true
+          },
+          {
+            "text": ". This commitment is crucial for eradicating corruption.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["uphold integrity", "transparent management", "report any fraud"]
+        "correctAnswers": [
+          "uphold integrity",
+          "transparent management",
+          "report any fraud"
+        ]
       },
       "explanation": {
-        "text": "The passage outlines three key ethical duties: upholding integrity, ensuring transparent management of funds, and reporting any fraud to eradicate corruption.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Ethical Standards",
-        "formula": "Locate Ethical Keywords + Match with Options = Correct Answer",
+        "concept": "Detail Extraction",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The phrase 'uphold integrity' is explicitly stated as a duty.",
-          "The text requires 'transparent management' of public funds."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
@@ -318,10 +483,19 @@
         "question": "Why is collaboration between the Indonesian Police and Military considered essential?"
       },
       "options": {
-        "A": { "text": "To compete for national budget allocations" },
-        "B": { "text": "To ensure cohesive handling of internal security and external defense", "correct": true },
-        "C": { "text": "To separate their duties completely" },
-        "D": { "text": "To focus solely on external threats" }
+        "A": {
+          "text": "To compete for national budget allocations"
+        },
+        "B": {
+          "text": "To ensure cohesive handling of internal security and external defense",
+          "correct": true
+        },
+        "C": {
+          "text": "To separate their duties completely"
+        },
+        "D": {
+          "text": "To focus solely on external threats"
+        }
       },
       "explanation": {
         "text": "The passage states that their shared dedication ensures 'both internal security and external defense are handled cohesively', which is the core reason their collaboration is essential.",
@@ -337,7 +511,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -349,10 +527,19 @@
         "question": "What is a stated benefit of having female officers in the Indonesian Police?"
       },
       "options": {
-        "A": { "text": "They reduce the overall police budget" },
-        "B": { "text": "They handle cases involving women and children with greater empathy", "correct": true },
-        "C": { "text": "They focus exclusively on administrative tasks" },
-        "D": { "text": "They eliminate the need for male officers" }
+        "A": {
+          "text": "They reduce the overall police budget"
+        },
+        "B": {
+          "text": "They handle cases involving women and children with greater empathy",
+          "correct": true
+        },
+        "C": {
+          "text": "They focus exclusively on administrative tasks"
+        },
+        "D": {
+          "text": "They eliminate the need for male officers"
+        }
       },
       "explanation": {
         "text": "The passage explicitly mentions that female officers 'handle cases involving women and children with greater empathy' and bring diverse perspectives.",
@@ -368,7 +555,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -380,10 +571,19 @@
         "question": "How does participating in UN peacekeeping missions benefit Indonesia?"
       },
       "options": {
-        "A": { "text": "It reduces the need for domestic military training" },
-        "B": { "text": "It enhances Indonesia's diplomatic reputation and military expertise", "correct": true },
-        "C": { "text": "It allows the military to avoid domestic duties" },
-        "D": { "text": "It decreases international cooperation" }
+        "A": {
+          "text": "It reduces the need for domestic military training"
+        },
+        "B": {
+          "text": "It enhances Indonesia's diplomatic reputation and military expertise",
+          "correct": true
+        },
+        "C": {
+          "text": "It allows the military to avoid domestic duties"
+        },
+        "D": {
+          "text": "It decreases international cooperation"
+        }
       },
       "explanation": {
         "text": "The passage clearly states that these missions 'simultaneously enhances Indonesia's diplomatic reputation and military expertise'.",
@@ -393,13 +593,41 @@
         "examples": [
           "The phrase 'enhances Indonesia's diplomatic reputation' directly matches option B.",
           "The text emphasizes 'dedication to global stability', contradicting the idea of avoiding duties (Option C)."
- to public service innovation."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "Public service malls (Mall Pelayanan Publik) are an innovation by Indonesian Civil Servants to reduce the time and cost for citizens. ASN personnel in these facilities are dedicated to providing one-stop, fast, and transparent administrative services, contributing to public service innovation.",
+        "question": "What is the main purpose of Public Service Malls managed by Civil Servants?"
       },
       "options": {
-        "A": { "text": "To increase the complexity of administrative procedures" },
-        "B": { "text": "To provide one-stop, fast, and transparent administrative services", "correct": true },
-        "C": { "text": "To reduce the number of civil servants" },
-        "D": { "text": "To centralize all services in the capital city only" }
+        "A": {
+          "text": "To increase the complexity of administrative procedures"
+        },
+        "B": {
+          "text": "To provide one-stop, fast, and transparent administrative services",
+          "correct": true
+        },
+        "C": {
+          "text": "To reduce the number of civil servants"
+        },
+        "D": {
+          "text": "To centralize all services in the capital city only"
+        }
       },
       "explanation": {
         "text": "The passage explicitly states that civil servants in these malls are dedicated to 'providing one-stop, fast, and transparent administrative services'.",
@@ -415,81 +643,143 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
       "id": 14,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the Police's approach to drug eradication.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "The Indonesian Police wage a relentless war on drugs. Officers conduct intelligence operations, dismantle trafficking networks, and rehabilitate victims. This comprehensive approach aims to protect the younger generation and ensure a drug-free society.",
         "question": "Identify the actions taken by the Police in the war on drugs."
       },
       "correction_data": {
         "text": [
-          { "text": "The Indonesian Police wage a relentless war on drugs. Officers ", "clickable": false },
-          { "text": "conduct intelligence", "clickable": true },
-          { "text": " operations, ", "clickable": false },
-          { "text": "dismantle trafficking", "clickable": true },
-          { "text": " networks, and ", "clickable": false },
-          { "text": "rehabilitate victims", "clickable": true },
-          { "text": ". This comprehensive approach aims to protect the younger generation and ensure a drug-free society.", "clickable": false }
+          {
+            "text": "The Indonesian Police wage a relentless war on drugs. Officers ",
+            "clickable": false
+          },
+          {
+            "text": "conduct intelligence",
+            "clickable": true
+          },
+          {
+            "text": " operations, ",
+            "clickable": false
+          },
+          {
+            "text": "dismantle trafficking",
+            "clickable": true
+          },
+          {
+            "text": " networks, and ",
+            "clickable": false
+          },
+          {
+            "text": "rehabilitate victims",
+            "clickable": true
+          },
+          {
+            "text": ". This comprehensive approach aims to protect the younger generation and ensure a drug-free society.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["conduct intelligence", "dismantle trafficking", "rehabilitate victims"]
+        "correctAnswers": [
+          "conduct intelligence",
+          "dismantle trafficking",
+          "rehabilitate victims"
+        ]
       },
       "explanation": {
-        "text": "The passage lists three specific actions: conducting intelligence operations, dismantling trafficking networks, and rehabilitating victims.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
         "concept": "Detail Extraction",
         "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text explicitly states officers 'conduct intelligence' operations.",
-          "The phrase 'rehabilitate victims' is directly mentioned as part of the comprehensive approach."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
       "id": 15,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the Military's disaster response actions.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "During natural disasters, the Indonesian Military provides immediate humanitarian assistance. Soldiers distribute food, build emergency shelters, and conduct rescue missions. Their rapid response saves lives and comforts affected communities.",
         "question": "Select the specific actions taken by Soldiers during natural disasters."
       },
       "correction_data": {
         "text": [
-          { "text": "During natural disasters, the Indonesian Military provides immediate humanitarian assistance. Soldiers ", "clickable": false },
-          { "text": "distribute food", "clickable": true },
-          { "text": ", ", "clickable": false },
-          { "text": "build shelters", "clickable": true },
-          { "text": ", and ", "clickable": false },
-          { "text": "conduct rescue", "clickable": true },
-          { "text": " missions. Their rapid response saves lives and comforts affected communities.", "clickable": false }
+          {
+            "text": "During natural disasters, the Indonesian Military provides immediate humanitarian assistance. Soldiers ",
+            "clickable": false
+          },
+          {
+            "text": "distribute food",
+            "clickable": true
+          },
+          {
+            "text": ", ",
+            "clickable": false
+          },
+          {
+            "text": "build shelters",
+            "clickable": true
+          },
+          {
+            "text": ", and ",
+            "clickable": false
+          },
+          {
+            "text": "conduct rescue",
+            "clickable": true
+          },
+          {
+            "text": " missions. Their rapid response saves lives and comforts affected communities.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["distribute food", "build shelters", "conduct rescue"]
+        "correctAnswers": [
+          "distribute food",
+          "build shelters",
+          "conduct rescue"
+        ]
       },
       "explanation": {
-        "text": "The passage explicitly lists three actions: distributing food, building shelters, and conducting rescue missions to save lives.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Specific Actions",
-        "formula": "Subject + Action Verb Phrase in Text = Correct Clickable Phrase",
+        "concept": "Detail Extraction",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text states soldiers 'distribute food'.",
-          "The phrase 'conduct rescue' missions is directly mentioned."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
@@ -501,10 +791,19 @@
         "question": "Why is continuous competency development mandatory for Indonesian Civil Servants?"
       },
       "options": {
-        "A": { "text": "To increase the length of the workday" },
-        "B": { "text": "To ensure they remain adaptable and deliver high-quality services", "correct": true },
-        "C": { "text": "To reduce the need for performance evaluations" },
-        "D": { "text": "To focus solely on theoretical knowledge" }
+        "A": {
+          "text": "To increase the length of the workday"
+        },
+        "B": {
+          "text": "To ensure they remain adaptable and deliver high-quality services",
+          "correct": true
+        },
+        "C": {
+          "text": "To reduce the need for performance evaluations"
+        },
+        "D": {
+          "text": "To focus solely on theoretical knowledge"
+        }
       },
       "explanation": {
         "text": "The passage states that through training and evaluations, ASN personnel 'ensure they remain adaptable to changing government policies and can deliver high-quality public services efficiently'.",
@@ -520,7 +819,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -532,10 +835,19 @@
         "question": "What is the main focus of the restorative justice approach for minor offenses?"
       },
       "options": {
-        "A": { "text": "Immediate incarceration of the offender" },
-        "B": { "text": "Mediation and reconciliation between the offender and the victim", "correct": true },
-        "C": { "text": "Increasing prison overcrowding" },
-        "D": { "text": "Ignoring minor offenses completely" }
+        "A": {
+          "text": "Immediate incarceration of the offender"
+        },
+        "B": {
+          "text": "Mediation and reconciliation between the offender and the victim",
+          "correct": true
+        },
+        "C": {
+          "text": "Increasing prison overcrowding"
+        },
+        "D": {
+          "text": "Ignoring minor offenses completely"
+        }
       },
       "explanation": {
         "text": "The passage explicitly states that this method 'focuses on mediation and reconciliation between the offender and the victim' instead of immediate incarceration.",
@@ -551,7 +863,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -563,10 +879,19 @@
         "question": "What is a dual benefit of developing the domestic defense industry?"
       },
       "options": {
-        "A": { "text": "It weakens national security but helps the economy" },
-        "B": { "text": "It strengthens national security and boosts the domestic economy", "correct": true },
-        "C": { "text": "It eliminates the need for local engineers" },
-        "D": { "text": "It increases reliance on foreign military imports" }
+        "A": {
+          "text": "It weakens national security but helps the economy"
+        },
+        "B": {
+          "text": "It strengthens national security and boosts the domestic economy",
+          "correct": true
+        },
+        "C": {
+          "text": "It eliminates the need for local engineers"
+        },
+        "D": {
+          "text": "It increases reliance on foreign military imports"
+        }
       },
       "explanation": {
         "text": "The passage clearly states that producing advanced equipment domestically 'strengthens national security and boosts the domestic economy'.",
@@ -582,81 +907,143 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
       "id": 19,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the required behavior of Civil Servants during elections.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "Indonesian Civil Servants must maintain strict neutrality during national elections. They are prohibited from supporting political candidates or using state facilities for campaigns. This ensures fair elections and preserves public trust.",
         "question": "Identify the required behavior of Civil Servants during national elections."
       },
       "correction_data": {
         "text": [
-          { "text": "Indonesian Civil Servants must ", "clickable": false },
-          { "text": "maintain strict neutrality", "clickable": true },
-          { "text": " during national elections. They are ", "clickable": false },
-          { "text": "prohibited from supporting", "clickable": true },
-          { "text": " political candidates or using state facilities for campaigns. This ensures fair elections and ", "clickable": false },
-          { "text": "preserves public trust", "clickable": true },
-          { "text": ".", "clickable": false }
+          {
+            "text": "Indonesian Civil Servants must ",
+            "clickable": false
+          },
+          {
+            "text": "maintain strict neutrality",
+            "clickable": true
+          },
+          {
+            "text": " during national elections. They are ",
+            "clickable": false
+          },
+          {
+            "text": "prohibited from supporting",
+            "clickable": true
+          },
+          {
+            "text": " political candidates or using state facilities for campaigns. This ensures fair elections and ",
+            "clickable": false
+          },
+          {
+            "text": "preserves public trust",
+            "clickable": true
+          },
+          {
+            "text": ".",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["maintain strict neutrality", "prohibited from supporting", "preserves public trust"]
+        "correctAnswers": [
+          "maintain strict neutrality",
+          "prohibited from supporting",
+          "preserves public trust"
+        ]
       },
       "explanation": {
-        "text": "The passage outlines that Civil Servants must maintain strict neutrality, are prohibited from supporting candidates, and that this behavior preserves public trust.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Rules and Outcomes",
-        "formula": "Subject + Mandatory Rule/Outcome in Text = Correct Clickable Phrase",
+        "concept": "Detail Extraction",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text explicitly states they must 'maintain strict neutrality'.",
-          "The phrase 'preserves public trust' is the stated outcome of this behavior."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
       "id": 20,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the Police's dedication to specific societal groups.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "The Indonesian Police are dedicated to protecting vulnerable groups in society. Officers provide assistance to women, children, and the elderly, ensuring their rights are upheld and they receive fair treatment.",
         "question": "Select the phrases that describe the Police's dedication to vulnerable groups."
       },
       "correction_data": {
         "text": [
-          { "text": "The Indonesian Police are dedicated to ", "clickable": false },
-          { "text": "protecting vulnerable", "clickable": true },
-          { "text": " groups in society. Officers ", "clickable": false },
-          { "text": "provide assistance", "clickable": true },
-          { "text": " to women, children, and the elderly, ensuring their rights are upheld and they receive ", "clickable": false },
-          { "text": "fair treatment", "clickable": true },
-          { "text": ".", "clickable": false }
+          {
+            "text": "The Indonesian Police are dedicated to ",
+            "clickable": false
+          },
+          {
+            "text": "protecting vulnerable",
+            "clickable": true
+          },
+          {
+            "text": " groups in society. Officers ",
+            "clickable": false
+          },
+          {
+            "text": "provide assistance",
+            "clickable": true
+          },
+          {
+            "text": " to women, children, and the elderly, ensuring their rights are upheld and they receive ",
+            "clickable": false
+          },
+          {
+            "text": "fair treatment",
+            "clickable": true
+          },
+          {
+            "text": ".",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["protecting vulnerable", "provide assistance", "fair treatment"]
+        "correctAnswers": [
+          "protecting vulnerable",
+          "provide assistance",
+          "fair treatment"
+        ]
       },
       "explanation": {
-        "text": "The passage highlights the Police's dedication to protecting vulnerable groups, providing assistance, and ensuring fair treatment for women, children, and the elderly.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
         "concept": "Detail Extraction",
-        "formula": "Locate Target Group + Associated Action in Text = Correct Answer",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text explicitly mentions 'protecting vulnerable' groups.",
-          "The phrase 'fair treatment' is stated as a guaranteed right for these groups."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
@@ -668,10 +1055,19 @@
         "question": "What is a key aspect of the Military's dedication to maritime security?"
       },
       "options": {
-        "A": { "text": "Encouraging illegal fishing activities" },
-        "B": { "text": "Combating piracy and preventing illegal fishing", "correct": true },
-        "C": { "text": "Reducing the size of the Navy" },
-        "D": { "text": "Focusing solely on land-based operations" }
+        "A": {
+          "text": "Encouraging illegal fishing activities"
+        },
+        "B": {
+          "text": "Combating piracy and preventing illegal fishing",
+          "correct": true
+        },
+        "C": {
+          "text": "Reducing the size of the Navy"
+        },
+        "D": {
+          "text": "Focusing solely on land-based operations"
+        }
       },
       "explanation": {
         "text": "The passage explicitly lists 'combating piracy, preventing illegal fishing, and safeguarding the nation's rich marine resources' as aspects of maritime security dedication.",
@@ -687,7 +1083,11 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
@@ -699,10 +1099,19 @@
         "question": "How does the Indonesian government support the well-being of Civil Servants?"
       },
       "options": {
-        "A": { "text": "By increasing their working hours significantly" },
-        "B": { "text": "By offering flexible working arrangements and mental health support", "correct": true },
-        "C": { "text": "By eliminating mental health support programs" },
-        "D": { "text": "By reducing their overall productivity expectations" }
+        "A": {
+          "text": "By increasing their working hours significantly"
+        },
+        "B": {
+          "text": "By offering flexible working arrangements and mental health support",
+          "correct": true
+        },
+        "C": {
+          "text": "By eliminating mental health support programs"
+        },
+        "D": {
+          "text": "By reducing their overall productivity expectations"
+        }
       },
       "explanation": {
         "text": "The passage clearly states that the government promotes work-life balance 'by offering flexible working arrangements and mental health support'.",
@@ -718,44 +1127,77 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
       "id": 23,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the requirements for effective disaster response.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "Effective disaster response requires seamless coordination between the Indonesian Police and Military. They share resources, conduct joint patrols, and establish unified command centers to ensure rapid, organized, and life-saving interventions during national emergencies.",
         "question": "Identify the elements required for effective disaster response between the Police and Military."
       },
       "correction_data": {
         "text": [
-          { "text": "Effective disaster response requires ", "clickable": false },
-          { "text": "seamless coordination", "clickable": true },
-          { "text": " between the Indonesian Police and Military. They ", "clickable": false },
-          { "text": "share resources", "clickable": true },
-          { "text": ", conduct joint patrols, and ", "clickable": false },
-          { "text": "unified command", "clickable": true },
-          { "text": " centers to ensure rapid, organized, and life-saving interventions during national emergencies.", "clickable": false }
+          {
+            "text": "Effective disaster response requires ",
+            "clickable": false
+          },
+          {
+            "text": "seamless coordination",
+            "clickable": true
+          },
+          {
+            "text": " between the Indonesian Police and Military. They ",
+            "clickable": false
+          },
+          {
+            "text": "share resources",
+            "clickable": true
+          },
+          {
+            "text": ", conduct joint patrols, and ",
+            "clickable": false
+          },
+          {
+            "text": "unified command",
+            "clickable": true
+          },
+          {
+            "text": " centers to ensure rapid, organized, and life-saving interventions during national emergencies.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["seamless coordination", "share resources", "unified command"]
+        "correctAnswers": [
+          "seamless coordination",
+          "share resources",
+          "unified command"
+        ]
       },
       "explanation": {
-        "text": "The passage lists three key elements for effective disaster response: seamless coordination, sharing resources, and establishing unified command centers.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Requirements",
-        "formula": "Goal + Required Actions in Text = Correct Clickable Phrase",
+        "concept": "Detail Extraction",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text explicitly states response requires 'seamless coordination'.",
-          "The phrase 'unified command' centers is directly mentioned as a requirement."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     },
     {
@@ -767,10 +1209,19 @@
         "question": "How does Artificial Intelligence (AI) assist the Indonesian Police?"
       },
       "options": {
-        "A": { "text": "By replacing all human officers" },
-        "B": { "text": "By assisting in predictive policing, facial recognition, and data analysis", "correct": true },
-        "C": { "text": "By slowing down the crime-solving process" },
-        "D": { "text": "By increasing the misallocation of resources" }
+        "A": {
+          "text": "By replacing all human officers"
+        },
+        "B": {
+          "text": "By assisting in predictive policing, facial recognition, and data analysis",
+          "correct": true
+        },
+        "C": {
+          "text": "By slowing down the crime-solving process"
+        },
+        "D": {
+          "text": "By increasing the misallocation of resources"
+        }
       },
       "explanation": {
         "text": "The passage explicitly states that AI 'assists in predictive policing, facial recognition, and data analysis', enabling faster crime-solving and effective resource allocation.",
@@ -786,44 +1237,77 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 60,
+          "easy": 90
+        }
       }
     },
     {
       "id": 25,
       "type": "correction",
       "data": {
-        "hint": "Read the passage and select the phrases that describe the evaluation criteria for Civil Servants.",
+        "hint": "Read the passage and select the phrases that represent the core duties mentioned.",
         "passage": "Indonesian Civil Servants are evaluated based on strict accountability and performance metrics. They must set targets, document their achievements, and accept feedback. This system guarantees that public duties are executed with maximum responsibility.",
         "question": "Identify the evaluation criteria and actions required of Indonesian Civil Servants."
       },
       "correction_data": {
         "text": [
-          { "text": "Indonesian Civil Servants are evaluated based on ", "clickable": false },
-          { "text": "strict accountability", "clickable": true },
-          { "text": " and performance metrics. They must ", "clickable": false },
-          { "text": "set targets", "clickable": true },
-          { "text": ", document their achievements, and ", "clickable": false },
-          { "text": "accept feedback", "clickable": true },
-          { "text": ". This system guarantees that public duties are executed with maximum responsibility.", "clickable": false }
+          {
+            "text": "Indonesian Civil Servants are evaluated based on ",
+            "clickable": false
+          },
+          {
+            "text": "strict accountability",
+            "clickable": true
+          },
+          {
+            "text": " and performance metrics. They must ",
+            "clickable": false
+          },
+          {
+            "text": "set targets",
+            "clickable": true
+          },
+          {
+            "text": ", document their achievements, and ",
+            "clickable": false
+          },
+          {
+            "text": "accept feedback",
+            "clickable": true
+          },
+          {
+            "text": ". This system guarantees that public duties are executed with maximum responsibility.",
+            "clickable": false
+          }
         ],
-        "correctAnswers": ["strict accountability", "set targets", "accept feedback"]
+        "correctAnswers": [
+          "strict accountability",
+          "set targets",
+          "accept feedback"
+        ]
       },
       "explanation": {
-        "text": "The passage outlines that Civil Servants are evaluated on strict accountability and must take specific actions: setting targets, documenting achievements, and accepting feedback.",
+        "text": "The passage explicitly lists the selected phrases as key duties or actions required in the context.",
         "topic": "Reading Comprehension",
-        "concept": "Identifying Evaluation Criteria",
-        "formula": "Subject + Evaluation Standard/Action in Text = Correct Clickable Phrase",
+        "concept": "Detail Extraction",
+        "formula": "Locate Action Verbs + Match with Clickable Options = Correct Answer",
         "examples": [
-          "The text explicitly mentions evaluation based on 'strict accountability'.",
-          "The phrase 'accept feedback' is listed as a required action for personnel."
+          "The text explicitly states the selected phrases.",
+          "These phrases directly match the requirements in the passage."
         ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+        "time_in_seconds": {
+          "fast": 45,
+          "normal": 75,
+          "easy": 105
+        }
       }
     }
   ]
