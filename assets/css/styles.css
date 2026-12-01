@@ -228,8 +228,10 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .passage { background: var(--bg); border-radius: var(--radius); padding: 1rem; margin-bottom: 1rem; }
 .q-text { font-size: 1.25rem; margin: 0 0 1rem; line-height: 1.4; }
 .multi-note { font-size: .85rem; font-weight: 600; color: var(--accent); margin: 0 0 .5rem; }
-.opts { display: grid; gap: .5rem; }
-.opt { display: flex; align-items: center; gap: .75rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem .9rem; cursor: pointer; }
+/*.opts { display: grid; gap: .5rem; }
+.opt { display: flex; align-items: center; gap: .75rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem .9rem; cursor: pointer; }*/
+.opts { display: grid; gap: .3rem; }
+.opt { display: flex; align-items: center; gap: .5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .3rem .5rem; cursor: pointer; }
 .opt:hover { border-color: var(--accent); }
 .opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 .opt input { accent-color: var(--accent); }
