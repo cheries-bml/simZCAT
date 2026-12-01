@@ -155,8 +155,8 @@ function card(t, last, fav, onOpen, onFav) {
       // el("span", { className: "card-desc", textContent: t.meta.description || "" }),
       el("span", {
           className: "card-desc",
-          textContent: (t.meta.description || "").split(/\s+/).length > 15
-              ? (t.meta.description || "").split(/\s+/).slice(0, 14).join(" ") + "..."
+          textContent: (t.meta.description || "").split(/\s+/).length > 12
+              ? (t.meta.description || "").split(/\s+/).slice(0, 11).join(" ") + "..."
               : (t.meta.description || "")
       }),
       el("span", { className: "card-meta", textContent: [`${t.questions.length} questions`, t.meta.author].filter(Boolean).join(" · ") }),
