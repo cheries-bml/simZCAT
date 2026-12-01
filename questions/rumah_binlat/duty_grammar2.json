@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "title": "English Grammar: Police, Military, and Civil Servant's Dedication in Indonesia",
+    "description": "Grammar and syntax questions focusing on the roles, responsibilities, and dedication of Indonesian security forces and civil servants.",
+    "info": "This test evaluates English grammar skills using contexts related to the Indonesian Police, Military, and Civil Servants, featuring simpler question stems with longer, more complex options.",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Choose the sentence with the correct adjective order describing the new police equipment."
+      },
+      "options": {
+        "A": { "text": "The Indonesian police force recently acquired a robust, new, digital surveillance system to enhance border security.", "correct": true },
+        "B": { "text": "The Indonesian police force recently acquired a new, robust, digital surveillance system to enhance border security." },
+        "C": { "text": "The Indonesian police force recently acquired a digital, new, robust surveillance system to enhance border security." },
+        "D": { "text": "The Indonesian police force recently acquired a robust, digital, new surveillance system to enhance border security." },
+        "E": { "text": "The Indonesian police force recently acquired a new, digital, robust surveillance system to enhance border security." }
+      },
+      "explanation": {
+        "text": "The correct adjective order is Opinion (robust), Age (new), and Type/Material (digital).",
+        "topic": "Grammar",
+        "concept": "Adjective Order",
+        "formula": "Opinion + Age + Type/Material + Noun.",
+        "examples": [
+          "'Robust' is an opinion, 'new' is age, and 'digital' is type.",
+          "This follows the standard English adjective order sequence."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a modal verb to express a strong obligation for civil servants?"
+      },
+      "options": {
+        "A": { "text": "Civil servants might submit their annual performance reports by the end of the fiscal year to avoid administrative penalties." },
+        "B": { "text": "Civil servants should submit their annual performance reports by the end of the fiscal year to avoid administrative penalties." },
+        "C": { "text": "Civil servants must submit their annual performance reports by the end of the fiscal year to avoid administrative penalties.", "correct": true },
+        "D": { "text": "Civil servants could submit their annual performance reports by the end of the fiscal year to avoid administrative penalties." },
+        "E": { "text": "Civil servants would submit their annual performance reports by the end of the fiscal year to avoid administrative penalties." }
+      },
+      "explanation": {
+        "text": "'Must' is the correct modal verb to express a strong, non-negotiable obligation or rule.",
+        "topic": "Grammar",
+        "concept": "Modal Verbs",
+        "formula": "Must + base verb (for strong obligation).",
+        "examples": [
+          "'Must' indicates a strict requirement.",
+          "'Should' implies advice, while 'might' and 'could' imply possibility."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence uses the correct form of comparison regarding the military's disaster response?"
+      },
+      "options": {
+        "A": { "text": "The military's response to the recent earthquake was more faster and more coordinated than their previous efforts." },
+        "B": { "text": "The military's response to the recent earthquake was faster and more coordinated than their previous efforts.", "correct": true },
+        "C": { "text": "The military's response to the recent earthquake was the most fastest and most coordinated compared to their previous efforts." },
+        "D": { "text": "The military's response to the recent earthquake was faster and the most coordinated than their previous efforts." },
+        "E": { "text": "The military's response to the recent earthquake was more fast and more coordinative than their previous efforts." }
+      },
+      "explanation": {
+        "text": "'Faster' is the correct comparative form of 'fast', and 'more coordinated' is the correct comparative form for the multi-syllable adjective 'coordinated'.",
+        "topic": "Grammar",
+        "concept": "Comparisons",
+        "formula": "Short adjective + -er; long adjective + more.",
+        "examples": [
+          "'Fast' becomes 'faster', not 'more faster'.",
+          "'Coordinated' requires 'more' for its comparative form."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which of the following sentences is grammatically correct regarding police procedures?"
+      },
+      "options": {
+        "A": { "text": "Neither the police chief nor the investigating officers was aware of the new protocol before the operation commenced." },
+        "B": { "text": "Neither the police chief nor the investigating officers were aware of the new protocol before the operation commenced.", "correct": true },
+        "C": { "text": "Neither the police chief or the investigating officers were aware of the new protocol before the operation commenced." },
+        "D": { "text": "Neither the police chief nor the investigating officers have been aware of the new protocol before the operation commenced." },
+        "E": { "text": "Neither the police chief nor the investigating officers is aware of the new protocol before the operation commenced." }
+      },
+      "explanation": {
+        "text": "With 'neither... nor', the verb agrees with the subject closest to it ('officers', which is plural), and the past context ('commenced') requires the past tense 'were'.",
+        "topic": "Grammar",
+        "concept": "Subject-Verb Agreement",
+        "formula": "Neither + singular + nor + plural + plural verb.",
+        "examples": [
+          "'Officers' is plural and closer to the verb, requiring 'were'.",
+          "'Or' is incorrect; the correlative conjunction is 'neither... nor'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence uses the correct past perfect tense to describe the civil servant's actions?"
+      },
+      "options": {
+        "A": { "text": "The civil servant had already finalized the budget proposal before the minister requested the revised documents.", "correct": true },
+        "B": { "text": "The civil servant has already finalized the budget proposal before the minister requested the revised documents." },
+        "C": { "text": "The civil servant already finalized the budget proposal before the minister had requested the revised documents." },
+        "D": { "text": "The civil servant was already finalizing the budget proposal before the minister requested the revised documents." },
+        "E": { "text": "The civil servant had already been finalizing the budget proposal before the minister requests the revised documents." }
+      },
+      "explanation": {
+        "text": "The past perfect tense ('had finalized') is used to show an action completed before another past action ('requested').",
+        "topic": "Grammar",
+        "concept": "Tenses",
+        "formula": "Past perfect (had + past participle) + before + simple past.",
+        "examples": [
+          "'Had finalized' correctly precedes the simple past 'requested'.",
+          "Mixing present perfect ('has') with a past time marker is incorrect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence demonstrates correct parallel structure when listing the duties of a military engineer?"
+      },
+      "options": {
+        "A": { "text": "The military engineer is responsible for designing infrastructure, to supervise construction sites, and maintaining equipment." },
+        "B": { "text": "The military engineer is responsible for designing infrastructure, supervising construction sites, and the maintenance of equipment." },
+        "C": { "text": "The military engineer is responsible for designing infrastructure, supervising construction sites, and maintaining equipment.", "correct": true },
+        "D": { "text": "The military engineer is responsible to design infrastructure, supervising construction sites, and to maintain equipment." },
+        "E": { "text": "The military engineer is responsible for the design of infrastructure, to supervise construction sites, and maintaining equipment." }
+      },
+      "explanation": {
+        "text": "All items in the list must share the same grammatical form (gerunds: designing, supervising, maintaining).",
+        "topic": "Grammar",
+        "concept": "Parallel Structure",
+        "formula": "Preposition + gerund, gerund, and gerund.",
+        "examples": [
+          "'Designing', 'supervising', and 'maintaining' are all gerunds.",
+          "Mixing infinitives or noun phrases breaks parallelism."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence exhibits correct subject-verb agreement regarding the police task force?"
+      },
+      "options": {
+        "A": { "text": "A group of highly trained police officers are currently patrolling the sensitive border regions." },
+        "B": { "text": "A group of highly trained police officers is currently patrolling the sensitive border regions.", "correct": true },
+        "C": { "text": "A group of highly trained police officers have currently been patrolling the sensitive border regions." },
+        "D": { "text": "A group of highly trained police officers were currently patrolling the sensitive border regions." },
+        "E": { "text": "A group of highly trained police officers being currently patrolling the sensitive border regions." }
+      },
+      "explanation": {
+        "text": "The subject is the singular collective noun 'A group', so it requires the singular verb 'is', regardless of the plural noun in the prepositional phrase.",
+        "topic": "Grammar",
+        "concept": "Subject-Verb Agreement",
+        "formula": "Singular collective noun + singular verb.",
+        "examples": [
+          "'A group' is singular, requiring 'is'.",
+          "'Officers' is the object of the preposition 'of' and does not determine the verb."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses the passive voice to describe the implementation of a new civil service regulation?"
+      },
+      "options": {
+        "A": { "text": "The new civil service regulation is currently being implemented by the ministry to improve transparency.", "correct": true },
+        "B": { "text": "The new civil service regulation is currently implementing by the ministry to improve transparency." },
+        "C": { "text": "The new civil service regulation has currently been implemented by the ministry to improve transparency." },
+        "D": { "text": "The new civil service regulation currently implements by the ministry to improve transparency." },
+        "E": { "text": "The new civil service regulation was currently being implemented by the ministry to improve transparency." }
+      },
+      "explanation": {
+        "text": "The present continuous passive ('is being implemented') correctly matches the adverb 'currently' and the passive agent 'by the ministry'.",
+        "topic": "Grammar",
+        "concept": "Passive Voice",
+        "formula": "Subject + is/are + being + past participle.",
+        "examples": [
+          "'Is being implemented' shows an ongoing passive action.",
+          "'Currently' conflicts with the past tense 'was' or present perfect 'has been'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a third conditional to describe a hypothetical past situation in the military?"
+      },
+      "options": {
+        "A": { "text": "If the military had received the intelligence report earlier, they would prevent the unauthorized border crossing." },
+        "B": { "text": "If the military received the intelligence report earlier, they would have prevented the unauthorized border crossing." },
+        "C": { "text": "If the military had received the intelligence report earlier, they would have prevented the unauthorized border crossing.", "correct": true },
+        "D": { "text": "If the military would have received the intelligence report earlier, they had prevented the unauthorized border crossing." },
+        "E": { "text": "If the military has received the intelligence report earlier, they would have prevented the unauthorized border crossing." }
+      },
+      "explanation": {
+        "text": "The third conditional requires the past perfect in the if-clause ('had received') and 'would have + past participle' in the main clause ('would have prevented').",
+        "topic": "Grammar",
+        "concept": "Conditional Sentences",
+        "formula": "If + past perfect, subject + would have + past participle.",
+        "examples": [
+          "'Had received' and 'would have prevented' correctly form the third conditional.",
+          "Using 'would have' in the if-clause is a common error."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a relative clause to describe the police officer?"
+      },
+      "options": {
+        "A": { "text": "The police officer, who his dedication to the community is well-known, received a prestigious award." },
+        "B": { "text": "The police officer, whose dedication to the community is well-known, received a prestigious award.", "correct": true },
+        "C": { "text": "The police officer, whom dedication to the community is well-known, received a prestigious award." },
+        "D": { "text": "The police officer, which dedication to the community is well-known, received a prestigious award." },
+        "E": { "text": "The police officer, that his dedication to the community is well-known, received a prestigious award." }
+      },
+      "explanation": {
+        "text": "'Whose' is the correct possessive relative pronoun to indicate that the dedication belongs to the police officer.",
+        "topic": "Grammar",
+        "concept": "Relative Clauses",
+        "formula": "Person + whose + noun + verb.",
+        "examples": [
+          "'Whose' shows possession ('whose dedication').",
+          "'Who his' or 'that his' are grammatically incorrect in relative clauses."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses prepositions in the context of civil servant accountability?"
+      },
+      "options": {
+        "A": { "text": "The civil servant is accountable for the ministry and responsible on the proper use of public funds." },
+        "B": { "text": "The civil servant is accountable to the ministry and responsible for the proper use of public funds.", "correct": true },
+        "C": { "text": "The civil servant is accountable with the ministry and responsible to the proper use of public funds." },
+        "D": { "text": "The civil servant is accountable on the ministry and responsible with the proper use of public funds." },
+        "E": { "text": "The civil servant is accountable at the ministry and responsible about the proper use of public funds." }
+      },
+      "explanation": {
+        "text": "One is 'accountable to' a person or entity, and 'responsible for' a task or action.",
+        "topic": "Grammar",
+        "concept": "Prepositions",
+        "formula": "Accountable to + entity; responsible for + action.",
+        "examples": [
+          "'Accountable to the ministry' is the correct collocation.",
+          "'Responsible for' indicates the thing one is answerable for."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses gerunds and infinitives regarding police investigations?"
+      },
+      "options": {
+        "A": { "text": "The police investigator decided delaying the interrogation to gathering more evidence from the witnesses." },
+        "B": { "text": "The police investigator decided to delay the interrogation to gather more evidence from the witnesses.", "correct": true },
+        "C": { "text": "The police investigator decided delaying the interrogation to gather more evidence from the witnesses." },
+        "D": { "text": "The police investigator decided to delay the interrogation to gathering more evidence from the witnesses." },
+        "E": { "text": "The police investigator decided delay the interrogation for gather more evidence from the witnesses." }
+      },
+      "explanation": {
+        "text": "'Decide' is followed by an infinitive ('to delay'), and the infinitive of purpose ('to gather') explains the reason for the action.",
+        "topic": "Grammar",
+        "concept": "Gerunds and Infinitives",
+        "formula": "Decide + to infinitive; to + base verb (purpose).",
+        "examples": [
+          "'Decided to delay' is the correct verb pattern.",
+          "'To gather' correctly expresses purpose."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly transforms the direct speech into reported speech?"
+      },
+      "options": {
+        "A": { "text": "The minister said that the civil servants are working diligently on the new infrastructure project." },
+        "B": { "text": "The minister said that the civil servants were working diligently on the new infrastructure project.", "correct": true },
+        "C": { "text": "The minister said that the civil servants had been working diligently on the new infrastructure project." },
+        "D": { "text": "The minister said that the civil servants have worked diligently on the new infrastructure project." },
+        "E": { "text": "The minister said that the civil servants would work diligently on the new infrastructure project." }
+      },
+      "explanation": {
+        "text": "In reported speech, a present continuous verb ('are working') shifts to the past continuous ('were working') when the reporting verb is in the past tense.",
+        "topic": "Grammar",
+        "concept": "Reported Speech",
+        "formula": "Past reporting verb + backshift (present continuous -> past continuous).",
+        "examples": [
+          "'Said' is past tense, requiring the backshift to 'were working'.",
+          "Option C changes the meaning to past perfect continuous, which is not the direct equivalent."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a conjunction to show contrast in a military operation?"
+      },
+      "options": {
+        "A": { "text": "The military operation was highly successful, because the terrain was extremely challenging and unpredictable." },
+        "B": { "text": "The military operation was highly successful, although the terrain was extremely challenging and unpredictable.", "correct": true },
+        "C": { "text": "The military operation was highly successful, so the terrain was extremely challenging and unpredictable." },
+        "D": { "text": "The military operation was highly successful, therefore the terrain was extremely challenging and unpredictable." },
+        "E": { "text": "The military operation was highly successful, due to the terrain was extremely challenging and unpredictable." }
+      },
+      "explanation": {
+        "text": "'Although' is a subordinating conjunction used to introduce a contrasting idea, fitting the context of success despite challenges.",
+        "topic": "Grammar",
+        "concept": "Conjunctions",
+        "formula": "Independent clause + although + dependent clause (contrast).",
+        "examples": [
+          "'Although' correctly sets up the contrast between success and challenging terrain.",
+          "'Because' or 'so' would imply cause and effect, which is illogical here."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses adverbs to modify the verb in a civil service context?"
+      },
+      "options": {
+        "A": { "text": "The civil servant handled the sensitive citizen complaints with extreme carefulness and professional." },
+        "B": { "text": "The civil servant handled the sensitive citizen complaints extremely careful and professionally." },
+        "C": { "text": "The civil servant handled the sensitive citizen complaints extremely carefully and professionally.", "correct": true },
+        "D": { "text": "The civil servant handled the sensitive citizen complaints with extreme careful and professional manner." },
+        "E": { "text": "The civil servant handled the sensitive citizen complaints extremely carefulness and professionally." }
+      },
+      "explanation": {
+        "text": "Adverbs ('carefully', 'professionally') are required to modify the verb 'handled', describing how the action was performed.",
+        "topic": "Grammar",
+        "concept": "Adverbs",
+        "formula": "Verb + adverb + and + adverb.",
+        "examples": [
+          "'Carefully' and 'professionally' correctly modify 'handled'.",
+          "'Careful' is an adjective and cannot modify a verb."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a causative verb structure regarding the police department?"
+      },
+      "options": {
+        "A": { "text": "The police chief had the technical team to analyze the corrupted hard drive immediately." },
+        "B": { "text": "The police chief had the technical team analyzing the corrupted hard drive immediately." },
+        "C": { "text": "The police chief had the technical team analyzed the corrupted hard drive immediately." },
+        "D": { "text": "The police chief had the technical team analyze the corrupted hard drive immediately.", "correct": true },
+        "E": { "text": "The police chief had the corrupted hard drive analyze by the technical team immediately." }
+      },
+      "explanation": {
+        "text": "The active causative structure 'have + person + base verb' is correctly used here ('had the team analyze').",
+        "topic": "Grammar",
+        "concept": "Causative Verbs",
+        "formula": "Have + object (person) + base form of verb.",
+        "examples": [
+          "'Had the technical team analyze' follows the correct causative pattern.",
+          "'To analyze' or 'analyzing' are incorrect after 'have + person'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses a phrasal verb to describe the military's action against insurgents?"
+      },
+      "options": {
+        "A": { "text": "The military forces decided to put down the rebellion swiftly to restore regional stability.", "correct": true },
+        "B": { "text": "The military forces decided to put up the rebellion swiftly to restore regional stability." },
+        "C": { "text": "The military forces decided to put off the rebellion swiftly to restore regional stability." },
+        "D": { "text": "The military forces decided to put away the rebellion swiftly to restore regional stability." },
+        "E": { "text": "The military forces decided to put out the rebellion swiftly to restore regional stability." }
+      },
+      "explanation": {
+        "text": "'Put down' is the correct phrasal verb meaning to suppress or quell a rebellion or uprising.",
+        "topic": "Grammar",
+        "concept": "Phrasal Verbs",
+        "formula": "Put down = to suppress or quell.",
+        "examples": [
+          "'Put down' correctly means to suppress a rebellion.",
+          "'Put off' means to postpone, and 'put up' means to tolerate or erect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses an indefinite pronoun regarding the new security protocols?"
+      },
+      "options": {
+        "A": { "text": "None of the new security protocols can be implemented without proper authorization.", "correct": true },
+        "B": { "text": "No one of the new security protocols can be implemented without proper authorization." },
+        "C": { "text": "Nothing of the new security protocols can be implemented without proper authorization." },
+        "D": { "text": "Any of the new security protocols can be implemented without proper authorization." },
+        "E": { "text": "Someone of the new security protocols can be implemented without proper authorization." }
+      },
+      "explanation": {
+        "text": "'None' is the correct indefinite pronoun to indicate 'not one' or 'not any' of a specific group of things (protocols).",
+        "topic": "Grammar",
+        "concept": "Indefinite Pronouns",
+        "formula": "None of + plural noun + singular/plural verb.",
+        "examples": [
+          "'None of the protocols' is the standard phrasing.",
+          "'No one' and 'someone' are used for people, not things."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence correctly uses auxiliary verbs to form the present perfect continuous tense regarding civil service training?"
+      },
+      "options": {
+        "A": { "text": "The civil servants has been attending the mandatory ethics training for the past three months." },
+        "B": { "text": "The civil servants have been attending the mandatory ethics training for the past three months.", "correct": true },
+        "C": { "text": "The civil servants are been attending the mandatory ethics training for the past three months." },
+        "D": { "text": "The civil servants had been attending the mandatory ethics training for the past three months." },
+        "E": { "text": "The civil servants will have been attending the mandatory ethics training for the past three months." }
+      },
+      "explanation": {
+        "text": "The present perfect continuous tense requires 'have/has + been + verb-ing'. The plural subject 'civil servants' requires 'have'.",
+        "topic": "Grammar",
+        "concept": "Tenses",
+        "formula": "Plural subject + have + been + present participle.",
+        "examples": [
+          "'Have been attending' matches the plural subject and the 'for the past three months' duration.",
+          "'Has' is for singular subjects."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "Which sentence demonstrates the correct word order for an adverbial phrase of time and place in a military context?"
+      },
+      "options": {
+        "A": { "text": "The military battalion deployed rapidly to the disaster-stricken area yesterday morning.", "correct": true },
+        "B": { "text": "The military battalion deployed yesterday morning rapidly to the disaster-stricken area." },
+        "C": { "text": "The military battalion deployed to the disaster-stricken area yesterday morning rapidly." },
+        "D": { "text": "The military battalion rapidly to the disaster-stricken area deployed yesterday morning." },
+        "E": { "text": "The military battalion yesterday morning to the disaster-stricken area deployed rapidly." }
+      },
+      "explanation": {
+        "text": "The standard English word order for adverbials is Manner ('rapidly'), then Place ('to the disaster-stricken area'), then Time ('yesterday morning').",
+        "topic": "Grammar",
+        "concept": "Word Order",
+        "formula": "Verb + Manner + Place + Time.",
+        "examples": [
+          "'Rapidly' (manner) comes first, followed by 'to the area' (place), and 'yesterday morning' (time).",
+          "Time expressions typically go at the end of the sentence."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    }
+  ]
+}
