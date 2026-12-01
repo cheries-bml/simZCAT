@@ -86,7 +86,8 @@ export async function openGenTest(tests, { initialCourse } = {}) {
   for (;;) {
     if (!items) {
       const go = await openModal({
-        title: "Generate a test", wide: true, dismissValue: false, body: paramsBody(),
+        // title: "Generate a test", wide: true, dismissValue: false, body: paramsBody(),
+        title: "Generate a test", wide: "xl", dismissValue: false, body: paramsBody(),
         actions: [{ label: "Cancel", value: false }, { label: "Generate", value: true, primary: true }],
       });
       if (!go) return null;
