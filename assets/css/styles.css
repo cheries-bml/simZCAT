@@ -197,7 +197,7 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 /* ---------- Tests: runner ---------- */
 .runner-bar {
   position: sticky; top: 0; z-index: 5;
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; padding: .6rem;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: .6rem 1rem; margin-bottom: 1rem;
 }
