@@ -228,14 +228,13 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .passage { background: var(--bg); border-radius: var(--radius); padding: 1rem; margin-bottom: 1rem; }
 .q-text { font-size: 1.25rem; margin: 0 0 1rem; line-height: 1.4; }
 .multi-note { font-size: .85rem; font-weight: 600; color: var(--accent); margin: 0 0 .5rem; }
-/*.opts { display: grid; gap: .5rem; }*/
+.opts { display: grid; gap: .5rem; }
 /*.opt { display: flex; align-items: center; gap: .75rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem .9rem; cursor: pointer; }*/
-.opts { display: grid; gap: .3rem; }
-.opt { display: flex; align-items: center; gap: .5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .3rem .5rem; cursor: pointer; }
+.opt { display: flex; align-items: center; gap: .5rem; border: 1px solid var(--line); border-radius: var(--radius); padding: .5rem .3rem; cursor: pointer; }
 .opt:hover { border-color: var(--accent); }
 .opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 .opt input { accent-color: var(--accent); }
-.opt-text { font-size: 1.2rem; }
+.opt-text { font-size: 1.3rem; }
 .opt-key { font-weight: 700; color: var(--muted); width: 1.2rem; }
 
 .sentence { margin: 0 0 1rem; padding: .35rem 1rem; font-size: 1.15rem; line-height: 2.2; background: var(--sentence-bg); border: 1px solid var(--sentence-line); border-radius: var(--radius); }
