@@ -50,6 +50,7 @@
     "questions/rumah_binlat/duty_grammar.json",
     "questions/rumah_binlat/duty_grammar2.json",
     "questions/rumah_binlat/duty_passage.json",
+    "questions/rumah_binlat/duty_vocab.json",
 
     "questions/trivial/passage.json",
     "questions/trivial/sample.json"

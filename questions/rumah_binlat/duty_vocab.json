@@ -1,0 +1,946 @@
+{
+  "meta": {
+    "title": "Advanced Vocabulary: Police, Military, and Civil Servant's Dedication in Indonesia",
+    "description": "Advanced English vocabulary and phrase questions focusing on the roles, responsibilities, and dedication of Indonesian security forces and civil servants.",
+    "info": "This test evaluates advanced English vocabulary and phrasing skills using contexts related to the latest roles and conditions of the Indonesian Police, Military, and Civil Servants.",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What does 'jurisdiction' mean in the context of Indonesian law enforcement?"
+      },
+      "options": {
+        "A": { "text": "The physical equipment used by police officers during patrols" },
+        "B": { "text": "The official power to make legal decisions and judgments within a specific area", "correct": true },
+        "C": { "text": "The process of negotiating treaties with foreign nations" },
+        "D": { "text": "The financial budget allocated for national defense" },
+        "E": { "text": "The voluntary resignation of a public official" }
+      },
+      "explanation": {
+        "text": "Jurisdiction refers to the official authority or power to interpret and apply the law within a specific geographic area or subject matter.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal Terminology",
+        "formula": "Jurisdiction = Official power + legal authority + specific area",
+        "examples": [
+          "The local police have jurisdiction over crimes committed within their city limits.",
+          "Military courts have jurisdiction over active-duty personnel."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which term describes an individual within the Indonesian Civil Service who exposes illicit activities or corruption to the authorities?"
+      },
+      "options": {
+        "A": { "text": "Bureaucrat" },
+        "B": { "text": "Whistleblower", "correct": true },
+        "C": { "text": "Mediator" },
+        "D": { "text": "Incumbent" },
+        "E": { "text": "Constituent" }
+      },
+      "explanation": {
+        "text": "A whistleblower is a person who informs on a person or organization engaged in illicit activity, often protected by specific laws to encourage transparency.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Organizational Roles",
+        "formula": "Exposing illicit activity + internal source = Whistleblower",
+        "examples": [
+          "The whistleblower reported the embezzlement of public funds to the Corruption Eradication Commission (KPK).",
+          "Indonesia has strengthened protections for whistleblowers in the public sector."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is the principle of 'meritocracy' in the context of Indonesian Civil Servant (ASN) recruitment?"
+      },
+      "options": {
+        "A": { "text": "Promoting individuals based on their family connections and political affiliations" },
+        "B": { "text": "Advancing individuals based on their ability, talent, and performance rather than connections", "correct": true },
+        "C": { "text": "Randomly assigning government positions to ensure demographic representation" },
+        "D": { "text": "Prioritizing seniority and age over actual job performance" },
+        "E": { "text": "Allowing private corporations to directly appoint civil servants" }
+      },
+      "explanation": {
+        "text": "Meritocracy is a system where advancement is based on individual ability or achievement, which is a core principle of modern ASN reform in Indonesia.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Principles",
+        "formula": "Meritocracy = Advancement + based on ability/performance",
+        "examples": [
+          "The implementation of the CAT (Computer Assisted Test) system supports a meritocracy in civil service recruitment.",
+          "A true meritocracy rewards hard work and competence over nepotism."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which approach in the Indonesian justice system focuses on rehabilitating offenders through reconciliation with victims and the community?"
+      },
+      "options": {
+        "A": { "text": "Retributive justice" },
+        "B": { "text": "Restorative justice", "correct": true },
+        "C": { "text": "Distributive justice" },
+        "D": { "text": "Procedural justice" },
+        "E": { "text": "Preventive justice" }
+      },
+      "explanation": {
+        "text": "Restorative justice is an approach that focuses on the needs of the victims and the offenders, as well as the involved community, rather than satisfying abstract legal principles or punishing the offender.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal Frameworks",
+        "formula": "Rehabilitation + reconciliation = Restorative justice",
+        "examples": [
+          "The Indonesian Police increasingly apply restorative justice for minor offenses to reduce prison overcrowding.",
+          "Mediation between the victim and the offender is a hallmark of restorative justice."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to the supreme authority of the Indonesian state to govern itself and its territories without external interference?"
+      },
+      "options": {
+        "A": { "text": "Autonomy" },
+        "B": { "text": "Sovereignty", "correct": true },
+        "C": { "text": "Hegemony" },
+        "D": { "text": "Bureaucracy" },
+        "E": { "text": "Diplomacy" }
+      },
+      "explanation": {
+        "text": "Sovereignty is the full right and power of a governing body over itself, without any interference from outside sources or bodies, a core duty of the TNI to protect.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Political Terminology",
+        "formula": "Supreme authority + no external interference = Sovereignty",
+        "examples": [
+          "The military's primary duty is to defend the sovereignty of the Republic of Indonesia.",
+          "Territorial integrity and sovereignty are non-negotiable principles of the state."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase describes excessive regulation or rigid conformity to formal rules that hinders efficient public service delivery?"
+      },
+      "options": {
+        "A": { "text": "Red tape", "correct": true },
+        "B": { "text": "Chain of command" },
+        "C": { "text": "Standard operating procedure" },
+        "D": { "text": "Due process" },
+        "E": { "text": "Checks and balances" }
+      },
+      "explanation": {
+        "text": "Red tape refers to excessive bureaucracy or adherence to rules and formalities, especially in public business, which the Indonesian government aims to cut through digitalization.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Administrative Idioms",
+        "formula": "Excessive regulation + hindering efficiency = Red tape",
+        "examples": [
+          "The new e-government system was designed to cut through the red tape of traditional licensing.",
+          "Citizens often complain about the red tape involved in obtaining official documents."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is the 'chain of command' in a military organization like the Indonesian National Armed Forces (TNI)?"
+      },
+      "options": {
+        "A": { "text": "The informal social network among soldiers" },
+        "B": { "text": "The hierarchical structure through which orders are passed and accountability is maintained", "correct": true },
+        "C": { "text": "The logistical supply line for military equipment" },
+        "D": { "text": "The diplomatic communication channel with foreign militaries" },
+        "E": { "text": "The recruitment pipeline for new cadets" }
+      },
+      "explanation": {
+        "text": "The chain of command is the formal line of authority, communication, and responsibility within an organization, crucial for military discipline and operations.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military Terminology",
+        "formula": "Hierarchical structure + order transmission = Chain of command",
+        "examples": [
+          "Soldiers must report issues through the proper chain of command.",
+          "A breakdown in the chain of command can lead to operational failures."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to unintended injury, death, or damage to civilians or property caused during a legitimate military operation?"
+      },
+      "options": {
+        "A": { "text": "Strategic advantage" },
+        "B": { "text": "Collateral damage", "correct": true },
+        "C": { "text": "Friendly fire" },
+        "D": { "text": "Tactical retreat" },
+        "E": { "text": "Force multiplication" }
+      },
+      "explanation": {
+        "text": "Collateral damage refers to the incidental and unintentional damage or casualties that occur during a military attack on a legitimate target.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military Terminology",
+        "formula": "Unintended harm + during legitimate operation = Collateral damage",
+        "examples": [
+          "The military planned the airstrike carefully to minimize collateral damage.",
+          "International humanitarian law requires measures to avoid excessive collateral damage."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which advanced vocabulary word describes the fraudulent appropriation of public funds by a civil servant entrusted with their management?"
+      },
+      "options": {
+        "A": { "text": "Embezzlement", "correct": true },
+        "B": { "text": "Philanthropy" },
+        "C": { "text": "Litigation" },
+        "D": { "text": "Arbitration" },
+        "E": { "text": "Subsidization" }
+      },
+      "explanation": {
+        "text": "Embezzlement is the act of withholding assets for the purpose of conversion of such assets, by one or more persons to whom the assets were entrusted.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Financial Terminology",
+        "formula": "Fraudulent appropriation + entrusted funds = Embezzlement",
+        "examples": [
+          "The civil servant was charged with embezzlement after diverting project funds to a personal account.",
+          "Strict audits are necessary to prevent embezzlement in government agencies."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase denotes cooperative efforts and information sharing between different Indonesian government departments, such as the Police and the Ministry of Defense?"
+      },
+      "options": {
+        "A": { "text": "Interagency collaboration", "correct": true },
+        "B": { "text": "Jurisdictional dispute" },
+        "C": { "text": "Bureaucratic siloing" },
+        "D": { "text": "Unilateral action" },
+        "E": { "text": "Administrative deadlock" }
+      },
+      "explanation": {
+        "text": "Interagency collaboration refers to the process of different government agencies working together to achieve a common goal, essential for national security and public service.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Terminology",
+        "formula": "Cooperative efforts + different departments = Interagency collaboration",
+        "examples": [
+          "Interagency collaboration was key to the successful disaster relief operation.",
+          "The task force relies on interagency collaboration to combat transnational crime."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What does 'impunity' mean in the context of human rights or law enforcement violations?"
+      },
+      "options": {
+        "A": { "text": "The swift and fair punishment of offenders" },
+        "B": { "text": "Exemption from punishment or freedom from the injurious consequences of an action", "correct": true },
+        "C": { "text": "The public acknowledgment of a mistake by an official" },
+        "D": { "text": "The legal process of appealing a court decision" },
+        "E": { "text": "The voluntary surrender of a suspect to authorities" }
+      },
+      "explanation": {
+        "text": "Impunity means exemption from punishment or loss, often used in contexts where officials or powerful entities commit violations without facing consequences.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Human Rights Terminology",
+        "formula": "Exemption + from punishment = Impunity",
+        "examples": [
+          "The government pledged to end the culture of impunity within the security forces.",
+          "Acts of corruption committed with impunity undermine public trust."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which concept refers to operating in such a way that it is easy for the public to see what actions are performed, a key demand for Indonesian Civil Servants?"
+      },
+      "options": {
+        "A": { "text": "Confidentiality" },
+        "B": { "text": "Transparency", "correct": true },
+        "C": { "text": "Anonymity" },
+        "D": { "text": "Discretion" },
+        "E": { "text": "Ambiguity" }
+      },
+      "explanation": {
+        "text": "Transparency is the principle of being open, communicating decisions clearly, and allowing public scrutiny, which is vital for good governance.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Principles",
+        "formula": "Open operations + public scrutiny = Transparency",
+        "examples": [
+          "Transparency in the state budget allows citizens to track how their taxes are spent.",
+          "The new portal increases transparency in civil service promotions."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is the strategy of 'deterrence' in national defense?"
+      },
+      "options": {
+        "A": { "text": "Actively invading a neighboring country to secure resources" },
+        "B": { "text": "Discouraging an adversary from taking action through the fear of severe consequences", "correct": true },
+        "C": { "text": "Withdrawing all military forces from disputed borders" },
+        "D": { "text": "Negotiating trade agreements to prevent conflict" },
+        "E": { "text": "Disarming completely to show peaceful intentions" }
+      },
+      "explanation": {
+        "text": "Deterrence is a strategy intended to dissuade an adversary from taking an action not yet started, typically by maintaining a credible threat of retaliation.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military Strategy",
+        "formula": "Discouraging action + fear of consequences = Deterrence",
+        "examples": [
+          "A strong naval presence serves as a deterrence against illegal fishing.",
+          "The primary goal of the military's modernization is to enhance national deterrence."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which term describes the unethical practice of public officials favoring relatives or friends, especially by giving them jobs?"
+      },
+      "options": {
+        "A": { "text": "Nepotism", "correct": true },
+        "B": { "text": "Altruism" },
+        "C": { "text": "Pluralism" },
+        "D": { "text": "Federalism" },
+        "E": { "text": "Technocracy" }
+      },
+      "explanation": {
+        "text": "Nepotism is the practice among those with power or influence of favoring relatives or friends, especially by giving them jobs, which undermines meritocracy.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance and Ethics",
+        "formula": "Favoring relatives/friends + in hiring = Nepotism",
+        "examples": [
+          "Strict anti-corruption laws aim to eradicate nepotism in government recruitment.",
+          "The civil service reform explicitly targets nepotism and cronyism."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What does 'Standard Operating Procedure' (SOP) refer to in a police or military context?"
+      },
+      "options": {
+        "A": { "text": "A spontaneous, unplanned response to an emergency" },
+        "B": { "text": "A set of step-by-step instructions compiled to help workers carry out routine operations", "correct": true },
+        "C": { "text": "A legal document used to prosecute criminals in court" },
+        "D": { "text": "A financial audit report of the department" },
+        "E": { "text": "A diplomatic agreement between two nations" }
+      },
+      "explanation": {
+        "text": "An SOP is a set of detailed, written instructions designed to achieve uniformity in the performance of a specific function, ensuring safety and efficiency.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Organizational Terminology",
+        "formula": "Step-by-step instructions + routine operations = SOP",
+        "examples": [
+          "Officers must follow the SOP when handling sensitive evidence.",
+          "The new SOP for traffic stops ensures the safety of both officers and civilians."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term means the obligation of an individual or organization to account for its activities, accept responsibility for them, and disclose the results transparently?"
+      },
+      "options": {
+        "A": { "text": "Accountability", "correct": true },
+        "B": { "text": "Immunity" },
+        "C": { "text": "Autonomy" },
+        "D": { "text": "Anarchy" },
+        "E": { "text": "Benevolence" }
+      },
+      "explanation": {
+        "text": "Accountability is the acknowledgment and assumption of responsibility for actions, products, decisions, and policies, including the obligation to report and explain.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Principles",
+        "formula": "Obligation to account + accept responsibility = Accountability",
+        "examples": [
+          "Public officials must demonstrate accountability to the citizens they serve.",
+          "The audit committee ensures financial accountability within the ministry."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What word describes a violent uprising or rebellion against an established authority or government, which the military may be tasked to counter?"
+      },
+      "options": {
+        "A": { "text": "Insurgency", "correct": true },
+        "B": { "text": "Pleasantry" },
+        "C": { "text": "Stagnation" },
+        "D": { "text": "Concord" },
+        "E": { "text": "Compliance" }
+      },
+      "explanation": {
+        "text": "An insurgency is an active revolt or uprising, often involving irregular military forces, against a constituted authority or government.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military and Political Terminology",
+        "formula": "Violent uprising + against authority = Insurgency",
+        "examples": [
+          "The military was deployed to the region to quell the insurgency.",
+          "Counter-insurgency operations require both military and civic action."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which legal principle requires that the Indonesian state must respect all legal rights owed to a person, ensuring fair treatment through the judicial system?"
+      },
+      "options": {
+        "A": { "text": "Martial law" },
+        "B": { "text": "Due process", "correct": true },
+        "C": { "text": "Eminent domain" },
+        "D": { "text": "Habeas corpus" },
+        "E": { "text": "Double jeopardy" }
+      },
+      "explanation": {
+        "text": "Due process is the legal requirement that the state must respect all legal rights that are owed to a person, balancing the power of law and protecting the individual.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal Terminology",
+        "formula": "Respect legal rights + fair treatment = Due process",
+        "examples": [
+          "The suspect is entitled to due process under the Indonesian constitution.",
+          "Police must follow due process when gathering evidence to ensure it is admissible in court."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase describes a fundamental change in approach or underlying assumptions, such as the shift from reactive to predictive policing?"
+      },
+      "options": {
+        "A": { "text": "Paradigm shift", "correct": true },
+        "B": { "text": "Status quo" },
+        "C": { "text": "Incremental change" },
+        "D": { "text": "Operational deadlock" },
+        "E": { "text": "Tactical retreat" }
+      },
+      "explanation": {
+        "text": "A paradigm shift is a fundamental change in the basic concepts and experimental practices of a scientific discipline or, broadly, any field of human endeavor.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Conceptual Terminology",
+        "formula": "Fundamental change + underlying assumptions = Paradigm shift",
+        "examples": [
+          "The adoption of digital governance represents a paradigm shift in public administration.",
+          "Community policing requires a paradigm shift from viewing citizens as subjects to viewing them as partners."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to the process of developing and strengthening the skills, abilities, and resources that organizations and communities need to survive and adapt?"
+      },
+      "options": {
+        "A": { "text": "Capacity building", "correct": true },
+        "B": { "text": "Resource depletion" },
+        "C": { "text": "Bureaucratic expansion" },
+        "D": { "text": "Market deregulation" },
+        "E": { "text": "Strategic withdrawal" }
+      },
+      "explanation": {
+        "text": "Capacity building involves the development of knowledge, skills, and systems that enable individuals and organizations to perform effectively and adapt to change.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Organizational Development",
+        "formula": "Developing skills/resources + to adapt = Capacity building",
+        "examples": [
+          "The international partnership focuses on capacity building for the local police force.",
+          "Training programs are a vital component of civil service capacity building."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which advanced word means wrongdoing, misconduct, or illegal activity, especially by a public official?"
+      },
+      "options": {
+        "A": { "text": "Malfeasance", "correct": true },
+        "B": { "text": "Philanthropy" },
+        "C": { "text": "Compliance" },
+        "D": { "text": "Rectitude" },
+        "E": { "text": "Probity" }
+      },
+      "explanation": {
+        "text": "Malfeasance is the commission of an act that is unequivocally illegal or completely wrongful, often used in the context of public office.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Ethical Terminology",
+        "formula": "Wrongdoing + by public official = Malfeasance",
+        "examples": [
+          "The investigation uncovered severe malfeasance in the procurement department.",
+          "Civil servants found guilty of malfeasance face immediate dismissal and criminal charges."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term describes the process of reducing the intensity of a conflict or potentially violent situation, a key skill for modern police officers?"
+      },
+      "options": {
+        "A": { "text": "Escalation" },
+        "B": { "text": "De-escalation", "correct": true },
+        "C": { "text": "Provocation" },
+        "D": { "text": "Retaliation" },
+        "E": { "text": "Subjugation" }
+      },
+      "explanation": {
+        "text": "De-escalation refers to the use of communication and tactical skills to reduce the intensity of a conflict and prevent it from becoming violent.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Law Enforcement Terminology",
+        "formula": "Reducing intensity + preventing violence = De-escalation",
+        "examples": [
+          "Police training now heavily emphasizes de-escalation techniques to ensure public safety.",
+          "Effective de-escalation can resolve a standoff without the use of force."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase refers to the responsibilities and actions expected of a citizen, which in a broader sense defines the dedication of civil servants serving the public good?"
+      },
+      "options": {
+        "A": { "text": "Civic duty", "correct": true },
+        "B": { "text": "Civil disobedience" },
+        "C": { "text": "Civic privilege" },
+        "D": { "text": "Private interest" },
+        "E": { "text": "Corporate liability" }
+      },
+      "explanation": {
+        "text": "Civic duty refers to the responsibilities of a citizen, such as voting or jury duty, and broadly encompasses the ethical obligation of public servants to act for the common good.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Civic and Ethical Terminology",
+        "formula": "Responsibilities + serving public good = Civic duty",
+        "examples": [
+          "The civil servant viewed his work not just as a job, but as a civic duty.",
+          "Fulfilling one's civic duty is essential for a functioning democracy."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase describes the systematic collection and analysis of information for military or police strategic purposes?"
+      },
+      "options": {
+        "A": { "text": "Intelligence gathering", "correct": true },
+        "B": { "text": "Public relations" },
+        "C": { "text": "Logistical support" },
+        "D": { "text": "Administrative auditing" },
+        "E": { "text": "Diplomatic outreach" }
+      },
+      "explanation": {
+        "text": "Intelligence gathering is the process of collecting information about an adversary or environment to support decision-making and operational planning.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military and Police Terminology",
+        "formula": "Systematic collection + strategic information = Intelligence gathering",
+        "examples": [
+          "Intelligence gathering is crucial for preventing terrorist attacks.",
+          "The agency uses both human and cyber methods for intelligence gathering."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What principle states that all people, institutions, and entities, public and private, including the state itself, are accountable to laws that are fairly applied and enforced?"
+      },
+      "options": {
+        "A": { "text": "Rule of law", "correct": true },
+        "B": { "text": "Rule of man" },
+        "C": { "text": "Martial law" },
+        "D": { "text": "Executive privilege" },
+        "E": { "text": "Judicial activism" }
+      },
+      "explanation": {
+        "text": "The rule of law is a political and legal principle that all members of a society are considered equally subject to publicly disclosed legal codes and processes.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Political Principles",
+        "formula": "Equal accountability + fairly applied laws = Rule of law",
+        "examples": [
+          "The rule of law ensures that no government official is above the law.",
+          "Strengthening the rule of law is a primary goal of the national justice system."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to the process of finding, agreeing to terms, and acquiring goods, services, or works from an external source, which is highly regulated for civil servants?"
+      },
+      "options": {
+        "A": { "text": "Procurement", "correct": true },
+        "B": { "text": "Liquidation" },
+        "C": { "text": "Amortization" },
+        "D": { "text": "Speculation" },
+        "E": { "text": "Endowment" }
+      },
+      "explanation": {
+        "text": "Procurement is the process of purchasing goods or services, which in the public sector is governed by strict regulations to ensure transparency and prevent corruption.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Administrative and Financial Terminology",
+        "formula": "Acquiring goods/services + external source = Procurement",
+        "examples": [
+          "The government has implemented an e-procurement system to increase transparency.",
+          "Civil servants involved in procurement must adhere to strict ethical guidelines."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is 'demilitarization' in the context of international relations or specific zones?"
+      },
+      "options": {
+        "A": { "text": "The rapid expansion of a nation's armed forces" },
+        "B": { "text": "The reduction or removal of military forces, weapons, or fortifications from a specific area", "correct": true },
+        "C": { "text": "The process of training civilians to become soldiers" },
+        "D": { "text": "The establishment of new military bases in disputed territories" },
+        "E": { "text": "The privatization of national defense industries" }
+      },
+      "explanation": {
+        "text": "Demilitarization is the reduction of a state's military forces or weapons, or the removal of military presence from a specific zone to promote peace.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military and Diplomatic Terminology",
+        "formula": "Reduction/removal + military forces/weapons = Demilitarization",
+        "examples": [
+          "The treaty called for the demilitarization of the border region.",
+          "Demilitarization is often a prerequisite for sustainable peace agreements."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What legal obligation requires a civil servant or public official to act solely in the best interest of the public or the organization, rather than for personal gain?"
+      },
+      "options": {
+        "A": { "text": "Fiduciary duty", "correct": true },
+        "B": { "text": "Freedom of speech" },
+        "C": { "text": "Right to assembly" },
+        "D": { "text": "Executive immunity" },
+        "E": { "text": "Statute of limitations" }
+      },
+      "explanation": {
+        "text": "A fiduciary duty is a legal obligation of one party to act in the best interest of another, requiring utmost good faith, loyalty, and avoidance of conflicts of interest.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Ethical Terminology",
+        "formula": "Legal obligation + act in best interest of another = Fiduciary duty",
+        "examples": [
+          "Public officials have a fiduciary duty to manage state assets responsibly.",
+          "Breach of fiduciary duty can result in severe legal and professional consequences."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What process involves conducting a thorough background check and evaluation of individuals before hiring them for sensitive positions in the police or military?"
+      },
+      "options": {
+        "A": { "text": "Vetting", "correct": true },
+        "B": { "text": "Onboarding" },
+        "C": { "text": "Indoctrination" },
+        "D": { "text": "Delegation" },
+        "E": { "text": "Mediation" }
+      },
+      "explanation": {
+        "text": "Vetting is the process of performing a background check on someone before offering them employment, conferring an award, or granting security clearance.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Security and HR Terminology",
+        "formula": "Thorough background check + sensitive positions = Vetting",
+        "examples": [
+          "All candidates for the special forces must undergo rigorous psychological and security vetting.",
+          "Proper vetting is essential to prevent corrupt individuals from entering the civil service."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term describes the interaction or cooperation of two or more organizations, such as the Police and Civil Defense, to produce a combined effect greater than the sum of their separate effects?"
+      },
+      "options": {
+        "A": { "text": "Synergy", "correct": true },
+        "B": { "text": "Friction" },
+        "C": { "text": "Redundancy" },
+        "D": { "text": "Isolation" },
+        "E": { "text": "Fragmentation" }
+      },
+      "explanation": {
+        "text": "Synergy is the concept that the combined value and performance of two or more entities will be greater than the sum of their separate individual parts.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Organizational Terminology",
+        "formula": "Cooperation + combined effect > sum of parts = Synergy",
+        "examples": [
+          "The synergy between the military and local government improved disaster response times.",
+          "Interagency synergy is crucial for tackling complex transnational crimes."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    }
+  ]
+}
