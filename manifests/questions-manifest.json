@@ -47,6 +47,8 @@
     "questions/easy/english/listening/mobile_gaming.json",
     "questions/easy/math/arithmetic/fractions.json",
 
+    "questions/rumah_binlat/duty.json",
+
     "questions/trivial/passage.json",
     "questions/trivial/sample.json"
   ]
