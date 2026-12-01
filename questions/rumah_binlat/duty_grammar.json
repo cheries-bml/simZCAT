@@ -1,0 +1,946 @@
+{
+  "meta": {
+    "title": "English Grammar: Police, Military, and Civil Servant's Dedication in Indonesia",
+    "description": "Grammar and syntax questions focusing on the roles, responsibilities, and dedication of Indonesian security forces and civil servants.",
+    "info": "This test evaluates English grammar skills (tenses, voice, clauses, etc.) using contexts related to the Indonesian Police, Military, and Civil Servants.",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The team of Indonesian police officers ___ patrolling the border daily to ensure national security."
+      },
+      "options": {
+        "A": { "text": "are" },
+        "B": { "text": "is", "correct": true },
+        "C": { "text": "were" },
+        "D": { "text": "have" },
+        "E": { "text": "be" }
+      },
+      "explanation": {
+        "text": "The subject is 'The team', which is a singular collective noun. Therefore, it requires the singular verb 'is'.",
+        "topic": "Grammar",
+        "concept": "Subject-Verb Agreement",
+        "formula": "Singular Collective Noun + Singular Verb = Correct",
+        "examples": [
+          "'The team' is singular, so 'is' is the correct verb.",
+          "'Officers' is part of the prepositional phrase and does not determine the verb number."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The civil servant is responsible for drafting policies, reviewing budgets, and ___ public inquiries promptly."
+      },
+      "options": {
+        "A": { "text": "answer" },
+        "B": { "text": "to answer" },
+        "C": { "text": "answering", "correct": true },
+        "D": { "text": "answered" },
+        "E": { "text": "has answered" }
+      },
+      "explanation": {
+        "text": "The sentence uses a parallel structure with gerunds: 'drafting', 'reviewing', and 'answering'.",
+        "topic": "Grammar",
+        "concept": "Parallel Structure",
+        "formula": "List of items must share the same grammatical form (gerund + gerund + gerund).",
+        "examples": [
+          "'Drafting' and 'reviewing' are gerunds, so 'answering' must also be a gerund.",
+          "Mixing infinitives or base verbs breaks the parallel structure."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The new anti-corruption regulation ___ by the parliament last month to strengthen institutional integrity."
+      },
+      "options": {
+        "A": { "text": "is passed" },
+        "B": { "text": "was passed", "correct": true },
+        "C": { "text": "has passed" },
+        "D": { "text": "passed" },
+        "E": { "text": "will be passed" }
+      },
+      "explanation": {
+        "text": "The action happened in the past ('last month') and the subject ('regulation') receives the action, requiring the past passive voice ('was passed').",
+        "topic": "Grammar",
+        "concept": "Passive Voice",
+        "formula": "Subject + was/were + past participle (for past passive).",
+        "examples": [
+          "'Last month' indicates simple past tense.",
+          "The regulation receives the action, so passive voice 'was passed' is required."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "If the military ___ more advanced radar systems, they would detect illegal fishing vessels more effectively."
+      },
+      "options": {
+        "A": { "text": "has" },
+        "B": { "text": "had", "correct": true },
+        "C": { "text": "has had" },
+        "D": { "text": "will have" },
+        "E": { "text": "would have" }
+      },
+      "explanation": {
+        "text": "This is a Type 2 conditional (unreal present). The 'if' clause requires the simple past tense ('had') to match the 'would + base verb' in the main clause.",
+        "topic": "Grammar",
+        "concept": "Conditional Sentences",
+        "formula": "If + subject + simple past, subject + would + base verb.",
+        "examples": [
+          "Type 2 conditionals use simple past in the if-clause.",
+          "'Would detect' in the main clause signals the need for 'had' in the if-clause."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The police officer ___ arrested the suspect is widely known for his dedication to community policing."
+      },
+      "options": {
+        "A": { "text": "which" },
+        "B": { "text": "whom" },
+        "C": { "text": "who", "correct": true },
+        "D": { "text": "whose" },
+        "E": { "text": "where" }
+      },
+      "explanation": {
+        "text": "'Who' is the correct relative pronoun to refer to a person ('the police officer') acting as the subject of the relative clause.",
+        "topic": "Grammar",
+        "concept": "Relative Clauses",
+        "formula": "Person (subject) + who + verb.",
+        "examples": [
+          "'Who' is used for people as subjects.",
+          "'Whom' is for objects, and 'which' is for things."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The Indonesian National Armed Forces are firmly committed ___ protecting the nation's sovereignty and territorial integrity."
+      },
+      "options": {
+        "A": { "text": "for" },
+        "B": { "text": "with" },
+        "C": { "text": "on" },
+        "D": { "text": "to", "correct": true },
+        "E": { "text": "in" }
+      },
+      "explanation": {
+        "text": "The adjective 'committed' is correctly followed by the preposition 'to' (committed to something/doing something).",
+        "topic": "Grammar",
+        "concept": "Prepositions",
+        "formula": "Committed + to + noun/gerund.",
+        "examples": [
+          "'Committed to' is a fixed prepositional phrase.",
+          "Other prepositions do not collocate correctly with 'committed' in this context."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The diligent civil servant avoided ___ the confidential document to unauthorized personnel."
+      },
+      "options": {
+        "A": { "text": "to leak" },
+        "B": { "text": "leaking", "correct": true },
+        "C": { "text": "leak" },
+        "D": { "text": "leaked" },
+        "E": { "text": "to leaking" }
+      },
+      "explanation": {
+        "text": "The verb 'avoid' is always followed by a gerund (verb + -ing), not an infinitive.",
+        "topic": "Grammar",
+        "concept": "Gerunds and Infinitives",
+        "formula": "Avoid + gerund.",
+        "examples": [
+          "'Avoid' requires a gerund object ('leaking').",
+          "Verbs like 'enjoy', 'avoid', and 'consider' take gerunds."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "All police officers ___ wear their official uniforms while on duty to maintain public trust and professionalism."
+      },
+      "options": {
+        "A": { "text": "might" },
+        "B": { "text": "could" },
+        "C": { "text": "must", "correct": true },
+        "D": { "text": "would" },
+        "E": { "text": "may" }
+      },
+      "explanation": {
+        "text": "'Must' expresses a strong obligation or rule, which fits the requirement for police officers to wear uniforms on duty.",
+        "topic": "Grammar",
+        "concept": "Modal Verbs",
+        "formula": "Modal + base verb (for obligation).",
+        "examples": [
+          "'Must' indicates a strict rule or obligation.",
+          "'Might' or 'may' suggest possibility, not obligation."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The military ___ several humanitarian missions in the region since the beginning of 2020."
+      },
+      "options": {
+        "A": { "text": "conducts" },
+        "B": { "text": "conducted" },
+        "C": { "text": "has conducted", "correct": true },
+        "D": { "text": "is conducting" },
+        "E": { "text": "will conduct" }
+      },
+      "explanation": {
+        "text": "The phrase 'since the beginning of 2020' indicates an action that started in the past and continues to the present, requiring the present perfect tense ('has conducted').",
+        "topic": "Grammar",
+        "concept": "Tenses",
+        "formula": "Subject + has/have + past participle (with 'since' or 'for').",
+        "examples": [
+          "'Since' is a key indicator for the present perfect tense.",
+          "'Has conducted' matches the singular subject 'The military'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The minister stated that the civil servants ___ working on the new digital infrastructure project."
+      },
+      "options": {
+        "A": { "text": "are" },
+        "B": { "text": "were", "correct": true },
+        "C": { "text": "will be" },
+        "D": { "text": "have been" },
+        "E": { "text": "is" }
+      },
+      "explanation": {
+        "text": "In reported speech, when the reporting verb ('stated') is in the past tense, the present continuous ('are working') shifts to the past continuous ('were working').",
+        "topic": "Grammar",
+        "concept": "Reported Speech",
+        "formula": "Past reporting verb + backshift of tense (present continuous -> past continuous).",
+        "examples": [
+          "'Stated' is past tense, so 'are' becomes 'were'.",
+          "This is the standard backshift rule in indirect speech."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The dedicated police officer ___ the complex cybercrime case after months of investigation."
+      },
+      "options": {
+        "A": { "text": "has finally solved", "correct": true },
+        "B": { "text": "finally has solved" },
+        "C": { "text": "has solved finally" },
+        "D": { "text": "solved has finally" },
+        "E": { "text": "finally solved has" }
+      },
+      "explanation": {
+        "text": "The correct word order for adverbs of certainty/completion with present perfect is: auxiliary (has) + adverb (finally) + past participle (solved).",
+        "topic": "Grammar",
+        "concept": "Word Order",
+        "formula": "Subject + auxiliary + adverb + main verb.",
+        "examples": [
+          "Adverbs like 'finally' typically go between the auxiliary and the main verb.",
+          "'Has finally solved' follows standard English syntax."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "___ Indonesian Military plays a crucial role in disaster relief operations across the vast archipelago."
+      },
+      "options": {
+        "A": { "text": "A" },
+        "B": { "text": "An" },
+        "C": { "text": "The", "correct": true },
+        "D": { "text": "No article" },
+        "E": { "text": "Some" }
+      },
+      "explanation": {
+        "text": "'The' is used before specific, unique institutions or organizations, such as 'The Indonesian Military'.",
+        "topic": "Grammar",
+        "concept": "Articles",
+        "formula": "The + unique institution/organization.",
+        "examples": [
+          "'The' is required for specific, well-known entities.",
+          "'A' or 'An' would imply one of many, which is incorrect here."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The civil servant worked overtime, ___ she wanted to ensure the public service data was completely accurate."
+      },
+      "options": {
+        "A": { "text": "but" },
+        "B": { "text": "because", "correct": true },
+        "C": { "text": "although" },
+        "D": { "text": "so" },
+        "E": { "text": "however" }
+      },
+      "explanation": {
+        "text": "'Because' introduces a reason or cause, explaining why the civil servant worked overtime.",
+        "topic": "Grammar",
+        "concept": "Conjunctions",
+        "formula": "Independent clause + because + dependent clause (reason).",
+        "examples": [
+          "'Because' correctly links the action to its reason.",
+          "'Although' would show contrast, which doesn't fit the context."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The military engineers ___ constructed the bridge in the remote area, significantly improving local connectivity."
+      },
+      "options": {
+        "A": { "text": "success" },
+        "B": { "text": "successful" },
+        "C": { "text": "successfully", "correct": true },
+        "D": { "text": "succeed" },
+        "E": { "text": "successes" }
+      },
+      "explanation": {
+        "text": "An adverb ('successfully') is needed to modify the verb 'constructed', describing how the action was performed.",
+        "topic": "Grammar",
+        "concept": "Adverbs",
+        "formula": "Adverb modifies verb (successfully constructed).",
+        "examples": [
+          "'Successfully' is the adverb form modifying 'constructed'.",
+          "'Successful' is an adjective and cannot modify a verb."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The police chief had the forensic team ___ the evidence immediately after the incident occurred."
+      },
+      "options": {
+        "A": { "text": "to analyze" },
+        "B": { "text": "analyzing" },
+        "C": { "text": "analyze", "correct": true },
+        "D": { "text": "analyzed" },
+        "E": { "text": "analyzes" }
+      },
+      "explanation": {
+        "text": "The active causative structure 'have + person + base verb' is used here ('had the team analyze').",
+        "topic": "Grammar",
+        "concept": "Causative Verbs",
+        "formula": "Have + object (person) + base form of verb.",
+        "examples": [
+          "'Had the team analyze' follows the causative 'have' structure.",
+          "'To analyze' or 'analyzing' are incorrect after 'have + person'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The civil servants decided to ___ the new e-government system to streamline administrative processes for citizens."
+      },
+      "options": {
+        "A": { "text": "roll out", "correct": true },
+        "B": { "text": "roll up" },
+        "C": { "text": "roll in" },
+        "D": { "text": "roll over" },
+        "E": { "text": "roll off" }
+      },
+      "explanation": {
+        "text": "'Roll out' is a phrasal verb meaning to introduce or launch a new product or system.",
+        "topic": "Grammar",
+        "concept": "Phrasal Verbs",
+        "formula": "Roll out = to launch or introduce.",
+        "examples": [
+          "'Roll out' correctly means to launch a new system.",
+          "Other options have different, unrelated meanings."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "___ in the police department must strictly adhere to the established code of ethics."
+      },
+      "options": {
+        "A": { "text": "Someone" },
+        "B": { "text": "Anyone" },
+        "C": { "text": "Everyone", "correct": true },
+        "D": { "text": "No one" },
+        "E": { "text": "Nothing" }
+      },
+      "explanation": {
+        "text": "'Everyone' is the correct indefinite pronoun to indicate that all members of the department are subject to the rule.",
+        "topic": "Grammar",
+        "concept": "Indefinite Pronouns",
+        "formula": "Everyone + singular verb (must adhere).",
+        "examples": [
+          "'Everyone' means every person, fitting the context of a universal rule.",
+          "'Someone' implies only one unspecified person."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "___ the military personnel complete their specialized training before the upcoming deployment?"
+      },
+      "options": {
+        "A": { "text": "Do" },
+        "B": { "text": "Does" },
+        "C": { "text": "Did", "correct": true },
+        "D": { "text": "Are" },
+        "E": { "text": "Have" }
+      },
+      "explanation": {
+        "text": "'Did' is the correct auxiliary verb for a simple past tense question with a plural subject ('personnel') and a base verb ('complete').",
+        "topic": "Grammar",
+        "concept": "Auxiliary Verbs",
+        "formula": "Did + subject + base verb (past simple question).",
+        "examples": [
+          "'Did' matches the past context implied by 'before the upcoming deployment'.",
+          "'Do' or 'Does' would be present tense, and 'Are' requires an -ing verb."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The new administrative policy, ___ was implemented last year, has significantly improved bureaucratic efficiency."
+      },
+      "options": {
+        "A": { "text": "who" },
+        "B": { "text": "whom" },
+        "C": { "text": "whose" },
+        "D": { "text": "which", "correct": true },
+        "E": { "text": "where" }
+      },
+      "explanation": {
+        "text": "'Which' is the correct relative pronoun for a non-defining adjective clause referring to a thing ('policy').",
+        "topic": "Grammar",
+        "concept": "Adjective Clauses",
+        "formula": "Thing + , which + verb (non-defining).",
+        "examples": [
+          "'Which' refers to the 'policy' and is set off by commas.",
+          "'Who' is for people, and 'where' is for places."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "If the civil servant had submitted the report on time, the director ___ it yesterday."
+      },
+      "options": {
+        "A": { "text": "would review" },
+        "B": { "text": "will review" },
+        "C": { "text": "would have reviewed", "correct": true },
+        "D": { "text": "reviewed" },
+        "E": { "text": "had reviewed" }
+      },
+      "explanation": {
+        "text": "This is a Type 3 conditional (unreal past). The main clause requires 'would have + past participle' to match the past perfect in the if-clause.",
+        "topic": "Grammar",
+        "concept": "Conditional Sentences",
+        "formula": "If + past perfect, subject + would have + past participle.",
+        "examples": [
+          "'Had submitted' signals a Type 3 conditional.",
+          "The result clause must be 'would have reviewed'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The police officers and their commanders pride ___ on their successful community engagement programs."
+      },
+      "options": {
+        "A": { "text": "them" },
+        "B": { "text": "their" },
+        "C": { "text": "theirs" },
+        "D": { "text": "themselves", "correct": true },
+        "E": { "text": "they" }
+      },
+      "explanation": {
+        "text": "The reflexive pronoun 'themselves' is required because the subject ('officers and commanders') and the object of the verb 'pride' are the same.",
+        "topic": "Grammar",
+        "concept": "Pronoun Usage",
+        "formula": "Subject + verb + reflexive pronoun (themselves).",
+        "examples": [
+          "'Pride themselves' is the correct reflexive construction.",
+          "'Them' is an object pronoun, not reflexive."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The military's core duties include securing the borders, providing disaster relief, and ___ national stability."
+      },
+      "options": {
+        "A": { "text": "maintain" },
+        "B": { "text": "to maintain" },
+        "C": { "text": "maintaining", "correct": true },
+        "D": { "text": "maintained" },
+        "E": { "text": "has maintained" }
+      },
+      "explanation": {
+        "text": "To maintain parallel structure, the third item in the list must be a gerund ('maintaining') to match 'securing' and 'providing'.",
+        "topic": "Grammar",
+        "concept": "Parallel Structure",
+        "formula": "Gerund, gerund, and gerund.",
+        "examples": [
+          "'Securing' and 'providing' are gerunds, so 'maintaining' is required.",
+          "Using an infinitive or base verb would break the parallelism."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The civil servant is directly accountable ___ the ministry for the proper and transparent use of the allocated budget."
+      },
+      "options": {
+        "A": { "text": "for" },
+        "B": { "text": "with" },
+        "C": { "text": "on" },
+        "D": { "text": "to", "correct": true },
+        "E": { "text": "at" }
+      },
+      "explanation": {
+        "text": "The adjective 'accountable' is followed by the preposition 'to' when referring to the person or entity one is answerable to.",
+        "topic": "Grammar",
+        "concept": "Prepositions",
+        "formula": "Accountable + to + person/entity.",
+        "examples": [
+          "'Accountable to' is the correct collocation.",
+          "'Accountable for' is used for the action/thing, not the entity."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The police investigator ___ missed the crucial evidence if he had not double-checked the crime scene."
+      },
+      "options": {
+        "A": { "text": "must have" },
+        "B": { "text": "would have", "correct": true },
+        "C": { "text": "should have" },
+        "D": { "text": "can have" },
+        "E": { "text": "will have" }
+      },
+      "explanation": {
+        "text": "This is the main clause of a Type 3 conditional. 'Would have + past participle' expresses the hypothetical past result.",
+        "topic": "Grammar",
+        "concept": "Modal Verbs in Conditionals",
+        "formula": "Would have + past participle (hypothetical past result).",
+        "examples": [
+          "'Would have missed' correctly completes the Type 3 conditional structure.",
+          "'Must have' expresses deduction, not a conditional result."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "By the end of this year, the military ___ its minimum essential force modernization program."
+      },
+      "options": {
+        "A": { "text": "completes" },
+        "B": { "text": "will complete" },
+        "C": { "text": "will have completed", "correct": true },
+        "D": { "text": "is completing" },
+        "E": { "text": "has completed" }
+      },
+      "explanation": {
+        "text": "The phrase 'By the end of this year' indicates an action that will be finished before a specific time in the future, requiring the future perfect tense.",
+        "topic": "Grammar",
+        "concept": "Tenses",
+        "formula": "By + future time + will have + past participle.",
+        "examples": [
+          "'Will have completed' is the future perfect tense.",
+          "It shows completion before a future deadline."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The village ___ the civil servants are building the new school is located in a remote, mountainous area."
+      },
+      "options": {
+        "A": { "text": "which" },
+        "B": { "text": "that" },
+        "C": { "text": "where", "correct": true },
+        "D": { "text": "who" },
+        "E": { "text": "whose" }
+      },
+      "explanation": {
+        "text": "'Where' is the correct relative adverb to refer to a place ('the village') when it functions as an adverbial of place in the relative clause.",
+        "topic": "Grammar",
+        "concept": "Relative Clauses",
+        "formula": "Place + where + subject + verb.",
+        "examples": [
+          "'Where' correctly modifies 'the village' as a location.",
+          "'Which' would require a preposition, e.g., 'in which'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The traffic police officer suggested ___ the traffic flow more closely during the peak holiday hours."
+      },
+      "options": {
+        "A": { "text": "to monitor" },
+        "B": { "text": "monitoring", "correct": true },
+        "C": { "text": "monitor" },
+        "D": { "text": "monitored" },
+        "E": { "text": "to monitoring" }
+      },
+      "explanation": {
+        "text": "The verb 'suggest' is followed by a gerund (or a that-clause), not an infinitive.",
+        "topic": "Grammar",
+        "concept": "Gerunds and Infinitives",
+        "formula": "Suggest + gerund.",
+        "examples": [
+          "'Suggested monitoring' is the correct grammatical structure.",
+          "'Suggest to monitor' is a common error; 'suggest' takes a gerund."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "___ the heavy rain and difficult terrain, the military rescue team continued their search and rescue operations."
+      },
+      "options": {
+        "A": { "text": "Although" },
+        "B": { "text": "Despite", "correct": true },
+        "C": { "text": "Even though" },
+        "D": { "text": "However" },
+        "E": { "text": "Because" }
+      },
+      "explanation": {
+        "text": "'Despite' is a preposition used to show contrast and is correctly followed by a noun phrase ('the heavy rain and difficult terrain').",
+        "topic": "Grammar",
+        "concept": "Conjunctions/Prepositions",
+        "formula": "Despite + noun phrase.",
+        "examples": [
+          "'Despite' is followed by a noun phrase, whereas 'Although' requires a full clause.",
+          "'Because' would indicate cause, not contrast."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The new civil servant training program ___ currently by the national agency to improve competency."
+      },
+      "options": {
+        "A": { "text": "develops" },
+        "B": { "text": "developed" },
+        "C": { "text": "is being developed", "correct": true },
+        "D": { "text": "has developed" },
+        "E": { "text": "will develop" }
+      },
+      "explanation": {
+        "text": "The word 'currently' and the agent 'by the national agency' indicate the present continuous passive voice ('is being developed').",
+        "topic": "Grammar",
+        "concept": "Passive Voice",
+        "formula": "Subject + is/are + being + past participle (present continuous passive).",
+        "examples": [
+          "'Is being developed' shows an ongoing passive action.",
+          "'Currently' is a strong indicator for continuous tenses."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The highly decorated military general ___ a speech about national resilience at the ceremony."
+      },
+      "options": {
+        "A": { "text": "yesterday delivered" },
+        "B": { "text": "delivered a speech yesterday", "correct": true },
+        "C": { "text": "a speech delivered yesterday" },
+        "D": { "text": "delivered yesterday a speech" },
+        "E": { "text": "was yesterday delivered a speech" }
+      },
+      "explanation": {
+        "text": "The standard English word order is Subject + Verb + Object + Adverb of time ('delivered a speech yesterday').",
+        "topic": "Grammar",
+        "concept": "Word Order",
+        "formula": "Subject + Verb + Object + Time.",
+        "examples": [
+          "Time expressions usually go at the end of the sentence.",
+          "'Delivered a speech yesterday' follows the correct S-V-O-Time pattern."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    }
+  ]
+}
