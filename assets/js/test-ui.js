@@ -152,7 +152,13 @@ function card(t, last, fav, onOpen, onFav) {
         t.level ? el("span", { className: `level-pill lv-${t.level}`, textContent: E.facetLabel(t.level) }) : null,
         el("span", { className: "card-folder" }, icon("file", { size: 16 }), where || "General")),
       el("span", { className: "card-title", textContent: title }),
-      el("span", { className: "card-desc", textContent: t.meta.description || "" }),
+      // el("span", { className: "card-desc", textContent: t.meta.description || "" }),
+      el("span", {
+          className: "card-desc",
+          textContent: (t.meta.description || "").split(/\s+/).length > 15
+              ? (t.meta.description || "").split(/\s+/).slice(0, 14).join(" ") + "..."
+              : (t.meta.description || "")
+      }),
       el("span", { className: "card-meta", textContent: [`${t.questions.length} questions`, t.meta.author].filter(Boolean).join(" · ") }),
       last ? el("span", { className: "card-last", textContent: `Last score ${last.percent}%` }) : null),
     el("button", {
