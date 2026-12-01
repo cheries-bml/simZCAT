@@ -395,7 +395,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     const nextSound = test.questions[i + 1] ? E.soundFile(test, test.questions[i + 1]) : null;
     if (nextSound) sounds.preload(nextSound); // fetched one question ahead
     const flagBtn = el("button", {
-      type: "button", className: "chip-btn", textContent: "Flag for review", "aria-pressed": String(r.flagged.has(i)),
+      type: "button", className: "chip-btn", textContent: "Flag", "aria-pressed": String(r.flagged.has(i)),
       onclick: () => {
         if (r.flagged.has(i)) r.flagged.delete(i); else r.flagged.add(i);
         flagBtn.setAttribute("aria-pressed", String(r.flagged.has(i)));
@@ -405,7 +405,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     flagBtn.prepend(icon("flag", { size: 15 }));
     const answerBtn = special.has("show_answer")
       ? el("button", {
-          type: "button", className: "chip-btn js-reveal", textContent: r.reveal ? "Hide answer" : "Show answer",
+          type: "button", className: "chip-btn js-reveal", textContent: r.reveal ? "Hide" : "Show",
           onclick: () => {
             r.reveal = !r.reveal;
             if (r.reveal) r.peeks.add(i); else r.hideWrong = false;
@@ -417,7 +417,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     answerBtn?.prepend(icon("eye", { size: 15 }));
     const explainBtn = special.has("show_explanation") && E.hasExplanation(q)
       ? el("button", {
-          type: "button", className: "chip-btn", textContent: "Explanation",
+          type: "button", className: "chip-btn", textContent: "Exp",
           onclick: () => {
             r.explained.add(i);
             openModal({ title: `Question ${i + 1}: explanation`, body: explanationNode(q.explanation), wide: "lg", actions: [{ label: "Close", primary: true }] });
