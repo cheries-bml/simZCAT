@@ -188,7 +188,8 @@ async function openIntro(root, ctx, test) {
   const canWait = special.has("show_waiting");
   const opts = { pace: "normal", randomize: false, count: test.questions.length, wait: ctx.config.waitingTime?.default ?? 0 };
   const ok = await openModal({
-    title: test.meta.title, wide: true, dismissValue: false,
+    // title: test.meta.title, wide: true, dismissValue: false,
+    title: test.meta.title, wide: "xl", dismissValue: false,
     body: introBody(ctx, test, opts, canConfigure, canWait),
     actions: [{ label: "Cancel", value: false }, { label: "Start test", value: true, primary: true }],
   });
