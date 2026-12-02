@@ -496,7 +496,7 @@ body.testing .topbar { display: none; }
 .gen-q { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* ---------- Files ---------- */
-.modal-xl { width: min(96vw, 64rem); }
+.modal-xl { width: min(96vw, 70rem); }
 a.btn, a.fav-btn { text-decoration: none; }
 .search-wrap { position: relative; display: inline-flex; align-items: center; flex: 1; min-width: 12rem; max-width: 22rem; }
 .search-wrap .icon { position: absolute; left: .75rem; color: var(--muted); pointer-events: none; }
