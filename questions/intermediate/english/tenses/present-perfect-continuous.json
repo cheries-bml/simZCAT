@@ -143,10 +143,10 @@
         "question": "My parrot _____ constantly _____ at the mirror, and it refuses _____ to stop."
       },
       "options": {
-        "A": { "text": "has been squawking / to try", "correct": false },
-        "B": { "text": "has been squawking / trying", "correct": true },
-        "C": { "text": "have been squawking / trying", "correct": false },
-        "D": { "text": "is squawking / to try", "correct": false }
+        "A": { "text": "has been / squawking / to try", "correct": false },
+        "B": { "text": "has been / squawking / trying", "correct": true },
+        "C": { "text": "have been / squawking / trying", "correct": false },
+        "D": { "text": "is / squawking / to try", "correct": false }
       },
       "explanation": {
         "text": "This combines the Present Perfect Continuous tense with adverbs of frequency and infinitive verb patterns. 'Has been squawking' is the correct continuous form, and 'refuse' is followed by a to-infinitive ('to try').",
