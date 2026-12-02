@@ -8,11 +8,11 @@ let counter = 0;
  * or `dismissValue` when closed with Esc, the × button or a backdrop click.
  * actions: [{ label, value, primary, danger }]
  */
-export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0 }) {
+export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "" }) {
   return new Promise((resolve) => {
     const titleId = `modal-title-${++counter}`;
     let result = dismissValue;
-    const dlg = el("dialog", { className: `modal${wide ? " modal-wide" : ""}${wide === "xl" ? " modal-xl" : ""}${wide === "lg" ? " modal-lg" : ""}`, "aria-labelledby": titleId });
+    const dlg = el("dialog", { className: `modal${wide ? " modal-wide" : ""}${wide === "xl" ? " modal-xl" : ""}${wide === "lg" ? " modal-lg" : ""}${className ? ` ${className}` : ""}`, "aria-labelledby": titleId });
     dlg.setAttribute("role", role);
     const close = (value) => { result = value; dlg.close(); };
     if (persistent) { actions = []; dlg.addEventListener("cancel", (e) => e.preventDefault()); } // no Esc, no ×, no backdrop

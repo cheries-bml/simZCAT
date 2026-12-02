@@ -73,7 +73,7 @@ questions/advanced/math/algebra/quadratics.json
 
 ## GenTest and MyTest
 
-- **GenTest** (button on the Test page) builds a random test from all question files. Pick a course, then enter how many questions you want for each **level and topic** (the table shows how many exist in each cell). Questions are drawn at random without repeats and ordered easy to advanced, or shuffled if you tick the option.
+- **GenTest** (button on the Test page) builds a random test from all question files. The dialog has an optional **Test name** box (left empty, the test is named automatically, for example "English mix · 10 questions"). Pick a course, then enter how many questions you want for each **level and topic** (the table shows how many exist in each cell). Questions are drawn at random without repeats and ordered easy to advanced, or shuffled if you tick the option.
 - A preview lists the drawn questions. **Regenerate** draws again, **Back** changes the numbers, **Start test** opens the usual start dialog (pace, and the `configure_test` options if you have them), and **Save to MyTest** keeps it.
 - **MyTest** (next to Favorites) lists your saved tests. Open one to take it again with the same questions, or delete it with the bin icon. Saved tests, like Favorites and results, live in this browser's storage for that user.
 - Only files in `questions/<level>/<course>/<topic>/` are used. If a question or file is removed later, a saved test skips the missing questions and says so.

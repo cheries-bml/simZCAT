@@ -147,7 +147,7 @@ body {
 .topbar-user { display: flex; align-items: center; gap: .6rem; font-size: .9rem; }
 .badge { background: var(--accent-soft); color: var(--accent-text); padding: .1rem .55rem; border-radius: 999px; font-size: .78rem; font-weight: 600; }
 
-/*.content { max-width: 70rem; margin: 0 auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 4rem; }*/
+/*.content { max-width: 75rem; margin: 0 auto; padding: 2rem clamp(1rem, 4vw, 2.5rem) 4rem; }*/
 .content { max-width: 75rem; margin: 0 auto; padding: 1rem clamp(.5rem, 2vw, 1rem) 3rem; }
 .content h1 { margin: 0 0 .25rem; font-size: 1.75rem; letter-spacing: -.02em; }
 .lede { margin: 0 0 1.5rem; color: var(--muted); }
@@ -198,6 +198,7 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 /* ---------- Tests: runner ---------- */
 .runner-bar {
   position: sticky; top: 0; z-index: 5;
+  /*display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;*/
   display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; padding: .6rem;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   padding: .6rem 1rem; margin-bottom: 1rem;
@@ -235,7 +236,6 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .opt:hover { border-color: var(--accent); }
 .opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 .opt input { accent-color: var(--accent); }
-.opt-text { font-size: 1.3rem; }
 .opt-key { font-weight: 700; color: var(--muted); width: 1.2rem; }
 
 .sentence { margin: 0 0 1rem; padding: .35rem 1rem; font-size: 1.15rem; line-height: 2.2; background: var(--sentence-bg); border: 1px solid var(--sentence-line); border-radius: var(--radius); }
@@ -256,7 +256,6 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .fix { display: grid; gap: .15rem; font-size: .9rem; }
 .fix input { font: inherit; font-size: 1.3rem; padding: .3rem .55rem; border: 1px solid var(--line); border-radius: var(--radius); }
 /*.q-nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1.5rem; }*/
-/*.q-nav .btn:disabled { cursor: not-allowed; }*/
 .q-nav { display: flex; justify-content: end; gap: 1.5rem; margin-top: 1.2rem; }
 .q-nav .btn:disabled { cursor: not-allowed; }
 
@@ -624,3 +623,11 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .sound-player.is-playing .sound-eq { display: inline-flex; }
 @keyframes sound-eq { 0%, 100% { height: 30%; } 50% { height: 100%; } }
 .review-body .sound-player { margin-bottom: .6rem; }
+
+/* ---------- GenTest dialogs: wider, with a name field ---------- */
+.modal-gen { width: min(96vw, 60rem); }
+.gen-top { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: .75rem; }
+.gen-top .field { margin-bottom: 0; }
+.gen-params .gen-course { width: 14rem; }
+.gen-params .gen-name { flex: 1; min-width: 16rem; max-width: none; }
+.gen-name input { width: 100%; }

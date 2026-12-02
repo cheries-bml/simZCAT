@@ -26,7 +26,13 @@ export async function openGenTest(tests, { initialCourse } = {}) {
     const matrixSlot = el("div", { className: "table-wrap" });
     const totalEl = el("strong");
     const pools = () => E.genPools(tests, course);
-    const updateTotal = () => { totalEl.textContent = String(E.planTotal(plan, pools())); };
+    // Optional name for the test. Left empty, it is named automatically, e.g. "English mix · 10 questions" (shown as the hint).
+    const nameInput = el("input", { type: "text", maxlength: 60, value: title, "aria-label": "Test name", oninput: (e) => { title = e.target.value; } });
+    const updateTotal = () => {
+      const total = E.planTotal(plan, pools());
+      totalEl.textContent = String(total);
+      nameInput.placeholder = total ? E.defaultGenTitle(course, total) : "Automatic name, e.g. English mix · 10 questions";
+    };
 
     function drawMatrix() {
       const gp = pools();
@@ -60,7 +66,9 @@ export async function openGenTest(tests, { initialCourse } = {}) {
     drawMatrix();
     updateTotal();
     return el("div", { className: "gen-params" },
-      el("label", { className: "field" }, el("span", { textContent: "Course" }), courseSelect),
+      el("div", { className: "gen-top" },
+        el("label", { className: "field gen-course" }, el("span", { textContent: "Course" }), courseSelect),
+        el("label", { className: "field gen-name" }, el("span", { textContent: "Test name (optional)" }), nameInput)),
       el("p", { className: "muted", textContent: "How many questions for each level and topic? They are drawn at random." }),
       matrixSlot,
       el("div", { className: "gen-foot" },
@@ -86,8 +94,7 @@ export async function openGenTest(tests, { initialCourse } = {}) {
   for (;;) {
     if (!items) {
       const go = await openModal({
-        // title: "Generate a test", wide: true, dismissValue: false, body: paramsBody(),
-        title: "Generate a test", wide: "xl", dismissValue: false, body: paramsBody(),
+        title: "Generate a test", wide: true, className: "modal-gen", dismissValue: false, body: paramsBody(),
         actions: [{ label: "Cancel", value: false }, { label: "Generate", value: true, primary: true }],
       });
       if (!go) return null;
@@ -99,7 +106,7 @@ export async function openGenTest(tests, { initialCourse } = {}) {
       items = E.generateItems(gp, plan, { shuffle });
     }
     const choice = await openModal({
-      title: "Your generated test", wide: true, dismissValue: false, body: previewBody(),
+      title: "Your generated test", wide: true, className: "modal-gen", dismissValue: false, body: previewBody(),
       actions: [{ label: "Back", value: "back" }, { label: "Regenerate", value: "regen" }, { label: "Save to MyTest", value: "save" }, { label: "Start test", value: "start", primary: true }],
     });
     if (choice === "back") { items = null; continue; }
