@@ -1,6 +1,14 @@
 {
   "files": [
     { "path": "files/references/stative_verbs.md" },
+    { "path": "files/references/verb_gerunds.md" },
+    { "path": "files/references/verb_infinitives.md" },
+    { "path": "files/references/verb_infinitives_and_gerunds.md" },
+    { "path": "files/references/irregular_verbs.md" },
+    { "path": "files/references/regular_verbs.md" },
+    { "path": "files/references/regular_adjectives.md" },
+    { "path": "files/references/irregular_adjectives.md" },
+    { "path": "files/references/phrasal_verbs.md" },
 
     { "path": "files/advanced/english/Clauses, Reduction And Modifiers/dangling_modifiers.md" },
     { "path": "files/advanced/english/Clauses, Reduction And Modifiers/adverbial_clauses_of_concession.md" },
