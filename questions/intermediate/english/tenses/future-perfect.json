@@ -554,13 +554,13 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct structures to complete the sentence.",
-        "question": "Not only _____ the update introduced new characters, but it _____ also rebalanced the existing roster."
+        "question": "Not only _____ the update have introduced new characters, but it _____ rebalanced the existing roster."
       },
       "options": {
-        "A": { "text": "will / will have", "correct": true },
-        "B": { "text": "will have / will", "correct": false },
-        "C": { "text": "has / will have", "correct": false },
-        "D": { "text": "will have / has", "correct": false }
+        "A": { "text": "will / will also have", "correct": true },
+        "B": { "text": "will / will have", "correct": false },
+        "C": { "text": "has / will also have", "correct": false },
+        "D": { "text": "will / has", "correct": false }
       },
       "explanation": {
         "text": "This combines the Future Perfect tense with 'not only... but also' inversion. 'Not only' triggers subject-auxiliary inversion ('will the update have introduced'), and the second clause uses 'will have' to maintain the Future Perfect tense.",
