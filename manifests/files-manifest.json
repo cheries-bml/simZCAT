@@ -1,5 +1,7 @@
 {
   "files": [
+    { "path": "files/references/stative_verbs.md" },
+
     { "path": "files/advanced/english/Clauses, Reduction And Modifiers/dangling_modifiers.md" },
     { "path": "files/advanced/english/Clauses, Reduction And Modifiers/adverbial_clauses_of_concession.md" },
     { "path": "files/advanced/english/Clauses, Reduction And Modifiers/advanced_relative_clauses.md" },
