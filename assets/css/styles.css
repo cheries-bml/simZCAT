@@ -307,7 +307,7 @@ details.panel[open] summary { margin-bottom: .75rem; }
 code { background: var(--bg); padding: .05rem .3rem; border-radius: 4px; font-size: .88em; }
 
 /* ---------- Modal ---------- */
-.modal { border: 0; padding: 0; border-radius: 10px; width: min(92vw, 28rem); max-height: 85vh; color: var(--ink); background: var(--surface); box-shadow: 0 20px 60px rgba(18, 26, 43, .35); }
+.modal { border: 0; padding: 0; border-radius: 10px; width: min(92vw, 28rem); max-height: 95vh; color: var(--ink); background: var(--surface); box-shadow: 0 20px 60px rgba(18, 26, 43, .35); }
 .modal-wide { width: min(92vw, 40rem); }
 .modal::backdrop { background: rgba(18, 26, 43, .55); }
 .modal[open] { animation: modal-in .14s ease-out; }
