@@ -631,3 +631,14 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .gen-params .gen-course { width: 14rem; }
 .gen-params .gen-name { flex: 1; min-width: 16rem; max-width: none; }
 .gen-name input { width: 100%; }
+
+/*----my custom style---*/
+.modal-fullscreen {
+  position: fixed;
+  inset: 0; /* Shorthand for top: 0, right: 0, bottom: 0, left: 0 */
+  width: 100vw;
+  height: 100dvh; /* Uses dynamic viewport height to avoid mobile address bar cutoffs */
+  z-index: 999; /* Ensures it sits above all other page elements */
+  overflow-y: auto; /* Allows scrolling if content exceeds screen height */
+  box-sizing: border-box;
+}
