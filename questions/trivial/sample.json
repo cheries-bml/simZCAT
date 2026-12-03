@@ -6,12 +6,11 @@
     "author": "Author Name",
     "soundpath": "./qsound/easy/english/listening/sample/",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "allow_random": true,
-      "allow_start": true,
-      "allow_end": true,
-      "no_timer": true,
+      "show_answer": true,
+      "show_explanation": true,
+      "timer_disabler": true,
+      "configure_test": true,
+      "show_waiting": true,
       "active": true
     }
   },
