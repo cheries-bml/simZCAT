@@ -93,7 +93,7 @@ async function init() {
     onclick: async () => {
       if (!(await canLeave())) return;
       reloadBtn.classList.add("spin");
-      setTimeout(() => location.reload(), 250);
+      setTimeout(() => location.reload(true), 250);
     },
   }, icon("refresh", { size: 20 }));
   mount($("theme-controls"), [reloadBtn, ...themeControls()]);
