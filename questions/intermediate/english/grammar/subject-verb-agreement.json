@@ -17,8 +17,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The rainforests of Papua are home to many unique species. Conservation efforts are crucial for their survival.",
-        "question": "The number of birds of paradise in the Papua rainforest ___ decreasing due to habitat loss."
+        "passage": "The lush rainforests of Papua are home to many unique and vibrant bird species. Among these, the bird of paradise is particularly famous for its elaborate courtship dances. Conservationists work tirelessly to protect their natural habitats from deforestation and illegal hunting, ensuring these magnificent creatures survive for future generations to admire and study.",
+        "question": "Based on the passage, the number of birds of paradise in the Papua rainforest ___ decreasing due to habitat loss."
       },
       "options": {
         "A": { "text": "are", "correct": false },
@@ -52,8 +52,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The Asaro Valley is famous for its unique cultural performances. Tourists travel from all over the world to witness them.",
-        "question": "The Asaro Mudmen group ___ famous for their unique clay masks and performances."
+        "passage": "The Asaro Valley in the Eastern Highlands of Papua New Guinea is renowned worldwide for its unique cultural performances. The Asaro Mudmen, covered in grey clay, wear intricate masks that are said to have originated from a historical attempt to frighten away enemy tribes. Today, these performances attract tourists from all over the globe.",
+        "question": "Based on the passage, the Asaro Mudmen group ___ famous for their unique clay masks and traditional performances."
       },
       "options": {
         "A": { "text": "is", "correct": true },
@@ -87,8 +87,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Papua New Guinea features diverse and challenging terrain, attracting many mountaineers.",
-        "question": "Mount Wilhelm and Mount Giluwe ___ the two highest peaks in Papua New Guinea."
+        "passage": "Mount Wilhelm is the highest peak in Papua New Guinea, standing at an impressive elevation of 4,509 meters. It is a popular destination for mountaineers and trekkers who seek to challenge themselves against its rugged terrain. The journey to the summit offers breathtaking views of the surrounding highland valleys and diverse alpine flora.",
+        "question": "Based on the passage, Mount Wilhelm and Mount Giluwe ___ the two highest peaks in the country of Papua New Guinea."
       },
       "options": {
         "A": { "text": "is", "correct": false },
@@ -122,8 +122,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Weather in the Highlands can change rapidly, requiring constant vigilance from trekkers.",
-        "question": "Neither the local guides nor the lead researcher ___ aware of the sudden weather change in the Highlands."
+        "passage": "The Sepik River is one of the largest and most significant river systems in Papua New Guinea. It winds through vast lowland areas, supporting numerous indigenous communities who rely on its waters for fishing and transportation. The river is also celebrated for its rich artistic traditions, particularly the intricate wood carvings produced by local artisans.",
+        "question": "Based on the passage, neither the local guides nor the lead researcher ___ aware of the sudden weather change along the Sepik River."
       },
       "options": {
         "A": { "text": "were", "correct": false },
@@ -157,8 +157,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The Sepik River is renowned for its intricate wood carvings and rich cultural heritage.",
-        "question": "Each of the traditional villages along the Sepik River ___ its own unique carving style."
+        "passage": "Sago is a staple food for many indigenous communities living in the lowland and swampy regions of Papua. The starchy substance is extracted from the pith of the sago palm tree through a labor-intensive traditional process. It serves as a crucial source of carbohydrates and is often prepared in various local dishes.",
+        "question": "Based on the passage, each of the traditional villages along the Sepik River ___ its own unique method of processing sago."
       },
       "options": {
         "A": { "text": "have", "correct": false },
@@ -192,8 +192,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The cassowary is a large, flightless bird found in the tropical forests of New Guinea.",
-        "question": "The cassowary, which ___ a vital role in seed dispersal, is native to the forests of Papua."
+        "passage": "The southern cassowary is a large, flightless bird native to the tropical forests of New Guinea and northeastern Australia. Recognizable by its striking blue neck and prominent casque on its head, this bird plays a vital ecological role. It is primarily responsible for seed dispersal, helping to maintain the biodiversity of the dense rainforest ecosystem.",
+        "question": "Based on the passage, the cassowary, which ___ a vital role in seed dispersal, is native to the forests of Papua."
       },
       "options": {
         "A": { "text": "play", "correct": false },
@@ -227,8 +227,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Sago is a staple food for many communities in the lowland regions of Papua.",
-        "question": "Most of the sago palm harvest in the lowlands ___ processed using traditional methods."
+        "passage": "Weather in the Papua Highlands can change rapidly and without warning, requiring constant vigilance from trekkers and local inhabitants alike. Sudden downpours and thick fog are common occurrences, even during the dry season. Proper preparation, including waterproof gear and warm clothing, is absolutely essential for anyone traveling through these mountainous regions.",
+        "question": "Based on the passage, most of the sago palm harvest in the lowlands ___ processed using traditional methods by the local villagers."
       },
       "options": {
         "A": { "text": "is", "correct": true },
@@ -262,8 +262,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Traveling between major towns in Papua often involves long journeys by road or air.",
-        "question": "Five hundred kilometers ___ the approximate distance from Port Moresby to Lae."
+        "passage": "Traveling between major towns in Papua often involves long and arduous journeys by road or domestic air travel. The rugged mountainous terrain makes road construction difficult and expensive, limiting connectivity between remote communities. Consequently, small aircraft are frequently the most reliable mode of transportation for reaching isolated highland villages.",
+        "question": "Based on the passage, five hundred kilometers ___ the approximate distance from Port Moresby to Lae by road."
       },
       "options": {
         "A": { "text": "are", "correct": false },
@@ -297,8 +297,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Archaeological discoveries continue to shed light on the ancient history of the region.",
-        "question": "Here ___ the ancient artifacts discovered in the highland caves of Papua."
+        "passage": "Recent archaeological discoveries in the highland caves of Papua continue to shed new light on the ancient history of the region. Artifacts such as stone tools and ancient pottery fragments suggest that human settlement in these areas dates back tens of thousands of years. These findings are crucial for understanding early human migration patterns.",
+        "question": "Based on the passage, here ___ the ancient artifacts discovered in the highland caves of Papua by the research team."
       },
       "options": {
         "A": { "text": "is", "correct": false },
@@ -332,8 +332,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Literature about the region provides valuable insights into its complex history.",
-        "question": "\"Papua New Guinea: A Cultural History\" ___ a comprehensive guide to the region's diverse traditions."
+        "passage": "Literature about the region provides valuable insights into its complex history, diverse cultures, and ongoing social challenges. Authors and historians have documented the rich oral traditions of Papua, translating them into written formats to preserve them for future generations. These works are essential reading for anyone interested in Melanesian studies.",
+        "question": "Based on the passage, \"Papua New Guinea: A Cultural History\" ___ a comprehensive guide to the region's diverse traditions and customs."
       },
       "options": {
         "A": { "text": "are", "correct": false },
@@ -367,8 +367,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Anthropological research in Papua requires deep engagement with local communities.",
-        "question": "He is the only one of the researchers who ___ the local dialect fluently."
+        "passage": "Anthropological research in Papua requires deep and respectful engagement with local communities to ensure ethical standards are maintained. Researchers must often spend months or even years living among the people they study to truly understand their social structures, belief systems, and daily practices. This immersive approach yields the most accurate data.",
+        "question": "Based on the passage, he is the only one of the researchers who ___ the local dialect fluently during the field study."
       },
       "options": {
         "A": { "text": "speak", "correct": false },
@@ -402,8 +402,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Cultural festivals in Papua are vibrant displays of traditional music, dance, and attire.",
-        "question": "Among the most fascinating cultural practices in Papua ___ the elaborate sing-sing festivals."
+        "passage": "Cultural festivals in Papua are vibrant and spectacular displays of traditional music, dance, and elaborate attire. Events like the Goroka Show and the Mount Hagen Cultural Show bring together hundreds of different tribes. Participants travel from remote villages to showcase their unique heritage, fostering a sense of national unity and pride.",
+        "question": "Based on the passage, among the most fascinating cultural practices in Papua ___ the elaborate sing-sing festivals held annually."
       },
       "options": {
         "A": { "text": "is", "correct": false },
@@ -437,8 +437,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Exhibitions of cultural artifacts require careful approval from both museum staff and community leaders.",
-        "question": "Either the museum curator or the local elder ___ to approve the exhibition of the sacred masks."
+        "passage": "Exhibitions of cultural artifacts require careful planning and formal approval from both museum staff and indigenous community leaders. Sacred objects, in particular, must be handled with the utmost respect and in accordance with traditional protocols. Collaborative efforts ensure that these displays are both educational for the public and culturally appropriate.",
+        "question": "Based on the passage, either the museum curator or the local elder ___ to approve the exhibition of the sacred masks."
       },
       "options": {
         "A": { "text": "have", "correct": false },
@@ -472,8 +472,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The ecosystem of Papua is incredibly diverse, supporting a wide range of flora and fauna.",
-        "question": "Not only the rare orchids but also the towering kauri trees ___ the biodiversity of the Papuan ecosystem."
+        "passage": "The ecosystem of Papua is incredibly diverse, supporting a wide range of unique flora and fauna found nowhere else on Earth. From the dense, humid lowland rainforests to the cold, windswept alpine zones of the central highlands, the varied topography creates numerous distinct microhabitats. This biodiversity is a global conservation priority.",
+        "question": "Based on the passage, not only the rare orchids but also the towering kauri trees ___ the biodiversity of the Papuan ecosystem."
       },
       "options": {
         "A": { "text": "enhances", "correct": false },
@@ -507,8 +507,8 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Field research in remote areas requires careful planning and coordination.",
-        "question": "The lead botanist, along with her research assistants, ___ conducting a survey in the Star Mountains."
+        "passage": "Field research in remote areas of Papua requires careful planning, adequate funding, and close coordination with local authorities. Scientists must navigate challenging logistical hurdles, including unpredictable weather, difficult terrain, and limited communication infrastructure. Despite these obstacles, the invaluable data collected makes the arduous journey entirely worthwhile for the scientific community.",
+        "question": "Based on the passage, the lead botanist, along with her research assistants, ___ conducting a survey in the Star Mountains right now."
       },
       "options": {
         "A": { "text": "are", "correct": false },
@@ -541,7 +541,8 @@
       "id": 16,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "The lush rainforests of Papua are home to many unique and vibrant bird species. Among these, the bird of paradise is particularly famous for its elaborate courtship dances. Conservationists work tirelessly to protect their natural habitats from deforestation and illegal hunting, ensuring these magnificent creatures survive for future generations to admire and study."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The variety", "clickable": true, "isError": false },
@@ -576,7 +577,8 @@
       "id": 17,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "The Asaro Valley in the Eastern Highlands of Papua New Guinea is renowned worldwide for its unique cultural performances. The Asaro Mudmen, covered in grey clay, wear intricate masks that are said to have originated from a historical attempt to frighten away enemy tribes. Today, these performances attract tourists from all over the globe."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "A number of", "clickable": false },
@@ -611,7 +613,8 @@
       "id": 18,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Mount Wilhelm is the highest peak in Papua New Guinea, standing at an impressive elevation of 4,509 meters. It is a popular destination for mountaineers and trekkers who seek to challenge themselves against its rugged terrain. The journey to the summit offers breathtaking views of the surrounding highland valleys and diverse alpine flora."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Neither the guide", "clickable": false },
@@ -646,7 +649,8 @@
       "id": 19,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "The Sepik River is one of the largest and most significant river systems in Papua New Guinea. It winds through vast lowland areas, supporting numerous indigenous communities who rely on its waters for fishing and transportation. The river is also celebrated for its rich artistic traditions, particularly the intricate wood carvings produced by local artisans."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The team", "clickable": true, "isError": false },
@@ -681,7 +685,8 @@
       "id": 20,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Sago is a staple food for many indigenous communities living in the lowland and swampy regions of Papua. The starchy substance is extracted from the pith of the sago palm tree through a labor-intensive traditional process. It serves as a crucial source of carbohydrates and is often prepared in various local dishes."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Each of the", "clickable": false },
@@ -716,7 +721,8 @@
       "id": 21,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Recent archaeological discoveries in the highland caves of Papua continue to shed new light on the ancient history of the region. Artifacts such as stone tools and ancient pottery fragments suggest that human settlement in these areas dates back tens of thousands of years. These findings are crucial for understanding early human migration patterns."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "There is", "clickable": true, "isError": true, "correctAnswers": ["There are"] },
@@ -751,7 +757,8 @@
       "id": 22,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "The southern cassowary is a large, flightless bird native to the tropical forests of New Guinea and northeastern Australia. Recognizable by its striking blue neck and prominent casque on its head, this bird plays a vital ecological role. It is primarily responsible for seed dispersal, helping to maintain the biodiversity of the dense rainforest ecosystem."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The kumul,", "clickable": true, "isError": false },
@@ -786,7 +793,8 @@
       "id": 23,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Traveling between major towns in Papua often involves long and arduous journeys by road or domestic air travel. The rugged mountainous terrain makes road construction difficult and expensive, limiting connectivity between remote communities. Consequently, small aircraft are frequently the most reliable mode of transportation for reaching isolated highland villages."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Fifty kina", "clickable": true, "isError": false },
@@ -821,7 +829,8 @@
       "id": 24,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Weather in the Papua Highlands can change rapidly and without warning, requiring constant vigilance from trekkers and local inhabitants alike. Sudden downpours and thick fog are common occurrences, even during the dry season. Proper preparation, including waterproof gear and warm clothing, is absolutely essential for anyone traveling through these mountainous regions."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The majority of", "clickable": false },
@@ -856,7 +865,8 @@
       "id": 25,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Exhibitions of cultural artifacts require careful planning and formal approval from both museum staff and indigenous community leaders. Sacred objects, in particular, must be handled with the utmost respect and in accordance with traditional protocols. Collaborative efforts ensure that these displays are both educational for the public and culturally appropriate."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Not only the artifacts", "clickable": false },
@@ -891,7 +901,8 @@
       "id": 26,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Field research in remote areas of Papua requires careful planning, adequate funding, and close coordination with local authorities. Scientists must navigate challenging logistical hurdles, including unpredictable weather, difficult terrain, and limited communication infrastructure. Despite these obstacles, the invaluable data collected makes the arduous journey entirely worthwhile for the scientific community."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The Highlands region,", "clickable": true, "isError": false },
@@ -926,7 +937,8 @@
       "id": 27,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Cultural festivals in Papua are vibrant and spectacular displays of traditional music, dance, and elaborate attire. Events like the Goroka Show and the Mount Hagen Cultural Show bring together hundreds of different tribes. Participants travel from remote villages to showcase their unique heritage, fostering a sense of national unity and pride."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Everyone who visits", "clickable": false },
@@ -961,7 +973,8 @@
       "id": 28,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "The ecosystem of Papua is incredibly diverse, supporting a wide range of unique flora and fauna found nowhere else on Earth. From the dense, humid lowland rainforests to the cold, windswept alpine zones of the central highlands, the varied topography creates numerous distinct microhabitats. This biodiversity is a global conservation priority."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The rich biodiversity", "clickable": true, "isError": false },
@@ -996,7 +1009,8 @@
       "id": 29,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Anthropological research in Papua requires deep and respectful engagement with local communities to ensure ethical standards are maintained. Researchers must often spend months or even years living among the people they study to truly understand their social structures, belief systems, and daily practices. This immersive approach yields the most accurate data."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Neither the chief", "clickable": false },
@@ -1031,7 +1045,8 @@
       "id": 30,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
+        "passage": "Literature about the region provides valuable insights into its complex history, diverse cultures, and ongoing social challenges. Authors and historians have documented the rich oral traditions of Papua, translating them into written formats to preserve them for future generations. These works are essential reading for anyone interested in Melanesian studies."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The number of", "clickable": false },
