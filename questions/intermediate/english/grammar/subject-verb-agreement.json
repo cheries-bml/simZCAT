@@ -17,6 +17,346 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "The number of birds of paradise in the Papua rainforest ___ decreasing due to habitat loss."
+      },
+      "options": {
+        "A": { "text": "are", "correct": false },
+        "B": { "text": "is", "correct": true },
+        "C": { "text": "were", "correct": false },
+        "D": { "text": "have been", "correct": false }
+      },
+      "explanation": {
+        "text": "The phrase 'The number of' is always followed by a singular verb, even though the prepositional phrase contains a plural noun ('birds of paradise').",
+        "topic": "Subject-Verb Agreement",
+        "concept": "'The number of' vs 'A number of'",
+        "formula": "The number of + plural noun + singular verb",
+        "examples": [
+          "The number of students who participate in the test is declining.",
+          "The number of trees in the forest is decreasing."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "A number of researchers ___ studying the unique dialects of the highland tribes in Papua."
+      },
+      "options": {
+        "A": { "text": "is", "correct": false },
+        "B": { "text": "are", "correct": true },
+        "C": { "text": "was", "correct": false },
+        "D": { "text": "has been", "correct": false }
+      },
+      "explanation": {
+        "text": "The phrase 'A number of' means 'many' and takes a plural verb, unlike 'The number of' which is singular.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "'A number of' vs 'The number of'",
+        "formula": "A number of + plural noun + plural verb",
+        "examples": [
+          "A number of students are absent today.",
+          "A number of issues have been raised."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "Neither the local guides nor the lead anthropologist ___ aware of the sudden weather change in the highlands."
+      },
+      "options": {
+        "A": { "text": "were", "correct": false },
+        "B": { "text": "are", "correct": false },
+        "C": { "text": "was", "correct": true },
+        "D": { "text": "have been", "correct": false }
+      },
+      "explanation": {
+        "text": "With 'neither... nor', the verb agrees with the subject closest to it. 'Anthropologist' is singular, so the verb must be singular.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Neither... Nor",
+        "formula": "Neither + Subject 1 + nor + Subject 2 (singular) + singular verb",
+        "examples": [
+          "Neither the teacher nor the student was present.",
+          "Neither the apples nor the orange is ripe."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 75
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "Each of the traditional villages along the Sepik River ___ its own unique carving style."
+      },
+      "options": {
+        "A": { "text": "have", "correct": false },
+        "B": { "text": "has", "correct": true },
+        "C": { "text": "are having", "correct": false },
+        "D": { "text": "were having", "correct": false }
+      },
+      "explanation": {
+        "text": "The pronoun 'Each' is always singular and requires a singular verb, regardless of the plural noun in the prepositional phrase that follows.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Indefinite Pronouns",
+        "formula": "Each + of + plural noun + singular verb",
+        "examples": [
+          "Each of the students has a textbook.",
+          "Each of the cars is parked correctly."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "The cassowary, along with other flightless birds, ___ a vital role in seed dispersal in the Papuan ecosystem."
+      },
+      "options": {
+        "A": { "text": "play", "correct": false },
+        "B": { "text": "plays", "correct": true },
+        "C": { "text": "playing", "correct": false },
+        "D": { "text": "have played", "correct": false }
+      },
+      "explanation": {
+        "text": "Phrases like 'along with', 'as well as', and 'together with' do not change the number of the subject. The subject 'cassowary' is singular.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Interrupting Phrases",
+        "formula": "Singular subject + , + along with + plural noun + , + singular verb",
+        "examples": [
+          "The captain, along with the players, is arriving.",
+          "The book, as well as the magazines, was stolen."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 75
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "Five hundred kilometers ___ the approximate distance from Port Moresby to Lae by road."
+      },
+      "options": {
+        "A": { "text": "are", "correct": false },
+        "B": { "text": "were", "correct": false },
+        "C": { "text": "is", "correct": true },
+        "D": { "text": "have been", "correct": false }
+      },
+      "explanation": {
+        "text": "Expressions of distance, time, and money are treated as a single unit and take a singular verb.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Distance, Time, and Money",
+        "formula": "Plural expression of distance/time/money + singular verb",
+        "examples": [
+          "Ten dollars is the price of the ticket.",
+          "Five years is a long time to wait."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "Here ___ the ancient artifacts discovered in the highland caves of Papua by the research team."
+      },
+      "options": {
+        "A": { "text": "is", "correct": false },
+        "B": { "text": "are", "correct": true },
+        "C": { "text": "was", "correct": false },
+        "D": { "text": "has been", "correct": false }
+      },
+      "explanation": {
+        "text": "In sentences beginning with 'Here' or 'There', the subject follows the verb. 'Artifacts' is plural, so the verb must be plural.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Inverted Sentences (Here/There)",
+        "formula": "Here/There + plural verb + plural subject",
+        "examples": [
+          "Here are the documents you requested.",
+          "There were many people at the event."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 75
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "\"Papua New Guinea: A Cultural History\" ___ a comprehensive guide to the region's diverse traditions and customs."
+      },
+      "options": {
+        "A": { "text": "are", "correct": false },
+        "B": { "text": "were", "correct": false },
+        "C": { "text": "is", "correct": true },
+        "D": { "text": "have been", "correct": false }
+      },
+      "explanation": {
+        "text": "Titles of books, movies, or works of art are treated as singular subjects, even if they contain plural nouns.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Titles of Works",
+        "formula": "Title of work + singular verb",
+        "examples": [
+          "\"The Lord of the Rings\" is a famous novel.",
+          "\"Star Wars\" has many fans."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "He is the only one of the researchers who ___ the local dialect fluently during the field study."
+      },
+      "options": {
+        "A": { "text": "speak", "correct": false },
+        "B": { "text": "speaks", "correct": true },
+        "C": { "text": "speaking", "correct": false },
+        "D": { "text": "have spoken", "correct": false }
+      },
+      "explanation": {
+        "text": "In the phrase 'the only one of the [plural noun] who', the relative pronoun 'who' refers to 'the only one' (singular), so the verb must be singular.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "'The only one of' construction",
+        "formula": "The only one + of + plural noun + who + singular verb",
+        "examples": [
+          "She is the only one of the students who has passed.",
+          "He is the only one of the team who knows the answer."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 75
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "Not only the rare orchids but also the towering kauri trees ___ the biodiversity of the Papuan ecosystem."
+      },
+      "options": {
+        "A": { "text": "enhances", "correct": false },
+        "B": { "text": "enhance", "correct": true },
+        "C": { "text": "enhancing", "correct": false },
+        "D": { "text": "has enhanced", "correct": false }
+      },
+      "explanation": {
+        "text": "With 'not only... but also', the verb agrees with the subject closest to it. 'Trees' is plural, so the verb must be plural.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Not only... but also",
+        "formula": "Not only + Subject 1 + but also + Subject 2 (plural) + plural verb",
+        "examples": [
+          "Not only the teacher but also the students are excited.",
+          "Not only the apples but also the oranges are fresh."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 75
+        }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence.",
         "passage": "The lush rainforests of Papua are home to many unique and vibrant bird species. Among these, the bird of paradise is particularly famous for its elaborate courtship dances. Conservationists work tirelessly to protect their natural habitats from deforestation and illegal hunting, ensuring these magnificent creatures survive for future generations to admire and study.",
         "question": "Based on the passage, the number of birds of paradise in the Papua rainforest ___ decreasing due to habitat loss."
       },
@@ -48,7 +388,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 12,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -83,7 +423,7 @@
       }
     },
     {
-      "id": 3,
+      "id": 13,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -118,7 +458,7 @@
       }
     },
     {
-      "id": 4,
+      "id": 14,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -153,7 +493,7 @@
       }
     },
     {
-      "id": 5,
+      "id": 15,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -188,7 +528,7 @@
       }
     },
     {
-      "id": 6,
+      "id": 16,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -223,7 +563,7 @@
       }
     },
     {
-      "id": 7,
+      "id": 17,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -258,7 +598,7 @@
       }
     },
     {
-      "id": 8,
+      "id": 18,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -293,7 +633,7 @@
       }
     },
     {
-      "id": 9,
+      "id": 19,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -328,7 +668,7 @@
       }
     },
     {
-      "id": 10,
+      "id": 20,
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
@@ -363,186 +703,10 @@
       }
     },
     {
-      "id": 11,
-      "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Anthropological research in Papua requires deep and respectful engagement with local communities to ensure ethical standards are maintained. Researchers must often spend months or even years living among the people they study to truly understand their social structures, belief systems, and daily practices. This immersive approach yields the most accurate data.",
-        "question": "Based on the passage, he is the only one of the researchers who ___ the local dialect fluently during the field study."
-      },
-      "options": {
-        "A": { "text": "speak", "correct": false },
-        "B": { "text": "speaks", "correct": true },
-        "C": { "text": "speaking", "correct": false },
-        "D": { "text": "have spoken", "correct": false }
-      },
-      "explanation": {
-        "text": "In the phrase 'the only one of the [plural noun] who', the relative pronoun 'who' refers to 'the only one' (singular), so the verb must be singular.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "'The only one of' construction",
-        "formula": "The only one + of + plural noun + who + singular verb",
-        "examples": [
-          "She is the only one of the students who has passed.",
-          "He is the only one of the team who knows the answer."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 4,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 12,
-      "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Cultural festivals in Papua are vibrant and spectacular displays of traditional music, dance, and elaborate attire. Events like the Goroka Show and the Mount Hagen Cultural Show bring together hundreds of different tribes. Participants travel from remote villages to showcase their unique heritage, fostering a sense of national unity and pride.",
-        "question": "Based on the passage, among the most fascinating cultural practices in Papua ___ the elaborate sing-sing festivals held annually."
-      },
-      "options": {
-        "A": { "text": "is", "correct": false },
-        "B": { "text": "are", "correct": true },
-        "C": { "text": "was", "correct": false },
-        "D": { "text": "has been", "correct": false }
-      },
-      "explanation": {
-        "text": "In inverted sentences starting with a prepositional phrase, the verb agrees with the true subject that follows it. 'Festivals' is plural.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Inverted Sentences",
-        "formula": "Prepositional phrase + plural verb + plural subject",
-        "examples": [
-          "Among the guests was the mayor.",
-          "On the table are the keys."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 4,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 13,
-      "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Exhibitions of cultural artifacts require careful planning and formal approval from both museum staff and indigenous community leaders. Sacred objects, in particular, must be handled with the utmost respect and in accordance with traditional protocols. Collaborative efforts ensure that these displays are both educational for the public and culturally appropriate.",
-        "question": "Based on the passage, either the museum curator or the local elder ___ to approve the exhibition of the sacred masks."
-      },
-      "options": {
-        "A": { "text": "have", "correct": false },
-        "B": { "text": "has", "correct": true },
-        "C": { "text": "were", "correct": false },
-        "D": { "text": "are", "correct": false }
-      },
-      "explanation": {
-        "text": "With 'either... or', the verb agrees with the subject closest to it. 'Elder' is singular, so the verb must be singular.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Either... Or",
-        "formula": "Either + Subject 1 + or + Subject 2 (singular) + singular verb",
-        "examples": [
-          "Either the manager or the assistant is responsible.",
-          "Either my brother or my sister is coming."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 14,
-      "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "The ecosystem of Papua is incredibly diverse, supporting a wide range of unique flora and fauna found nowhere else on Earth. From the dense, humid lowland rainforests to the cold, windswept alpine zones of the central highlands, the varied topography creates numerous distinct microhabitats. This biodiversity is a global conservation priority.",
-        "question": "Based on the passage, not only the rare orchids but also the towering kauri trees ___ the biodiversity of the Papuan ecosystem."
-      },
-      "options": {
-        "A": { "text": "enhances", "correct": false },
-        "B": { "text": "enhance", "correct": true },
-        "C": { "text": "enhancing", "correct": false },
-        "D": { "text": "has enhanced", "correct": false }
-      },
-      "explanation": {
-        "text": "With 'not only... but also', the verb agrees with the subject closest to it. 'Trees' is plural, so the verb must be plural.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Not only... but also",
-        "formula": "Not only + Subject 1 + but also + Subject 2 (plural) + plural verb",
-        "examples": [
-          "Not only the teacher but also the students are excited.",
-          "Not only the apples but also the oranges are fresh."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 15,
-      "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "passage": "Field research in remote areas of Papua requires careful planning, adequate funding, and close coordination with local authorities. Scientists must navigate challenging logistical hurdles, including unpredictable weather, difficult terrain, and limited communication infrastructure. Despite these obstacles, the invaluable data collected makes the arduous journey entirely worthwhile for the scientific community.",
-        "question": "Based on the passage, the lead botanist, along with her research assistants, ___ conducting a survey in the Star Mountains right now."
-      },
-      "options": {
-        "A": { "text": "are", "correct": false },
-        "B": { "text": "were", "correct": false },
-        "C": { "text": "is", "correct": true },
-        "D": { "text": "have been", "correct": false }
-      },
-      "explanation": {
-        "text": "Phrases like 'along with', 'as well as', and 'together with' do not change the number of the subject. The subject 'botanist' is singular.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Interrupting Phrases",
-        "formula": "Singular subject + , + along with + plural noun + , + singular verb",
-        "examples": [
-          "The captain, along with the players, is arriving.",
-          "The book, as well as the magazines, was stolen."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 16,
+      "id": 21,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "The lush rainforests of Papua are home to many unique and vibrant bird species. Among these, the bird of paradise is particularly famous for its elaborate courtship dances. Conservationists work tirelessly to protect their natural habitats from deforestation and illegal hunting, ensuring these magnificent creatures survive for future generations to admire and study."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The variety", "clickable": true, "isError": false },
@@ -574,11 +738,10 @@
       }
     },
     {
-      "id": 17,
+      "id": 22,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "The Asaro Valley in the Eastern Highlands of Papua New Guinea is renowned worldwide for its unique cultural performances. The Asaro Mudmen, covered in grey clay, wear intricate masks that are said to have originated from a historical attempt to frighten away enemy tribes. Today, these performances attract tourists from all over the globe."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "A number of", "clickable": false },
@@ -610,11 +773,10 @@
       }
     },
     {
-      "id": 18,
+      "id": 23,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Mount Wilhelm is the highest peak in Papua New Guinea, standing at an impressive elevation of 4,509 meters. It is a popular destination for mountaineers and trekkers who seek to challenge themselves against its rugged terrain. The journey to the summit offers breathtaking views of the surrounding highland valleys and diverse alpine flora."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Neither the guide", "clickable": false },
@@ -646,11 +808,10 @@
       }
     },
     {
-      "id": 19,
+      "id": 24,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "The Sepik River is one of the largest and most significant river systems in Papua New Guinea. It winds through vast lowland areas, supporting numerous indigenous communities who rely on its waters for fishing and transportation. The river is also celebrated for its rich artistic traditions, particularly the intricate wood carvings produced by local artisans."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The team", "clickable": true, "isError": false },
@@ -682,11 +843,10 @@
       }
     },
     {
-      "id": 20,
+      "id": 25,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Sago is a staple food for many indigenous communities living in the lowland and swampy regions of Papua. The starchy substance is extracted from the pith of the sago palm tree through a labor-intensive traditional process. It serves as a crucial source of carbohydrates and is often prepared in various local dishes."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Each of the", "clickable": false },
@@ -718,11 +878,10 @@
       }
     },
     {
-      "id": 21,
+      "id": 26,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Recent archaeological discoveries in the highland caves of Papua continue to shed new light on the ancient history of the region. Artifacts such as stone tools and ancient pottery fragments suggest that human settlement in these areas dates back tens of thousands of years. These findings are crucial for understanding early human migration patterns."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "There is", "clickable": true, "isError": true, "correctAnswers": ["There are"] },
@@ -754,11 +913,10 @@
       }
     },
     {
-      "id": 22,
+      "id": 27,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "The southern cassowary is a large, flightless bird native to the tropical forests of New Guinea and northeastern Australia. Recognizable by its striking blue neck and prominent casque on its head, this bird plays a vital ecological role. It is primarily responsible for seed dispersal, helping to maintain the biodiversity of the dense rainforest ecosystem."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The kumul,", "clickable": true, "isError": false },
@@ -790,11 +948,10 @@
       }
     },
     {
-      "id": 23,
+      "id": 28,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Traveling between major towns in Papua often involves long and arduous journeys by road or domestic air travel. The rugged mountainous terrain makes road construction difficult and expensive, limiting connectivity between remote communities. Consequently, small aircraft are frequently the most reliable mode of transportation for reaching isolated highland villages."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Fifty kina", "clickable": true, "isError": false },
@@ -826,11 +983,10 @@
       }
     },
     {
-      "id": 24,
+      "id": 29,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Weather in the Papua Highlands can change rapidly and without warning, requiring constant vigilance from trekkers and local inhabitants alike. Sudden downpours and thick fog are common occurrences, even during the dry season. Proper preparation, including waterproof gear and warm clothing, is absolutely essential for anyone traveling through these mountainous regions."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The majority of", "clickable": false },
@@ -862,11 +1018,10 @@
       }
     },
     {
-      "id": 25,
+      "id": 30,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Exhibitions of cultural artifacts require careful planning and formal approval from both museum staff and indigenous community leaders. Sacred objects, in particular, must be handled with the utmost respect and in accordance with traditional protocols. Collaborative efforts ensure that these displays are both educational for the public and culturally appropriate."
+        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "Not only the artifacts", "clickable": false },
@@ -890,186 +1045,6 @@
         "show_answer": true,
         "show_explanation": true,
         "level": 4,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 26,
-      "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Field research in remote areas of Papua requires careful planning, adequate funding, and close coordination with local authorities. Scientists must navigate challenging logistical hurdles, including unpredictable weather, difficult terrain, and limited communication infrastructure. Despite these obstacles, the invaluable data collected makes the arduous journey entirely worthwhile for the scientific community."
-      },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The Highlands region,", "clickable": true, "isError": false },
-        { "id": "s2", "text": "along with several", "clickable": false },
-        { "id": "s3", "text": "coastal provinces,", "clickable": true, "isError": false },
-        { "id": "s4", "text": "experience diverse", "clickable": true, "isError": true, "correctAnswers": ["experiences diverse"] },
-        { "id": "s5", "text": "climates throughout", "clickable": false },
-        { "id": "s6", "text": "the year.", "clickable": false }
-      ],
-      "explanation": {
-        "text": "Phrases like 'along with' do not change the number of the subject. The subject 'region' is singular, so the verb must be singular ('experiences').",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Interrupting Phrases",
-        "formula": "Singular subject + , + along with + plural noun + , + singular verb",
-        "examples": [
-          "The mayor, along with the councilors, is attending.",
-          "The dog, together with the cats, is sleeping."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 27,
-      "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Cultural festivals in Papua are vibrant and spectacular displays of traditional music, dance, and elaborate attire. Events like the Goroka Show and the Mount Hagen Cultural Show bring together hundreds of different tribes. Participants travel from remote villages to showcase their unique heritage, fostering a sense of national unity and pride."
-      },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "Everyone who visits", "clickable": false },
-        { "id": "s2", "text": "the Asaro Valley", "clickable": true, "isError": false },
-        { "id": "s3", "text": "are amazed", "clickable": true, "isError": true, "correctAnswers": ["is amazed"] },
-        { "id": "s4", "text": "by the mudmen.", "clickable": false },
-        { "id": "s5", "text": "Their performance is", "clickable": true, "isError": false },
-        { "id": "s6", "text": "truly unique.", "clickable": false }
-      ],
-      "explanation": {
-        "text": "The indefinite pronoun 'Everyone' is always singular and requires a singular verb ('is amazed'), regardless of the relative clause that follows.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Indefinite Pronouns",
-        "formula": "Everyone + singular verb",
-        "examples": [
-          "Everyone is welcome to attend.",
-          "Everyone has a role to play."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 28,
-      "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "The ecosystem of Papua is incredibly diverse, supporting a wide range of unique flora and fauna found nowhere else on Earth. From the dense, humid lowland rainforests to the cold, windswept alpine zones of the central highlands, the varied topography creates numerous distinct microhabitats. This biodiversity is a global conservation priority."
-      },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The rich biodiversity", "clickable": true, "isError": false },
-        { "id": "s2", "text": "of Papua", "clickable": false },
-        { "id": "s3", "text": "make it", "clickable": true, "isError": true, "correctAnswers": ["makes it"] },
-        { "id": "s4", "text": "a prime location", "clickable": false },
-        { "id": "s5", "text": "for ecological studies.", "clickable": true, "isError": false },
-        { "id": "s6", "text": "Researchers agree.", "clickable": false }
-      ],
-      "explanation": {
-        "text": "The subject 'biodiversity' is singular, so it requires the singular verb 'makes', not 'make'.",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Singular subject with prepositional phrase",
-        "formula": "Singular subject + of + noun + singular verb",
-        "examples": [
-          "The beauty of the landscape makes it popular.",
-          "The cost of the materials is high."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 29,
-      "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Anthropological research in Papua requires deep and respectful engagement with local communities to ensure ethical standards are maintained. Researchers must often spend months or even years living among the people they study to truly understand their social structures, belief systems, and daily practices. This immersive approach yields the most accurate data."
-      },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "Neither the chief", "clickable": false },
-        { "id": "s2", "text": "nor the elders", "clickable": true, "isError": false },
-        { "id": "s3", "text": "was informed", "clickable": true, "isError": true, "correctAnswers": ["were informed"] },
-        { "id": "s4", "text": "about the new", "clickable": false },
-        { "id": "s5", "text": "policy recently.", "clickable": true, "isError": false },
-        { "id": "s6", "text": "It caused confusion.", "clickable": false }
-      ],
-      "explanation": {
-        "text": "With 'neither... nor', the verb agrees with the subject closest to it. 'Elders' is plural, so the verb must be plural ('were informed').",
-        "topic": "Subject-Verb Agreement",
-        "concept": "Neither... Nor proximity rule",
-        "formula": "Neither + singular subject + nor + plural subject + plural verb",
-        "examples": [
-          "Neither the director nor the actors were available.",
-          "Neither the pen nor the pencils are mine."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 20,
-          "normal": 40,
-          "easy": 75
-        }
-      }
-    },
-    {
-      "id": 30,
-      "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error.",
-        "passage": "Literature about the region provides valuable insights into its complex history, diverse cultures, and ongoing social challenges. Authors and historians have documented the rich oral traditions of Papua, translating them into written formats to preserve them for future generations. These works are essential reading for anyone interested in Melanesian studies."
-      },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The number of", "clickable": false },
-        { "id": "s2", "text": "indigenous languages", "clickable": true, "isError": false },
-        { "id": "s3", "text": "spoken in Papua", "clickable": true, "isError": false },
-        { "id": "s4", "text": "are estimated", "clickable": true, "isError": true, "correctAnswers": ["is estimated"] },
-        { "id": "s5", "text": "to be over", "clickable": false },
-        { "id": "s6", "text": "eight hundred.", "clickable": false }
-      ],
-      "explanation": {
-        "text": "The phrase 'The number of' is always followed by a singular verb, even though the prepositional phrase contains a plural noun ('languages').",
-        "topic": "Subject-Verb Agreement",
-        "concept": "'The number of' vs 'A number of'",
-        "formula": "The number of + plural noun + singular verb",
-        "examples": [
-          "The number of participants is increasing.",
-          "The number of errors was surprising."
-        ]
-      },
-      "config": {
-        "show_answer": true,
-        "show_explanation": true,
-        "level": 3,
         "time_in_seconds": {
           "fast": 20,
           "normal": 40,
