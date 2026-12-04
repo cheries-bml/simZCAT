@@ -17,8 +17,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb forms to complete the sentence about political promises and romantic realities.",
-        "question": "Some politicians avoid _____ difficult decisions because they are afraid _____ their voters. However, refusing _____ decisions can be just as harmful as making the wrong ones.",
-        "passage": "In the world of Indonesian politics, making promises is easy, but keeping them is like trying to find a honest caleg."
+        "question": "Some politicians avoid _____ difficult decisions because they are afraid _____ their voters. However, refusing _____ decisions can be just as harmful as making the wrong ones."
       },
       "options": {
         "A": { "text": "making / of disappointing / to make", "correct": true },
@@ -49,8 +48,7 @@
       "id": 2,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
-        "passage": "He suggested to marry the mayor's daughter to secure votes, but she considered running away instead."
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He ", "clickable": false },
@@ -83,8 +81,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb forms to show the difference in meaning.",
-        "question": "Stop _____ empty campaign promises if you want to stop _____ your girlfriend's heart.",
-        "passage": "A politician trying to balance his public image and his love life."
+        "question": "Stop _____ empty campaign promises if you want to stop _____ your girlfriend's heart."
       },
       "options": {
         "A": { "text": "making / to break", "correct": false },
@@ -114,8 +111,7 @@
       "id": 4,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "We look forward to see you at the political rally and celebrating our anniversary."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "We ", "clickable": false },
@@ -147,8 +143,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms to express memory of the past versus obligation for the future.",
-        "question": "I remember _____ for him in the 2019 election, but I forgot _____ the dowry on time.",
-        "passage": "Regrets of a devoted voter and a forgetful husband."
+        "question": "I remember _____ for him in the 2019 election, but I forgot _____ the dowry on time."
       },
       "options": {
         "A": { "text": "to vote / paying", "correct": false },
@@ -178,8 +173,7 @@
       "id": 6,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "She denied to steal the campaign funds, admitting that she just borrowed them for her wedding dress."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "She ", "clickable": false },
@@ -212,8 +206,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms to show experimentation versus attempting a difficult task.",
-        "question": "Try _____ with the KPU officials, or try _____ them with some delicious martabak.",
-        "passage": "The two very different approaches to Indonesian bureaucracy."
+        "question": "Try _____ with the KPU officials, or try _____ them with some delicious martabak."
       },
       "options": {
         "A": { "text": "reasoning / to bribe", "correct": true },
@@ -243,8 +236,7 @@
       "id": 8,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "I can't help to fall in love with you, even though you are a corrupt bureaucrat."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "I can't ", "clickable": false },
@@ -276,8 +268,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms to show involvement versus intention.",
-        "question": "Winning the election means _____ power, but marrying you means _____ my freedom.",
-        "passage": "The harsh realities of political ambition and marital bliss."
+        "question": "Winning the election means _____ power, but marrying you means _____ my freedom."
       },
       "options": {
         "A": { "text": "to get / losing", "correct": false },
@@ -307,8 +298,7 @@
       "id": 10,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "He managed to win the election, but failed convincing his wife to let him keep his salary."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He ", "clickable": false },
@@ -341,8 +331,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms for passive necessity versus active desire.",
-        "question": "The campaign poster needs _____, and my broken heart needs _____ after you ghosted me.",
-        "passage": "A candidate's reflection on his failing public image and love life."
+        "question": "The campaign poster needs _____, and my broken heart needs _____ after you ghosted me."
       },
       "options": {
         "A": { "text": "changing / to mend", "correct": false },
@@ -372,8 +361,7 @@
       "id": 12,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "The candidate promised to lower taxes, but ended up to raise them to pay for his lavish wedding."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The candidate ", "clickable": false },
@@ -406,8 +394,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms to show continuing the same action versus moving to a new action.",
-        "question": "After the scandal, he went on _____ the allegations, while his wife went on _____ more designer shoes.",
-        "passage": "Priorities in a political marriage."
+        "question": "After the scandal, he went on _____ the allegations, while his wife went on _____ more designer shoes."
       },
       "options": {
         "A": { "text": "denying / to buy", "correct": true },
@@ -437,8 +424,7 @@
       "id": 14,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "I suggest that you avoid to discuss politics at the dinner table, especially when proposing marriage."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "I suggest ", "clickable": false },
@@ -470,8 +456,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms to express past regret versus present formal regret.",
-        "question": "I regret _____ you that your vote was invalid, and I regret _____ my own vote for that clown of a candidate.",
-        "passage": "A tragic comedy of electoral errors."
+        "question": "I regret _____ you that your vote was invalid, and I regret _____ my own vote for that clown of a candidate."
       },
       "options": {
         "A": { "text": "telling / to inform", "correct": false },
@@ -501,8 +486,7 @@
       "id": 16,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "She regrets to telling him that she voted for the opposing candidate in the last election."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "She ", "clickable": false },
@@ -535,8 +519,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms for being accustomed to something versus a past habit.",
-        "question": "He is used to _____ terrible food during campaigns, but he used to _____ at five-star hotels before he ran for office.",
-        "passage": "The harsh realities of campaign life versus the perks of the past."
+        "question": "He is used to _____ terrible food during campaigns, but he used to _____ at five-star hotels before he ran for office."
       },
       "options": {
         "A": { "text": "eat / eating", "correct": false },
@@ -566,8 +549,7 @@
       "id": 18,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "She postponed to announce her candidacy because she was busy planning her secret elopement."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "She ", "clickable": false },
@@ -599,8 +581,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms to express ability and capacity.",
-        "question": "He is capable of _____ the election, but completely incapable of _____ the right shade of lipstick for his wife.",
-        "passage": "A man of many political talents, but zero romantic skills."
+        "question": "He is capable of _____ the election, but completely incapable of _____ the right shade of lipstick for his wife."
       },
       "options": {
         "A": { "text": "winning / choosing", "correct": true },
@@ -630,8 +611,7 @@
       "id": 20,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "We discussed to merge our political parties, but we ended up arguing about the wedding venue."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "We ", "clickable": false },
@@ -663,8 +643,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms for complex verb combinations.",
-        "question": "She dreams of _____ the first female president, but her husband insists on her _____ at home to cook rendang.",
-        "passage": "The clash between modern ambition and traditional expectations."
+        "question": "She dreams of _____ the first female president, but her husband insists on her _____ at home to cook rendang."
       },
       "options": {
         "A": { "text": "becoming / staying", "correct": true },
@@ -694,8 +673,7 @@
       "id": 22,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "He admitted to having stolen the ballot boxes, but denied to have kissed the campaign manager."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He admitted ", "clickable": false },
@@ -727,8 +705,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms to express prevention and prohibition.",
-        "question": "Nothing can prevent me from _____ you, not even your terrible campaign baliho design.",
-        "passage": "Love is blind, even to bad graphic design."
+        "question": "Nothing can prevent me from _____ you, not even your terrible campaign baliho design."
       },
       "options": {
         "A": { "text": "loving", "correct": true },
@@ -758,8 +735,7 @@
       "id": 24,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "The politician refused apologizing for his late-night karaoke session with his beautiful mistress last night."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The politician ", "clickable": false },
@@ -791,8 +767,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms for expressions of futility and value.",
-        "question": "It's no use _____ over spilled ballot papers, and it's worth _____ to win her back.",
-        "passage": "Philosophical thoughts of a defeated candidate."
+        "question": "It's no use _____ over spilled ballot papers, and it's worth _____ to win her back."
       },
       "options": {
         "A": { "text": "crying / trying", "correct": true },
@@ -822,8 +797,7 @@
       "id": 26,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "She couldn't resist to buy a new campaign jacket, despite promising to save money for their honeymoon."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "She couldn't ", "clickable": false },
@@ -855,8 +829,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms for perfect gerunds and infinitives.",
-        "question": "Having failed _____ enough votes, he decided to focus on _____ back his ex-girlfriend's affection.",
-        "passage": "When political defeat leads to romantic desperation."
+        "question": "Having failed _____ enough votes, he decided to focus on _____ back his ex-girlfriend's affection."
       },
       "options": {
         "A": { "text": "to secure / winning", "correct": true },
@@ -886,8 +859,7 @@
       "id": 28,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "They anticipate to win the election, but they dread to face the media scrutiny afterwards."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "They ", "clickable": false },
@@ -919,8 +891,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms for verbs that can take both but change meaning.",
-        "question": "I can't bear _____ your political rants anymore, but I will bear _____ the pain of our breakup.",
-        "passage": "The limits of patience in love and politics."
+        "question": "I can't bear _____ your political rants anymore, but I will bear _____ the pain of our breakup."
       },
       "options": {
         "A": { "text": "to hear / to bear", "correct": false },
@@ -950,8 +921,7 @@
       "id": 30,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form.",
-        "passage": "He confessed to have accepted the bribe, but he denied to have known about the counterfeit money."
+        "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He confessed ", "clickable": false },
