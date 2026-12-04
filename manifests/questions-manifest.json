@@ -36,10 +36,10 @@
     "questions/advanced/english/mixed/c1c2_02.json",
     "questions/advanced/english/mixed/c1c2_01.json",
 
-    "questions/easy/english/verb/verb_with_preposition.json",
-    "questions/easy/english/verb/verb_with_gerunds.json",
-    "questions/easy/english/verb/to_infinitive.json",
-    "questions/easy/english/verb/verb_conjugation.json",
+    "questions/easy/english/verbs/verb_with_preposition.json",
+    "questions/easy/english/verbs/verb_with_gerunds.json",
+    "questions/easy/english/verbs/to_infinitive.json",
+    "questions/easy/english/verbs/verb_conjugation.json",
 
     "questions/easy/english/vocabulary/hobbies.json",
     "questions/easy/english/vocabulary/passage_sports.json",
