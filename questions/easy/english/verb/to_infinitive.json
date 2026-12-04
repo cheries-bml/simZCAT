@@ -163,8 +163,7 @@
         "A": { "text": "eat", "correct": false },
         "B": { "text": "to eat", "correct": true },
         "C": { "text": "eating", "correct": false },
-        "D": { "text": "eats", "correct": false },
-        "E": { "text": "want to eat", "correct": true }
+        "D": { "text": "eats", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb 'need' or 'want' followed by the to-infinitive 'to eat'.",
@@ -338,7 +337,7 @@
         "A": { "text": "read", "correct": false },
         "B": { "text": "to read", "correct": true },
         "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "Adjectives like 'excited' or 'happy' are followed by the to-infinitive 'to read' to express the cause of the emotion.",
