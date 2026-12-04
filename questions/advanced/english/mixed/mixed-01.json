@@ -1,0 +1,1189 @@
+{
+  "meta": {
+    "title": "Mixed Topic 01",
+    "description": "Intermediate to Advanced English test focusing on current job and education trends in Indonesia.",
+    "info": "This test evaluates grammar, vocabulary, and reading comprehension related to the Indonesian professional and academic landscape.",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": false,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The Indonesian government's 'Kampus Merdeka' initiative allows university students to spend up to three semesters studying outside their major or gaining real-world experience through internships. This policy aims to bridge the gap between academic theory and industry demands.",
+        "question": "The primary objective of the 'Kampus Merdeka' initiative is to ___"
+      },
+      "options": {
+        "A": {"text": "reduce the total number of university semesters"},
+        "B": {"text": "bridge the gap between academic theory and industry demands", "correct": true},
+        "C": {"text": "provide students with real-world experience opportunities", "correct": true},
+        "D": {"text": "mandate a specific major for all undergraduate students"}
+      },
+      "explanation": {
+        "text": "The passage explicitly states that the policy aims to bridge the gap between academic theory and industry demands, while also providing real-world experience.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit details in the text",
+        "formula": "Locate keywords from the question in the passage.",
+        "examples": ["The program aims to enhance practical skills.", "Students can study outside their major."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 2,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Despite the rapid", "clickable": false, "isError": false},
+        {"id": "s2", "text": "gig economy growth", "clickable": true, "isError": false},
+        {"id": "s3", "text": "in Indonesia,", "clickable": false, "isError": false},
+        {"id": "s4", "text": "many freelance workers", "clickable": true, "isError": false},
+        {"id": "s5", "text": "lacks adequate", "clickable": true, "isError": true, "correctAnswers": ["lack adequate"]},
+        {"id": "s6", "text": "social security", "clickable": false, "isError": false},
+        {"id": "s7", "text": "and health benefits.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'workers' requires the plural verb 'lack'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Freelance workers lack benefits.", "Many employees receive insurance."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Vocational high schools (SMK) in Indonesia are increasingly partnering with multinational corporations to ensure their curricula remain relevant. These collaborations often include apprenticeship programs that provide students with hands-on experience.",
+        "question": "What is the main benefit of the collaborations mentioned in the passage?"
+      },
+      "options": {
+        "A": {"text": "They guarantee immediate employment for all graduates."},
+        "B": {"text": "They provide students with hands-on experience.", "correct": true},
+        "C": {"text": "They ensure curricula remain relevant to industry needs.", "correct": true},
+        "D": {"text": "They replace traditional academic high schools entirely."}
+      },
+      "explanation": {
+        "text": "The passage highlights that collaborations ensure relevant curricula and provide hands-on experience through apprenticeships.",
+        "topic": "Reading Comprehension",
+        "concept": "Infer main ideas from text",
+        "formula": "Match passage details to option paraphrases.",
+        "examples": ["The partnership benefits students practically.", "Curricula are updated for industry relevance."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 4,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Since the pandemic,", "clickable": false, "isError": false},
+        {"id": "s2", "text": "remote work", "clickable": true, "isError": false},
+        {"id": "s3", "text": "have become", "clickable": true, "isError": true, "correctAnswers": ["has become"]},
+        {"id": "s4", "text": "a permanent fixture", "clickable": false, "isError": false},
+        {"id": "s5", "text": "for many tech companies", "clickable": true, "isError": false},
+        {"id": "s6", "text": "in Jakarta and Bandung,", "clickable": false, "isError": false},
+        {"id": "s7", "text": "offering employees", "clickable": true, "isError": false},
+        {"id": "s8", "text": "unprecedented flexibility.", "clickable": false, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'remote work' requires the singular verb 'has become'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Remote work has changed industries.", "Flexibility is highly valued now."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The Indonesia Endowment Fund for Education (LPDP) is a prestigious scholarship program that funds outstanding Indonesian students to pursue higher education at top universities worldwide. Recipients are expected to return and contribute to the nation's development.",
+        "question": "According to the passage, LPDP scholarship recipients are ___"
+      },
+      "options": {
+        "A": {"text": "required to work for the government indefinitely."},
+        "B": {"text": "expected to contribute to the nation's development.", "correct": true},
+        "C": {"text": "only permitted to study within Indonesia."},
+        "D": {"text": "encouraged to apply their global knowledge locally.", "correct": true}
+      },
+      "explanation": {
+        "text": "The text states recipients are expected to return and contribute to the nation's development, implying the application of global knowledge locally.",
+        "topic": "Reading Comprehension",
+        "concept": "Draw logical inferences",
+        "formula": "Combine explicit statements to form a logical conclusion.",
+        "examples": ["Recipients must contribute to Indonesia.", "The scholarship funds worldwide study."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 6,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "The recruitment of", "clickable": false, "isError": false},
+        {"id": "s2", "text": "PPPK teachers", "clickable": true, "isError": false},
+        {"id": "s3", "text": "aim to address", "clickable": true, "isError": true, "correctAnswers": ["aims to address"]},
+        {"id": "s4", "text": "the educator shortage", "clickable": false, "isError": false},
+        {"id": "s5", "text": "in remote areas", "clickable": true, "isError": false},
+        {"id": "s6", "text": "across the archipelago.", "clickable": false, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'recruitment' requires the singular verb 'aims'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["The recruitment aims to help.", "The policy addresses shortages."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "As digital transformation accelerates in Indonesia, the Ministry of Education has introduced digital literacy programs in primary schools. These initiatives aim to equip young learners with critical thinking skills necessary to navigate online information safely.",
+        "question": "The digital literacy programs introduced in primary schools primarily aim to ___"
+      },
+      "options": {
+        "A": {"text": "replace traditional textbooks entirely."},
+        "B": {"text": "equip young learners with critical thinking skills.", "correct": true},
+        "C": {"text": "teach students how to code in advanced languages."},
+        "D": {"text": "help students navigate online information safely.", "correct": true}
+      },
+      "explanation": {
+        "text": "The passage explicitly mentions equipping learners with critical thinking skills to navigate online information safely.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit purposes",
+        "formula": "Locate 'aim to' or 'purpose' keywords in the text.",
+        "examples": ["Programs build critical thinking.", "Safety in online navigation is key."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 8,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Indonesia's commitment to", "clickable": false, "isError": false},
+        {"id": "s2", "text": "net-zero emissions", "clickable": true, "isError": false},
+        {"id": "s3", "text": "have spurred", "clickable": true, "isError": true, "correctAnswers": ["has spurred"]},
+        {"id": "s4", "text": "the creation of", "clickable": false, "isError": false},
+        {"id": "s5", "text": "green jobs", "clickable": true, "isError": false},
+        {"id": "s6", "text": "in renewable energy,", "clickable": false, "isError": false},
+        {"id": "s7", "text": "requiring specialized training.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'commitment' requires the singular verb 'has spurred'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["The commitment has spurred growth.", "Green jobs require training."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Jakarta's startup ecosystem continues to attract significant venture capital, fostering innovation in fintech and e-commerce. However, founders often cite regulatory uncertainty as a major hurdle to scaling their operations regionally.",
+        "question": "What is identified as a major hurdle for startup founders in Jakarta?"
+      },
+      "options": {
+        "A": {"text": "A complete lack of venture capital."},
+        "B": {"text": "Regulatory uncertainty.", "correct": true},
+        "C": {"text": "An oversaturated e-commerce market."},
+        "D": {"text": "Challenges in scaling operations regionally due to regulations.", "correct": true}
+      },
+      "explanation": {
+        "text": "The passage directly cites regulatory uncertainty as a major hurdle to regional scaling.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit challenges",
+        "formula": "Match 'hurdle' or 'challenge' keywords to text details.",
+        "examples": ["Regulatory uncertainty is a hurdle.", "Scaling regionally is challenging."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 10,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Many Indonesian graduates", "clickable": false, "isError": false},
+        {"id": "s2", "text": "struggles with", "clickable": true, "isError": true, "correctAnswers": ["struggle with"]},
+        {"id": "s3", "text": "English proficiency,", "clickable": true, "isError": false},
+        {"id": "s4", "text": "which limits their", "clickable": false, "isError": false},
+        {"id": "s5", "text": "employability in", "clickable": true, "isError": false},
+        {"id": "s6", "text": "multinational corporations.", "clickable": false, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'graduates' requires the plural verb 'struggle'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Graduates struggle with proficiency.", "Skills limit employability."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The 'Merdeka Belajar' (Freedom to Learn) policy empowers teachers to design their own teaching modules, moving away from rigid, standardized national exams. This shift emphasizes character building and holistic student development.",
+        "question": "The 'Merdeka Belajar' policy emphasizes ___"
+      },
+      "options": {
+        "A": {"text": "a return to rigid, standardized national exams."},
+        "B": {"text": "teacher autonomy in designing teaching modules.", "correct": true},
+        "C": {"text": "an exclusive focus on academic test scores."},
+        "D": {"text": "holistic student development and character building.", "correct": true}
+      },
+      "explanation": {
+        "text": "The text states the policy empowers teachers (autonomy) and emphasizes holistic development and character building.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify policy emphases",
+        "formula": "Locate 'emphasizes' or 'focuses on' in the text.",
+        "examples": ["Teachers have design autonomy.", "Holistic development is emphasized."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 12,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "During their internship,", "clickable": false, "isError": false},
+        {"id": "s2", "text": "the student", "clickable": true, "isError": false},
+        {"id": "s3", "text": "were assigned", "clickable": true, "isError": true, "correctAnswers": ["was assigned"]},
+        {"id": "s4", "text": "to assist the", "clickable": false, "isError": false},
+        {"id": "s5", "text": "marketing team", "clickable": true, "isError": false},
+        {"id": "s6", "text": "with new campaigns.", "clickable": false, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'student' requires the singular verb 'was assigned'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(ed/s/es)",
+        "examples": ["The student was assigned.", "The team handles campaigns."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The rapid growth of educational technology (EdTech) in Indonesia has democratized access to quality learning materials. However, the digital divide remains a significant challenge for students in rural areas with limited internet connectivity.",
+        "question": "What is a significant challenge mentioned regarding EdTech in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "The high cost of learning materials."},
+        "B": {"text": "The digital divide in rural areas.", "correct": true},
+        "C": {"text": "Limited internet connectivity for some students.", "correct": true},
+        "D": {"text": "A lack of quality learning materials."}
+      },
+      "explanation": {
+        "text": "The passage explicitly identifies the digital divide and limited internet connectivity in rural areas as significant challenges.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit challenges",
+        "formula": "Match 'challenge' or 'problem' keywords to text details.",
+        "examples": ["The digital divide is a challenge.", "Rural areas lack connectivity."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 14,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Digitalization offers", "clickable": false, "isError": false},
+        {"id": "s2", "text": "Indonesian MSMEs", "clickable": true, "isError": false},
+        {"id": "s3", "text": "new opportunities", "clickable": true, "isError": false},
+        {"id": "s4", "text": "to expands their", "clickable": true, "isError": true, "correctAnswers": ["to expand their"]},
+        {"id": "s5", "text": "market reach", "clickable": true, "isError": false},
+        {"id": "s6", "text": "beyond local", "clickable": false, "isError": false},
+        {"id": "s7", "text": "boundaries.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The infinitive 'to' must be followed by the base form of the verb 'expand'.",
+        "topic": "Verb Forms",
+        "concept": "To + Base Verb",
+        "formula": "To + Verb (base form)",
+        "examples": ["Opportunities to expand markets.", "MSMEs grow beyond local areas."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Indonesia faces a complex dynamic of 'brain drain' as talented professionals seek opportunities abroad, yet recent initiatives aim to foster 'brain gain' by creating attractive research and innovation hubs domestically.",
+        "question": "What is the goal of recent domestic initiatives mentioned in the passage?"
+      },
+      "options": {
+        "A": {"text": "To prevent all professionals from leaving the country."},
+        "B": {"text": "To foster 'brain gain' by creating attractive domestic hubs.", "correct": true},
+        "C": {"text": "To encourage more research and innovation locally.", "correct": true},
+        "D": {"text": "To eliminate opportunities for professionals abroad."}
+      },
+      "explanation": {
+        "text": "The passage states initiatives aim to foster 'brain gain' by creating attractive research and innovation hubs domestically.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit goals",
+        "formula": "Locate 'aim to' or 'goal' keywords in the text.",
+        "examples": ["Initiatives foster brain gain.", "Domestic hubs attract talent."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 16,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "The university", "clickable": false, "isError": false},
+        {"id": "s2", "text": "has achieved", "clickable": true, "isError": false},
+        {"id": "s3", "text": "international accreditation,", "clickable": true, "isError": false},
+        {"id": "s4", "text": "which allow", "clickable": true, "isError": true, "correctAnswers": ["which allows"]},
+        {"id": "s5", "text": "its degrees", "clickable": true, "isError": false},
+        {"id": "s6", "text": "to be recognized", "clickable": false, "isError": false},
+        {"id": "s7", "text": "globally.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular relative pronoun 'which' (referring to accreditation) requires the singular verb 'allows'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Relative Pronoun + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Accreditation allows recognition.", "Degrees are recognized globally."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Employers in Indonesia increasingly prioritize soft skills such as adaptability, communication, and critical thinking over purely technical qualifications, as these traits are essential for navigating rapidly changing work environments.",
+        "question": "Why do employers in Indonesia prioritize soft skills?"
+      },
+      "options": {
+        "A": {"text": "Because technical qualifications are no longer required."},
+        "B": {"text": "Because these traits are essential for navigating changing work environments.", "correct": true},
+        "C": {"text": "Because adaptability and communication are vital in modern workplaces.", "correct": true},
+        "D": {"text": "Because soft skills are easier to teach than technical skills."}
+      },
+      "explanation": {
+        "text": "The passage states these traits are essential for navigating rapidly changing work environments.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit reasons",
+        "formula": "Locate 'because' or 'as' keywords indicating reason.",
+        "examples": ["Soft skills help navigate change.", "Adaptability is vital in modern workplaces."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 18,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Freelance professionals", "clickable": false, "isError": false},
+        {"id": "s2", "text": "in Indonesia", "clickable": true, "isError": false},
+        {"id": "s3", "text": "are responsible", "clickable": true, "isError": false},
+        {"id": "s4", "text": "for calculating", "clickable": false, "isError": false},
+        {"id": "s5", "text": "and paying", "clickable": true, "isError": false},
+        {"id": "s6", "text": "their own taxes,", "clickable": true, "isError": false},
+        {"id": "s7", "text": "which often confuse", "clickable": true, "isError": true, "correctAnswers": ["which often confuses"]},
+        {"id": "s8", "text": "newcomers.", "clickable": false, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular relative pronoun 'which' (referring to the situation of calculating/paying taxes) requires the singular verb 'confuses'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Relative Pronoun + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["The situation confuses newcomers.", "Professionals pay their own taxes."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The Indonesian government has been revitalizing vocational high schools (SMK) by updating their equipment and aligning their curricula with the needs of modern industries, such as automotive and information technology.",
+        "question": "How is the Indonesian government revitalizing SMKs?"
+      },
+      "options": {
+        "A": {"text": "By closing down outdated programs."},
+        "B": {"text": "By updating their equipment.", "correct": true},
+        "C": {"text": "By aligning curricula with modern industry needs.", "correct": true},
+        "D": {"text": "By focusing solely on traditional agricultural skills."}
+      },
+      "explanation": {
+        "text": "The passage explicitly mentions updating equipment and aligning curricula with modern industry needs.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit actions",
+        "formula": "Match 'how' or 'method' keywords to text details.",
+        "examples": ["Equipment is being updated.", "Curricula align with industry needs."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 20,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Regular curriculum", "clickable": false, "isError": false},
+        {"id": "s2", "text": "updates are", "clickable": true, "isError": false},
+        {"id": "s3", "text": "essential to", "clickable": true, "isError": false},
+        {"id": "s4", "text": "ensure that", "clickable": false, "isError": false},
+        {"id": "s5", "text": "students learns", "clickable": true, "isError": true, "correctAnswers": ["students learn"]},
+        {"id": "s6", "text": "relevant skills", "clickable": true, "isError": false},
+        {"id": "s7", "text": "for the future.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'students' requires the plural verb 'learn'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Students learn relevant skills.", "Updates are essential for the future."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The integration of Artificial Intelligence (AI) in Indonesian classrooms is still in its early stages, but it holds the potential to personalize learning experiences and provide teachers with data-driven insights into student performance.",
+        "question": "What potential does AI hold for Indonesian classrooms?"
+      },
+      "options": {
+        "A": {"text": "Replacing teachers entirely with automated systems."},
+        "B": {"text": "Personalizing learning experiences.", "correct": true},
+        "C": {"text": "Providing teachers with data-driven insights.", "correct": true},
+        "D": {"text": "Eliminating the need for student assessments."}
+      },
+      "explanation": {
+        "text": "The passage states AI holds potential to personalize learning and provide data-driven insights.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit potentials",
+        "formula": "Locate 'potential' or 'can' keywords in the text.",
+        "examples": ["AI personalizes learning.", "AI provides data-driven insights."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 22,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "During a job", "clickable": false, "isError": false},
+        {"id": "s2", "text": "interview in", "clickable": true, "isError": false},
+        {"id": "s3", "text": "Indonesia, it", "clickable": true, "isError": false},
+        {"id": "s4", "text": "are important", "clickable": true, "isError": true, "correctAnswers": ["is important"]},
+        {"id": "s5", "text": "to demonstrate", "clickable": false, "isError": false},
+        {"id": "s6", "text": "respect and", "clickable": true, "isError": false},
+        {"id": "s7", "text": "professionalism.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular dummy subject 'it' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["It is important to demonstrate respect.", "Professionalism is valued in interviews."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The Civil Service Applicant (CPNS) selection process in Indonesia is highly competitive, requiring candidates to pass rigorous administrative, basic competence, and field-specific assessments to secure a government position.",
+        "question": "What is required of CPNS candidates in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "Passing only a basic competence assessment."},
+        "B": {"text": "Passing rigorous administrative assessments.", "correct": true},
+        "C": {"text": "Passing basic competence and field-specific assessments.", "correct": true},
+        "D": {"text": "Securing a position without any assessments."}
+      },
+      "explanation": {
+        "text": "The passage lists administrative, basic competence, and field-specific assessments as requirements.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit requirements",
+        "formula": "Locate 'requiring' or 'must' keywords in the text.",
+        "examples": ["Candidates pass administrative assessments.", "Field-specific assessments are required."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 24,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Adequate research", "clickable": false, "isError": false},
+        {"id": "s2", "text": "funding are", "clickable": true, "isError": true, "correctAnswers": ["funding is"]},
+        {"id": "s3", "text": "crucial for", "clickable": true, "isError": false},
+        {"id": "s4", "text": "Indonesian universities", "clickable": true, "isError": false},
+        {"id": "s5", "text": "to compete", "clickable": false, "isError": false},
+        {"id": "s6", "text": "on a global", "clickable": true, "isError": false},
+        {"id": "s7", "text": "academic stage.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The uncountable noun 'funding' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Uncountable Subject + Singular Verb",
+        "formula": "Uncountable Subject + Verb(s/es)",
+        "examples": ["Research funding is crucial.", "Universities compete globally."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "While online learning offers flexibility, many Indonesian students face challenges such as unstable internet connections, lack of dedicated study spaces at home, and decreased motivation due to limited face-to-face interaction.",
+        "question": "What challenges do Indonesian students face with online learning?"
+      },
+      "options": {
+        "A": {"text": "Unstable internet connections.", "correct": true},
+        "B": {"text": "An excess of dedicated study spaces."},
+        "C": {"text": "Decreased motivation due to limited face-to-face interaction.", "correct": true},
+        "D": {"text": "Too much face-to-face interaction."}
+      },
+      "explanation": {
+        "text": "The passage explicitly lists unstable internet, lack of study spaces, and decreased motivation as challenges.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit challenges",
+        "formula": "Match 'challenges' keyword to text details.",
+        "examples": ["Internet connections are unstable.", "Motivation decreases without face-to-face interaction."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 26,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Promoting workplace", "clickable": false, "isError": false},
+        {"id": "s2", "text": "diversity have", "clickable": true, "isError": true, "correctAnswers": ["diversity has"]},
+        {"id": "s3", "text": "been shown", "clickable": true, "isError": false},
+        {"id": "s4", "text": "to improve", "clickable": false, "isError": false},
+        {"id": "s5", "text": "team creativity", "clickable": true, "isError": false},
+        {"id": "s6", "text": "and overall", "clickable": true, "isError": false},
+        {"id": "s7", "text": "company performance.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'diversity' requires the singular verb 'has'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Diversity has been shown to improve creativity.", "Company performance improves with diversity."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Indonesian universities are increasingly integrating Sustainable Development Goals (SDGs) into their curricula, preparing students to address global challenges such as climate change, poverty, and inequality through innovative solutions.",
+        "question": "How are Indonesian universities integrating SDGs?"
+      },
+      "options": {
+        "A": {"text": "By ignoring global challenges."},
+        "B": {"text": "By integrating them into their curricula.", "correct": true},
+        "C": {"text": "By preparing students to address challenges like climate change.", "correct": true},
+        "D": {"text": "By focusing exclusively on local, non-global issues."}
+      },
+      "explanation": {
+        "text": "The passage states universities integrate SDGs into curricula to prepare students for global challenges.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit methods",
+        "formula": "Locate 'how' or 'method' keywords in the text.",
+        "examples": ["SDGs are integrated into curricula.", "Students are prepared for climate challenges."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 28,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Student exchange", "clickable": false, "isError": false},
+        {"id": "s2", "text": "programs provides", "clickable": true, "isError": true, "correctAnswers": ["programs provide"]},
+        {"id": "s3", "text": "valuable cultural", "clickable": true, "isError": false},
+        {"id": "s4", "text": "exposure and", "clickable": true, "isError": false},
+        {"id": "s5", "text": "language practice", "clickable": false, "isError": false},
+        {"id": "s6", "text": "for Indonesian", "clickable": true, "isError": false},
+        {"id": "s7", "text": "youth.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'programs' requires the plural verb 'provide'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Programs provide cultural exposure.", "Youth gain language practice."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Bandung has emerged as a significant tech hub in Indonesia, leveraging its large population of university students and graduates to fuel a vibrant ecosystem of software development and creative digital agencies.",
+        "question": "Why has Bandung emerged as a significant tech hub?"
+      },
+      "options": {
+        "A": {"text": "Because it has a large population of university students and graduates.", "correct": true},
+        "B": {"text": "Because it lacks creative digital agencies."},
+        "C": {"text": "Because it fuels a vibrant ecosystem of software development.", "correct": true},
+        "D": {"text": "Because it is the capital city of Indonesia."}
+      },
+      "explanation": {
+        "text": "The passage attributes Bandung's emergence to its large student/graduate population and its vibrant software/creative ecosystem.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit reasons",
+        "formula": "Locate 'because' or 'due to' keywords in the text.",
+        "examples": ["Bandung has many university students.", "It fuels software development ecosystems."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 30,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "When writing", "clickable": false, "isError": false},
+        {"id": "s2", "text": "a resume,", "clickable": true, "isError": false},
+        {"id": "s3", "text": "it are", "clickable": true, "isError": true, "correctAnswers": ["it is"]},
+        {"id": "s4", "text": "essential to", "clickable": false, "isError": false},
+        {"id": "s5", "text": "highlight relevant", "clickable": true, "isError": false},
+        {"id": "s6", "text": "skills and", "clickable": true, "isError": false},
+        {"id": "s7", "text": "experiences.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular dummy subject 'it' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["It is essential to highlight skills.", "Relevant experiences matter on resumes."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The teacher certification program in Indonesia aims to improve the quality of education by ensuring that educators meet specific professional standards and receive additional professional allowances.",
+        "question": "What are the aims of the teacher certification program in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "To reduce the number of teachers in schools."},
+        "B": {"text": "To ensure educators meet specific professional standards.", "correct": true},
+        "C": {"text": "To provide educators with additional professional allowances.", "correct": true},
+        "D": {"text": "To eliminate professional standards for teachers."}
+      },
+      "explanation": {
+        "text": "The passage explicitly states the aims are to ensure professional standards and provide additional allowances.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit aims",
+        "formula": "Locate 'aims to' keyword in the text.",
+        "examples": ["Educators meet professional standards.", "Teachers receive professional allowances."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 32,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Project-based learning", "clickable": false, "isError": false},
+        {"id": "s2", "text": "encourage students", "clickable": true, "isError": true, "correctAnswers": ["encourages students"]},
+        {"id": "s3", "text": "to collaborate", "clickable": true, "isError": false},
+        {"id": "s4", "text": "and solve", "clickable": true, "isError": false},
+        {"id": "s5", "text": "real-world problems", "clickable": false, "isError": false},
+        {"id": "s6", "text": "effectively.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'learning' requires the singular verb 'encourages'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Learning encourages collaboration.", "Students solve real-world problems."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Youth unemployment in Indonesia remains a persistent challenge, often attributed to a mismatch between the skills taught in educational institutions and the practical demands of the modern labor market.",
+        "question": "What is often attributed as a cause of youth unemployment in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "A mismatch between taught skills and labor market demands.", "correct": true},
+        "B": {"text": "An excess of practical demands in the labor market."},
+        "C": {"text": "The gap between educational institutions and modern labor needs.", "correct": true},
+        "D": {"text": "A lack of educational institutions in the country."}
+      },
+      "explanation": {
+        "text": "The passage attributes youth unemployment to a mismatch between taught skills and practical labor market demands.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit causes",
+        "formula": "Locate 'attributed to' or 'caused by' keywords.",
+        "examples": ["Skills mismatch causes unemployment.", "Educational institutions gap with labor needs."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 34,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Maintaining academic", "clickable": false, "isError": false},
+        {"id": "s2", "text": "integrity are", "clickable": true, "isError": true, "correctAnswers": ["integrity is"]},
+        {"id": "s3", "text": "paramount for", "clickable": true, "isError": false},
+        {"id": "s4", "text": "the credibility", "clickable": true, "isError": false},
+        {"id": "s5", "text": "of Indonesian", "clickable": false, "isError": false},
+        {"id": "s6", "text": "higher education", "clickable": true, "isError": false},
+        {"id": "s7", "text": "institutions.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'integrity' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Integrity is paramount for credibility.", "Institutions maintain high standards."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Indonesia has been exploring the implementation of a digital nomad visa to attract remote workers and freelancers from around the world, which could significantly boost the local economy and foster cross-cultural exchange.",
+        "question": "What is the potential impact of Indonesia's digital nomad visa?"
+      },
+      "options": {
+        "A": {"text": "It could significantly boost the local economy.", "correct": true},
+        "B": {"text": "It could restrict cross-cultural exchange."},
+        "C": {"text": "It could foster cross-cultural exchange.", "correct": true},
+        "D": {"text": "It is designed exclusively for local workers."}
+      },
+      "explanation": {
+        "text": "The passage states the visa could boost the local economy and foster cross-cultural exchange.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit impacts",
+        "formula": "Locate 'could' or 'impact' keywords in the text.",
+        "examples": ["The visa boosts the local economy.", "It fosters cross-cultural exchange."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 36,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Effective public", "clickable": false, "isError": false},
+        {"id": "s2", "text": "speaking skills", "clickable": true, "isError": false},
+        {"id": "s3", "text": "is highly", "clickable": true, "isError": true, "correctAnswers": ["are highly"]},
+        {"id": "s4", "text": "valued by", "clickable": false, "isError": false},
+        {"id": "s5", "text": "employers in", "clickable": true, "isError": false},
+        {"id": "s6", "text": "the corporate", "clickable": true, "isError": false},
+        {"id": "s7", "text": "sector.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'skills' requires the plural verb 'are'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Speaking skills are highly valued.", "Employers value these skills."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "The transition to renewable energy in Indonesia is creating new job opportunities in sectors such as solar panel installation, wind farm maintenance, and sustainable agriculture, requiring a workforce with specialized technical training.",
+        "question": "What type of workforce does the renewable energy transition require?"
+      },
+      "options": {
+        "A": {"text": "A workforce with specialized technical training.", "correct": true},
+        "B": {"text": "A workforce with no prior technical experience."},
+        "C": {"text": "Workers trained in solar panel installation and wind farm maintenance.", "correct": true},
+        "D": {"text": "A workforce exclusively focused on fossil fuels."}
+      },
+      "explanation": {
+        "text": "The passage specifies the need for specialized technical training and mentions solar/wind sectors.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit requirements",
+        "formula": "Locate 'requiring' keyword in the text.",
+        "examples": ["Specialized technical training is required.", "Workers are needed for solar and wind sectors."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 38,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Good time", "clickable": false, "isError": false},
+        {"id": "s2", "text": "management allow", "clickable": true, "isError": true, "correctAnswers": ["management allows"]},
+        {"id": "s3", "text": "students to", "clickable": true, "isError": false},
+        {"id": "s4", "text": "balance their", "clickable": false, "isError": false},
+        {"id": "s5", "text": "academic responsibilities", "clickable": true, "isError": false},
+        {"id": "s6", "text": "and personal", "clickable": true, "isError": false},
+        {"id": "s7", "text": "lives effectively.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'management' requires the singular verb 'allows'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Management allows balance.", "Students balance responsibilities effectively."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Modern Indonesian education reforms increasingly emphasize critical thinking over rote memorization, aiming to produce graduates who can analyze complex information and innovate in a globalized economy.",
+        "question": "What do modern Indonesian education reforms emphasize?"
+      },
+      "options": {
+        "A": {"text": "Rote memorization above all else."},
+        "B": {"text": "Critical thinking over rote memorization.", "correct": true},
+        "C": {"text": "Producing graduates who can analyze complex information.", "correct": true},
+        "D": {"text": "Isolating students from the globalized economy."}
+      },
+      "explanation": {
+        "text": "The passage explicitly states the emphasis is on critical thinking and producing graduates who can analyze complex information.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit emphases",
+        "formula": "Locate 'emphasize' keyword in the text.",
+        "examples": ["Critical thinking is emphasized.", "Graduates analyze complex information."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 40,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Collaborative work", "clickable": false, "isError": false},
+        {"id": "s2", "text": "environments fosters", "clickable": true, "isError": true, "correctAnswers": ["environments foster"]},
+        {"id": "s3", "text": "innovation and", "clickable": true, "isError": false},
+        {"id": "s4", "text": "improves overall", "clickable": true, "isError": false},
+        {"id": "s5", "text": "team productivity", "clickable": false, "isError": false},
+        {"id": "s6", "text": "in Indonesian", "clickable": true, "isError": false},
+        {"id": "s7", "text": "startups.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The plural subject 'environments' requires the plural verb 'foster'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Plural Subject + Plural Verb",
+        "formula": "Plural Subject + Base Verb",
+        "examples": ["Environments foster innovation.", "Team productivity improves in startups."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Recognizing the rise of digital financial services, Indonesian educational institutions are beginning to integrate financial literacy into their programs to help students manage debt, save effectively, and understand digital investments.",
+        "question": "Why are Indonesian educational institutions integrating financial literacy?"
+      },
+      "options": {
+        "A": {"text": "To help students manage debt and save effectively.", "correct": true},
+        "B": {"text": "To encourage students to take on more debt."},
+        "C": {"text": "To help students understand digital investments.", "correct": true},
+        "D": {"text": "To eliminate digital financial services."}
+      },
+      "explanation": {
+        "text": "The passage states the integration is to help students manage debt, save effectively, and understand digital investments.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit reasons",
+        "formula": "Locate 'to help' or purpose keywords.",
+        "examples": ["Students learn to manage debt.", "Students understand digital investments."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 42,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Attending professional", "clickable": false, "isError": false},
+        {"id": "s2", "text": "networking events", "clickable": true, "isError": false},
+        {"id": "s3", "text": "provide valuable", "clickable": true, "isError": true, "correctAnswers": ["provides valuable"]},
+        {"id": "s4", "text": "opportunities for", "clickable": false, "isError": false},
+        {"id": "s5", "text": "career advancement", "clickable": true, "isError": false},
+        {"id": "s6", "text": "and industry", "clickable": true, "isError": false},
+        {"id": "s7", "text": "connections.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular gerund subject 'Attending' requires the singular verb 'provides'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Attending provides opportunities.", "Connections aid career advancement."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Apprenticeship programs in Indonesia are designed to provide students with practical, on-the-job training, ensuring they acquire the specific technical skills demanded by employers before graduation.",
+        "question": "What is the design purpose of apprenticeship programs in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "To provide students with theoretical knowledge only."},
+        "B": {"text": "To provide students with practical, on-the-job training.", "correct": true},
+        "C": {"text": "To ensure students acquire specific technical skills demanded by employers.", "correct": true},
+        "D": {"text": "To delay student graduation indefinitely."}
+      },
+      "explanation": {
+        "text": "The passage states the purpose is to provide practical training and ensure acquisition of specific technical skills.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit purposes",
+        "formula": "Locate 'designed to' keyword in the text.",
+        "examples": ["Programs provide practical training.", "Students acquire employer-demanded skills."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 44,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Writing a", "clickable": false, "isError": false},
+        {"id": "s2", "text": "comprehensive thesis", "clickable": true, "isError": false},
+        {"id": "s3", "text": "require extensive", "clickable": true, "isError": true, "correctAnswers": ["requires extensive"]},
+        {"id": "s4", "text": "research and", "clickable": false, "isError": false},
+        {"id": "s5", "text": "critical analysis", "clickable": true, "isError": false},
+        {"id": "s6", "text": "of relevant", "clickable": true, "isError": false},
+        {"id": "s7", "text": "academic literature.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular gerund subject 'Writing' requires the singular verb 'requires'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Writing requires extensive research.", "Thesis involves critical analysis."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "E-learning platforms have become indispensable in Indonesia, offering flexible learning schedules and a wide variety of courses that cater to both formal students and working professionals seeking upskilling opportunities.",
+        "question": "Who do e-learning platforms in Indonesia cater to?"
+      },
+      "options": {
+        "A": {"text": "Only formal students in traditional schools."},
+        "B": {"text": "Formal students.", "correct": true},
+        "C": {"text": "Working professionals seeking upskilling opportunities.", "correct": true},
+        "D": {"text": "Exclusively working professionals."}
+      },
+      "explanation": {
+        "text": "The passage explicitly mentions catering to both formal students and working professionals.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit target audiences",
+        "formula": "Locate 'cater to' keyword in the text.",
+        "examples": ["Platforms cater to formal students.", "Professionals use them for upskilling."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 3, "time_in_seconds": {"fast": 20, "normal": 40, "easy": 60}}
+    },
+    {
+      "id": 46,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Effective career", "clickable": false, "isError": false},
+        {"id": "s2", "text": "counseling help", "clickable": true, "isError": true, "correctAnswers": ["counseling helps"]},
+        {"id": "s3", "text": "students identify", "clickable": true, "isError": false},
+        {"id": "s4", "text": "their strengths", "clickable": false, "isError": false},
+        {"id": "s5", "text": "and align", "clickable": true, "isError": false},
+        {"id": "s6", "text": "them with", "clickable": true, "isError": false},
+        {"id": "s7", "text": "suitable career paths.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'counseling' requires the singular verb 'helps'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Counseling helps students identify strengths.", "Strengths align with career paths."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "Agri-tech startups in Indonesia are revolutionizing traditional farming by introducing precision agriculture, drone monitoring, and digital marketplaces, thereby increasing crop yields and improving farmers' incomes.",
+        "question": "How are agri-tech startups revolutionizing traditional farming in Indonesia?"
+      },
+      "options": {
+        "A": {"text": "By introducing precision agriculture and drone monitoring.", "correct": true},
+        "B": {"text": "By decreasing crop yields."},
+        "C": {"text": "By introducing digital marketplaces.", "correct": true},
+        "D": {"text": "By eliminating the need for farmers."}
+      },
+      "explanation": {
+        "text": "The passage lists precision agriculture, drone monitoring, and digital marketplaces as revolutionary methods.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit methods",
+        "formula": "Locate 'by introducing' keyword in the text.",
+        "examples": ["Startups introduce precision agriculture.", "Digital marketplaces are introduced."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 48,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "Continuous professional", "clickable": false, "isError": false},
+        {"id": "s2", "text": "development are", "clickable": true, "isError": true, "correctAnswers": ["development is"]},
+        {"id": "s3", "text": "essential for", "clickable": true, "isError": false},
+        {"id": "s4", "text": "employees to", "clickable": true, "isError": false},
+        {"id": "s5", "text": "remain competitive", "clickable": false, "isError": false},
+        {"id": "s6", "text": "in the", "clickable": true, "isError": false},
+        {"id": "s7", "text": "evolving job market.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'development' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Development is essential for employees.", "Employees remain competitive."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct answer(s) based on the passage.",
+        "passage": "To enhance the global competitiveness of Indonesian graduates, universities are increasingly forging international partnerships, offering dual-degree programs, and mandating English proficiency standards.",
+        "question": "What are universities doing to enhance the global competitiveness of Indonesian graduates?"
+      },
+      "options": {
+        "A": {"text": "Forging international partnerships.", "correct": true},
+        "B": {"text": "Eliminating English proficiency standards."},
+        "C": {"text": "Offering dual-degree programs.", "correct": true},
+        "D": {"text": "Isolating students from international exposure."}
+      },
+      "explanation": {
+        "text": "The passage explicitly lists forging international partnerships, offering dual-degree programs, and mandating English proficiency.",
+        "topic": "Reading Comprehension",
+        "concept": "Identify explicit actions",
+        "formula": "Locate action verbs following the subject.",
+        "examples": ["Universities forge international partnerships.", "Dual-degree programs are offered."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 5, "time_in_seconds": {"fast": 30, "normal": 60, "easy": 90}}
+    },
+    {
+      "id": 50,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+      },
+      "multiErrorSegments": [
+        {"id": "s1", "text": "In today's", "clickable": false, "isError": false},
+        {"id": "s2", "text": "rapidly changing", "clickable": true, "isError": false},
+        {"id": "s3", "text": "world, lifelong", "clickable": true, "isError": false},
+        {"id": "s4", "text": "learning are", "clickable": true, "isError": true, "correctAnswers": ["learning is"]},
+        {"id": "s5", "text": "no longer", "clickable": false, "isError": false},
+        {"id": "s6", "text": "optional but", "clickable": true, "isError": false},
+        {"id": "s7", "text": "a necessity.", "clickable": true, "isError": false}
+      ],
+      "explanation": {
+        "text": "The singular subject 'learning' requires the singular verb 'is'.",
+        "topic": "Subject-Verb Agreement",
+        "concept": "Singular Subject + Singular Verb",
+        "formula": "Singular Subject + Verb(s/es)",
+        "examples": ["Lifelong learning is a necessity.", "The world is rapidly changing."]
+      },
+      "config": {"show_answer": true, "show_explanation": true, "level": 4, "time_in_seconds": {"fast": 25, "normal": 50, "easy": 75}}
+    }
+  ]
+}
