@@ -304,8 +304,8 @@
         { "id": "s1", "text": "He ", "clickable": false },
         { "id": "s2", "text": "managed to win ", "clickable": true, "isError": false },
         { "id": "s3", "text": "the election, but ", "clickable": false },
-        { "id": "s4", "text": "failed convincing his ", "clickable": true, "isError": true, "correctAnswers": ["failed to convince"] },
-        { "id": "s5", "text": "wife to let ", "clickable": true, "isError": false },
+        { "id": "s4", "text": "failed convincing", "clickable": true, "isError": true, "correctAnswers": ["failed to convince"] },
+        { "id": "s5", "text": "his wife to let ", "clickable": true, "isError": false },
         { "id": "s6", "text": "him keep his ", "clickable": false },
         { "id": "s7", "text": "salary.", "clickable": false }
       ],
