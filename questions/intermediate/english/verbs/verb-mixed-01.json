@@ -268,7 +268,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct forms to show involvement versus intention.",
-        "question": "Winning the election means _____ power, but marrying you means _____ my freedom."
+        "question": "Winning the election means _____ power, but by saying this, I didn't mean _____ my freedom."
       },
       "options": {
         "A": { "text": "to get / losing", "correct": false },
