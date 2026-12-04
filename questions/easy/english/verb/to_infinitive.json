@@ -651,8 +651,7 @@
         "A": { "text": "read", "correct": false },
         "B": { "text": "to read", "correct": true },
         "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
-        "E": { "text": "scared to read", "correct": true }
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "Adjectives like 'afraid' or 'scared' are followed by the to-infinitive 'to read' to express the cause of the fear.",

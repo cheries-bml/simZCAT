@@ -128,8 +128,7 @@
         "A": { "text": "look for", "correct": false },
         "B": { "text": "looks for", "correct": false },
         "C": { "text": "am looking for", "correct": true },
-        "D": { "text": "looked for", "correct": false },
-        "E": { "text": "is looking for", "correct": true }
+        "D": { "text": "looked for", "correct": false }
       },
       "explanation": {
         "text": "'Am looking for' is correct for the subject 'I' in the present continuous tense. 'Is looking for' is also a valid present continuous form, though it would pair with 'He/She'. (Note: In a strict single-subject context, 'am looking for' is the primary match, but both are grammatically valid present continuous forms of the phrasal verb).",

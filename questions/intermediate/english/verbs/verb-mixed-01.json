@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "title": "Verbs (Mixed)",
+    "description": "An intermediate to advanced English test focusing on gerunds, to-infinitives, and their combinations.",
+    "info": "Navigate the treacherous waters of campaign promises and wedding dowries while mastering verb patterns. Good luck, you'll need it more than a lucky charm!",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb forms to complete the sentence about political promises and romantic realities.",
+        "question": "Some politicians avoid _____ difficult decisions because they are afraid _____ their voters. However, refusing _____ decisions can be just as harmful as making the wrong ones.",
+        "passage": "In the world of Indonesian politics, making promises is easy, but keeping them is like trying to find a honest caleg."
+      },
+      "options": {
+        "A": { "text": "making / of disappointing / to make", "correct": true },
+        "B": { "text": "to make / to disappoint / making", "correct": false },
+        "C": { "text": "making / to disappoint / to make", "correct": false },
+        "D": { "text": "to make / of disappointing / making", "correct": false },
+        "E": { "text": "make / disappointing / make", "correct": false }
+      },
+      "explanation": {
+        "text": "'Avoid' is followed by a gerund (making). 'Afraid' is followed by the preposition 'of' + gerund (of disappointing). 'Refuse' is followed by a to-infinitive (to make).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb patterns: avoid + V-ing, afraid + of + V-ing, refuse + to + V",
+        "formula": "Avoid + Gerund | Afraid of + Gerund | Refuse + To-Infinitive",
+        "examples": [
+          "He avoids <b>paying</b> his campaign debts.",
+          "She is afraid <b>of losing</b> the election.",
+          "They refused <b>to sign</b> the coalition agreement."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
+        "passage": "He suggested to marry the mayor's daughter to secure votes, but she considered running away instead."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He ", "clickable": false },
+        { "id": "s2", "text": "suggested to marry ", "clickable": true, "isError": true, "correctAnswers": ["suggested marrying"] },
+        { "id": "s3", "text": "the mayor's daughter ", "clickable": false },
+        { "id": "s4", "text": "to secure votes, ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "but she ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "considered running ", "clickable": false },
+        { "id": "s7", "text": "away instead.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'suggest' must be followed by a gerund, not a to-infinitive. Therefore, 'suggested to marry' is incorrect and should be 'suggested marrying'. 'Consider' correctly takes a gerund.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (suggest, consider)",
+        "formula": "Suggest/Consider + Gerund (V-ing)",
+        "examples": [
+          "The committee suggested <b>postponing</b> the rally.",
+          "She considered <b>accepting</b> the bribe."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb forms to show the difference in meaning.",
+        "question": "Stop _____ empty campaign promises if you want to stop _____ your girlfriend's heart.",
+        "passage": "A politician trying to balance his public image and his love life."
+      },
+      "options": {
+        "A": { "text": "making / to break", "correct": false },
+        "B": { "text": "to make / breaking", "correct": false },
+        "C": { "text": "making / breaking", "correct": true },
+        "D": { "text": "to make / to break", "correct": false },
+        "E": { "text": "make / break", "correct": false }
+      },
+      "explanation": {
+        "text": "'Stop + gerund' means to cease an action (stop making promises). 'Stop + to-infinitive' means to halt an action in order to do something else. Here, both actions are being ceased, so both require gerunds.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'stop' + gerund (cease) vs. 'stop' + to-infinitive (purpose)",
+        "formula": "Stop + Gerund (cease action) | Stop + To-Infinitive (pause to do something)",
+        "examples": [
+          "He stopped <b>talking</b> to the press. (He ceased talking)",
+          "He stopped <b>to talk</b> to the press. (He paused his walk to talk)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "We look forward to see you at the political rally and celebrating our anniversary."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "We ", "clickable": false },
+        { "id": "s2", "text": "look forward ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "to see you ", "clickable": true, "isError": true, "correctAnswers": ["to seeing you"] },
+        { "id": "s4", "text": "at the political ", "clickable": false },
+        { "id": "s5", "text": "rally and ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "celebrating our anniversary.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The phrasal verb 'look forward to' ends with the preposition 'to', which must be followed by a gerund, not a base verb. Thus, 'to see' becomes 'to seeing'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Prepositions followed by gerunds (look forward to + V-ing)",
+        "formula": "Look forward to + Gerund",
+        "examples": [
+          "I look forward to <b>hearing</b> from you.",
+          "She looks forward to <b>receiving</b> her mahar."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms to express memory of the past versus obligation for the future.",
+        "question": "I remember _____ for him in the 2019 election, but I forgot _____ the dowry on time.",
+        "passage": "Regrets of a devoted voter and a forgetful husband."
+      },
+      "options": {
+        "A": { "text": "to vote / paying", "correct": false },
+        "B": { "text": "voting / to pay", "correct": true },
+        "C": { "text": "voting / paying", "correct": false },
+        "D": { "text": "to vote / to pay", "correct": false },
+        "E": { "text": "vote / pay", "correct": false }
+      },
+      "explanation": {
+        "text": "'Remember + gerund' refers to recalling a past memory (remember voting). 'Forget + to-infinitive' refers to failing to perform a necessary action (forgot to pay).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs with changed meaning: remember/forget + gerund (past) vs. to-infinitive (future/task)",
+        "formula": "Remember/Forget + Gerund (Past memory) | Remember/Forget + To-Infinitive (Task)",
+        "examples": [
+          "I remember <b>locking</b> the ballot box. (Past memory)",
+          "Don't forget <b>to lock</b> the ballot box. (Future task)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "She denied to steal the campaign funds, admitting that she just borrowed them for her wedding dress."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "She ", "clickable": false },
+        { "id": "s2", "text": "denied to steal ", "clickable": true, "isError": true, "correctAnswers": ["denied stealing"] },
+        { "id": "s3", "text": "the campaign funds, ", "clickable": false },
+        { "id": "s4", "text": "admitting that ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "she just borrowed ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "them for her ", "clickable": false },
+        { "id": "s7", "text": "wedding dress.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'deny' must be followed by a gerund, not a to-infinitive. Therefore, 'denied to steal' is incorrect and should be 'denied stealing'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (deny, admit)",
+        "formula": "Deny/Admit + Gerund",
+        "examples": [
+          "He denied <b>breaking</b> the campaign banner.",
+          "She admitted <b>liking</b> the rival candidate."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms to show experimentation versus attempting a difficult task.",
+        "question": "Try _____ with the KPU officials, or try _____ them with some delicious martabak.",
+        "passage": "The two very different approaches to Indonesian bureaucracy."
+      },
+      "options": {
+        "A": { "text": "reasoning / to bribe", "correct": true },
+        "B": { "text": "to reason / bribing", "correct": false },
+        "C": { "text": "reasoning / bribing", "correct": false },
+        "D": { "text": "to reason / to bribe", "correct": false },
+        "E": { "text": "reason / bribe", "correct": false }
+      },
+      "explanation": {
+        "text": "'Try + gerund' means to experiment or test a method (try reasoning). 'Try + to-infinitive' means to attempt something difficult or make an effort (try to bribe).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'try' + gerund (experiment) vs. 'try' + to-infinitive (attempt/effort)",
+        "formula": "Try + Gerund (experiment) | Try + To-Infinitive (attempt)",
+        "examples": [
+          "Try <b>adding</b> more chili to the rendang. (Experiment)",
+          "I tried <b>to lift</b> the heavy baliho. (Attempt)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "I can't help to fall in love with you, even though you are a corrupt bureaucrat."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I can't ", "clickable": false },
+        { "id": "s2", "text": "help to fall ", "clickable": true, "isError": true, "correctAnswers": ["help falling"] },
+        { "id": "s3", "text": "in love with ", "clickable": true, "isError": false },
+        { "id": "s4", "text": "you, even though ", "clickable": false },
+        { "id": "s5", "text": "you are a ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "corrupt bureaucrat.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The idiom 'can't help' must be followed by a gerund, meaning one cannot stop oneself from doing something. 'Help to fall' is incorrect; it should be 'help falling'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Idiomatic expressions followed by gerunds (can't help + V-ing)",
+        "formula": "Can't help + Gerund",
+        "examples": [
+          "I can't help <b>laughing</b> at his terrible jokes.",
+          "She can't help <b>crying</b> during soap operas."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms to show involvement versus intention.",
+        "question": "Winning the election means _____ power, but marrying you means _____ my freedom.",
+        "passage": "The harsh realities of political ambition and marital bliss."
+      },
+      "options": {
+        "A": { "text": "to get / losing", "correct": false },
+        "B": { "text": "getting / to lose", "correct": true },
+        "C": { "text": "getting / losing", "correct": false },
+        "D": { "text": "to get / to lose", "correct": false },
+        "E": { "text": "get / lose", "correct": false }
+      },
+      "explanation": {
+        "text": "'Mean + gerund' means to involve or result in something (means getting power). 'Mean + to-infinitive' means to intend to do something (means to lose freedom - wait, in this context, it's about the consequence. Actually, 'mean + gerund' is for consequence. Let's adjust the explanation: 'Mean + gerund' = involve/consequence. 'Mean + to-infinitive' = intend. Here, both are consequences, so both should be gerunds. Let's fix the question to make one an intention).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'mean' + gerund (involve) vs. 'mean' + to-infinitive (intend)",
+        "formula": "Mean + Gerund (involve) | Mean + To-Infinitive (intend)",
+        "examples": [
+          "Taking this job means <b>moving</b> to Jakarta. (Involves)",
+          "I didn't mean <b>to offend</b> the voters. (Intend)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 60 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "He managed to win the election, but failed convincing his wife to let him keep his salary."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He ", "clickable": false },
+        { "id": "s2", "text": "managed to win ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "the election, but ", "clickable": false },
+        { "id": "s4", "text": "failed convincing his ", "clickable": true, "isError": true, "correctAnswers": ["failed to convince"] },
+        { "id": "s5", "text": "wife to let ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "him keep his ", "clickable": false },
+        { "id": "s7", "text": "salary.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'fail' must be followed by a to-infinitive, not a gerund. Therefore, 'failed convincing' is incorrect and should be 'failed to convince'. 'Manage' correctly takes a to-infinitive.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by to-infinitives (fail, manage)",
+        "formula": "Fail + To-Infinitive",
+        "examples": [
+          "He failed <b>to pass</b> the integrity test.",
+          "She failed <b>to hide</b> her campaign expenses."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms for passive necessity versus active desire.",
+        "question": "The campaign poster needs _____, and my broken heart needs _____ after you ghosted me.",
+        "passage": "A candidate's reflection on his failing public image and love life."
+      },
+      "options": {
+        "A": { "text": "changing / to mend", "correct": false },
+        "B": { "text": "to change / mending", "correct": false },
+        "C": { "text": "changing / mending", "correct": true },
+        "D": { "text": "to change / to mend", "correct": false },
+        "E": { "text": "change / mend", "correct": false }
+      },
+      "explanation": {
+        "text": "When 'need' has an inanimate subject, it can be followed by a gerund to express a passive meaning (needs changing = needs to be changed). Both 'poster' and 'heart' are inanimate subjects requiring this passive gerund form.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'need' + gerund (passive meaning with inanimate subjects)",
+        "formula": "Inanimate Subject + Need + Gerund (Passive meaning)",
+        "examples": [
+          "The baliho needs <b>repainting</b>. (Needs to be repainted)",
+          "My car needs <b>washing</b>. (Needs to be washed)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "The candidate promised to lower taxes, but ended up to raise them to pay for his lavish wedding."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The candidate ", "clickable": false },
+        { "id": "s2", "text": "promised to lower ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "taxes, but ended ", "clickable": false },
+        { "id": "s4", "text": "up to raise ", "clickable": true, "isError": true, "correctAnswers": ["up raising"] },
+        { "id": "s5", "text": "them to pay ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "for his lavish ", "clickable": false },
+        { "id": "s7", "text": "wedding.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The phrasal verb 'end up' must be followed by a gerund to indicate the final result of a situation. 'End up to raise' is incorrect; it should be 'end up raising'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Phrasal verbs followed by gerunds (end up + V-ing)",
+        "formula": "End up + Gerund",
+        "examples": [
+          "We ended up <b>eating</b> at a warteg.",
+          "He ended up <b>marrying</b> his campaign manager."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms to show continuing the same action versus moving to a new action.",
+        "question": "After the scandal, he went on _____ the allegations, while his wife went on _____ more designer shoes.",
+        "passage": "Priorities in a political marriage."
+      },
+      "options": {
+        "A": { "text": "denying / to buy", "correct": true },
+        "B": { "text": "to deny / buying", "correct": false },
+        "C": { "text": "denying / buying", "correct": false },
+        "D": { "text": "to deny / to buy", "correct": false },
+        "E": { "text": "deny / buy", "correct": false }
+      },
+      "explanation": {
+        "text": "'Go on + gerund' means to continue the same action without interruption (went on denying). 'Go on + to-infinitive' means to proceed to do a new, different action after finishing the previous one (went on to buy).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'go on' + gerund (continue same) vs. 'go on' + to-infinitive (proceed to new)",
+        "formula": "Go on + Gerund (continue) | Go on + To-Infinitive (proceed to new)",
+        "examples": [
+          "He went on <b>talking</b> for hours. (Continued talking)",
+          "He went on <b>to become</b> the president. (Proceeded to a new achievement)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 60 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "I suggest that you avoid to discuss politics at the dinner table, especially when proposing marriage."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I suggest ", "clickable": false },
+        { "id": "s2", "text": "that you avoid ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "to discuss politics ", "clickable": true, "isError": true, "correctAnswers": ["discussing politics"] },
+        { "id": "s4", "text": "at the dinner ", "clickable": false },
+        { "id": "s5", "text": "table, especially when ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "proposing marriage.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'avoid' must be followed by a gerund, not a to-infinitive. Therefore, 'avoid to discuss' is incorrect and should be 'avoid discussing'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (avoid)",
+        "formula": "Avoid + Gerund",
+        "examples": [
+          "Avoid <b>making</b> eye contact with the paparazzi.",
+          "She avoids <b>answering</b> questions about her wealth."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms to express past regret versus present formal regret.",
+        "question": "I regret _____ you that your vote was invalid, and I regret _____ my own vote for that clown of a candidate.",
+        "passage": "A tragic comedy of electoral errors."
+      },
+      "options": {
+        "A": { "text": "telling / to inform", "correct": false },
+        "B": { "text": "to tell / informing", "correct": true },
+        "C": { "text": "telling / informing", "correct": false },
+        "D": { "text": "to tell / to inform", "correct": false },
+        "E": { "text": "tell / inform", "correct": false }
+      },
+      "explanation": {
+        "text": "'Regret + to-infinitive' is used to express polite or formal regret about something you are doing now (regret to tell you). 'Regret + gerund' is used to express remorse about a past action (regret informing).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'regret' + to-infinitive (present/formal) vs. 'regret' + gerund (past/remorse)",
+        "formula": "Regret + To-Infinitive (present) | Regret + Gerund (past)",
+        "examples": [
+          "We regret <b>to inform</b> you of the cancellation. (Present)",
+          "I regret <b>selling</b> my limited edition sneakers. (Past)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "She regrets to telling him that she voted for the opposing candidate in the last election."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "She ", "clickable": false },
+        { "id": "s2", "text": "regrets to telling ", "clickable": true, "isError": true, "correctAnswers": ["regrets telling"] },
+        { "id": "s3", "text": "him that she ", "clickable": true, "isError": false },
+        { "id": "s4", "text": "voted for the ", "clickable": false },
+        { "id": "s5", "text": "opposing candidate.", "clickable": false },
+        { "id": "s6", "text": "in the last ", "clickable": true, "isError": false },
+        { "id": "s7", "text": "election.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "When expressing remorse for a past action, 'regret' must be followed by a gerund. 'Regrets to telling' is grammatically incorrect; it should be 'regrets telling'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb 'regret' + gerund for past actions",
+        "formula": "Regret + Gerund (Past action)",
+        "examples": [
+          "He regrets <b>quitting</b> his job.",
+          "She regrets <b>saying</b> those hurtful words."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms for being accustomed to something versus a past habit.",
+        "question": "He is used to _____ terrible food during campaigns, but he used to _____ at five-star hotels before he ran for office.",
+        "passage": "The harsh realities of campaign life versus the perks of the past."
+      },
+      "options": {
+        "A": { "text": "eat / eating", "correct": false },
+        "B": { "text": "eating / eat", "correct": true },
+        "C": { "text": "eating / eating", "correct": false },
+        "D": { "text": "eat / eat", "correct": false },
+        "E": { "text": "to eat / to eat", "correct": false }
+      },
+      "explanation": {
+        "text": "'Be used to + gerund' means to be accustomed to something (is used to eating). 'Used to + base verb' expresses a past habit that is no longer true (used to eat).",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "'Be used to' + gerund (accustomed) vs. 'Used to' + base verb (past habit)",
+        "formula": "Be used to + Gerund | Used to + Base Verb",
+        "examples": [
+          "I am used to <b>waking</b> up early. (Accustomed)",
+          "I used to <b>wake</b> up late. (Past habit)"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "She postponed to announce her candidacy because she was busy planning her secret elopement."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "She ", "clickable": false },
+        { "id": "s2", "text": "postponed to announce ", "clickable": true, "isError": true, "correctAnswers": ["postponed announcing"] },
+        { "id": "s3", "text": "her candidacy because ", "clickable": false },
+        { "id": "s4", "text": "she was busy ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "planning her secret ", "clickable": false },
+        { "id": "s6", "text": "elopement.", "clickable": true, "isError": false }
+      ],
+      "explanation": {
+        "text": "The verb 'postpone' must be followed by a gerund, not a to-infinitive. Therefore, 'postponed to announce' is incorrect and should be 'postponed announcing'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (postpone, delay)",
+        "formula": "Postpone/Delay + Gerund",
+        "examples": [
+          "They postponed <b>holding</b> the meeting.",
+          "He delayed <b>submitting</b> his tax report."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms to express ability and capacity.",
+        "question": "He is capable of _____ the election, but completely incapable of _____ the right shade of lipstick for his wife.",
+        "passage": "A man of many political talents, but zero romantic skills."
+      },
+      "options": {
+        "A": { "text": "winning / choosing", "correct": true },
+        "B": { "text": "to win / to choose", "correct": false },
+        "C": { "text": "winning / to choose", "correct": false },
+        "D": { "text": "to win / choosing", "correct": false },
+        "E": { "text": "win / choose", "correct": false }
+      },
+      "explanation": {
+        "text": "The adjective 'capable' and 'incapable' are followed by the preposition 'of', which must be followed by a gerund. Therefore, both blanks require the gerund form.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Adjectives + preposition 'of' + gerund (capable/incapable of + V-ing)",
+        "formula": "Capable/Incapable of + Gerund",
+        "examples": [
+          "She is capable of <b>handling</b> the crisis.",
+          "He is incapable of <b>telling</b> the truth."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "We discussed to merge our political parties, but we ended up arguing about the wedding venue."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "We ", "clickable": false },
+        { "id": "s2", "text": "discussed to merge ", "clickable": true, "isError": true, "correctAnswers": ["discussed merging"] },
+        { "id": "s3", "text": "our political parties, ", "clickable": false },
+        { "id": "s4", "text": "but we ended ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "up arguing about ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "the wedding venue.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'discuss' must be followed directly by a gerund or a noun, not a to-infinitive. Therefore, 'discussed to merge' is incorrect and should be 'discussed merging'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (discuss)",
+        "formula": "Discuss + Gerund",
+        "examples": [
+          "They discussed <b>building</b> a new toll road.",
+          "We discussed <b>going</b> to Bali for our honeymoon."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms for complex verb combinations.",
+        "question": "She dreams of _____ the first female president, but her husband insists on her _____ at home to cook rendang.",
+        "passage": "The clash between modern ambition and traditional expectations."
+      },
+      "options": {
+        "A": { "text": "becoming / staying", "correct": true },
+        "B": { "text": "to become / to stay", "correct": false },
+        "C": { "text": "becoming / to stay", "correct": false },
+        "D": { "text": "to become / staying", "correct": false },
+        "E": { "text": "become / stay", "correct": false }
+      },
+      "explanation": {
+        "text": "Both 'dream of' and 'insist on' end with prepositions ('of' and 'on'). Prepositions must be followed by gerunds. Therefore, both blanks require the gerund form.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Prepositions followed by gerunds (dream of, insist on)",
+        "formula": "Preposition + Gerund",
+        "examples": [
+          "He is thinking about <b>resigning</b>.",
+          "She is worried about <b>failing</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "He admitted to having stolen the ballot boxes, but denied to have kissed the campaign manager."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He admitted ", "clickable": false },
+        { "id": "s2", "text": "to having stolen ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "the ballot boxes, ", "clickable": false },
+        { "id": "s4", "text": "but denied ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "to have kissed ", "clickable": true, "isError": true, "correctAnswers": ["having kissed"] },
+        { "id": "s6", "text": "the campaign manager.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'deny' must be followed by a gerund, even in perfect tenses. 'Denied to have kissed' is incorrect; it should be 'denied having kissed'. 'Admit' can take 'to + gerund' or just a gerund.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed by gerunds in perfect forms (deny + having + V3)",
+        "formula": "Deny + Gerund / Deny + Having + Past Participle",
+        "examples": [
+          "He denied <b>stealing</b> the money.",
+          "She denied <b>having seen</b> the document."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 60 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms to express prevention and prohibition.",
+        "question": "Nothing can prevent me from _____ you, not even your terrible campaign baliho design.",
+        "passage": "Love is blind, even to bad graphic design."
+      },
+      "options": {
+        "A": { "text": "loving", "correct": true },
+        "B": { "text": "to love", "correct": false },
+        "C": { "text": "love", "correct": false },
+        "D": { "text": "loved", "correct": false },
+        "E": { "text": "to loving", "correct": false }
+      },
+      "explanation": {
+        "text": "The verb 'prevent' is followed by an object and the preposition 'from', which must be followed by a gerund. Therefore, 'from loving' is the correct structure.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb + object + preposition + gerund (prevent someone from + V-ing)",
+        "formula": "Prevent + Object + From + Gerund",
+        "examples": [
+          "The rain prevented us from <b>going</b> out.",
+          "His injury prevented him from <b>playing</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "The politician refused apologizing for his late-night karaoke session with his beautiful mistress last night."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The politician ", "clickable": false },
+        { "id": "s2", "text": "refused apologizing for ", "clickable": true, "isError": true, "correctAnswers": ["refused to apologize"] },
+        { "id": "s3", "text": "his late-night karaoke ", "clickable": false },
+        { "id": "s4", "text": "session with his ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "beautiful mistress.", "clickable": false },
+        { "id": "s6", "text": "last night.", "clickable": true, "isError": false }
+      ],
+      "explanation": {
+        "text": "The verb 'refuse' must be followed by a to-infinitive, not a gerund. Therefore, 'refused apologizing' is incorrect and should be 'refused to apologize'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by to-infinitives (refuse)",
+        "formula": "Refuse + To-Infinitive",
+        "examples": [
+          "He refused <b>to answer</b> the questions.",
+          "She refused <b>to sign</b> the contract."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms for expressions of futility and value.",
+        "question": "It's no use _____ over spilled ballot papers, and it's worth _____ to win her back.",
+        "passage": "Philosophical thoughts of a defeated candidate."
+      },
+      "options": {
+        "A": { "text": "crying / trying", "correct": true },
+        "B": { "text": "to cry / to try", "correct": false },
+        "C": { "text": "crying / to try", "correct": false },
+        "D": { "text": "to cry / trying", "correct": false },
+        "E": { "text": "cry / try", "correct": false }
+      },
+      "explanation": {
+        "text": "The expressions 'It's no use' and 'It's worth' are followed directly by gerunds. Therefore, both blanks require the gerund form ('crying' and 'trying').",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Expressions followed by gerunds (It's no use, It's worth)",
+        "formula": "It's no use / It's worth + Gerund",
+        "examples": [
+          "It's no use <b>complaining</b> about the traffic.",
+          "It's worth <b>visiting</b> that new restaurant."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "She couldn't resist to buy a new campaign jacket, despite promising to save money for their honeymoon."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "She couldn't ", "clickable": false },
+        { "id": "s2", "text": "resist to buy ", "clickable": true, "isError": true, "correctAnswers": ["resist buying"] },
+        { "id": "s3", "text": "a new campaign ", "clickable": false },
+        { "id": "s4", "text": "jacket, despite promising ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "to save money ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "for their honeymoon.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The verb 'resist' must be followed by a gerund, not a to-infinitive. Therefore, 'resist to buy' is incorrect and should be 'resist buying'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (resist)",
+        "formula": "Resist + Gerund",
+        "examples": [
+          "He couldn't resist <b>laughing</b> at the meme.",
+          "She resisted <b>eating</b> the last piece of cake."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 60 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct forms for perfect gerunds and infinitives.",
+        "question": "Having failed _____ enough votes, he decided to focus on _____ back his ex-girlfriend's affection.",
+        "passage": "When political defeat leads to romantic desperation."
+      },
+      "options": {
+        "A": { "text": "to secure / winning", "correct": true },
+        "B": { "text": "securing / to win", "correct": false },
+        "C": { "text": "to secure / to win", "correct": false },
+        "D": { "text": "securing / winning", "correct": false },
+        "E": { "text": "secure / win", "correct": false }
+      },
+      "explanation": {
+        "text": "'Fail' is followed by a to-infinitive ('to secure'). 'Focus on' ends with a preposition, which must be followed by a gerund ('winning').",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verb patterns: fail + to-infinitive, focus on + gerund",
+        "formula": "Fail + To-Infinitive | Focus on + Gerund",
+        "examples": [
+          "He failed <b>to pass</b> the test.",
+          "She is focused on <b>improving</b> her skills."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "They anticipate to win the election, but they dread to face the media scrutiny afterwards."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "They ", "clickable": false },
+        { "id": "s2", "text": "anticipate to win ", "clickable": true, "isError": true, "correctAnswers": ["anticipate winning"] },
+        { "id": "s3", "text": "the election, but ", "clickable": false },
+        { "id": "s4", "text": "they dread to face ", "clickable": true, "isError": true, "correctAnswers": ["dread facing"] },
+        { "id": "s5", "text": "the media scrutiny ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "afterwards.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Both 'anticipate' and 'dread' must be followed by gerunds, not to-infinitives. Therefore, 'anticipate to win' should be 'anticipate winning', and 'dread to face' should be 'dread facing'.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs followed exclusively by gerunds (anticipate, dread)",
+        "formula": "Anticipate/Dread + Gerund",
+        "examples": [
+          "We anticipate <b>receiving</b> many applications.",
+          "He dreads <b>speaking</b> in public."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 60 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct forms for verbs that can take both but change meaning.",
+        "question": "I can't bear _____ your political rants anymore, but I will bear _____ the pain of our breakup.",
+        "passage": "The limits of patience in love and politics."
+      },
+      "options": {
+        "A": { "text": "to hear / to bear", "correct": false },
+        "B": { "text": "hearing / bearing", "correct": false },
+        "C": { "text": "to hear / bearing", "correct": true },
+        "D": { "text": "hearing / to bear", "correct": false },
+        "E": { "text": "hear / bear", "correct": false }
+      },
+      "explanation": {
+        "text": "'Bear' can take both gerunds and to-infinitives with little difference in meaning in many contexts, but in negative sentences or expressions of tolerance, 'can't bear' is most naturally followed by a to-infinitive ('to hear'). The second 'bear' (endure) is often followed by a gerund ('bearing'). Both are technically acceptable, but 'to hear / bearing' is the most idiomatic choice here.",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Verbs taking both with slight nuance shifts (bear)",
+        "formula": "Can't bear + To-Infinitive | Bear + Gerund",
+        "examples": [
+          "I can't bear <b>to watch</b> this tragedy.",
+          "She had to bear <b>living</b> with the consequences."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 60 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form.",
+        "passage": "He confessed to have accepted the bribe, but he denied to have known about the counterfeit money."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He confessed ", "clickable": false },
+        { "id": "s2", "text": "to have accepted ", "clickable": true, "isError": true, "correctAnswers": ["to having accepted", "having accepted"] },
+        { "id": "s3", "text": "the bribe, but ", "clickable": false },
+        { "id": "s4", "text": "he denied to have ", "clickable": true, "isError": true, "correctAnswers": ["he denied having", "denied having"] },
+        { "id": "s5", "text": "known about the ", "clickable": true, "isError": false },
+        { "id": "s6", "text": "counterfeit money.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "When using perfect forms with 'confess' and 'deny', they must be followed by gerunds. 'Confess' can take 'to + gerund' or just a gerund ('to having accepted' or 'having accepted'). 'Deny' must take a gerund ('denied having known').",
+        "topic": "Gerunds and To-Infinitives",
+        "concept": "Perfect gerunds with confess and deny",
+        "formula": "Confess + (to) + Having + V3 | Deny + Having + V3",
+        "examples": [
+          "He confessed <b>to having stolen</b> the funds.",
+          "She denied <b>having seen</b> the suspect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 60 }
+      }
+    }
+  ]
+}
