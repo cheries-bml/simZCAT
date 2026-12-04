@@ -456,7 +456,7 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct forms to express past regret versus present formal regret.",
-        "question": "I regret _____ you that your vote was invalid, and I regret _____ my own vote for that clown of a candidate."
+        "question": "I regret _____ you that your vote was invalid, and I regret _____ my own voter that the candidate was a clown."
       },
       "options": {
         "A": { "text": "telling / to inform", "correct": false },
