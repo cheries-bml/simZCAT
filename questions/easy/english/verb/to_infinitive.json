@@ -339,7 +339,6 @@
         "B": { "text": "to read", "correct": true },
         "C": { "text": "reading", "correct": false },
         "D": { "text": "reads", "correct": false },
-        "E": { "text": "happy to read", "correct": true }
       },
       "explanation": {
         "text": "Adjectives like 'excited' or 'happy' are followed by the to-infinitive 'to read' to express the cause of the emotion.",
