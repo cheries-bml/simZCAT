@@ -1,565 +1,539 @@
-# 100 Daily Sentences Containing Two or More Phrasal Verbs
+# 100 Daily English Sentences with Two or More Phrasal Verbs
 
-> ✅ Each sentence contains at least <b>two phrasal verbs</b>.
->
-> ✅ Important phrasal verbs are highlighted using HTML <b>tags</b>.
->
-> ✅ Each sentence includes an Indonesian translation.
+> Each sentence contains **at least two phrasal verbs** and is followed by its Indonesian translation.
 
 ---
 
-## Morning Routine
+## Morning Activities
 
 ### 1
-I usually <b>get up</b> at 6 a.m. and <b>turn on</b> the coffee machine.
+I usually **wake up** at six o'clock and **get up** immediately.
 
-**Translation:** Saya biasanya bangun pukul 6 pagi dan menyalakan mesin kopi.
+**Translation:** Saya biasanya bangun pukul enam dan langsung bangkit dari tempat tidur.
 
 ### 2
-After I <b>wake up</b>, I <b>put on</b> my workout clothes.
+After I **get up**, I **turn on** the lights and **put on** my clothes.
 
-**Translation:** Setelah bangun, saya memakai pakaian olahraga.
+**Translation:** Setelah bangun, saya menyalakan lampu dan mengenakan pakaian.
 
 ### 3
-I <b>look for</b> my glasses before I <b>head out</b> to work.
+I **look for** my keys before I **head out** to work.
 
-**Translation:** Saya mencari kacamata saya sebelum berangkat kerja.
+**Translation:** Saya mencari kunci saya sebelum berangkat kerja.
 
 ### 4
-She <b>gets up</b> early and <b>works out</b> every morning.
+My sister **wakes up** late but quickly **gets ready** for school.
 
-**Translation:** Dia bangun pagi dan berolahraga setiap pagi.
+**Translation:** Adik saya bangun terlambat tetapi cepat bersiap untuk sekolah.
 
 ### 5
-Before leaving, I <b>check out</b> the weather and <b>pack up</b> my bag.
+I **fill up** my bottle and **set off** for the office.
 
-**Translation:** Sebelum berangkat, saya memeriksa cuaca dan membereskan tas saya.
+**Translation:** Saya mengisi botol saya dan berangkat ke kantor.
 
 ### 6
-He <b>puts on</b> his jacket and <b>goes out</b> immediately.
+He **turns off** the alarm and **gets out of** bed.
 
-**Translation:** Dia mengenakan jaketnya dan langsung keluar.
+**Translation:** Dia mematikan alarm dan bangun dari tempat tidur.
 
 ### 7
-I <b>turn off</b> the alarm and <b>get out of</b> bed.
+She **puts on** her shoes and **goes out** for a walk.
 
-**Translation:** Saya mematikan alarm dan bangun dari tempat tidur.
+**Translation:** Dia mengenakan sepatunya dan keluar untuk berjalan-jalan.
 
 ### 8
-She <b>wakes up</b> late but quickly <b>gets ready</b>.
+I **look over** my schedule and **head out** for the day.
 
-**Translation:** Dia bangun terlambat tetapi cepat bersiap-siap.
+**Translation:** Saya meninjau jadwal saya dan berangkat menjalani hari.
 
 ### 9
-I <b>fill up</b> my water bottle before I <b>set off</b>.
+We **clean up** the kitchen and **put away** the dishes.
 
-**Translation:** Saya mengisi botol air sebelum berangkat.
+**Translation:** Kami membersihkan dapur dan menyimpan piring-piring.
 
 ### 10
-He <b>looks over</b> his schedule and then <b>heads out</b>.
+He **picks up** his bag and **sets off** for school.
 
-**Translation:** Dia meninjau jadwalnya lalu berangkat.
+**Translation:** Dia mengambil tasnya dan berangkat ke sekolah.
 
 ---
 
-## At Work
+## Workplace
 
 ### 11
-I <b>log in</b> to my computer and <b>check out</b> my emails.
+I **log in** to my computer and **check out** my emails.
 
 **Translation:** Saya masuk ke komputer dan memeriksa email saya.
 
 ### 12
-We need to <b>carry out</b> the plan and <b>follow up</b> with clients.
+We **carry out** the plan and **follow up** with customers.
 
-**Translation:** Kami perlu melaksanakan rencana dan menindaklanjuti klien.
+**Translation:** Kami melaksanakan rencana dan menindaklanjuti pelanggan.
 
 ### 13
-The manager <b>called off</b> the meeting and <b>set up</b> another one.
+The manager **calls off** the meeting and **sets up** a new one.
 
 **Translation:** Manajer membatalkan rapat dan menjadwalkan yang baru.
 
 ### 14
-She <b>looked into</b> the problem and <b>figured out</b> the solution.
+She **looks into** the issue and **figures out** a solution.
 
-**Translation:** Dia menyelidiki masalah dan menemukan solusinya.
+**Translation:** Dia menyelidiki masalah tersebut dan menemukan solusinya.
 
 ### 15
-We <b>handed in</b> the report and <b>carried on</b> with the project.
+We **go over** the report and **sort out** the errors.
 
-**Translation:** Kami menyerahkan laporan dan melanjutkan proyek.
+**Translation:** Kami meninjau laporan dan memperbaiki kesalahan.
 
 ### 16
-I need to <b>write down</b> these ideas and <b>bring up</b> them later.
+I **write down** the ideas and **bring them up** during the meeting.
 
-**Translation:** Saya perlu mencatat ide-ide ini dan membahasnya nanti.
+**Translation:** Saya mencatat ide-ide dan mengangkatnya saat rapat.
 
 ### 17
-The team <b>worked out</b> a strategy and <b>put together</b> a proposal.
+The team **works out** a strategy and **puts together** a presentation.
 
-**Translation:** Tim menyusun strategi dan membuat proposal.
+**Translation:** Tim menyusun strategi dan membuat presentasi.
 
 ### 18
-Let's <b>go over</b> the details and <b>sort out</b> the issues.
+She **checks in with** clients and **follows up on** pending tasks.
 
-**Translation:** Mari meninjau detailnya dan menyelesaikan masalahnya.
+**Translation:** Dia menghubungi klien dan menindaklanjuti tugas yang tertunda.
 
 ### 19
-She <b>checked in with</b> the team and <b>followed up on</b> the tasks.
+We **run into** difficulties but **work through** them together.
 
-**Translation:** Dia mengecek perkembangan tim dan menindaklanjuti tugas-tugas.
+**Translation:** Kami menghadapi kesulitan tetapi melewatinya bersama.
 
 ### 20
-We <b>ran into</b> a problem but quickly <b>worked it out</b>.
+The project **falls behind**, so we **speed up** our work.
 
-**Translation:** Kami mengalami masalah tetapi segera menyelesaikannya.
+**Translation:** Proyek tertinggal sehingga kami mempercepat pekerjaan.
 
 ---
 
-## Study & School
+## School and Study
 
 ### 21
-I <b>looked up</b> the meaning and <b>wrote down</b> the definition.
+I **look up** new vocabulary and **write it down** in a notebook.
 
-**Translation:** Saya mencari artinya dan menuliskan definisinya.
+**Translation:** Saya mencari kosakata baru dan menuliskannya di buku catatan.
 
 ### 22
-She <b>handed in</b> her homework and <b>sat down</b> quietly.
+She **hands in** her homework and **sits down** quietly.
 
 **Translation:** Dia menyerahkan PR-nya dan duduk dengan tenang.
 
 ### 23
-The teacher <b>handed out</b> worksheets and <b>went over</b> the answers.
+The teacher **hands out** worksheets and **goes over** the answers.
 
-**Translation:** Guru membagikan lembar kerja dan meninjau jawabannya.
+**Translation:** Guru membagikan lembar kerja dan membahas jawabannya.
 
 ### 24
-I need to <b>catch up on</b> my studies and <b>cut down on</b> gaming.
+I need to **catch up on** my studies and **cut down on** gaming.
 
 **Translation:** Saya perlu mengejar pelajaran dan mengurangi bermain game.
 
 ### 25
-She <b>looked through</b> her notes and <b>figured out</b> the formula.
+He **looks through** his notes and **figures out** the answer.
 
-**Translation:** Dia meninjau catatannya dan menemukan rumusnya.
+**Translation:** Dia memeriksa catatannya dan menemukan jawabannya.
 
 ### 26
-The students <b>carried on</b> studying and <b>prepared for</b> the exam.
+The students **carry on** studying and **prepare for** the exam.
 
 **Translation:** Para siswa terus belajar dan mempersiapkan ujian.
 
 ### 27
-I <b>came across</b> a useful article and <b>wrote down</b> some notes.
+I **come across** an interesting article and **write down** some notes.
 
-**Translation:** Saya menemukan artikel yang berguna dan mencatat beberapa hal.
+**Translation:** Saya menemukan artikel menarik dan mencatat beberapa hal.
 
 ### 28
-He <b>put off</b> studying and <b>ended up</b> failing the test.
+She **puts off** studying and **ends up** failing the test.
 
 **Translation:** Dia menunda belajar dan akhirnya gagal dalam ujian.
 
 ### 29
-I <b>look up to</b> my teacher and <b>learn from</b> her experience.
+I **look up to** my teacher and **learn from** her experience.
 
 **Translation:** Saya mengagumi guru saya dan belajar dari pengalamannya.
 
 ### 30
-She <b>reviewed</b> her notes and <b>went over</b> the key points.
+We **go over** the lessons and **brush up on** our grammar.
 
-**Translation:** Dia meninjau catatannya dan mengulang poin-poin penting.
+**Translation:** Kami mengulang pelajaran dan memperbaiki tata bahasa kami.
 
 ---
 
-## Friends & Family
+## Family and Friends
 
 ### 31
-I <b>dropped by</b> my friend's house and <b>hung out</b> there.
+I **drop by** my friend's house and **hang out** there for a while.
 
-**Translation:** Saya mampir ke rumah teman dan menghabiskan waktu bersamanya.
+**Translation:** Saya mampir ke rumah teman dan menghabiskan waktu di sana.
 
 ### 32
-We <b>catch up</b> whenever we <b>run into</b> each other.
+We **catch up** whenever we **run into** each other.
 
 **Translation:** Kami saling berbagi kabar setiap kali bertemu.
 
 ### 33
-She <b>looks after</b> her grandmother and <b>takes care of</b> the garden.
+She **looks after** her grandmother and **takes care of** the house.
 
-**Translation:** Dia merawat neneknya dan menjaga kebun.
+**Translation:** Dia merawat neneknya dan menjaga rumah.
 
 ### 34
-We <b>got together</b> and <b>talked over</b> old memories.
+We **get together** and **talk over** old memories.
 
 **Translation:** Kami berkumpul dan membicarakan kenangan lama.
 
 ### 35
-I <b>grew up</b> with him and still <b>keep in touch</b>.
+I **grew up** with him and still **keep in touch**.
 
 **Translation:** Saya tumbuh besar bersamanya dan masih tetap berhubungan.
 
 ### 36
-They <b>broke up</b> but later <b>got back together</b>.
+They **broke up** but later **got back together**.
 
 **Translation:** Mereka putus tetapi kemudian kembali bersama.
 
 ### 37
-She <b>came over</b> and <b>helped out</b> with dinner.
+She **comes over** and **helps out** with dinner.
 
 **Translation:** Dia datang berkunjung dan membantu menyiapkan makan malam.
 
 ### 38
-We <b>looked after</b> the kids and <b>cleaned up</b> afterward.
+We **look after** the children and **clean up** afterward.
 
 **Translation:** Kami menjaga anak-anak dan membersihkan semuanya setelahnya.
 
 ### 39
-He <b>showed up</b> late and <b>made up</b> an excuse.
+He **shows up** late and **makes up** an excuse.
 
 **Translation:** Dia datang terlambat dan mengarang alasan.
 
 ### 40
-Let's <b>meet up</b> and <b>hang out</b> this weekend.
+Let's **meet up** and **hang out** this weekend.
 
 **Translation:** Mari bertemu dan berkumpul akhir pekan ini.
 
 ---
 
-## Shopping & Food
+## Shopping and Food
 
 ### 41
-I <b>ran out of</b> milk and <b>went out</b> to buy some.
+I **run out of** milk and **go out** to buy some.
 
-**Translation:** Saya kehabisan susu dan keluar untuk membelinya.
+**Translation:** Saya kehabisan susu dan keluar untuk membeli lagi.
 
 ### 42
-She <b>picked up</b> some groceries and <b>brought back</b> snacks.
+She **picks up** groceries and **brings back** some snacks.
 
-**Translation:** Dia membeli bahan makanan dan membawa kembali camilan.
+**Translation:** Dia membeli bahan makanan dan membawa pulang camilan.
 
 ### 43
-We <b>ate out</b> and <b>tried out</b> a new restaurant.
+We **eat out** and **try out** a new restaurant.
 
 **Translation:** Kami makan di luar dan mencoba restoran baru.
 
 ### 44
-I <b>looked over</b> the menu and <b>picked out</b> a steak.
+I **look over** the menu and **pick out** a steak.
 
 **Translation:** Saya melihat menu dan memilih steak.
 
 ### 45
-The waiter <b>brought out</b> the food and <b>filled up</b> our glasses.
+The waiter **brings out** the food and **fills up** our glasses.
 
 **Translation:** Pelayan menyajikan makanan dan mengisi gelas kami.
 
 ### 46
-We <b>split up</b> the bill and <b>headed back</b> home.
+We **split up** the bill and **head back** home.
 
 **Translation:** Kami membagi tagihan dan pulang.
 
 ### 47
-She <b>cut back on</b> sugar and <b>switched to</b> healthier meals.
+She **cuts back on** sugar and **switches to** healthier meals.
 
 **Translation:** Dia mengurangi gula dan beralih ke makanan yang lebih sehat.
 
 ### 48
-I <b>picked up</b> my order and <b>checked out</b> at the counter.
+I **pick up** my order and **check out** at the counter.
 
 **Translation:** Saya mengambil pesanan dan membayar di kasir.
 
 ### 49
-We <b>stocked up on</b> supplies and <b>put away</b> everything.
+We **stock up on** supplies and **put away** everything.
 
 **Translation:** Kami membeli banyak persediaan dan menyimpannya.
 
 ### 50
-The store <b>sold out of</b> the item, so I <b>looked for</b> it elsewhere.
+The store **sells out of** the product, so I **look for** it elsewhere.
 
-**Translation:** Toko itu kehabisan barang tersebut, jadi saya mencarinya di tempat lain.
+**Translation:** Toko itu kehabisan produk tersebut sehingga saya mencarinya di tempat lain.
 
 ---
 
-## Travel & Transportation
+## Travel
 
 ### 51
-We <b>checked in</b> at the hotel and <b>settled in</b> quickly.
+We **check in** at the hotel and **settle in** comfortably.
 
-**Translation:** Kami check-in di hotel dan segera beradaptasi.
+**Translation:** Kami check-in di hotel dan segera menyesuaikan diri.
 
 ### 52
-The plane <b>took off</b> on time and <b>touched down</b> safely.
+The plane **takes off** on time and **touches down** safely.
 
 **Translation:** Pesawat lepas landas tepat waktu dan mendarat dengan aman.
 
 ### 53
-I <b>got on</b> the bus and <b>sat down</b> near the window.
+I **get on** the bus and **sit down** by the window.
 
-**Translation:** Saya naik bus dan duduk dekat jendela.
+**Translation:** Saya naik bus dan duduk di dekat jendela.
 
 ### 54
-We <b>set off</b> early and <b>stopped by</b> a café.
+We **set off** early and **stop by** a café.
 
 **Translation:** Kami berangkat pagi dan singgah di sebuah kafe.
 
 ### 55
-They <b>checked out</b> of the hotel and <b>headed back</b> home.
+They **check out** of the hotel and **head back** home.
 
 **Translation:** Mereka check-out dari hotel dan pulang.
 
 ### 56
-I <b>got off</b> the train and <b>looked around</b> the station.
+I **get off** the train and **look around** the station.
 
 **Translation:** Saya turun dari kereta dan melihat-lihat stasiun.
 
 ### 57
-We <b>ran into</b> traffic and <b>showed up</b> late.
+We **run into** traffic and **show up** late.
 
 **Translation:** Kami terjebak macet dan datang terlambat.
 
 ### 58
-She <b>dropped off</b> her luggage and <b>checked in</b> online.
+She **drops off** her luggage and **checks in** online.
 
 **Translation:** Dia menurunkan kopernya dan check-in secara online.
 
 ### 59
-The guide <b>pointed out</b> landmarks and <b>told us about</b> their history.
+The guide **points out** landmarks and **tells us about** their history.
 
-**Translation:** Pemandu menunjukkan tempat-tempat penting dan menceritakan sejarahnya.
+**Translation:** Pemandu menunjukkan tempat-tempat menarik dan menjelaskan sejarahnya.
 
 ### 60
-We <b>headed out</b> early and <b>came back</b> after sunset.
+We **head out** early and **come back** after sunset.
 
 **Translation:** Kami berangkat pagi dan kembali setelah matahari terbenam.
 
 ---
 
-## Technology & Internet
+## Technology
 
 ### 61
-I <b>logged in</b> and <b>checked out</b> the latest updates.
+I **log in** and **check out** the latest updates.
 
 **Translation:** Saya masuk dan memeriksa pembaruan terbaru.
 
 ### 62
-Please <b>back up</b> your files and <b>log out</b> before leaving.
+Please **back up** your files and **log out** afterward.
 
-**Translation:** Tolong cadangkan file Anda dan keluar sebelum pergi.
+**Translation:** Tolong cadangkan file Anda dan keluar setelah selesai.
 
 ### 63
-The computer <b>shut down</b> and then <b>started up</b> again.
+The computer **shuts down** and then **starts up** again.
 
-**Translation:** Komputer mati lalu menyala kembali.
+**Translation:** Komputer mati dan kemudian menyala kembali.
 
 ### 64
-I <b>looked up</b> the information and <b>printed out</b> the document.
+I **look up** the information and **print out** the document.
 
 **Translation:** Saya mencari informasi dan mencetak dokumennya.
 
 ### 65
-She <b>signed up for</b> the course and <b>logged into</b> the platform.
+She **signs up for** the course and **logs into** the platform.
 
 **Translation:** Dia mendaftar kursus dan masuk ke platform.
 
 ### 66
-I <b>clicked on</b> the link and <b>filled out</b> the form.
+I **click on** the link and **fill out** the form.
 
 **Translation:** Saya mengklik tautan dan mengisi formulir.
 
 ### 67
-The app <b>crashed</b> and <b>kicked me out</b>.
+The app **crashes** and **kicks me out**.
 
 **Translation:** Aplikasi mengalami gangguan dan mengeluarkan saya.
 
 ### 68
-I <b>turned on</b> the laptop and <b>connected to</b> Wi-Fi.
+I **turn on** the laptop and **connect to** Wi-Fi.
 
 **Translation:** Saya menyalakan laptop dan terhubung ke Wi-Fi.
 
 ### 69
-She <b>looked through</b> the files and <b>picked out</b> the important ones.
+She **looks through** the files and **picks out** the important ones.
 
-**Translation:** Dia meninjau file-file dan memilih yang penting.
+**Translation:** Dia memeriksa file-file dan memilih yang penting.
 
 ### 70
-I <b>downloaded</b> the file and <b>saved it as</b> a PDF.
+I **download** the report and **save it as** a PDF.
 
-**Translation:** Saya mengunduh file dan menyimpannya sebagai PDF.
+**Translation:** Saya mengunduh laporan dan menyimpannya sebagai PDF.
 
 ---
 
-## Problems & Daily Situations
+## Problems and Daily Situations
 
 ### 71
-We <b>ran into</b> trouble and had to <b>figure out</b> another way.
+We **run into** trouble and **figure out** another solution.
 
-**Translation:** Kami mengalami masalah dan harus mencari cara lain.
+**Translation:** Kami mengalami masalah dan menemukan solusi lain.
 
 ### 72
-He <b>broke down</b> and eventually <b>opened up</b> about his feelings.
+He **breaks down** and eventually **opens up** about his feelings.
 
-**Translation:** Dia menangis dan akhirnya terbuka tentang perasaannya.
+**Translation:** Dia menangis dan akhirnya terbuka mengenai perasaannya.
 
 ### 73
-I <b>messed up</b> the report but later <b>fixed up</b> the mistakes.
+I **mess up** the report but later **fix up** the mistakes.
 
 **Translation:** Saya membuat kesalahan pada laporan tetapi kemudian memperbaikinya.
 
 ### 74
-They <b>argued over</b> money and later <b>made up</b>.
+They **argue over** money and later **make up**.
 
 **Translation:** Mereka bertengkar soal uang dan kemudian berdamai.
 
 ### 75
-We <b>put off</b> the trip and <b>waited for</b> better weather.
+We **put off** the trip and **wait for** better weather.
 
 **Translation:** Kami menunda perjalanan dan menunggu cuaca yang lebih baik.
 
 ### 76
-She <b>gave up</b> smoking and <b>took up</b> jogging.
+She **gives up** smoking and **takes up** jogging.
 
 **Translation:** Dia berhenti merokok dan mulai jogging.
 
 ### 77
-I <b>looked into</b> the complaint and <b>sorted out</b> the issue.
+I **look into** the complaint and **sort out** the issue.
 
 **Translation:** Saya menyelidiki keluhan dan menyelesaikan masalah.
 
 ### 78
-We <b>carried on</b> working and <b>got through</b> the difficulties.
+We **carry on** working and **get through** the difficulties.
 
 **Translation:** Kami terus bekerja dan berhasil melewati kesulitan.
 
 ### 79
-He <b>backed out of</b> the deal and <b>turned down</b> the offer.
+He **backs out of** the deal and **turns down** the offer.
 
 **Translation:** Dia membatalkan kesepakatan dan menolak tawaran itu.
 
 ### 80
-I <b>came up with</b> an idea and <b>wrote it down</b>.
+I **come up with** an idea and **write it down** immediately.
 
-**Translation:** Saya mendapatkan sebuah ide dan menuliskannya.
+**Translation:** Saya mendapatkan ide dan langsung menuliskannya.
 
 ---
 
-## Advanced Daily Conversations
+## Longer Daily Passages
 
 ### 81
-We <b>looked forward to</b> the trip and <b>set off</b> at dawn.
+I **woke up**, **got up**, and **headed out** early because I didn't want to **run into** traffic.
 
-**Translation:** Kami menantikan perjalanan itu dan berangkat saat fajar.
+**Translation:** Saya bangun, beranjak dari tempat tidur, dan berangkat lebih awal karena tidak ingin terjebak macet.
 
 ### 82
-She <b>put together</b> a presentation and <b>went over</b> it twice.
+She **looked through** her notes, **wrote down** important points, and **went over** everything before the exam.
 
-**Translation:** Dia menyusun presentasi dan meninjaunya dua kali.
+**Translation:** Dia memeriksa catatannya, mencatat poin penting, dan mengulang semuanya sebelum ujian.
 
 ### 83
-I <b>stopped by</b> a bookstore and <b>picked out</b> a novel.
+We **checked in** at the hotel, **dropped off** our bags, and **headed out** to explore the city.
 
-**Translation:** Saya mampir ke toko buku dan memilih sebuah novel.
+**Translation:** Kami check-in di hotel, meletakkan tas, dan berangkat menjelajahi kota.
 
 ### 84
-We <b>checked out</b> the museum and <b>looked around</b> the city.
+I **ran out of** coffee, so I **went out** to buy some and **picked up** bread as well.
 
-**Translation:** Kami mengunjungi museum dan berkeliling kota.
+**Translation:** Saya kehabisan kopi, jadi saya keluar membelinya dan sekaligus membeli roti.
 
 ### 85
-He <b>showed off</b> his new car and <b>drove around</b> town.
+The manager **called off** the meeting but later **set up** another one and **followed up** with everyone.
 
-**Translation:** Dia memamerkan mobil barunya dan berkeliling kota.
+**Translation:** Manajer membatalkan rapat tetapi kemudian menjadwalkan rapat baru dan menindaklanjuti semua peserta.
 
 ### 86
-I <b>looked back on</b> those years and <b>learned from</b> my mistakes.
+We **came across** an old photo album and **looked back on** our childhood memories.
 
-**Translation:** Saya mengenang tahun-tahun itu dan belajar dari kesalahan saya.
+**Translation:** Kami menemukan album foto lama dan mengenang masa kecil kami.
 
 ### 87
-She <b>came up with</b> a solution and <b>carried it out</b> successfully.
+She **put off** the assignment for days and **ended up** staying up all night to finish it.
 
-**Translation:** Dia menemukan solusi dan melaksanakannya dengan sukses.
+**Translation:** Dia menunda tugas selama beberapa hari dan akhirnya begadang semalaman untuk menyelesaikannya.
 
 ### 88
-We <b>ran out of</b> time and had to <b>wrap up</b> the meeting.
+I **look up to** my mentor because he always **helps out** when I **run into** problems.
 
-**Translation:** Kami kehabisan waktu dan harus mengakhiri rapat.
+**Translation:** Saya mengagumi mentor saya karena dia selalu membantu ketika saya menghadapi masalah.
 
 ### 89
-The company <b>rolled out</b> a new product and <b>followed up</b> with customers.
+We **got together**, **talked over** our plans, and **worked out** a solution.
 
-**Translation:** Perusahaan meluncurkan produk baru dan menindaklanjuti pelanggan.
+**Translation:** Kami berkumpul, mendiskusikan rencana, dan menemukan solusi.
 
 ### 90
-I <b>looked through</b> the options and <b>settled on</b> the cheapest one.
+After work, I **dropped by** a bookstore, **picked out** a novel, and **headed back** home.
 
-**Translation:** Saya meninjau pilihan yang ada dan memutuskan memilih yang termurah.
+**Translation:** Setelah kerja, saya mampir ke toko buku, memilih novel, dan pulang.
 
 ### 91
-He <b>dropped by</b> unexpectedly and <b>stayed over</b> for the night.
+The teacher **handed out** worksheets and then **went over** the answers together with the class.
 
-**Translation:** Dia datang tanpa diduga dan menginap semalam.
+**Translation:** Guru membagikan lembar kerja dan kemudian membahas jawabannya bersama kelas.
 
 ### 92
-We <b>put away</b> the equipment and <b>cleaned up</b> the room.
+We **set off** before sunrise and **came back** after dark.
 
-**Translation:** Kami menyimpan peralatan dan membersihkan ruangan.
+**Translation:** Kami berangkat sebelum matahari terbit dan kembali setelah gelap.
 
 ### 93
-She <b>turned down</b> the invitation and <b>stayed in</b> instead.
+My computer **shut down** unexpectedly, so I **logged in** on another device and **backed up** my files.
 
-**Translation:** Dia menolak undangan dan memilih tinggal di rumah.
+**Translation:** Komputer saya mati mendadak, jadi saya masuk menggunakan perangkat lain dan mencadangkan file-file saya.
 
 ### 94
-I <b>picked up</b> a new skill and <b>carried on</b> practicing it.
+She **cut back on** sugar and **worked out** regularly to improve her health.
 
-**Translation:** Saya mempelajari keterampilan baru dan terus berlatih.
+**Translation:** Dia mengurangi gula dan berolahraga secara teratur untuk meningkatkan kesehatannya.
 
 ### 95
-They <b>got together</b> and <b>worked out</b> a compromise.
+We **ran into** a problem, but we quickly **figured out** what to do and **carried on** working.
 
-**Translation:** Mereka berkumpul dan mencapai kompromi.
+**Translation:** Kami mengalami masalah, tetapi segera menemukan solusi dan terus bekerja.
 
 ### 96
-He <b>looked after</b> the dog and <b>fed it up</b> before leaving.
+He **showed up** late, **made up** an excuse, and then **sat down** quietly.
 
-**Translation:** Dia merawat anjing itu dan memberinya makan sebelum pergi.
+**Translation:** Dia datang terlambat, mengarang alasan, lalu duduk dengan tenang.
 
 ### 97
-We <b>went through</b> the documents and <b>picked out</b> the key points.
+I **looked up** the address, **wrote it down**, and **set off** immediately.
 
-**Translation:** Kami memeriksa dokumen-dokumen dan memilih poin-poin penting.
+**Translation:** Saya mencari alamatnya, menuliskannya, dan segera berangkat.
 
 ### 98
-She <b>came across</b> an old diary and <b>looked back on</b> her childhood.
+We **stocked up on** groceries, **put away** everything, and then **cleaned up** the kitchen.
 
-**Translation:** Dia menemukan buku harian lama dan mengenang masa kecilnya.
+**Translation:** Kami membeli banyak bahan makanan, menyimpannya, lalu membersihkan dapur.
 
 ### 99
-I <b>put off</b> the task for weeks and finally <b>got around to</b> doing it.
+She **signed up for** an online course, **logged into** the platform, and **checked out** the lessons.
 
-**Translation:** Saya menunda tugas itu selama berminggu-minggu dan akhirnya mengerjakannya.
+**Translation:** Dia mendaftar kursus online, masuk ke platform, dan memeriksa materi pelajaran.
 
 ### 100
-We <b>ended up</b> staying late and <b>wrapped up</b> the project successfully.
+We **ended up** staying late, but we finally **wrapped up** the project and **headed home**.
 
-**Translation:** Kami akhirnya bekerja hingga larut dan berhasil menyelesaikan proyek tersebut.
-
----
-
-# Most Important Phrasal Verbs in This List
-
-| Phrasal Verb | Meaning |
-|------------|----------|
-| <b>get up</b> | bangun |
-| <b>look for</b> | mencari |
-| <b>find out</b> | mencari tahu |
-| <b>pick up</b> | mengambil, menjemput |
-| <b>give up</b> | menyerah |
-| <b>set up</b> | mendirikan, mengatur |
-| <b>carry out</b> | melaksanakan |
-| <b>figure out</b> | menemukan solusi |
-| <b>run into</b> | mengalami, bertemu tidak sengaja |
-| <b>work out</b> | menyelesaikan, berolahraga |
-| <b>catch up</b> | mengejar, menyusul |
-| <b>look after</b> | merawat |
-| <b>take care of</b> | menjaga |
-| <b>come across</b> | menemukan secara tidak sengaja |
-| <b>end up</b> | akhirnya |
+**Translation:** Kami akhirnya bekerja hingga larut, tetapi berhasil menyelesaikan proyek dan pulang.
