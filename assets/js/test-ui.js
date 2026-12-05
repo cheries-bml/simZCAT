@@ -315,8 +315,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
   mount(root,
     el("div", { className: "runner-bar" },
       el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, timerBtn, cancelBtn,
+      ...themeControls(),
       el("button", { className: "btn", type: "button", textContent: "Submit", onclick: () => submit() })),
-    el("div", { className: "theme-bar" }, ...themeControls()),
     runner);
 
   // Work time counts while not paused; the countdown only runs while the timer is on.
