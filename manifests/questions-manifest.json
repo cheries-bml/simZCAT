@@ -22,6 +22,8 @@
 
     "questions/intermediate/english/verbs/verb-mixed-01.json",
 
+    "questions/advanced/english/Causative/causative.json",
+
     "questions/advanced/english/Conditionals, Hypotheticals And Mood/conditionals.json",
     "questions/advanced/english/Conditionals, Hypotheticals And Mood/inverted_conditionals.json",
     "questions/advanced/english/Conditionals, Hypotheticals And Mood/subjunctive_mood.json",
