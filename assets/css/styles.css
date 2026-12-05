@@ -670,7 +670,6 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
   border-bottom-color: #ea580c;
 }
 
-.link-split-wipe.need-fix {
-  background-position: 0% 0;
-  border-bottom-color: #ea580c;
+.link-split-wipe.is-ok {
+    border-bottom: none;
 }
