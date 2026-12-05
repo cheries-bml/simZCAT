@@ -642,3 +642,22 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
   overflow-y: auto; /* Allows scrolling if content exceeds screen height */
   box-sizing: border-box;
 }
+
+.link-split-wipe {
+  font: inherit;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(234, 88, 12, 0.35);
+  background-image: linear-gradient(90deg, #ea580c 0%, #db2777 50%, #0f172a 50%);
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: background-position 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.link-split-wipe:hover,
+.link-split-wipe:focus-visible {
+  background-position: 0% 0;
+  border-bottom-color: #ea580c;
+}

@@ -549,7 +549,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
         const answers = s.correctAnswers || [];
         const hideThis = r.reveal && r.hideWrong && !!s.isError;
         return [
-          el("button", { type: "button", className: `seg${state}`, textContent: s.text, hidden: hideThis, "aria-pressed": String(s.id in a.fixes), onclick: () => toggle(s) }),
+          // el("button", { type: "button", className: `seg${state}`, textContent: s.text, hidden: hideThis, "aria-pressed": String(s.id in a.fixes), onclick: () => toggle(s) }),
+          el("button", { type: "button", className: `link-split-wipe${state}`, textContent: s.text, hidden: hideThis, "aria-pressed": String(s.id in a.fixes), onclick: () => toggle(s) }),
           r.reveal && s.isError
             ? el("span", { className: "seg-fix", textContent: r.hideWrong ? answers[0] ?? "" : `→ ${answers.join(" / ")}`, title: r.hideWrong && answers.length > 1 ? answers.join(" / ") : "" })
             : null,
