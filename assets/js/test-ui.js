@@ -571,7 +571,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
       const marked = segs.filter((s) => s.id in a.fixes);
       mount(fixes, marked.length
         ? marked.map(fixField)
-        : el("p", { className: "muted", textContent: a.noError ? "You chose “No error”." : "Click the parts that contain an error, or choose “No error”." }));
+        : el("p", { className: "muted my-narrow", textContent: a.noError ? "You chose “No error”." : "Click the parts that contain an error, or choose “No error”." }));
       focusId = null;
       drawPalette();
     }

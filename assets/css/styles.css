@@ -680,3 +680,8 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .link-split-wipe.need-fix {
     background-position: 0% 0;
 }
+
+.my-narrow {
+    margin-top: .2rem;
+    margin-top: .2rem;
+}
