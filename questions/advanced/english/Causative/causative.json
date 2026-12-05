@@ -17,46 +17,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "Managing a large estate requires delegating tasks efficiently. The owner rarely does the maintenance himself.",
         "question": "Instead, he ___ the gardeners ___ the lawn every weekend."
       },
       "options": {
-        "A": {
-          "text": "has / to mow",
-          "correct": false
-        },
-        "B": {
-          "text": "has / mow",
-          "correct": true
-        },
-        "C": {
-          "text": "gets / mow",
-          "correct": false
-        },
-        "D": {
-          "text": "makes / mowing",
-          "correct": false
-        }
+        "A": { "text": "has / to mow", "correct": false },
+        "B": { "text": "has / mow", "correct": true },
+        "C": { "text": "gets / mow", "correct": false },
+        "D": { "text": "makes / mowing", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because the causative 'have' is followed by an object and the bare infinitive ('has the gardeners mow'). Option A is incorrect because 'have' does not take the 'to-infinitive' in active causative structures. Option C is incorrect because 'get' requires the 'to-infinitive' ('gets the gardeners to mow'). Option D is incorrect because 'make' requires the bare infinitive, not the gerund ('makes the gardeners mow').",
+        "text": "Option B is correct because the causative 'have' is followed by an object and the bare infinitive ('has the gardeners mow'). Option A is incorrect because 'have' does not take the 'to-infinitive' in active causative structures. Option C is incorrect because 'get' requires the 'to-infinitive' ('gets the gardeners to mow'). Option D is incorrect because 'make' requires the bare infinitive, not the gerund.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have/has/had + object + base verb",
-        "examples": [
-          "I had the mechanic check the brakes.",
-          "She has her assistant schedule the meetings."
-        ]
+        "examples": [ "I had the mechanic check the brakes.", "She has her assistant schedule the meetings." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -64,46 +44,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "After the storm, the roof was severely damaged. The homeowners decided to take immediate action.",
-        "question": "They ___ the roof ___ by a professional contractor yesterday."
+        "question": "I need to get my car ___ before the long road trip."
       },
       "options": {
-        "A": {
-          "text": "had / repaired",
-          "correct": true
-        },
-        "B": {
-          "text": "got / repaired",
-          "correct": true
-        },
-        "C": {
-          "text": "made / repair",
-          "correct": false
-        },
-        "D": {
-          "text": "let / repaired",
-          "correct": false
-        }
+        "A": { "text": "repair", "correct": false },
+        "B": { "text": "repaired", "correct": true },
+        "C": { "text": "to repair", "correct": false },
+        "D": { "text": "repairing", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because both 'have' and 'get' can be used in the passive causative sense with a past participle ('had/got the roof repaired') to indicate arranging for a service. Option C is incorrect because 'make' implies forcing someone to do something and takes the bare infinitive, which does not fit the passive service context here. Option D is incorrect because 'let' means to allow and does not form a passive causative structure with a past participle.",
+        "text": "Option B is correct because 'get + object + past participle' is used when arranging for a service to be done to an object. Options A and C are incorrect because 'get' in this passive causative sense requires the past participle, not the base form or to-infinitive. Option D is incorrect because the gerund is not used in this causative structure.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get + object + past participle",
-        "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "I had my hair cut.",
-          "We got the walls painted."
-        ]
+        "concept": "Get + object + past participle",
+        "formula": "Subject + get + object + past participle",
+        "examples": [ "I got my hair cut.", "We got the walls painted." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -111,46 +71,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The strict professor was known for his demanding assignments.",
-        "question": "He ___ his students ___ a 10-page essay before the end of the semester."
+        "question": "They ___ the roof ___ by a professional contractor yesterday."
       },
       "options": {
-        "A": {
-          "text": "made / to write",
-          "correct": false
-        },
-        "B": {
-          "text": "made / write",
-          "correct": true
-        },
-        "C": {
-          "text": "had / to write",
-          "correct": false
-        },
-        "D": {
-          "text": "let / wrote",
-          "correct": false
-        }
+        "A": { "text": "had / repaired", "correct": true },
+        "B": { "text": "got / repaired", "correct": true },
+        "C": { "text": "made / repair", "correct": false },
+        "D": { "text": "let / repaired", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because the causative 'make' is followed by an object and the bare infinitive ('made his students write'). Option A is incorrect because 'make' never takes the 'to-infinitive' in the active voice. Option C is incorrect because 'have' also requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'wrote'.",
+        "text": "Options A and B are correct because both 'have' and 'get' can be used in the passive causative sense with a past participle to indicate arranging for a service. Option C is incorrect because 'make' implies forcing someone and takes the bare infinitive, which does not fit this passive service context. Option D is incorrect because 'let' means to allow and does not form a passive causative structure.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive",
-        "formula": "Subject + make/makes/made + object + base verb",
-        "examples": [
-          "The boss made him work late.",
-          "Sad movies make me cry."
-        ]
+        "concept": "Have/Get + object + past participle",
+        "formula": "Subject + have/get + object + past participle",
+        "examples": [ "I had my hair cut.", "We got the walls painted." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -158,46 +98,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The software update caused several compatibility issues.",
-        "question": "We need to ___ the IT department ___ the system immediately."
+        "question": "The strict professor made the students ___ a 10-page essay."
       },
       "options": {
-        "A": {
-          "text": "have / investigate",
-          "correct": true
-        },
-        "B": {
-          "text": "get / to investigate",
-          "correct": true
-        },
-        "C": {
-          "text": "make / investigating",
-          "correct": false
-        },
-        "D": {
-          "text": "let / to investigate",
-          "correct": false
-        }
+        "A": { "text": "to write", "correct": false },
+        "B": { "text": "write", "correct": true },
+        "C": { "text": "writing", "correct": false },
+        "D": { "text": "written", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'have + object + bare infinitive' ('have the IT department investigate') and 'get + object + to-infinitive' ('get the IT department to investigate') are both valid causative structures for arranging an action. Option C is incorrect because 'make' requires the bare infinitive, not the gerund 'investigating'. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "Option B is correct because the causative 'make' is followed by an object and the bare infinitive. Option A is incorrect because 'make' never takes the 'to-infinitive' in the active voice. Options C and D are incorrect because 'make' does not take the gerund or past participle in this active causative structure.",
         "topic": "Causative Verbs",
-        "concept": "Have vs. Get causative structures",
-        "formula": "Have + obj + base verb OR Get + obj + to-infinitive",
-        "examples": [
-          "I had him fix it.",
-          "I got him to fix it."
-        ]
+        "concept": "Make + object + bare infinitive",
+        "formula": "Subject + make/makes/made + object + base verb",
+        "examples": [ "The boss made him work late.", "Sad movies make me cry." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -205,46 +125,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The parents wanted to teach their children responsibility.",
-        "question": "They decided to ___ their children ___ their own rooms every Saturday."
+        "question": "We need to ___ the IT department ___ the system immediately."
       },
       "options": {
-        "A": {
-          "text": "make / clean",
-          "correct": true
-        },
-        "B": {
-          "text": "let / clean",
-          "correct": true
-        },
-        "C": {
-          "text": "have / to clean",
-          "correct": false
-        },
-        "D": {
-          "text": "get / cleaning",
-          "correct": false
-        }
+        "A": { "text": "have / investigate", "correct": true },
+        "B": { "text": "get / to investigate", "correct": true },
+        "C": { "text": "make / investigating", "correct": false },
+        "D": { "text": "let / to investigate", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because both 'make' (require) and 'let' (allow) are followed by an object and the bare infinitive ('make/let their children clean'). Option C is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'get' requires the 'to-infinitive', not the gerund 'cleaning'.",
+        "text": "Options A and B are correct because 'have + object + bare infinitive' and 'get + object + to-infinitive' are both valid causative structures for arranging an action. Option C is incorrect because 'make' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
-        "concept": "Make/Let + object + bare infinitive",
-        "formula": "Subject + make/let + object + base verb",
-        "examples": [
-          "Let him speak.",
-          "Make them apologize."
-        ]
+        "concept": "Have vs. Get causative structures",
+        "formula": "Have + obj + base verb OR Get + obj + to-infinitive",
+        "examples": [ "I had him fix it.", "I got him to fix it." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -252,46 +152,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The CEO was too busy to handle the minor details of the merger.",
-        "question": "She ___ her assistant ___ all the necessary paperwork."
+        "question": "Please let me ___ the bill this time."
       },
       "options": {
-        "A": {
-          "text": "had / prepare",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to prepare",
-          "correct": true
-        },
-        "C": {
-          "text": "made / preparing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / prepared",
-          "correct": false
-        }
+        "A": { "text": "to pay", "correct": false },
+        "B": { "text": "pay", "correct": true },
+        "C": { "text": "paying", "correct": false },
+        "D": { "text": "paid", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'preparing'. Option D is incorrect because 'let' requires the bare infinitive, not the past participle 'prepared'.",
+        "text": "Option B is correct because 'let' is followed by an object and the bare infinitive. Options A, C, and D are incorrect because 'let' never takes the 'to-infinitive', gerund, or past participle in this structure.",
         "topic": "Causative Verbs",
-        "concept": "Delegating with Have and Get",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had my brother carry the bags.",
-          "I got my brother to carry the bags."
-        ]
+        "concept": "Let + object + bare infinitive",
+        "formula": "Subject + let + object + base verb",
+        "examples": [ "Let him speak.", "They let us go." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -299,45 +179,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The museum needed to protect its valuable artifacts.",
-        "question": "They ___ the security guards ___ the exhibition hall around the clock."
+        "question": "They decided to ___ their children ___ their own rooms every Saturday."
       },
       "options": {
-        "A": {
-          "text": "had / monitor",
-          "correct": true
-        },
-        "B": {
-          "text": "made / to monitor",
-          "correct": false
-        },
-        "C": {
-          "text": "got / monitoring",
-          "correct": false
-        },
-        "D": {
-          "text": "let / monitored",
-          "correct": false
-        }
+        "A": { "text": "make / clean", "correct": true },
+        "B": { "text": "let / clean", "correct": true },
+        "C": { "text": "have / to clean", "correct": false },
+        "D": { "text": "get / cleaning", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object ('had the security guards monitor'). Option B is incorrect because 'made' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'monitoring'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'monitored'.",
+        "text": "Options A and B are correct because both 'make' (require) and 'let' (allow) are followed by an object and the bare infinitive. Option C is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'get' requires the 'to-infinitive', not the gerund.",
         "topic": "Causative Verbs",
-        "concept": "Have + object + bare infinitive",
-        "formula": "Subject + have + object + base verb",
-        "examples": [
-          "We had the technician inspect the wiring."
-        ]
+        "concept": "Make/Let + object + bare infinitive",
+        "formula": "Subject + make/let + object + base verb",
+        "examples": [ "Let him speak.", "Make them apologize." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -345,45 +206,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The new regulations were strict, but necessary.",
-        "question": "The government ___ all citizens ___ their taxes by the end of April."
+        "question": "We should have the documents ___ by a lawyer before signing."
       },
       "options": {
-        "A": {
-          "text": "makes / file",
-          "correct": true
-        },
-        "B": {
-          "text": "has / to file",
-          "correct": false
-        },
-        "C": {
-          "text": "gets / file",
-          "correct": false
-        },
-        "D": {
-          "text": "lets / to file",
-          "correct": false
-        }
+        "A": { "text": "review", "correct": false },
+        "B": { "text": "to review", "correct": false },
+        "C": { "text": "reviewed", "correct": true },
+        "D": { "text": "reviewing", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is used for obligation and is followed by the bare infinitive ('makes all citizens file'). Option B is incorrect because 'has' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'gets' requires the 'to-infinitive', not the bare infinitive. Option D is incorrect because 'lets' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "Option C is correct because for a service performed on an object, we use 'have + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive, which do not fit the passive causative structure. Option D is incorrect because the gerund is not used here.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive for obligation",
-        "formula": "Subject + make + object + base verb",
-        "examples": [
-          "The law makes employers provide safe conditions."
-        ]
+        "concept": "Have + object + past participle",
+        "formula": "Subject + have + object + past participle",
+        "examples": [ "I had my eyes tested.", "She had the package delivered." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -391,46 +233,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The artist was preparing for her upcoming gallery show.",
-        "question": "She ___ a professional photographer ___ her paintings last week."
+        "question": "She ___ her assistant ___ all the necessary paperwork."
       },
       "options": {
-        "A": {
-          "text": "had / photograph",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to photograph",
-          "correct": true
-        },
-        "C": {
-          "text": "made / photographing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / to photograph",
-          "correct": false
-        }
+        "A": { "text": "had / prepare", "correct": true },
+        "B": { "text": "got / to prepare", "correct": true },
+        "C": { "text": "made / preparing", "correct": false },
+        "D": { "text": "let / prepared", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly express arranging for a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'photographing'. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past participle.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
+        "concept": "Delegating with Have and Get",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had him take the photo.",
-          "I got him to take the photo."
-        ]
+        "examples": [ "I had my brother carry the bags.", "I got my brother to carry the bags." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -438,46 +260,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The team was struggling with the complex codebase.",
-        "question": "The project manager ___ a senior developer ___ the architecture."
+        "question": "The manager made the team ___ overtime to finish the project."
       },
       "options": {
-        "A": {
-          "text": "had / review",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to review",
-          "correct": true
-        },
-        "C": {
-          "text": "made / reviewing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / reviewed",
-          "correct": false
-        }
+        "A": { "text": "work", "correct": true },
+        "B": { "text": "to work", "correct": false },
+        "C": { "text": "working", "correct": false },
+        "D": { "text": "worked", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid causative structures for requesting an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'reviewing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'reviewed'.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive. Options B, C, and D are incorrect because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past tense/participle.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get + object + verb",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "She had him check the code.",
-          "She got him to check the code."
-        ]
+        "concept": "Make + object + bare infinitive",
+        "formula": "Subject + make + object + base verb",
+        "examples": [ "The noise made me jump.", "He made her cry." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -485,45 +287,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The hotel prides itself on excellent customer service.",
-        "question": "They always ___ their guests ___ welcome upon arrival."
+        "question": "They ___ the security guards ___ the exhibition hall around the clock."
       },
       "options": {
-        "A": {
-          "text": "make / feel",
-          "correct": true
-        },
-        "B": {
-          "text": "have / to feel",
-          "correct": false
-        },
-        "C": {
-          "text": "get / feeling",
-          "correct": false
-        },
-        "D": {
-          "text": "let / felt",
-          "correct": false
-        }
+        "A": { "text": "had / monitor", "correct": true },
+        "B": { "text": "made / to monitor", "correct": false },
+        "C": { "text": "got / monitoring", "correct": false },
+        "D": { "text": "let / monitored", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by an object and the bare infinitive ('make their guests feel'). Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund 'feeling'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'felt'.",
+        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object. Option B is incorrect because 'made' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive",
-        "formula": "Subject + make + object + base verb",
-        "examples": [
-          "The music makes me feel happy."
-        ]
+        "concept": "Have + object + bare infinitive",
+        "formula": "Subject + have + object + base verb",
+        "examples": [ "We had the technician inspect the wiring." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -531,46 +314,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The car was making a strange noise.",
-        "question": "I ___ the mechanic ___ it before our long road trip."
+        "question": "She let her children ___ up late on weekends."
       },
       "options": {
-        "A": {
-          "text": "had / inspect",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to inspect",
-          "correct": true
-        },
-        "C": {
-          "text": "made / inspecting",
-          "correct": false
-        },
-        "D": {
-          "text": "let / inspected",
-          "correct": false
-        }
+        "A": { "text": "stay", "correct": true },
+        "B": { "text": "to stay", "correct": false },
+        "C": { "text": "staying", "correct": false },
+        "D": { "text": "stayed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for arranging a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'inspecting'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'inspected'.",
+        "text": "Option A is correct because 'let' is followed by the bare infinitive. Options B, C, and D are incorrect because 'let' does not take the 'to-infinitive', gerund, or past tense in this structure.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had him check the engine.",
-          "I got him to check the engine."
-        ]
+        "concept": "Let + object + bare infinitive",
+        "formula": "Subject + let + object + base verb",
+        "examples": [ "Let it go.", "They let us stay." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -578,46 +341,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The teacher wanted to encourage independent learning.",
-        "question": "She ___ her students ___ their own research for the project."
+        "question": "The government ___ all citizens ___ their taxes by the end of April."
       },
       "options": {
-        "A": {
-          "text": "had / conduct",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to conduct",
-          "correct": true
-        },
-        "C": {
-          "text": "made / conducting",
-          "correct": false
-        },
-        "D": {
-          "text": "let / conducted",
-          "correct": false
-        }
+        "A": { "text": "makes / file", "correct": true },
+        "B": { "text": "has / to file", "correct": false },
+        "C": { "text": "gets / file", "correct": false },
+        "D": { "text": "lets / to file", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically sound for assigning a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'conducting'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'conducted'.",
+        "text": "Option A is correct because 'make' is used for obligation and is followed by the bare infinitive. Option B is incorrect because 'has' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'gets' requires the 'to-infinitive'. Option D is incorrect because 'lets' requires the bare infinitive.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get + object + verb",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had them do the research.",
-          "I got them to do the research."
-        ]
+        "concept": "Make + object + bare infinitive for obligation",
+        "formula": "Subject + make + object + base verb",
+        "examples": [ "The law makes employers provide safe conditions." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -625,46 +368,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The company policy is very clear on data security.",
-        "question": "It ___ all employees ___ their passwords every three months."
+        "question": "I will have my assistant ___ the meeting minutes."
       },
       "options": {
-        "A": {
-          "text": "requires / to change",
-          "correct": true
-        },
-        "B": {
-          "text": "makes / change",
-          "correct": true
-        },
-        "C": {
-          "text": "has / changing",
-          "correct": false
-        },
-        "D": {
-          "text": "lets / to change",
-          "correct": false
-        }
+        "A": { "text": "take", "correct": true },
+        "B": { "text": "to take", "correct": false },
+        "C": { "text": "taking", "correct": false },
+        "D": { "text": "taken", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'requires + object + to-infinitive' and 'makes + object + bare infinitive' both correctly express a mandatory rule. Option C is incorrect because 'has' requires the bare infinitive or past participle, not the gerund 'changing'. Option D is incorrect because 'lets' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "Option A is correct because the causative 'have' for having someone do something uses the bare infinitive. Options B, C, and D are incorrect because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
-        "concept": "Make/Require for obligation",
-        "formula": "Make + obj + base verb / Require + obj + to-infinitive",
-        "examples": [
-          "The rule makes us wear uniforms.",
-          "The rule requires us to wear uniforms."
-        ]
+        "concept": "Have + object + bare infinitive",
+        "formula": "Subject + have + object + base verb",
+        "examples": [ "I had him call you.", "She had them wait." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -672,46 +395,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The homeowner was renovating the kitchen.",
-        "question": "He ___ a carpenter ___ custom cabinets for the space."
+        "question": "She ___ a professional photographer ___ her paintings last week."
       },
       "options": {
-        "A": {
-          "text": "had / build",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to build",
-          "correct": true
-        },
-        "C": {
-          "text": "made / building",
-          "correct": false
-        },
-        "D": {
-          "text": "let / built",
-          "correct": false
-        }
+        "A": { "text": "had / photograph", "correct": true },
+        "B": { "text": "got / to photograph", "correct": true },
+        "C": { "text": "made / photographing", "correct": false },
+        "D": { "text": "let / to photograph", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are the standard causative forms for hiring someone. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'building'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'built'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly express arranging for a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had him build a desk.",
-          "I got him to build a desk."
-        ]
+        "examples": [ "I had him take the photo.", "I got him to take the photo." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -719,45 +422,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The doctor was concerned about the patient's diet.",
-        "question": "She ___ him ___ his sugar intake immediately."
+        "question": "We need to get the software ___ immediately."
       },
       "options": {
-        "A": {
-          "text": "made / reduce",
-          "correct": true
-        },
-        "B": {
-          "text": "had / to reduce",
-          "correct": false
-        },
-        "C": {
-          "text": "got / reducing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / reduced",
-          "correct": false
-        }
+        "A": { "text": "update", "correct": false },
+        "B": { "text": "to update", "correct": false },
+        "C": { "text": "updated", "correct": true },
+        "D": { "text": "updating", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made him reduce'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'reducing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'reduced'.",
+        "text": "Option C is correct because for a service done to an object, we use 'get + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive. Option D is incorrect because the gerund is not used in this passive causative structure.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive",
-        "formula": "Subject + make + object + base verb",
-        "examples": [
-          "The doctor made him stop smoking."
-        ]
+        "concept": "Get + object + past participle",
+        "formula": "Subject + get + object + past participle",
+        "examples": [ "I got my phone fixed.", "She got her nails done." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -765,46 +449,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The event organizer was overwhelmed with tasks.",
-        "question": "She ___ her volunteers ___ the chairs before the guests arrived."
+        "question": "The project manager ___ a senior developer ___ the architecture."
       },
       "options": {
-        "A": {
-          "text": "had / arrange",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to arrange",
-          "correct": true
-        },
-        "C": {
-          "text": "made / arranging",
-          "correct": false
-        },
-        "D": {
-          "text": "let / arranged",
-          "correct": false
-        }
+        "A": { "text": "had / review", "correct": true },
+        "B": { "text": "got / to review", "correct": true },
+        "C": { "text": "made / reviewing", "correct": false },
+        "D": { "text": "let / reviewed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly describe delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'arranging'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'arranged'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid causative structures for requesting an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
+        "concept": "Have/Get + object + verb",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had them set up the chairs.",
-          "I got them to set up the chairs."
-        ]
+        "examples": [ "She had him check the code.", "She got him to check the code." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -812,46 +476,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The lawyer was preparing for the trial.",
-        "question": "He ___ his paralegal ___ all the relevant documents."
+        "question": "They got the contractor ___ the roof last week."
       },
       "options": {
-        "A": {
-          "text": "had / compile",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to compile",
-          "correct": true
-        },
-        "C": {
-          "text": "made / compiling",
-          "correct": false
-        },
-        "D": {
-          "text": "let / compiled",
-          "correct": false
-        }
+        "A": { "text": "fix", "correct": false },
+        "B": { "text": "to fix", "correct": true },
+        "C": { "text": "fixing", "correct": false },
+        "D": { "text": "fixed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid for assigning a professional task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'compiling'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'compiled'.",
+        "text": "Option B is correct because 'get' meaning to persuade or arrange for someone to do something requires the 'to-infinitive'. Option A is incorrect because 'get' in this active sense does not take the bare infinitive. Options C and D are incorrect because 'get' does not take the gerund or past participle when the object is the doer of the action.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had her compile the data.",
-          "I got her to compile the data."
-        ]
+        "concept": "Get + object + to-infinitive",
+        "formula": "Subject + get + object + to-infinitive",
+        "examples": [ "I got him to agree.", "She got them to sign." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -859,45 +503,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The parents were trying to foster good habits.",
-        "question": "They ___ their children ___ their teeth twice a day."
+        "question": "They always ___ their guests ___ welcome upon arrival."
       },
       "options": {
-        "A": {
-          "text": "make / brush",
-          "correct": true
-        },
-        "B": {
-          "text": "have / to brush",
-          "correct": false
-        },
-        "C": {
-          "text": "get / brushing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / brushed",
-          "correct": false
-        }
+        "A": { "text": "make / feel", "correct": true },
+        "B": { "text": "have / to feel", "correct": false },
+        "C": { "text": "get / feeling", "correct": false },
+        "D": { "text": "let / felt", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive ('make their children brush'). Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund 'brushing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'brushed'.",
+        "text": "Option A is correct because 'make' is followed by an object and the bare infinitive. Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
-        "examples": [
-          "I make my kids eat vegetables."
-        ]
+        "examples": [ "The music makes me feel happy." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -905,46 +530,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The IT department was upgrading the network.",
-        "question": "They ___ an external consultant ___ the system's vulnerabilities."
+        "question": "He had the mechanic ___ the brakes yesterday."
       },
       "options": {
-        "A": {
-          "text": "had / assess",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to assess",
-          "correct": true
-        },
-        "C": {
-          "text": "made / assessing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / assessed",
-          "correct": false
-        }
+        "A": { "text": "check", "correct": true },
+        "B": { "text": "to check", "correct": false },
+        "C": { "text": "checking", "correct": false },
+        "D": { "text": "checked", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are correct for engaging a consultant. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'assessing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'assessed'.",
+        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object. Options B, C, and D are incorrect because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "We had him assess the risk.",
-          "We got him to assess the risk."
-        ]
+        "concept": "Have + object + bare infinitive",
+        "formula": "Subject + have + object + base verb",
+        "examples": [ "I had him check the engine.", "I got him to check the engine." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -952,45 +557,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The director was known for his meticulous attention to detail.",
-        "question": "He ___ the actors ___ the scene multiple times until it was perfect."
+        "question": "She ___ her students ___ their own research for the project."
       },
       "options": {
-        "A": {
-          "text": "made / rehearse",
-          "correct": true
-        },
-        "B": {
-          "text": "had / to rehearse",
-          "correct": false
-        },
-        "C": {
-          "text": "got / rehearsing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / rehearsed",
-          "correct": false
-        }
+        "A": { "text": "had / conduct", "correct": true },
+        "B": { "text": "got / to conduct", "correct": true },
+        "C": { "text": "made / conducting", "correct": false },
+        "D": { "text": "let / conducted", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made the actors rehearse'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'rehearsing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'rehearsed'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically sound for assigning a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive",
-        "formula": "Subject + make + object + base verb",
-        "examples": [
-          "The coach made the team run laps."
-        ]
+        "concept": "Have/Get + object + verb",
+        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
+        "examples": [ "I had them do the research.", "I got them to do the research." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -998,46 +584,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The company was expanding its operations overseas.",
-        "question": "They ___ a local agency ___ the marketing campaign."
+        "question": "The company policy makes all employees ___ their passwords every three months."
       },
       "options": {
-        "A": {
-          "text": "had / manage",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to manage",
-          "correct": true
-        },
-        "C": {
-          "text": "made / managing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / managed",
-          "correct": false
-        }
+        "A": { "text": "change", "correct": true },
+        "B": { "text": "to change", "correct": false },
+        "C": { "text": "changing", "correct": false },
+        "D": { "text": "changed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for hiring an agency. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'managing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'managed'.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive. Options B, C, and D are incorrect because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
-        "concept": "Have/Get causative",
-        "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had them manage the account.",
-          "I got them to manage the account."
-        ]
+        "concept": "Make + object + bare infinitive",
+        "formula": "Subject + make + object + base verb",
+        "examples": [ "The rule makes us wear uniforms." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -1045,46 +611,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The student was struggling with the complex math problem.",
-        "question": "The tutor ___ him ___ the equation step by step."
+        "question": "They ___ a local agency ___ the marketing campaign."
       },
       "options": {
-        "A": {
-          "text": "had / solve",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to solve",
-          "correct": true
-        },
-        "C": {
-          "text": "made / solving",
-          "correct": false
-        },
-        "D": {
-          "text": "let / solved",
-          "correct": false
-        }
+        "A": { "text": "had / manage", "correct": true },
+        "B": { "text": "got / to manage", "correct": true },
+        "C": { "text": "made / managing", "correct": false },
+        "D": { "text": "let / managed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly describe guiding someone to perform an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'solving'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'solved'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for hiring an agency. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had him solve the problem.",
-          "I got him to solve the problem."
-        ]
+        "examples": [ "I had them manage the account.", "I got them to manage the account." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
-        "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -1092,45 +638,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The landlord was strict about property maintenance.",
-        "question": "He ___ the tenants ___ the lawn every week."
+        "question": "I need to get my resume ___ before applying for the job."
       },
       "options": {
-        "A": {
-          "text": "made / mow",
-          "correct": true
-        },
-        "B": {
-          "text": "had / to mow",
-          "correct": false
-        },
-        "C": {
-          "text": "got / mowing",
-          "correct": false
-        },
-        "D": {
-          "text": "let / mowed",
-          "correct": false
-        }
+        "A": { "text": "update", "correct": false },
+        "B": { "text": "to update", "correct": false },
+        "C": { "text": "updated", "correct": true },
+        "D": { "text": "updating", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made the tenants mow'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'mowing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'mowed'.",
+        "text": "Option C is correct because for a service done to an object, we use 'get + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive. Option D is incorrect because the gerund is not used in this passive causative structure.",
         "topic": "Causative Verbs",
-        "concept": "Make + object + bare infinitive",
-        "formula": "Subject + make + object + base verb",
-        "examples": [
-          "The rules make us clean up."
-        ]
+        "concept": "Get + object + past participle",
+        "formula": "Subject + get + object + past participle",
+        "examples": [ "I got my hair styled.", "We got the room cleaned." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 2,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -1138,46 +665,26 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct causative form(s) to complete the sentence.",
-        "passage": "The editor was reviewing the manuscript.",
         "question": "She ___ the author ___ several chapters for clarity."
       },
       "options": {
-        "A": {
-          "text": "had / rewrite",
-          "correct": true
-        },
-        "B": {
-          "text": "got / to rewrite",
-          "correct": true
-        },
-        "C": {
-          "text": "made / rewriting",
-          "correct": false
-        },
-        "D": {
-          "text": "let / rewritten",
-          "correct": false
-        }
+        "A": { "text": "had / rewrite", "correct": true },
+        "B": { "text": "got / to rewrite", "correct": true },
+        "C": { "text": "made / rewriting", "correct": false },
+        "D": { "text": "let / rewritten", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are valid for requesting revisions. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'rewriting'. Option D is incorrect because 'let' requires the bare infinitive, not the past participle 'rewritten'.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are valid for requesting revisions. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past participle.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
-        "examples": [
-          "I had him rewrite the intro.",
-          "I got him to rewrite the intro."
-        ]
+        "examples": [ "I had him rewrite the intro.", "I got him to rewrite the intro." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 30,
-          "normal": 60,
-          "easy": 90
-        }
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
       }
     },
     {
@@ -1187,55 +694,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The manager ",
-          "clickable": false
-        },
-        {
-          "text": "had the report ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "by the intern ",
-          "clickable": false
-        },
-        {
-          "text": "to write ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "written"
-          ]
-        },
-        {
-          "text": "before the meeting.",
-          "clickable": false
-        },
-        {
-          "text": "Please review.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The manager ", "clickable": false },
+        { "text": "had the report ", "clickable": true, "isError": false },
+        { "text": "by the intern ", "clickable": false },
+        { "text": "to write ", "clickable": true, "isError": true, "correctAnswers": [ "written" ] },
+        { "text": "before the meeting.", "clickable": false },
+        { "text": "Please review.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: written. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'written'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1245,55 +722,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "We finally ",
-          "clickable": false
-        },
-        {
-          "text": "got the plumber ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "after several days ",
-          "clickable": false
-        },
-        {
-          "text": "fixing it ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "to fix it"
-          ]
-        },
-        {
-          "text": "yesterday.",
-          "clickable": false
-        },
-        {
-          "text": "Works now.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "We finally ", "clickable": false },
+        { "text": "got the plumber ", "clickable": true, "isError": false },
+        { "text": "after several days ", "clickable": false },
+        { "text": "fixing it ", "clickable": true, "isError": true, "correctAnswers": [ "to fix it" ] },
+        { "text": "yesterday.", "clickable": false },
+        { "text": "Works now.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: to fix it. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'to fix it'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
-        "examples": [
-          "Correct usage example for Get + object + to-infinitive."
-        ]
+        "examples": [ "Correct usage example for Get + object + to-infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1303,55 +750,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The strict coach ",
-          "clickable": false
-        },
-        {
-          "text": "made the players ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "around the field ",
-          "clickable": false
-        },
-        {
-          "text": "to run ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "run"
-          ]
-        },
-        {
-          "text": "as punishment.",
-          "clickable": false
-        },
-        {
-          "text": "So exhausted.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The strict coach ", "clickable": false },
+        { "text": "made the players ", "clickable": true, "isError": false },
+        { "text": "around the field ", "clickable": false },
+        { "text": "to run ", "clickable": true, "isError": true, "correctAnswers": [ "run" ] },
+        { "text": "as punishment.", "clickable": false },
+        { "text": "So exhausted.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: run. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'run'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1361,55 +778,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "I need to ",
-          "clickable": false
-        },
-        {
-          "text": "have my computer ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "before the deadline ",
-          "clickable": false
-        },
-        {
-          "text": "to repair ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "repaired"
-          ]
-        },
-        {
-          "text": "tomorrow.",
-          "clickable": false
-        },
-        {
-          "text": "Quite broken.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "I need to ", "clickable": false },
+        { "text": "have my computer ", "clickable": true, "isError": false },
+        { "text": "before the deadline ", "clickable": false },
+        { "text": "to repair ", "clickable": true, "isError": true, "correctAnswers": [ "repaired" ] },
+        { "text": "tomorrow.", "clickable": false },
+        { "text": "Quite broken.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: repaired. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'repaired'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1419,55 +806,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The generous host ",
-          "clickable": false
-        },
-        {
-          "text": "let the guests ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "for the entire weekend ",
-          "clickable": false
-        },
-        {
-          "text": "to stay ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "stay"
-          ]
-        },
-        {
-          "text": "without charge.",
-          "clickable": false
-        },
-        {
-          "text": "Very grateful.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The generous host ", "clickable": false },
+        { "text": "let the guests ", "clickable": true, "isError": false },
+        { "text": "for the entire weekend ", "clickable": false },
+        { "text": "to stay ", "clickable": true, "isError": true, "correctAnswers": [ "stay" ] },
+        { "text": "without charge.", "clickable": false },
+        { "text": "Very grateful.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: stay. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'stay'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1477,55 +834,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "She managed to ",
-          "clickable": false
-        },
-        {
-          "text": "get her brother ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "with the heavy furniture ",
-          "clickable": false
-        },
-        {
-          "text": "helping her ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "to help"
-          ]
-        },
-        {
-          "text": "yesterday.",
-          "clickable": false
-        },
-        {
-          "text": "Quite strong.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "She managed to ", "clickable": false },
+        { "text": "get her brother ", "clickable": true, "isError": false },
+        { "text": "with the heavy furniture ", "clickable": false },
+        { "text": "helping her ", "clickable": true, "isError": true, "correctAnswers": [ "to help" ] },
+        { "text": "yesterday.", "clickable": false },
+        { "text": "Quite strong.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: to help. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'to help'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
-        "examples": [
-          "Correct usage example for Get + object + to-infinitive."
-        ]
+        "examples": [ "Correct usage example for Get + object + to-infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1535,55 +862,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The company policy ",
-          "clickable": false
-        },
-        {
-          "text": "makes all employees ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "mandatory safety training ",
-          "clickable": false
-        },
-        {
-          "text": "attending the ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "attend"
-          ]
-        },
-        {
-          "text": "every year.",
-          "clickable": false
-        },
-        {
-          "text": "Required now.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The company policy ", "clickable": false },
+        { "text": "makes all employees ", "clickable": true, "isError": false },
+        { "text": "mandatory safety training ", "clickable": false },
+        { "text": "attending the ", "clickable": true, "isError": true, "correctAnswers": [ "attend" ] },
+        { "text": "every year.", "clickable": false },
+        { "text": "Required now.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: attend. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'attend'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1593,55 +890,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "We should ",
-          "clickable": false
-        },
-        {
-          "text": "have the contract ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "by a lawyer ",
-          "clickable": false
-        },
-        {
-          "text": "to review ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "reviewed"
-          ]
-        },
-        {
-          "text": "before signing.",
-          "clickable": false
-        },
-        {
-          "text": "Very complex.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "We should ", "clickable": false },
+        { "text": "have the contract ", "clickable": true, "isError": false },
+        { "text": "by a lawyer ", "clickable": false },
+        { "text": "to review ", "clickable": true, "isError": true, "correctAnswers": [ "reviewed" ] },
+        { "text": "before signing.", "clickable": false },
+        { "text": "Very complex.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: reviewed. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'reviewed'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1651,55 +918,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The kind teacher ",
-          "clickable": false
-        },
-        {
-          "text": "let the students ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "class ten minutes ",
-          "clickable": false
-        },
-        {
-          "text": "to leave ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "leave"
-          ]
-        },
-        {
-          "text": "before the bell.",
-          "clickable": false
-        },
-        {
-          "text": "So happy.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The kind teacher ", "clickable": false },
+        { "text": "let the students ", "clickable": true, "isError": false },
+        { "text": "class ten minutes ", "clickable": false },
+        { "text": "to leave ", "clickable": true, "isError": true, "correctAnswers": [ "leave" ] },
+        { "text": "before the bell.", "clickable": false },
+        { "text": "So happy.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: leave. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'leave'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1709,55 +946,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "He finally ",
-          "clickable": false
-        },
-        {
-          "text": "got the software ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "on his new laptop ",
-          "clickable": false
-        },
-        {
-          "text": "to install ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "installed"
-          ]
-        },
-        {
-          "text": "yesterday.",
-          "clickable": false
-        },
-        {
-          "text": "Runs smoothly.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "He finally ", "clickable": false },
+        { "text": "got the software ", "clickable": true, "isError": false },
+        { "text": "on his new laptop ", "clickable": false },
+        { "text": "to install ", "clickable": true, "isError": true, "correctAnswers": [ "installed" ] },
+        { "text": "yesterday.", "clickable": false },
+        { "text": "Runs smoothly.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: installed. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'installed'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1767,55 +974,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The demanding boss ",
-          "clickable": false
-        },
-        {
-          "text": "made his assistant ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "through the entire holiday ",
-          "clickable": false
-        },
-        {
-          "text": "to work ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "work"
-          ]
-        },
-        {
-          "text": "last weekend.",
-          "clickable": false
-        },
-        {
-          "text": "Quite upset.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The demanding boss ", "clickable": false },
+        { "text": "made his assistant ", "clickable": true, "isError": false },
+        { "text": "through the entire holiday ", "clickable": false },
+        { "text": "to work ", "clickable": true, "isError": true, "correctAnswers": [ "work" ] },
+        { "text": "last weekend.", "clickable": false },
+        { "text": "Quite upset.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: work. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'work'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1825,55 +1002,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "I need to ",
-          "clickable": false
-        },
-        {
-          "text": "get my resume ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "before applying for ",
-          "clickable": false
-        },
-        {
-          "text": "to update ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "updated"
-          ]
-        },
-        {
-          "text": "the job.",
-          "clickable": false
-        },
-        {
-          "text": "Very outdated.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "I need to ", "clickable": false },
+        { "text": "get my resume ", "clickable": true, "isError": false },
+        { "text": "before applying for ", "clickable": false },
+        { "text": "to update ", "clickable": true, "isError": true, "correctAnswers": [ "updated" ] },
+        { "text": "the job.", "clickable": false },
+        { "text": "Very outdated.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: updated. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'updated'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1883,55 +1030,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The supportive mentor ",
-          "clickable": false
-        },
-        {
-          "text": "had the student ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "his findings to ",
-          "clickable": false
-        },
-        {
-          "text": "to present ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "present"
-          ]
-        },
-        {
-          "text": "the entire board.",
-          "clickable": false
-        },
-        {
-          "text": "Did well.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The supportive mentor ", "clickable": false },
+        { "text": "had the student ", "clickable": true, "isError": false },
+        { "text": "his findings to ", "clickable": false },
+        { "text": "to present ", "clickable": true, "isError": true, "correctAnswers": [ "present" ] },
+        { "text": "the entire board.", "clickable": false },
+        { "text": "Did well.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: present. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'present'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1941,55 +1058,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "We managed to ",
-          "clickable": false
-        },
-        {
-          "text": "get the committee ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "budget increase after ",
-          "clickable": false
-        },
-        {
-          "text": "approving the ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "to approve"
-          ]
-        },
-        {
-          "text": "much debate.",
-          "clickable": false
-        },
-        {
-          "text": "Got approved.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "We managed to ", "clickable": false },
+        { "text": "get the committee ", "clickable": true, "isError": false },
+        { "text": "budget increase after ", "clickable": false },
+        { "text": "approving the ", "clickable": true, "isError": true, "correctAnswers": [ "to approve" ] },
+        { "text": "much debate.", "clickable": false },
+        { "text": "Got approved.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: to approve. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'to approve'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
-        "examples": [
-          "Correct usage example for Get + object + to-infinitive."
-        ]
+        "examples": [ "Correct usage example for Get + object + to-infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -1999,55 +1086,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The new regulations ",
-          "clickable": false
-        },
-        {
-          "text": "make all drivers ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "seatbelts at all times ",
-          "clickable": false
-        },
-        {
-          "text": "to wear ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "wear"
-          ]
-        },
-        {
-          "text": "while driving.",
-          "clickable": false
-        },
-        {
-          "text": "The law.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The new regulations ", "clickable": false },
+        { "text": "make all drivers ", "clickable": true, "isError": false },
+        { "text": "seatbelts at all times ", "clickable": false },
+        { "text": "to wear ", "clickable": true, "isError": true, "correctAnswers": [ "wear" ] },
+        { "text": "while driving.", "clickable": false },
+        { "text": "The law.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: wear. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'wear'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2057,55 +1114,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "She decided to ",
-          "clickable": false
-        },
-        {
-          "text": "have her wedding ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "by a professional coordinator ",
-          "clickable": false
-        },
-        {
-          "text": "to plan ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "planned"
-          ]
-        },
-        {
-          "text": "this year.",
-          "clickable": false
-        },
-        {
-          "text": "Quite perfect.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "She decided to ", "clickable": false },
+        { "text": "have her wedding ", "clickable": true, "isError": false },
+        { "text": "by a professional coordinator ", "clickable": false },
+        { "text": "to plan ", "clickable": true, "isError": true, "correctAnswers": [ "planned" ] },
+        { "text": "this year.", "clickable": false },
+        { "text": "Quite perfect.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: planned. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'planned'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2115,55 +1142,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The relaxed parent ",
-          "clickable": false
-        },
-        {
-          "text": "let the children ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "in the backyard ",
-          "clickable": false
-        },
-        {
-          "text": "to play ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "play"
-          ]
-        },
-        {
-          "text": "until sunset.",
-          "clickable": false
-        },
-        {
-          "text": "Had fun.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The relaxed parent ", "clickable": false },
+        { "text": "let the children ", "clickable": true, "isError": false },
+        { "text": "in the backyard ", "clickable": false },
+        { "text": "to play ", "clickable": true, "isError": true, "correctAnswers": [ "play" ] },
+        { "text": "until sunset.", "clickable": false },
+        { "text": "Had fun.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: play. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'play'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2173,55 +1170,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "We need to ",
-          "clickable": false
-        },
-        {
-          "text": "get the documents ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "by a certified agency ",
-          "clickable": false
-        },
-        {
-          "text": "to translate ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "translated"
-          ]
-        },
-        {
-          "text": "before submission.",
-          "clickable": false
-        },
-        {
-          "text": "Quite mandatory.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "We need to ", "clickable": false },
+        { "text": "get the documents ", "clickable": true, "isError": false },
+        { "text": "by a certified agency ", "clickable": false },
+        { "text": "to translate ", "clickable": true, "isError": true, "correctAnswers": [ "translated" ] },
+        { "text": "before submission.", "clickable": false },
+        { "text": "Quite mandatory.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: translated. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'translated'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2231,55 +1198,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The experienced guide ",
-          "clickable": false
-        },
-        {
-          "text": "had the tourists ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "the marked trail ",
-          "clickable": false
-        },
-        {
-          "text": "to follow ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "follow"
-          ]
-        },
-        {
-          "text": "for their safety.",
-          "clickable": false
-        },
-        {
-          "text": "Very dangerous.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The experienced guide ", "clickable": false },
+        { "text": "had the tourists ", "clickable": true, "isError": false },
+        { "text": "the marked trail ", "clickable": false },
+        { "text": "to follow ", "clickable": true, "isError": true, "correctAnswers": [ "follow" ] },
+        { "text": "for their safety.", "clickable": false },
+        { "text": "Very dangerous.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: follow. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'follow'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2289,55 +1226,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The persuasive speaker ",
-          "clickable": false
-        },
-        {
-          "text": "got the audience ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "the first five minutes ",
-          "clickable": false
-        },
-        {
-          "text": "clapping within ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "to clap"
-          ]
-        },
-        {
-          "text": "of the talk.",
-          "clickable": false
-        },
-        {
-          "text": "So amazing.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The persuasive speaker ", "clickable": false },
+        { "text": "got the audience ", "clickable": true, "isError": false },
+        { "text": "the first five minutes ", "clickable": false },
+        { "text": "clapping within ", "clickable": true, "isError": true, "correctAnswers": [ "to clap" ] },
+        { "text": "of the talk.", "clickable": false },
+        { "text": "So amazing.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: to clap. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'to clap'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
-        "examples": [
-          "Correct usage example for Get + object + to-infinitive."
-        ]
+        "examples": [ "Correct usage example for Get + object + to-infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2347,55 +1254,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The strict rules ",
-          "clickable": false
-        },
-        {
-          "text": "make all visitors ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "at the front desk ",
-          "clickable": false
-        },
-        {
-          "text": "to register ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "register"
-          ]
-        },
-        {
-          "text": "upon arrival.",
-          "clickable": false
-        },
-        {
-          "text": "No exceptions.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The strict rules ", "clickable": false },
+        { "text": "make all visitors ", "clickable": true, "isError": false },
+        { "text": "at the front desk ", "clickable": false },
+        { "text": "to register ", "clickable": true, "isError": true, "correctAnswers": [ "register" ] },
+        { "text": "upon arrival.", "clickable": false },
+        { "text": "No exceptions.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: register. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'register'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2405,55 +1282,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "I should ",
-          "clickable": false
-        },
-        {
-          "text": "have my eyes ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "by an optometrist ",
-          "clickable": false
-        },
-        {
-          "text": "to test ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "tested"
-          ]
-        },
-        {
-          "text": "once a year.",
-          "clickable": false
-        },
-        {
-          "text": "Very important.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "I should ", "clickable": false },
+        { "text": "have my eyes ", "clickable": true, "isError": false },
+        { "text": "by an optometrist ", "clickable": false },
+        { "text": "to test ", "clickable": true, "isError": true, "correctAnswers": [ "tested" ] },
+        { "text": "once a year.", "clickable": false },
+        { "text": "Very important.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: tested. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'tested'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
-        "examples": [
-          "Correct usage example for Have/Get + object + past participle."
-        ]
+        "examples": [ "Correct usage example for Have/Get + object + past participle." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2463,55 +1310,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The generous friend ",
-          "clickable": false
-        },
-        {
-          "text": "let me ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "her car for ",
-          "clickable": false
-        },
-        {
-          "text": "to borrow ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "borrow"
-          ]
-        },
-        {
-          "text": "the entire weekend.",
-          "clickable": false
-        },
-        {
-          "text": "Appreciated it.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The generous friend ", "clickable": false },
+        { "text": "let me ", "clickable": true, "isError": false },
+        { "text": "her car for ", "clickable": false },
+        { "text": "to borrow ", "clickable": true, "isError": true, "correctAnswers": [ "borrow" ] },
+        { "text": "the entire weekend.", "clickable": false },
+        { "text": "Appreciated it.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: borrow. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'borrow'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2521,55 +1338,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "We finally ",
-          "clickable": false
-        },
-        {
-          "text": "got the contractor ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "renovation before ",
-          "clickable": false
-        },
-        {
-          "text": "finishing the ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "to finish"
-          ]
-        },
-        {
-          "text": "the winter season.",
-          "clickable": false
-        },
-        {
-          "text": "So cold.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "We finally ", "clickable": false },
+        { "text": "got the contractor ", "clickable": true, "isError": false },
+        { "text": "renovation before ", "clickable": false },
+        { "text": "finishing the ", "clickable": true, "isError": true, "correctAnswers": [ "to finish" ] },
+        { "text": "the winter season.", "clickable": false },
+        { "text": "So cold.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: to finish. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'to finish'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
-        "examples": [
-          "Correct usage example for Get + object + to-infinitive."
-        ]
+        "examples": [ "Correct usage example for Get + object + to-infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     },
     {
@@ -2579,55 +1366,25 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        {
-          "text": "The project lead ",
-          "clickable": false
-        },
-        {
-          "text": "had the team ",
-          "clickable": true,
-          "isError": false
-        },
-        {
-          "text": "their reports by ",
-          "clickable": false
-        },
-        {
-          "text": "to submit ",
-          "clickable": true,
-          "isError": true,
-          "correctAnswers": [
-            "submit"
-          ]
-        },
-        {
-          "text": "Friday afternoon.",
-          "clickable": false
-        },
-        {
-          "text": "Deadline passed.",
-          "clickable": true,
-          "isError": false
-        }
+        { "text": "The project lead ", "clickable": false },
+        { "text": "had the team ", "clickable": true, "isError": false },
+        { "text": "their reports by ", "clickable": false },
+        { "text": "to submit ", "clickable": true, "isError": true, "correctAnswers": [ "submit" ] },
+        { "text": "Friday afternoon.", "clickable": false },
+        { "text": "Deadline passed.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form(s) should be: submit. This follows the standard causative verb structure.",
+        "text": "The correct form should be: 'submit'. This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
-        "examples": [
-          "Correct usage example for Make/Let/Have + object + bare infinitive."
-        ]
+        "examples": [ "Correct usage example for Make/Let/Have + object + bare infinitive." ]
       },
       "config": {
         "show_answer": true,
         "show_explanation": true,
         "level": 3,
-        "time_in_seconds": {
-          "fast": 45,
-          "normal": 90,
-          "easy": 120
-        }
+        "time_in_seconds": { "fast": 45, "normal": 90, "easy": 120 }
       }
     }
   ]
