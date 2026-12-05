@@ -657,6 +657,7 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 }
 
 .link-split-wipe:hover,
+.link-split-wipe[aria-pressed="true"],
 .link-split-wipe:focus-visible {
   background-position: 0% 0;
   border-bottom-color: #ea580c;
