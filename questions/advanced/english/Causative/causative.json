@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "English Causative Verbs Test (B2-C2)",
+    "title": "English Causative Verbs (B2-C2)",
     "description": "A comprehensive assessment of English causative verbs including have, get, make, let, and help.",
     "info": "This test evaluates your understanding of causative structures at Intermediate to Advanced levels. Pay attention to verb forms, object placement, and passive causative constructions.",
     "author": "Qwen3.7",
@@ -39,7 +39,7 @@
         }
       },
       "explanation": {
-        "text": "The causative 'have' is followed by an object and the bare infinitive (base form of the verb). 'Has the gardeners mow' is the correct structure.",
+        "text": "Option B is correct because the causative 'have' is followed by an object and the bare infinitive ('has the gardeners mow'). Option A is incorrect because 'have' does not take the 'to-infinitive' in active causative structures. Option C is incorrect because 'get' requires the 'to-infinitive' ('gets the gardeners to mow'). Option D is incorrect because 'make' requires the bare infinitive, not the gerund ('makes the gardeners mow').",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have/has/had + object + base verb",
@@ -86,7 +86,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had' and 'got' can be used in the causative sense with a past participle to indicate that someone arranged for a service to be done by another person.",
+        "text": "Options A and B are correct because both 'have' and 'get' can be used in the passive causative sense with a past participle ('had/got the roof repaired') to indicate arranging for a service. Option C is incorrect because 'make' implies forcing someone to do something and takes the bare infinitive, which does not fit the passive service context here. Option D is incorrect because 'let' means to allow and does not form a passive causative structure with a past participle.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -133,7 +133,7 @@
         }
       },
       "explanation": {
-        "text": "The causative 'make' is followed by an object and the bare infinitive. 'Made his students write' is the correct form.",
+        "text": "Option B is correct because the causative 'make' is followed by an object and the bare infinitive ('made his students write'). Option A is incorrect because 'make' never takes the 'to-infinitive' in the active voice. Option C is incorrect because 'have' also requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'wrote'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make/makes/made + object + base verb",
@@ -180,7 +180,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'have + object + bare infinitive' and 'get + object + to-infinitive' are correct causative structures for arranging an action.",
+        "text": "Options A and B are correct because 'have + object + bare infinitive' ('have the IT department investigate') and 'get + object + to-infinitive' ('get the IT department to investigate') are both valid causative structures for arranging an action. Option C is incorrect because 'make' requires the bare infinitive, not the gerund 'investigating'. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Have vs. Get causative structures",
         "formula": "Have + obj + base verb OR Get + obj + to-infinitive",
@@ -227,7 +227,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'make' (force/require) and 'let' (allow) are followed by an object and the bare infinitive. Both fit the context of teaching responsibility.",
+        "text": "Options A and B are correct because both 'make' (require) and 'let' (allow) are followed by an object and the bare infinitive ('make/let their children clean'). Option C is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'get' requires the 'to-infinitive', not the gerund 'cleaning'.",
         "topic": "Causative Verbs",
         "concept": "Make/Let + object + bare infinitive",
         "formula": "Subject + make/let + object + base verb",
@@ -274,7 +274,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'preparing'. Option D is incorrect because 'let' requires the bare infinitive, not the past participle 'prepared'.",
         "topic": "Causative Verbs",
         "concept": "Delegating with Have and Get",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -321,7 +321,7 @@
         }
       },
       "explanation": {
-        "text": "The causative 'have' takes the bare infinitive after the object. 'Had the security guards monitor' is correct.",
+        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object ('had the security guards monitor'). Option B is incorrect because 'made' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'monitoring'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'monitored'.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have + object + base verb",
@@ -367,7 +367,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is used for obligation or requirement and is followed by the bare infinitive. 'Makes all citizens file' is correct.",
+        "text": "Option A is correct because 'make' is used for obligation and is followed by the bare infinitive ('makes all citizens file'). Option B is incorrect because 'has' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'gets' requires the 'to-infinitive', not the bare infinitive. Option D is incorrect because 'lets' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive for obligation",
         "formula": "Subject + make + object + base verb",
@@ -413,7 +413,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' correctly express arranging for a service.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly express arranging for a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'photographing'. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -460,7 +460,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are both valid causative structures for requesting an action.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid causative structures for requesting an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'reviewing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'reviewed'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + verb",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -507,7 +507,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is followed by an object and the bare infinitive. 'Make their guests feel' is the correct causative structure.",
+        "text": "Option A is correct because 'make' is followed by an object and the bare infinitive ('make their guests feel'). Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund 'feeling'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'felt'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -553,7 +553,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' are correct for arranging a service.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for arranging a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'inspecting'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'inspected'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -600,7 +600,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are both grammatically sound for assigning or arranging a task.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically sound for assigning a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'conducting'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'conducted'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + verb",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -647,7 +647,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'requires + object + to-infinitive' and 'makes + object + bare infinitive' correctly express a mandatory rule.",
+        "text": "Options A and B are correct because 'requires + object + to-infinitive' and 'makes + object + bare infinitive' both correctly express a mandatory rule. Option C is incorrect because 'has' requires the bare infinitive or past participle, not the gerund 'changing'. Option D is incorrect because 'lets' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Make/Require for obligation",
         "formula": "Make + obj + base verb / Require + obj + to-infinitive",
@@ -694,7 +694,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are the standard causative forms for hiring someone to do a job.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are the standard causative forms for hiring someone. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'building'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'built'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -741,7 +741,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is followed by the bare infinitive. 'Made him reduce' is the correct causative structure for a strong recommendation or order.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made him reduce'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'reducing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'reduced'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -787,7 +787,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' correctly describe delegating a task to volunteers.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly describe delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'arranging'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'arranged'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -834,7 +834,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are both valid for assigning a professional task.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid for assigning a professional task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'compiling'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'compiled'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -881,7 +881,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is followed by the bare infinitive. 'Make their children brush' is the correct causative form for enforcing a habit.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive ('make their children brush'). Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund 'brushing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'brushed'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -927,7 +927,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' are correct for engaging a consultant.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are correct for engaging a consultant. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'assessing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'assessed'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -974,7 +974,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is followed by the bare infinitive. 'Made the actors rehearse' correctly expresses forcing or requiring an action.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made the actors rehearse'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'rehearsing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'rehearsed'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -1020,7 +1020,7 @@
         }
       },
       "explanation": {
-        "text": "'Had + object + base verb' and 'got + object + to-infinitive' are both correct for hiring an agency to handle a task.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for hiring an agency. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'managing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'managed'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -1067,7 +1067,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' correctly describe guiding someone to perform an action.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly describe guiding someone to perform an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'solving'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'solved'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -1114,7 +1114,7 @@
         }
       },
       "explanation": {
-        "text": "'Make' is followed by the bare infinitive. 'Made the tenants mow' is the correct causative structure for a requirement.",
+        "text": "Option A is correct because 'make' is followed by the bare infinitive ('made the tenants mow'). Option B is incorrect because 'had' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund 'mowing'. Option D is incorrect because 'let' requires the bare infinitive, not the past tense 'mowed'.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -1160,7 +1160,7 @@
         }
       },
       "explanation": {
-        "text": "Both 'had + object + base verb' and 'got + object + to-infinitive' are valid for requesting revisions.",
+        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are valid for requesting revisions. Option C is incorrect because 'made' requires the bare infinitive, not the gerund 'rewriting'. Option D is incorrect because 'let' requires the bare infinitive, not the past participle 'rewritten'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
