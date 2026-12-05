@@ -101,8 +101,8 @@ body {
 
 /* ---------- Buttons ---------- */
 .btn {
-  font: inherit; font-weight: 600;
-  padding: .65rem 1.1rem;
+  font: inherit; font-weight: 500;
+  padding: .4rem .8rem;
   border: 0; border-radius: var(--radius);
   background: var(--accent); color: var(--accent-ink);
   cursor: pointer;
