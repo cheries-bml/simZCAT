@@ -653,10 +653,12 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
   margin-right: 0.2rem;
   text-decoration: none;
   border: none;
-  border-bottom: var(--clickable-border-bottom);
   background-image: var(--clickable-background-image);
   background-size: 200% 100%;
-  background-position: 100% 0;
+  /*background-position: 100% 0;*/
+  /*border-bottom: var(--clickable-border-bottom);*/
+  background-position: 0% 0;
+  border-bottom: none;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -667,7 +669,7 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .link-split-wipe[aria-pressed="true"],
 .link-split-wipe:focus-visible {
   background-position: 0% 0;
-  border-bottom-color: #ea580c;
+  border-bottom-color: var(--clickable-border-bottom);
 }
 
 .link-split-wipe.is-ok {
