@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "English Causative Verbs (B2-C2)",
+    "title": "English Causative Verbs",
     "description": "A comprehensive assessment of English causative verbs including have, get, make, let, and help.",
     "info": "This test evaluates your understanding of causative structures at Intermediate to Advanced levels. Pay attention to verb forms, object placement, and passive causative constructions.",
     "author": "Qwen3.7",
@@ -26,7 +26,7 @@
         "D": { "text": "makes / mowing", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because the causative 'have' is followed by an object and the bare infinitive ('has the gardeners mow'). Option A is incorrect because 'have' does not take the 'to-infinitive' in active causative structures. Option C is incorrect because 'get' requires the 'to-infinitive' ('gets the gardeners to mow'). Option D is incorrect because 'make' requires the bare infinitive, not the gerund.",
+        "text": "<b>Option B is correct</b> because the causative 'have' is followed by an object and the bare infinitive ('has the gardeners mow').<br><br><b>Option A is incorrect</b> because 'have' does not take the 'to-infinitive' in active causative structures.<br><br><b>Option C is incorrect</b> because 'get' requires the 'to-infinitive' ('gets the gardeners to mow').<br><br><b>Option D is incorrect</b> because 'make' requires the bare infinitive, not the gerund.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have/has/had + object + base verb",
@@ -53,7 +53,7 @@
         "D": { "text": "repairing", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because 'get + object + past participle' is used when arranging for a service to be done to an object. Options A and C are incorrect because 'get' in this passive causative sense requires the past participle, not the base form or to-infinitive. Option D is incorrect because the gerund is not used in this causative structure.",
+        "text": "<b>Option B is correct</b> because 'get + object + past participle' is used when arranging for a service to be done to an object.<br><br><b>Options A and C are incorrect</b> because 'get' in this passive causative sense requires the past participle, not the base form or to-infinitive.<br><br><b>Option D is incorrect</b> because the gerund is not used in this causative structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + past participle",
         "formula": "Subject + get + object + past participle",
@@ -80,7 +80,7 @@
         "D": { "text": "let / repaired", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because both 'have' and 'get' can be used in the passive causative sense with a past participle to indicate arranging for a service. Option C is incorrect because 'make' implies forcing someone and takes the bare infinitive, which does not fit this passive service context. Option D is incorrect because 'let' means to allow and does not form a passive causative structure.",
+        "text": "<b>Options A and B are correct</b> because both 'have' and 'get' can be used in the passive causative sense with a past participle to indicate arranging for a service.<br><br><b>Option C is incorrect</b> because 'make' implies forcing someone and takes the bare infinitive, which does not fit this passive service context.<br><br><b>Option D is incorrect</b> because 'let' means to allow and does not form a passive causative structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -107,7 +107,7 @@
         "D": { "text": "written", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because the causative 'make' is followed by an object and the bare infinitive. Option A is incorrect because 'make' never takes the 'to-infinitive' in the active voice. Options C and D are incorrect because 'make' does not take the gerund or past participle in this active causative structure.",
+        "text": "<b>Option B is correct</b> because the causative 'make' is followed by an object and the bare infinitive.<br><br><b>Option A is incorrect</b> because 'make' never takes the 'to-infinitive' in the active voice.<br><br><b>Options C and D are incorrect</b> because 'make' does not take the gerund or past participle in this active causative structure.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make/makes/made + object + base verb",
@@ -134,7 +134,7 @@
         "D": { "text": "let / to investigate", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'have + object + bare infinitive' and 'get + object + to-infinitive' are both valid causative structures for arranging an action. Option C is incorrect because 'make' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "<b>Options A and B are correct</b> because 'have + object + bare infinitive' and 'get + object + to-infinitive' are both valid causative structures for arranging an action.<br><br><b>Option C is incorrect</b> because 'make' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Have vs. Get causative structures",
         "formula": "Have + obj + base verb OR Get + obj + to-infinitive",
@@ -161,7 +161,7 @@
         "D": { "text": "paid", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because 'let' is followed by an object and the bare infinitive. Options A, C, and D are incorrect because 'let' never takes the 'to-infinitive', gerund, or past participle in this structure.",
+        "text": "<b>Option B is correct</b> because 'let' is followed by an object and the bare infinitive.<br><br><b>Options A, C, and D are incorrect</b> because 'let' never takes the 'to-infinitive', gerund, or past participle in this structure.",
         "topic": "Causative Verbs",
         "concept": "Let + object + bare infinitive",
         "formula": "Subject + let + object + base verb",
@@ -188,7 +188,7 @@
         "D": { "text": "get / cleaning", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because both 'make' (require) and 'let' (allow) are followed by an object and the bare infinitive. Option C is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option D is incorrect because 'get' requires the 'to-infinitive', not the gerund.",
+        "text": "<b>Options A and B are correct</b> because both 'make' (require) and 'let' (allow) are followed by an object and the bare infinitive.<br><br><b>Option C is incorrect</b> because 'have' requires the bare infinitive, not the 'to-infinitive'.<br><br><b>Option D is incorrect</b> because 'get' requires the 'to-infinitive', not the gerund.",
         "topic": "Causative Verbs",
         "concept": "Make/Let + object + bare infinitive",
         "formula": "Subject + make/let + object + base verb",
@@ -215,7 +215,7 @@
         "D": { "text": "reviewing", "correct": false }
       },
       "explanation": {
-        "text": "Option C is correct because for a service performed on an object, we use 'have + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive, which do not fit the passive causative structure. Option D is incorrect because the gerund is not used here.",
+        "text": "<b>Option C is correct</b> because for a service performed on an object, we use 'have + object + past participle'.<br><br><b>Options A and B are incorrect</b> because they use the base form and to-infinitive, which do not fit the passive causative structure.<br><br><b>Option D is incorrect</b> because the gerund is not used here.",
         "topic": "Causative Verbs",
         "concept": "Have + object + past participle",
         "formula": "Subject + have + object + past participle",
@@ -242,7 +242,7 @@
         "D": { "text": "let / prepared", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past participle.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically correct causative forms for delegating a task.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past participle.",
         "topic": "Causative Verbs",
         "concept": "Delegating with Have and Get",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -269,7 +269,7 @@
         "D": { "text": "worked", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive. Options B, C, and D are incorrect because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past tense/participle.",
+        "text": "<b>Option A is correct</b> because 'make' is followed by the bare infinitive.<br><br><b>Options B, C, and D are incorrect</b> because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past tense/participle.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -296,7 +296,7 @@
         "D": { "text": "let / monitored", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object. Option B is incorrect because 'made' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'got' requires the 'to-infinitive', not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
+        "text": "<b>Option A is correct</b> because the causative 'have' takes the bare infinitive after the object.<br><br><b>Option B is incorrect</b> because 'made' requires the bare infinitive, not the 'to-infinitive'.<br><br><b>Option C is incorrect</b> because 'got' requires the 'to-infinitive', not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have + object + base verb",
@@ -323,7 +323,7 @@
         "D": { "text": "stayed", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'let' is followed by the bare infinitive. Options B, C, and D are incorrect because 'let' does not take the 'to-infinitive', gerund, or past tense in this structure.",
+        "text": "<b>Option A is correct</b> because 'let' is followed by the bare infinitive.<br><br><b>Options B, C, and D are incorrect</b> because 'let' does not take the 'to-infinitive', gerund, or past tense in this structure.",
         "topic": "Causative Verbs",
         "concept": "Let + object + bare infinitive",
         "formula": "Subject + let + object + base verb",
@@ -350,7 +350,7 @@
         "D": { "text": "lets / to file", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is used for obligation and is followed by the bare infinitive. Option B is incorrect because 'has' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'gets' requires the 'to-infinitive'. Option D is incorrect because 'lets' requires the bare infinitive.",
+        "text": "<b>Option A is correct</b> because 'make' is used for obligation and is followed by the bare infinitive.<br><br><b>Option B is incorrect</b> because 'has' requires the bare infinitive, not the 'to-infinitive'.<br><br><b>Option C is incorrect</b> because 'gets' requires the 'to-infinitive'.<br><br><b>Option D is incorrect</b> because 'lets' requires the bare infinitive.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive for obligation",
         "formula": "Subject + make + object + base verb",
@@ -377,7 +377,7 @@
         "D": { "text": "taken", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because the causative 'have' for having someone do something uses the bare infinitive. Options B, C, and D are incorrect because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
+        "text": "<b>Option A is correct</b> because the causative 'have' for having someone do something uses the bare infinitive.<br><br><b>Options B, C, and D are incorrect</b> because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have + object + base verb",
@@ -404,7 +404,7 @@
         "D": { "text": "let / to photograph", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly express arranging for a service. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the 'to-infinitive'.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' correctly express arranging for a service.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the 'to-infinitive'.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -431,7 +431,7 @@
         "D": { "text": "updating", "correct": false }
       },
       "explanation": {
-        "text": "Option C is correct because for a service done to an object, we use 'get + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive. Option D is incorrect because the gerund is not used in this passive causative structure.",
+        "text": "<b>Option C is correct</b> because for a service done to an object, we use 'get + object + past participle'.<br><br><b>Options A and B are incorrect</b> because they use the base form and to-infinitive.<br><br><b>Option D is incorrect</b> because the gerund is not used in this passive causative structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + past participle",
         "formula": "Subject + get + object + past participle",
@@ -458,7 +458,7 @@
         "D": { "text": "let / reviewed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid causative structures for requesting an action. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both valid causative structures for requesting an action.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + verb",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -485,7 +485,7 @@
         "D": { "text": "fixed", "correct": false }
       },
       "explanation": {
-        "text": "Option B is correct because 'get' meaning to persuade or arrange for someone to do something requires the 'to-infinitive'. Option A is incorrect because 'get' in this active sense does not take the bare infinitive. Options C and D are incorrect because 'get' does not take the gerund or past participle when the object is the doer of the action.",
+        "text": "<b>Option B is correct</b> because 'get' meaning to persuade or arrange for someone to do something requires the 'to-infinitive'.<br><br><b>Option A is incorrect</b> because 'get' in this active sense does not take the bare infinitive.<br><br><b>Options C and D are incorrect</b> because 'get' does not take the gerund or past participle when the object is the doer of the action.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -512,7 +512,7 @@
         "D": { "text": "let / felt", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by an object and the bare infinitive. Option B is incorrect because 'have' requires the bare infinitive, not the 'to-infinitive'. Option C is incorrect because 'get' requires the 'to-infinitive', not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
+        "text": "<b>Option A is correct</b> because 'make' is followed by an object and the bare infinitive.<br><br><b>Option B is incorrect</b> because 'have' requires the bare infinitive, not the 'to-infinitive'.<br><br><b>Option C is incorrect</b> because 'get' requires the 'to-infinitive', not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -539,7 +539,7 @@
         "D": { "text": "checked", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because the causative 'have' takes the bare infinitive after the object. Options B, C, and D are incorrect because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
+        "text": "<b>Option A is correct</b> because the causative 'have' takes the bare infinitive after the object.<br><br><b>Options B, C, and D are incorrect</b> because 'have' in this active causative sense does not take the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
         "concept": "Have + object + bare infinitive",
         "formula": "Subject + have + object + base verb",
@@ -566,7 +566,7 @@
         "D": { "text": "let / conducted", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically sound for assigning a task. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both grammatically sound for assigning a task.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + verb",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -593,7 +593,7 @@
         "D": { "text": "changed", "correct": false }
       },
       "explanation": {
-        "text": "Option A is correct because 'make' is followed by the bare infinitive. Options B, C, and D are incorrect because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past participle.",
+        "text": "<b>Option A is correct</b> because 'make' is followed by the bare infinitive.<br><br><b>Options B, C, and D are incorrect</b> because 'make' in the active causative voice never takes the 'to-infinitive', gerund, or past participle.",
         "topic": "Causative Verbs",
         "concept": "Make + object + bare infinitive",
         "formula": "Subject + make + object + base verb",
@@ -620,7 +620,7 @@
         "D": { "text": "let / managed", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for hiring an agency. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past tense.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' are both correct for hiring an agency.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past tense.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -647,7 +647,7 @@
         "D": { "text": "updating", "correct": false }
       },
       "explanation": {
-        "text": "Option C is correct because for a service done to an object, we use 'get + object + past participle'. Options A and B are incorrect because they use the base form and to-infinitive. Option D is incorrect because the gerund is not used in this passive causative structure.",
+        "text": "<b>Option C is correct</b> because for a service done to an object, we use 'get + object + past participle'.<br><br><b>Options A and B are incorrect</b> because they use the base form and to-infinitive.<br><br><b>Option D is incorrect</b> because the gerund is not used in this passive causative structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + past participle",
         "formula": "Subject + get + object + past participle",
@@ -674,7 +674,7 @@
         "D": { "text": "let / rewritten", "correct": false }
       },
       "explanation": {
-        "text": "Options A and B are correct because 'had + object + bare infinitive' and 'got + object + to-infinitive' are valid for requesting revisions. Option C is incorrect because 'made' requires the bare infinitive, not the gerund. Option D is incorrect because 'let' requires the bare infinitive, not the past participle.",
+        "text": "<b>Options A and B are correct</b> because 'had + object + bare infinitive' and 'got + object + to-infinitive' are valid for requesting revisions.<br><br><b>Option C is incorrect</b> because 'made' requires the bare infinitive, not the gerund.<br><br><b>Option D is incorrect</b> because 'let' requires the bare infinitive, not the past participle.",
         "topic": "Causative Verbs",
         "concept": "Have/Get causative",
         "formula": "Have + obj + base verb / Get + obj + to-infinitive",
@@ -702,7 +702,7 @@
         { "text": "Please review.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'written'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'written'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -730,7 +730,7 @@
         { "text": "Works now.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'to fix it'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'to fix it'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -758,7 +758,7 @@
         { "text": "So exhausted.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'run'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'run'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -786,7 +786,7 @@
         { "text": "Quite broken.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'repaired'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'repaired'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -814,7 +814,7 @@
         { "text": "Very grateful.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'stay'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'stay'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -842,7 +842,7 @@
         { "text": "Quite strong.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'to help'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'to help'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -870,7 +870,7 @@
         { "text": "Required now.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'attend'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'attend'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -898,7 +898,7 @@
         { "text": "Very complex.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'reviewed'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'reviewed'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -926,7 +926,7 @@
         { "text": "So happy.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'leave'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'leave'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -954,7 +954,7 @@
         { "text": "Runs smoothly.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'installed'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'installed'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -982,7 +982,7 @@
         { "text": "Quite upset.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'work'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'work'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1010,7 +1010,7 @@
         { "text": "Very outdated.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'updated'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'updated'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -1038,7 +1038,7 @@
         { "text": "Did well.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'present'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'present'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1066,7 +1066,7 @@
         { "text": "Got approved.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'to approve'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'to approve'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -1094,7 +1094,7 @@
         { "text": "The law.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'wear'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'wear'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1122,7 +1122,7 @@
         { "text": "Quite perfect.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'planned'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'planned'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -1150,7 +1150,7 @@
         { "text": "Had fun.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'play'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'play'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1178,7 +1178,7 @@
         { "text": "Quite mandatory.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'translated'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'translated'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -1206,7 +1206,7 @@
         { "text": "Very dangerous.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'follow'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'follow'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1234,7 +1234,7 @@
         { "text": "So amazing.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'to clap'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'to clap'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -1262,7 +1262,7 @@
         { "text": "No exceptions.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'register'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'register'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1290,7 +1290,7 @@
         { "text": "Very important.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'tested'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'tested'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Have/Get + object + past participle",
         "formula": "Subject + have/get + object + past participle",
@@ -1318,7 +1318,7 @@
         { "text": "Appreciated it.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'borrow'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'borrow'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
@@ -1346,7 +1346,7 @@
         { "text": "So cold.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'to finish'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'to finish'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Get + object + to-infinitive",
         "formula": "Subject + get + object + to-infinitive",
@@ -1374,7 +1374,7 @@
         { "text": "Deadline passed.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The correct form should be: 'submit'. This follows the standard causative verb structure.",
+        "text": "<b>The correct form should be: 'submit'.</b><br>This follows the standard causative verb structure.",
         "topic": "Causative Verbs",
         "concept": "Make/Let/Have + object + bare infinitive",
         "formula": "Subject + make/let/have + object + base verb",
