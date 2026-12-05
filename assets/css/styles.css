@@ -1,5 +1,7 @@
 :root {
   color-scheme: light;
+  --clickable-border-bottom: 1.5px solid rgba(234, 88, 12, 0.35);
+  --clickable-background-image: linear-gradient(90deg, #ea580c 0%, #db2777 50%, #0f172a 50%);
   --bg: #eef1f5;
   --surface: #ffffff;
   --ink: #121a2b;
@@ -43,6 +45,8 @@
 /* Dark mode */
 html[data-mode="dark"] {
   color-scheme: dark;
+  --clickable-border-bottom: 1.5px solid rgba(251, 146, 60, 0.45);
+  --clickable-background-image: linear-gradient(90deg, #38bdf8 0%, #f472b6 50%, #f8fafc 50%);
   --bg: #0c1017;
   --surface: #151b25;
   --ink: #e7ecf4;
@@ -644,10 +648,13 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 }
 
 .link-split-wipe {
-  font: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  margin-right: 0.2rem;
   text-decoration: none;
-  border-bottom: 1.5px solid rgba(234, 88, 12, 0.35);
-  background-image: linear-gradient(90deg, #ea580c 0%, #db2777 50%, #0f172a 50%);
+  border: none;
+  border-bottom: var(--clickable-border-bottom);
+  background-image: var(--clickable-background-image);
   background-size: 200% 100%;
   background-position: 100% 0;
   -webkit-background-clip: text;
@@ -659,6 +666,11 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .link-split-wipe:hover,
 .link-split-wipe[aria-pressed="true"],
 .link-split-wipe:focus-visible {
+  background-position: 0% 0;
+  border-bottom-color: #ea580c;
+}
+
+.link-split-wipe.need-fix {
   background-position: 0% 0;
   border-bottom-color: #ea580c;
 }
