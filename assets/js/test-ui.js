@@ -435,33 +435,34 @@ function startRun(root, ctx, test, pace, settings = {}) {
       : null;
 
     explainBtn?.prepend(icon("book", { size: 15 }));
-    mount(qArea,
-      el("div", { className: "q-head" },
-        el("span", { className: "q-num", textContent: `Question ${i + 1} of ${n}` }),
-        q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
-        el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
-        flagBtn, answerBtn, explainBtn),
-      //
-      el("div", { className: "q-nav" },
-        el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
-        i < n - 1
-          ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
-          : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
-      //
-      d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
-      sound ? createSoundPlayer(sound) : null,
-      image(d.image),
-      d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
-      d.question ? richText(d.question, "h2", "q-text") : null,
-      q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
-      r.reveal
-        ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
-        : null,
-      // el("div", { className: "q-nav" },
-      //   el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
-      //   i < n - 1
-      //     ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
-      //     : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
+      mount(qArea,
+          el("div", { className: "q-head" },
+              el("span", { className: "q-num", textContent: `Question ${i + 1} of ${n}` }),
+              q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
+              el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
+              flagBtn, answerBtn, explainBtn),
+          //
+          el("div", { className: "q-nav" },
+              el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
+              i < n - 1
+                  ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
+                  : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })),
+          //
+          d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
+          sound ? createSoundPlayer(sound) : null,
+          image(d.image),
+          d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
+          d.question ? richText(d.question, "h2", "q-text") : null,
+          q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
+          r.reveal
+              ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
+              : null,
+          // el("div", { className: "q-nav" },
+          //   el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
+          //   i < n - 1
+          //     ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
+          //     : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
+      );
   }
 
   function mcInput(q, i) {
