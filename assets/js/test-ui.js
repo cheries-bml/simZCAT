@@ -424,7 +424,9 @@ function startRun(root, ctx, test, pace, settings = {}) {
         })
       : null;
     answerBtn?.prepend(icon("eye", { size: 15 }));
-    const explainBtn = special.has("show_explanation") && E.hasExplanation(q)
+    // # TODO: Add logic to read question.meta.config
+    // const explainBtn = special.has("show_explanation") && E.hasExplanation(q)
+    const explainBtn = test.meta.config.show_explanation === true || (special.has("show_explanation") && E.hasExplanation(q))
       ? el("button", {
           type: "button", className: "chip-btn", textContent: "Exp",
           onclick: () => {
