@@ -694,12 +694,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The manager ", "clickable": false },
-        { "text": "had the report ", "clickable": true, "isError": false },
-        { "text": "by the intern ", "clickable": false },
-        { "text": "to write ", "clickable": true, "isError": true, "correctAnswers": [ "written" ] },
-        { "text": "before the meeting.", "clickable": false },
-        { "text": "Please review.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The manager ", "clickable": false },
+        { "id": "s2", "text": "had the report ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "by the intern ", "clickable": false },
+        { "id": "s4", "text": "to write ", "clickable": true, "isError": true, "correctAnswers": [ "written" ] },
+        { "id": "s5", "text": "before the meeting.", "clickable": false },
+        { "id": "s6", "text": "Please review.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'written'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -722,12 +722,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "We finally ", "clickable": false },
-        { "text": "got the plumber ", "clickable": true, "isError": false },
-        { "text": "after several days ", "clickable": false },
-        { "text": "fixing it ", "clickable": true, "isError": true, "correctAnswers": [ "to fix it" ] },
-        { "text": "yesterday.", "clickable": false },
-        { "text": "Works now.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "We finally ", "clickable": false },
+        { "id": "s2", "text": "got the plumber ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "after several days ", "clickable": false },
+        { "id": "s4", "text": "fixing it ", "clickable": true, "isError": true, "correctAnswers": [ "to fix it" ] },
+        { "id": "s5", "text": "yesterday.", "clickable": false },
+        { "id": "s6", "text": "Works now.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'to fix it'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -750,12 +750,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The strict coach ", "clickable": false },
-        { "text": "made the players ", "clickable": true, "isError": false },
-        { "text": "around the field ", "clickable": false },
-        { "text": "to run ", "clickable": true, "isError": true, "correctAnswers": [ "run" ] },
-        { "text": "as punishment.", "clickable": false },
-        { "text": "So exhausted.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The strict coach ", "clickable": false },
+        { "id": "s2", "text": "made the players ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "around the field ", "clickable": false },
+        { "id": "s4", "text": "to run ", "clickable": true, "isError": true, "correctAnswers": [ "run" ] },
+        { "id": "s5", "text": "as punishment.", "clickable": false },
+        { "id": "s6", "text": "So exhausted.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'run'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -778,12 +778,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "I need to ", "clickable": false },
-        { "text": "have my computer ", "clickable": true, "isError": false },
-        { "text": "before the deadline ", "clickable": false },
-        { "text": "to repair ", "clickable": true, "isError": true, "correctAnswers": [ "repaired" ] },
-        { "text": "tomorrow.", "clickable": false },
-        { "text": "Quite broken.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "I need to ", "clickable": false },
+        { "id": "s2", "text": "have my computer ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "before the deadline ", "clickable": false },
+        { "id": "s4", "text": "to repair ", "clickable": true, "isError": true, "correctAnswers": [ "repaired" ] },
+        { "id": "s5", "text": "tomorrow.", "clickable": false },
+        { "id": "s6", "text": "Quite broken.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'repaired'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -806,12 +806,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The generous host ", "clickable": false },
-        { "text": "let the guests ", "clickable": true, "isError": false },
-        { "text": "for the entire weekend ", "clickable": false },
-        { "text": "to stay ", "clickable": true, "isError": true, "correctAnswers": [ "stay" ] },
-        { "text": "without charge.", "clickable": false },
-        { "text": "Very grateful.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The generous host ", "clickable": false },
+        { "id": "s2", "text": "let the guests ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "for the entire weekend ", "clickable": false },
+        { "id": "s4", "text": "to stay ", "clickable": true, "isError": true, "correctAnswers": [ "stay" ] },
+        { "id": "s5", "text": "without charge.", "clickable": false },
+        { "id": "s6", "text": "Very grateful.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'stay'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -834,12 +834,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "She managed to ", "clickable": false },
-        { "text": "get her brother ", "clickable": true, "isError": false },
-        { "text": "with the heavy furniture ", "clickable": false },
-        { "text": "helping her ", "clickable": true, "isError": true, "correctAnswers": [ "to help" ] },
-        { "text": "yesterday.", "clickable": false },
-        { "text": "Quite strong.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "She managed to ", "clickable": false },
+        { "id": "s2", "text": "get her brother ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "with the heavy furniture ", "clickable": false },
+        { "id": "s4", "text": "helping her ", "clickable": true, "isError": true, "correctAnswers": [ "to help" ] },
+        { "id": "s5", "text": "yesterday.", "clickable": false },
+        { "id": "s6", "text": "Quite strong.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'to help'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -862,12 +862,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The company policy ", "clickable": false },
-        { "text": "makes all employees ", "clickable": true, "isError": false },
-        { "text": "mandatory safety training ", "clickable": false },
-        { "text": "attending the ", "clickable": true, "isError": true, "correctAnswers": [ "attend" ] },
-        { "text": "every year.", "clickable": false },
-        { "text": "Required now.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The company policy ", "clickable": false },
+        { "id": "s2", "text": "makes all employees ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "mandatory safety training ", "clickable": false },
+        { "id": "s4", "text": "attending the ", "clickable": true, "isError": true, "correctAnswers": [ "attend" ] },
+        { "id": "s5", "text": "every year.", "clickable": false },
+        { "id": "s6", "text": "Required now.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'attend'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -890,12 +890,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "We should ", "clickable": false },
-        { "text": "have the contract ", "clickable": true, "isError": false },
-        { "text": "by a lawyer ", "clickable": false },
-        { "text": "to review ", "clickable": true, "isError": true, "correctAnswers": [ "reviewed" ] },
-        { "text": "before signing.", "clickable": false },
-        { "text": "Very complex.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "We should ", "clickable": false },
+        { "id": "s2", "text": "have the contract ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "by a lawyer ", "clickable": false },
+        { "id": "s4", "text": "to review ", "clickable": true, "isError": true, "correctAnswers": [ "reviewed" ] },
+        { "id": "s5", "text": "before signing.", "clickable": false },
+        { "id": "s6", "text": "Very complex.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'reviewed'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -918,12 +918,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The kind teacher ", "clickable": false },
-        { "text": "let the students ", "clickable": true, "isError": false },
-        { "text": "class ten minutes ", "clickable": false },
-        { "text": "to leave ", "clickable": true, "isError": true, "correctAnswers": [ "leave" ] },
-        { "text": "before the bell.", "clickable": false },
-        { "text": "So happy.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The kind teacher ", "clickable": false },
+        { "id": "s2", "text": "let the students ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "class ten minutes ", "clickable": false },
+        { "id": "s4", "text": "to leave ", "clickable": true, "isError": true, "correctAnswers": [ "leave" ] },
+        { "id": "s5", "text": "before the bell.", "clickable": false },
+        { "id": "s6", "text": "So happy.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'leave'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -946,12 +946,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "He finally ", "clickable": false },
-        { "text": "got the software ", "clickable": true, "isError": false },
-        { "text": "on his new laptop ", "clickable": false },
-        { "text": "to install ", "clickable": true, "isError": true, "correctAnswers": [ "installed" ] },
-        { "text": "yesterday.", "clickable": false },
-        { "text": "Runs smoothly.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "He finally ", "clickable": false },
+        { "id": "s2", "text": "got the software ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "on his new laptop ", "clickable": false },
+        { "id": "s4", "text": "to install ", "clickable": true, "isError": true, "correctAnswers": [ "installed" ] },
+        { "id": "s5", "text": "yesterday.", "clickable": false },
+        { "id": "s6", "text": "Runs smoothly.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'installed'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -974,12 +974,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The demanding boss ", "clickable": false },
-        { "text": "made his assistant ", "clickable": true, "isError": false },
-        { "text": "through the entire holiday ", "clickable": false },
-        { "text": "to work ", "clickable": true, "isError": true, "correctAnswers": [ "work" ] },
-        { "text": "last weekend.", "clickable": false },
-        { "text": "Quite upset.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The demanding boss ", "clickable": false },
+        { "id": "s2", "text": "made his assistant ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "through the entire holiday ", "clickable": false },
+        { "id": "s4", "text": "to work ", "clickable": true, "isError": true, "correctAnswers": [ "work" ] },
+        { "id": "s5", "text": "last weekend.", "clickable": false },
+        { "id": "s6", "text": "Quite upset.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'work'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1002,12 +1002,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "I need to ", "clickable": false },
-        { "text": "get my resume ", "clickable": true, "isError": false },
-        { "text": "before applying for ", "clickable": false },
-        { "text": "to update ", "clickable": true, "isError": true, "correctAnswers": [ "updated" ] },
-        { "text": "the job.", "clickable": false },
-        { "text": "Very outdated.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "I need to ", "clickable": false },
+        { "id": "s2", "text": "get my resume ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "before applying for ", "clickable": false },
+        { "id": "s4", "text": "to update ", "clickable": true, "isError": true, "correctAnswers": [ "updated" ] },
+        { "id": "s5", "text": "the job.", "clickable": false },
+        { "id": "s6", "text": "Very outdated.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'updated'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1030,12 +1030,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The supportive mentor ", "clickable": false },
-        { "text": "had the student ", "clickable": true, "isError": false },
-        { "text": "his findings to ", "clickable": false },
-        { "text": "to present ", "clickable": true, "isError": true, "correctAnswers": [ "present" ] },
-        { "text": "the entire board.", "clickable": false },
-        { "text": "Did well.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The supportive mentor ", "clickable": false },
+        { "id": "s2", "text": "had the student ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "his findings to ", "clickable": false },
+        { "id": "s4", "text": "to present ", "clickable": true, "isError": true, "correctAnswers": [ "present" ] },
+        { "id": "s5", "text": "the entire board.", "clickable": false },
+        { "id": "s6", "text": "Did well.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'present'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1058,12 +1058,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "We managed to ", "clickable": false },
-        { "text": "get the committee ", "clickable": true, "isError": false },
-        { "text": "budget increase after ", "clickable": false },
-        { "text": "approving the ", "clickable": true, "isError": true, "correctAnswers": [ "to approve" ] },
-        { "text": "much debate.", "clickable": false },
-        { "text": "Got approved.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "We managed to ", "clickable": false },
+        { "id": "s2", "text": "get the committee ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "budget increase after ", "clickable": false },
+        { "id": "s4", "text": "approving the ", "clickable": true, "isError": true, "correctAnswers": [ "to approve" ] },
+        { "id": "s5", "text": "much debate.", "clickable": false },
+        { "id": "s6", "text": "Got approved.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'to approve'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1086,12 +1086,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The new regulations ", "clickable": false },
-        { "text": "make all drivers ", "clickable": true, "isError": false },
-        { "text": "seatbelts at all times ", "clickable": false },
-        { "text": "to wear ", "clickable": true, "isError": true, "correctAnswers": [ "wear" ] },
-        { "text": "while driving.", "clickable": false },
-        { "text": "The law.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The new regulations ", "clickable": false },
+        { "id": "s2", "text": "make all drivers ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "seatbelts at all times ", "clickable": false },
+        { "id": "s4", "text": "to wear ", "clickable": true, "isError": true, "correctAnswers": [ "wear" ] },
+        { "id": "s5", "text": "while driving.", "clickable": false },
+        { "id": "s6", "text": "The law.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'wear'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1114,12 +1114,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "She decided to ", "clickable": false },
-        { "text": "have her wedding ", "clickable": true, "isError": false },
-        { "text": "by a professional coordinator ", "clickable": false },
-        { "text": "to plan ", "clickable": true, "isError": true, "correctAnswers": [ "planned" ] },
-        { "text": "this year.", "clickable": false },
-        { "text": "Quite perfect.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "She decided to ", "clickable": false },
+        { "id": "s2", "text": "have her wedding ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "by a professional coordinator ", "clickable": false },
+        { "id": "s4", "text": "to plan ", "clickable": true, "isError": true, "correctAnswers": [ "planned" ] },
+        { "id": "s5", "text": "this year.", "clickable": false },
+        { "id": "s6", "text": "Quite perfect.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'planned'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1142,12 +1142,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The relaxed parent ", "clickable": false },
-        { "text": "let the children ", "clickable": true, "isError": false },
-        { "text": "in the backyard ", "clickable": false },
-        { "text": "to play ", "clickable": true, "isError": true, "correctAnswers": [ "play" ] },
-        { "text": "until sunset.", "clickable": false },
-        { "text": "Had fun.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The relaxed parent ", "clickable": false },
+        { "id": "s2", "text": "let the children ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "in the backyard ", "clickable": false },
+        { "id": "s4", "text": "to play ", "clickable": true, "isError": true, "correctAnswers": [ "play" ] },
+        { "id": "s5", "text": "until sunset.", "clickable": false },
+        { "id": "s6", "text": "Had fun.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'play'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1170,12 +1170,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "We need to ", "clickable": false },
-        { "text": "get the documents ", "clickable": true, "isError": false },
-        { "text": "by a certified agency ", "clickable": false },
-        { "text": "to translate ", "clickable": true, "isError": true, "correctAnswers": [ "translated" ] },
-        { "text": "before submission.", "clickable": false },
-        { "text": "Quite mandatory.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "We need to ", "clickable": false },
+        { "id": "s2", "text": "get the documents ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "by a certified agency ", "clickable": false },
+        { "id": "s4", "text": "to translate ", "clickable": true, "isError": true, "correctAnswers": [ "translated" ] },
+        { "id": "s5", "text": "before submission.", "clickable": false },
+        { "id": "s6", "text": "Quite mandatory.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'translated'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1198,12 +1198,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The experienced guide ", "clickable": false },
-        { "text": "had the tourists ", "clickable": true, "isError": false },
-        { "text": "the marked trail ", "clickable": false },
-        { "text": "to follow ", "clickable": true, "isError": true, "correctAnswers": [ "follow" ] },
-        { "text": "for their safety.", "clickable": false },
-        { "text": "Very dangerous.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The experienced guide ", "clickable": false },
+        { "id": "s2", "text": "had the tourists ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "the marked trail ", "clickable": false },
+        { "id": "s4", "text": "to follow ", "clickable": true, "isError": true, "correctAnswers": [ "follow" ] },
+        { "id": "s5", "text": "for their safety.", "clickable": false },
+        { "id": "s6", "text": "Very dangerous.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'follow'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1226,12 +1226,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The persuasive speaker ", "clickable": false },
-        { "text": "got the audience ", "clickable": true, "isError": false },
-        { "text": "the first five minutes ", "clickable": false },
-        { "text": "clapping within ", "clickable": true, "isError": true, "correctAnswers": [ "to clap" ] },
-        { "text": "of the talk.", "clickable": false },
-        { "text": "So amazing.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The persuasive speaker ", "clickable": false },
+        { "id": "s2", "text": "got the audience ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "the first five minutes ", "clickable": false },
+        { "id": "s4", "text": "clapping within ", "clickable": true, "isError": true, "correctAnswers": [ "to clap" ] },
+        { "id": "s5", "text": "of the talk.", "clickable": false },
+        { "id": "s6", "text": "So amazing.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'to clap'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1254,12 +1254,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The strict rules ", "clickable": false },
-        { "text": "make all visitors ", "clickable": true, "isError": false },
-        { "text": "at the front desk ", "clickable": false },
-        { "text": "to register ", "clickable": true, "isError": true, "correctAnswers": [ "register" ] },
-        { "text": "upon arrival.", "clickable": false },
-        { "text": "No exceptions.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The strict rules ", "clickable": false },
+        { "id": "s2", "text": "make all visitors ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "at the front desk ", "clickable": false },
+        { "id": "s4", "text": "to register ", "clickable": true, "isError": true, "correctAnswers": [ "register" ] },
+        { "id": "s5", "text": "upon arrival.", "clickable": false },
+        { "id": "s6", "text": "No exceptions.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'register'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1282,12 +1282,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "I should ", "clickable": false },
-        { "text": "have my eyes ", "clickable": true, "isError": false },
-        { "text": "by an optometrist ", "clickable": false },
-        { "text": "to test ", "clickable": true, "isError": true, "correctAnswers": [ "tested" ] },
-        { "text": "once a year.", "clickable": false },
-        { "text": "Very important.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "I should ", "clickable": false },
+        { "id": "s2", "text": "have my eyes ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "by an optometrist ", "clickable": false },
+        { "id": "s4", "text": "to test ", "clickable": true, "isError": true, "correctAnswers": [ "tested" ] },
+        { "id": "s5", "text": "once a year.", "clickable": false },
+        { "id": "s6", "text": "Very important.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'tested'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1310,12 +1310,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The generous friend ", "clickable": false },
-        { "text": "let me ", "clickable": true, "isError": false },
-        { "text": "her car for ", "clickable": false },
-        { "text": "to borrow ", "clickable": true, "isError": true, "correctAnswers": [ "borrow" ] },
-        { "text": "the entire weekend.", "clickable": false },
-        { "text": "Appreciated it.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The generous friend ", "clickable": false },
+        { "id": "s2", "text": "let me ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "her car for ", "clickable": false },
+        { "id": "s4", "text": "to borrow ", "clickable": true, "isError": true, "correctAnswers": [ "borrow" ] },
+        { "id": "s5", "text": "the entire weekend.", "clickable": false },
+        { "id": "s6", "text": "Appreciated it.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'borrow'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1338,12 +1338,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "We finally ", "clickable": false },
-        { "text": "got the contractor ", "clickable": true, "isError": false },
-        { "text": "renovation before ", "clickable": false },
-        { "text": "finishing the ", "clickable": true, "isError": true, "correctAnswers": [ "to finish" ] },
-        { "text": "the winter season.", "clickable": false },
-        { "text": "So cold.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "We finally ", "clickable": false },
+        { "id": "s2", "text": "got the contractor ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "renovation before ", "clickable": false },
+        { "id": "s4", "text": "finishing the ", "clickable": true, "isError": true, "correctAnswers": [ "to finish" ] },
+        { "id": "s5", "text": "the winter season.", "clickable": false },
+        { "id": "s6", "text": "So cold.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'to finish'.</b></p><p>This follows the standard causative verb structure.</p>",
@@ -1366,12 +1366,12 @@
         "hint": "Click the incorrect parts and type the correct form (may contain 0, 1 or multiple errors). If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "text": "The project lead ", "clickable": false },
-        { "text": "had the team ", "clickable": true, "isError": false },
-        { "text": "their reports by ", "clickable": false },
-        { "text": "to submit ", "clickable": true, "isError": true, "correctAnswers": [ "submit" ] },
-        { "text": "Friday afternoon.", "clickable": false },
-        { "text": "Deadline passed.", "clickable": true, "isError": false }
+        { "id": "s1", "text": "The project lead ", "clickable": false },
+        { "id": "s2", "text": "had the team ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "their reports by ", "clickable": false },
+        { "id": "s4", "text": "to submit ", "clickable": true, "isError": true, "correctAnswers": [ "submit" ] },
+        { "id": "s5", "text": "Friday afternoon.", "clickable": false },
+        { "id": "s6", "text": "Deadline passed.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "<p><b>The correct form should be: 'submit'.</b></p><p>This follows the standard causative verb structure.</p>",
