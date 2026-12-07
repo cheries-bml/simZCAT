@@ -91,7 +91,7 @@ questions/advanced/math/algebra/quadratics.json
 ## Test screen
 
 - Starting a test hides the top menu to leave more room. It returns when you submit, cancel (the **Cancel** button) or when time is up.
-- Users with the `configure_test` special feature can randomize the questions and pick fewer questions in the start dialog. The timer is the total of the chosen questions (shown as an estimate when random).
+- A test's start dialog can offer **random question order**, a **start question** and an **end question** (for example start 5 leaves out questions 1-4; end 10 leaves out everything after question 10), and a **waiting time**. Who gets these is set by the test's `meta.config` (see "What a test allows") or, when the test does not say, by the `configure_test` / `show_waiting` special features. The timer is the total of the questions that are left.
 - On the results and review screens, **Correct**, **Incorrect** and **Unanswered** are buttons that filter the list of reviewed questions.
 
 ## Questions with sound (listening)
@@ -118,6 +118,27 @@ A question can have a sound, played with a **Listen** button. Two keys in the qu
 - `python3 scripts/build_manifest.py` prints a warning for every sound file that a question refers to but that is missing from the repository.
 - Code: `assets/js/sound.js` is a reusable `SoundManager` (play / pause / stop / toggle, state events, one shared instance) built on the browser's `Audio` object.
 
+## What a test allows (`meta.config`)
+
+Each test can say, in its own `meta.config`, what a user may do in it. **A key set to `true` or `false` applies to everyone and overrides the user's roles.** A key that is not set leaves the decision to the role's special feature (previous section).
+
+```json
+"config": { "show_answer": true, "show_explanation": true, "timer_disabler": true, "configure_test": true, "show_waiting": true, "active": true }
+```
+
+| Key | `true` gives every user | `false` |
+|---|---|---|
+| `show_answer` | the **Show answer** button during the test | hides it, even from users whose role has it |
+| `show_explanation` | the **Explanation** button | hides it |
+| `timer_disabler` | **Pause** and **Disable timer** | hides them |
+| `configure_test` | **Test options** in the start dialog: random order, start question, end question | no options |
+| `show_waiting` | the **Waiting time** field in the start dialog | no field |
+| `active` | (default) the test is listed | the test is hidden and cannot be opened |
+
+- `configure_test` offers three options. Turn one off with `"allow_random": false`, `"allow_start": false` or `"allow_end": false`; if all three are off, the box is not shown. Start and end are question numbers (1 to the last question). Random order shuffles the questions that are left. The pace times, the score and the review all use only those questions.
+- The same keys also set what the review after the test shows (`show_answer`, `show_explanation`), unless a question has its own flags.
+- A generated test (GenTest / MyTest) mixes questions from several tests: a key is `true` for it only if every test it uses says `true`, `false` if any of them says `false`, and otherwise the user's role decides.
+
 ## Show answer highlighting
 
 With the `show_answer` special feature, **Show answer** colours the question: correct options turn green, a wrong choice turns red, error-correction parts that need a fix show the right text, and each text box you typed in turns green (right) or red (wrong, with the expected text). Colours follow the light and dark themes. For error-correction questions a **Hide wrong parts** button then removes the wrong text from the sentence, so the corrected sentence reads straight through (**Show wrong parts** brings it back). The sentence itself sits in a bordered panel.
@@ -132,7 +153,7 @@ The sun / moon button switches light and dark mode; the palette button opens a w
 
 ## Question file format
 
-- `meta`: `title`, `description`, `info`, `author`, `created` (optional date such as `2026-11-19`, the manifest builder lists newer files first), `config` (`active`, `no_timer`, `show_answer`, `show_explanation`).
+- `meta`: `title`, `description`, `info`, `author`, `created` (optional date such as `2026-11-19`, the manifest builder lists newer files first), `config` (see "What a test allows").
 - `questions[]`: `id`, `type`, `data`, `explanation`, `config` (`level`, `show_answer`, `show_explanation`, `time_in_seconds`).
 - **`multiple_choice`**: `options` keyed by letter; options with `"correct": true` are the answers. Two or more correct options turn the question into select-all (checkboxes). Scoring is all-or-nothing.
 - **`correction`**: `multiErrorSegments`. The user clicks the clickable segments they think are wrong; a compact, lightly tinted text box (1.3rem text) opens for each one, pre-filled with the original text, to edit into the fix. "No error" is also available. A question is correct when the marked segments are exactly those with `isError: true` and every typed fix matches one of `correctAnswers` (case, spacing and edge punctuation ignored). With no `isError` segments, "No error" is the right answer.
@@ -168,10 +189,6 @@ Demo accounts:
 
 | Username | Password  | Roles             |
 |----------|-----------|-------------------|
-| admin    | admin123  | admin             |
-| editor   | editor123 | editor            |
-| viewer   | viewer123 | viewer            |
-| sam      | sam123    | editor + auditor  |
 | teacher  | teacher123 | teacher          |
 | student  | student123 | student          |
 
@@ -205,10 +222,10 @@ Set per role in `data/roles.json`; a user gets the union of all their roles.
 | `show_answer` | A **Show answer** button (toggles; hidden again when you change question) |
 | `show_explanation` | An **Explanation** button (opens a modal) |
 | `timer_disabler` | **Pause / Resume** and **Disable timer / Enable timer** buttons |
-| `configure_test` | In the test dialog: **Randomize questions** and **Number of questions** (up to the size of the test) |
+| `configure_test` | In the test dialog: **random question order**, **start question** and **end question** |
 | `show_waiting` | In the test dialog: **Waiting time** (seconds). After you click Next, a waiting dialog with an animation shows before the next question; the test timer stands still meanwhile. 0 = off |
 
-The `show_answer` / `show_explanation` flags inside question files only decide what the review after the test shows. Answers and explanations viewed during a test, and pausing or disabling the timer, are recorded and shown in Reports; they do not change the score.
+A test's own `meta.config` can override these features (next section). Question-level `show_answer` / `show_explanation` flags only decide what the review after the test shows. Answers and explanations viewed during a test, and pausing or disabling the timer, are recorded and shown in Reports; they do not change the score.
 
 ## Reports
 

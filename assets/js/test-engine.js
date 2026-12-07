@@ -273,11 +273,13 @@ export function compositionText(items) {
 export function buildGenTest(gen, tests) {
   const byPath = new Map(tests.map((t) => [t.path, t]));
   const questions = [];
+  const used = new Set(); // the tests the questions come from
   let missing = 0;
   for (const it of gen.items) {
     const src = byPath.get(it.path);
     const q = src?.questions.find((x) => x.id === it.id);
     if (!q) { missing++; continue; }
+    used.add(src);
     const m = src.meta?.config || {};
     const sound = soundFile(src, q);
     questions.push({
@@ -286,7 +288,7 @@ export function buildGenTest(gen, tests) {
     });
   }
   const test = {
-    meta: { title: gen.title, description: `Generated test · ${facetLabel(gen.course)} · ${gen.items.length} questions`, author: "GenTest", config: { show_answer: false, show_explanation: false, active: true } },
+    meta: { title: gen.title, description: `Generated test · ${facetLabel(gen.course)} · ${gen.items.length} questions`, author: "GenTest", config: { ...mergeConfig([...used]), active: true } },
     questions, path: `gen:${gen.id}`, course: gen.course, level: "", topic: "", order: 0,
     gen: { id: gen.id, title: gen.title, course: gen.course, items: gen.items.map(({ path, id, level, topic }) => ({ path, id, level, topic })) },
   };
@@ -345,4 +347,41 @@ export function matchesQuery(f, query) {
   if (!words.length) return true;
   const hay = [f.title, f.name, f.level, f.course, f.topic, f.description].join(" ").toLowerCase();
   return words.every((w) => hay.includes(w));
+}
+
+// ----- what a test lets the user do (meta.config) -----
+// show_answer, show_explanation, timer_disabler, configure_test, show_waiting: true or false in the test's meta.config decides
+// for everyone and overrides the user's roles. When the test does not set the key, the role's special feature decides.
+export const CAPABILITIES = ["show_answer", "show_explanation", "timer_disabler", "configure_test", "show_waiting"];
+
+export function allowed(test, special, key) {
+  const v = test.meta?.config?.[key];
+  if (typeof v === "boolean") return v;
+  return special instanceof Set ? special.has(key) : Array.isArray(special) && special.includes(key);
+}
+
+/** configure_test offers up to three options; meta.config.allow_random / allow_start / allow_end: false turns one off. */
+export function configureOptions(test) {
+  const c = test.meta?.config || {};
+  return { random: c.allow_random !== false, start: c.allow_start !== false, end: c.allow_end !== false };
+}
+
+/** The questions for a run: positions start..end of the test (1-based, inclusive), optionally in random order. */
+export function selectRange(questions, { start = 1, end = questions.length, randomize = false } = {}, rng = Math.random) {
+  const n = questions.length;
+  const s = Math.min(Math.max(Math.floor(start) || 1, 1), n);
+  const e = Math.min(Math.max(Math.floor(end) || n, s), n);
+  return pickQuestions(questions.slice(s - 1, e), { randomize }, rng);
+}
+
+// A generated test mixes questions from several tests: a setting is on only if every one of them turns it on,
+// off if any of them turns it off, and left to the user's role otherwise.
+function mergeConfig(sources) {
+  const out = {};
+  for (const key of [...CAPABILITIES, "allow_random", "allow_start", "allow_end"]) {
+    const values = sources.map((t) => t.meta?.config?.[key]);
+    if (values.some((v) => v === false)) out[key] = false;
+    else if (values.length && values.every((v) => v === true)) out[key] = true;
+  }
+  return out;
 }

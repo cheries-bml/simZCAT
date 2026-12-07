@@ -11,7 +11,6 @@ import { openGenTest } from "./gentest.js";
 import { listMyTests, saveMyTest, deleteMyTest } from "./mytests.js";
 import { addAttempt, lastAttempt } from "./results.js";
 import * as E from "./test-engine.js";
-import { themeControls } from "./theme.js";
 
 let run = null; // the test currently in progress (or just finished)
 
@@ -185,9 +184,10 @@ function myCard(entry, last, onOpen, onDelete) {
 // ================= Intro (modal) =================
 async function openIntro(root, ctx, test) {
   const special = new Set(specialsOf(ctx.session, ctx.roles));
-  const canConfigure = special.has("configure_test");
-  const canWait = special.has("show_waiting");
-  const opts = { pace: "normal", randomize: false, count: test.questions.length, wait: ctx.config.waitingTime?.default ?? 0 };
+  // The test's own meta.config decides first; only keys it does not set are left to the user's roles.
+  const canConfigure = E.allowed(test, special, "configure_test");
+  const canWait = E.allowed(test, special, "show_waiting");
+  const opts = { pace: "normal", randomize: false, start: 1, end: test.questions.length, wait: ctx.config.waitingTime?.default ?? 0 };
   const ok = await openModal({
     // title: test.meta.title, wide: true, dismissValue: false,
     title: test.meta.title, wide: "xl", dismissValue: false,
@@ -195,7 +195,7 @@ async function openIntro(root, ctx, test) {
     actions: [{ label: "Cancel", value: false }, { label: "Start test", value: true, primary: true }],
   });
   if (!ok) return;
-  const questions = canConfigure ? E.pickQuestions(test.questions, opts) : test.questions;
+  const questions = canConfigure ? E.selectRange(test.questions, opts) : test.questions;
   startRun(root, ctx, { ...test, questions, source: test }, opts.pace, { wait: canWait ? opts.wait : 0 });
 }
 
@@ -204,15 +204,13 @@ function introBody(ctx, test, opts, canConfigure, canWait) {
   const defaults = ctx.config.defaultTimeInSeconds;
   const timeEls = {};
 
-  // Total time for each pace. A random subset has no fixed total until it is drawn, so it is shown as an estimate.
+  let summaryEl = null; // "N of M questions"
+
+  // Total time for each pace, for the questions that are selected.
   function showTimes() {
-    const exact = !opts.randomize || opts.count >= total;
-    for (const p of E.PACES) {
-      const secs = exact
-        ? E.timeLimit({ questions: test.questions.slice(0, opts.count) }, p, defaults)
-        : Math.round((E.timeLimit(test, p, defaults) * opts.count) / total);
-      timeEls[p].textContent = `${exact ? "" : "≈ "}${E.fmtTime(secs)}`;
-    }
+    const part = test.questions.slice(opts.start - 1, opts.end);
+    for (const p of E.PACES) timeEls[p].textContent = E.fmtTime(E.timeLimit({ questions: part }, p, defaults));
+    if (summaryEl) summaryEl.textContent = `${part.length} of ${total} questions`;
   }
 
   const paces = el("fieldset", { className: "paces" }, el("legend", { textContent: "Choose your pace (total time)" }),
@@ -225,20 +223,50 @@ function introBody(ctx, test, opts, canConfigure, canWait) {
     }));
 
   let options = null;
-  if (canConfigure) { // special feature: configure_test
-    const countInput = el("input", {
-      type: "number", min: 1, max: total, value: total, "aria-label": "Number of questions",
-      oninput: (e) => {
-        const v = parseInt(e.target.value, 10);
-        if (Number.isInteger(v)) { opts.count = Math.min(Math.max(v, 1), total); showTimes(); }
-      },
-      onchange: (e) => { e.target.value = String(opts.count); },
-    });
-    options = el("fieldset", { className: "config" }, el("legend", { textContent: "Test options" }),
-      el("label", { className: "check-row" },
-        el("input", { type: "checkbox", onchange: (e) => { opts.randomize = e.target.checked; showTimes(); } }),
-        icon("shuffle", { size: 16 }), "Randomize questions"),
-      el("label", { className: "count-row" }, el("span", { textContent: "Number of questions" }), countInput, el("span", { className: "muted", textContent: `of ${total}` })));
+  if (canConfigure) { // meta.config.configure_test, or the configure_test special feature
+    const allow = E.configureOptions(test); // allow_random / allow_start / allow_end: all on unless the test turns one off
+    const clamp = (v) => Math.min(Math.max(v, 1), total);
+    const rows = [];
+    let startInput = null, endInput = null;
+    if (allow.random) {
+      rows.push(el("label", { className: "check-row" },
+        el("input", { type: "checkbox", onchange: (e) => { opts.randomize = e.target.checked; } }),
+        icon("shuffle", { size: 16 }), "Show the questions in random order"));
+    }
+    if (allow.start) {
+      startInput = el("input", {
+        type: "number", min: 1, max: total, value: opts.start, "aria-label": "Start at question number",
+        oninput: (e) => {
+          const v = parseInt(e.target.value, 10);
+          if (!Number.isInteger(v)) return;
+          opts.start = clamp(v);
+          if (opts.end < opts.start) { opts.end = opts.start; if (endInput) endInput.value = String(opts.end); }
+          showTimes();
+        },
+        onchange: () => { startInput.value = String(opts.start); },
+      });
+    }
+    if (allow.end) {
+      endInput = el("input", {
+        type: "number", min: 1, max: total, value: opts.end, "aria-label": "End at question number",
+        oninput: (e) => {
+          const v = parseInt(e.target.value, 10);
+          if (!Number.isInteger(v)) return;
+          opts.end = clamp(v);
+          if (opts.start > opts.end) { opts.start = opts.end; if (startInput) startInput.value = String(opts.start); }
+          showTimes();
+        },
+        onchange: () => { endInput.value = String(opts.end); },
+      });
+    }
+    if (startInput || endInput) {
+      summaryEl = el("span", { className: "muted" });
+      rows.push(el("div", { className: "range-row" },
+        startInput ? el("label", { className: "count-row" }, el("span", { textContent: "From question" }), startInput) : null,
+        endInput ? el("label", { className: "count-row" }, el("span", { textContent: startInput ? "to" : "Up to question" }), endInput) : null,
+        summaryEl));
+    }
+    if (rows.length) options = el("fieldset", { className: "config" }, el("legend", { textContent: "Test options" }), ...rows);
   }
 
   let waitBox = null;
@@ -277,7 +305,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   const limitMs = E.timeLimit(test, pace, ctx.config.defaultTimeInSeconds) * 1000;
   // special feature show_waiting: a pause (with an animation) after Next, set in the start dialog
   const waitMax = ctx.config.waitingTime?.max ?? 30;
-  const waitSeconds = special.has("show_waiting") ? Math.min(Math.max(Math.floor(settings.wait) || 0, 0), waitMax) : 0;
+  const waitSeconds = E.allowed(test, special, "show_waiting") ? Math.min(Math.max(Math.floor(settings.wait) || 0, 0), waitMax) : 0;
   const r = (run = {
     answers: {}, flagged: new Set(), index: 0, finished: false,
     reveal: false,          // is the correct answer currently shown for this question?
@@ -296,7 +324,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   const side = el("aside", { className: "side" }, el("h2", { textContent: "Questions" }), palette,
     el("p", { className: "muted legend", textContent: "Filled = answered · dot = flagged" }));
   const runner = el("div", { className: "runner" }, qArea, side);
-  const canControlTimer = special.has("timer_disabler");
+  const canControlTimer = E.allowed(test, special, "timer_disabler"); // the test's meta.config overrides roles
   const pauseBtn = canControlTimer
     ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Pause", onclick: () => setPaused(!r.paused) })
     : null;
@@ -412,7 +440,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
       },
     });
     flagBtn.prepend(icon("flag", { size: 15 }));
-    const answerBtn = special.has("show_answer")
+    const answerBtn = E.allowed(test, special, "show_answer")
       ? el("button", {
           type: "button", className: "chip-btn js-reveal", textContent: r.reveal ? "Hide" : "Show",
           onclick: () => {
@@ -424,9 +452,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
         })
       : null;
     answerBtn?.prepend(icon("eye", { size: 15 }));
-    // # TODO: Add logic to read question.meta.config
-    // const explainBtn = special.has("show_explanation") && E.hasExplanation(q)
-    const explainBtn = test.meta.config.show_explanation === true || (special.has("show_explanation") && E.hasExplanation(q))
+    const explainBtn = E.allowed(test, special, "show_explanation") && E.hasExplanation(q)
       ? el("button", {
           type: "button", className: "chip-btn", textContent: "Exp",
           onclick: () => {
@@ -437,34 +463,26 @@ function startRun(root, ctx, test, pace, settings = {}) {
       : null;
 
     explainBtn?.prepend(icon("book", { size: 15 }));
-      mount(qArea,
-          el("div", { className: "q-head" },
-              el("span", { className: "q-num", textContent: `Question ${i + 1} of ${n}` }),
-              q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
-              el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
-              flagBtn, answerBtn, explainBtn),
-          //
-          el("div", { className: "q-nav" },
-              el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
-              i < n - 1
-                  ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
-                  : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })),
-          //
-          d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
-          sound ? createSoundPlayer(sound) : null,
-          image(d.image),
-          d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
-          d.question ? richText(d.question, "h2", "q-text") : null,
-          q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
-          r.reveal
-              ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
-              : null,
-          // el("div", { className: "q-nav" },
-          //   el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
-          //   i < n - 1
-          //     ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
-          //     : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
-      );
+    mount(qArea,
+      el("div", { className: "q-head" },
+        el("span", { className: "q-num", textContent: `Question ${i + 1} of ${n}` }),
+        q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
+        el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
+        flagBtn, answerBtn, explainBtn),
+      d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
+      sound ? createSoundPlayer(sound) : null,
+      image(d.image),
+      d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
+      d.question ? richText(d.question, "h2", "q-text") : null,
+      q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
+      r.reveal
+        ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
+        : null,
+      el("div", { className: "q-nav" },
+        el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
+        i < n - 1
+          ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
+          : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
   }
 
   function mcInput(q, i) {
