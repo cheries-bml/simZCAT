@@ -67,7 +67,8 @@ export async function openFilterWindow(items, filters, facets = E.FACETS, noun =
   draw();
 
   const ok = await openModal({
-    title: `Filter ${noun}`, body, wide: true, dismissValue: false,
+    // title: `Filter ${noun}`, body, wide: true, dismissValue: false,
+    title: `Filter ${noun}`, body, wide: "xl", dismissValue: false,
     actions: [{ label: "Cancel", value: false }, { label: "Apply", value: true, primary: true }],
   });
   if (ok) facets.forEach(({ key }) => { filters[key].clear(); work[key].forEach((v) => filters[key].add(v)); });
