@@ -24,12 +24,15 @@ export function renderToolbar({ filters, view, favCount, myCount, shown, total, 
   return el("div", { className: "toolbar" },
     filterable
       ? el("button", { type: "button", className: "btn btn-ghost js-filter-btn", onclick: onOpenFilter },
-          icon("filter", { size: 18 }), "Filter", active ? el("span", { className: "filter-badge", textContent: String(active) }) : null)
+          // icon("filter", { size: 18 }), "Filter", active ? el("span", { className: "filter-badge", textContent: String(active) }) : null)
+          icon("filter", { size: 18 }), "", active ? el("span", { className: "filter-badge", textContent: String(active) }) : null)
       : null,
     el("button", { type: "button", className: "chip-btn", "aria-pressed": String(view === "favorites"), onclick: onToggleFav },
-      icon(view === "favorites" ? "star-filled" : "star", { size: 16 }), `Favorites ${favCount}`),
+      // icon(view === "favorites" ? "star-filled" : "star", { size: 16 }), `Favorites ${favCount}`),
+      icon(view === "favorites" ? "star-filled" : "star", { size: 16 }), `${favCount}`),
     el("button", { type: "button", className: "chip-btn js-mytest-btn", "aria-pressed": String(view === "mytest"), onclick: onToggleMy },
-      icon("folder", { size: 16 }), `MyTest ${myCount}`),
+      // icon("folder", { size: 16 }), `MyTest ${myCount}`),
+      icon("folder", { size: 16 }), `${myCount}`),
     el("button", { type: "button", className: "btn js-gentest-btn", onclick: onGen }, icon("wand", { size: 18 }), "GenTest"),
     filterable && chips.length ? el("div", { className: "active-chips" }, ...chips) : null,
     el("span", { className: "muted toolbar-count", textContent: countText }),
