@@ -5,9 +5,6 @@
     "info": "This test includes 30 questions focusing on combined grammar structures involving the Future Continuous tense paired with topics like passive voice, conditionals, relative clauses, gerunds, inversion, and more, all within familiar hospital contexts.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },
