@@ -877,7 +877,7 @@
         { "id": "s3", "text": "to the incident ", "clickable": false },
         { "id": "s4", "text": "at the border", "clickable": true, "isError": false },
         { "id": "s5", "text": "with full ", "clickable": false },
-        { "id": "s6", "text": "authority.", "clickable": true, "isError": false },
+        { "id": "s6", "text": "authority.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The time marker 'Yesterday' requires the simple past tense ('responded'), not the present perfect ('has responded').",
@@ -909,7 +909,7 @@
         { "id": "s3", "text": "the new policy ", "clickable": false },
         { "id": "s4", "text": "immediately", "clickable": true, "isError": false },
         { "id": "s5", "text": "to improve ", "clickable": false },
-        { "id": "s6", "text": "efficiency.", "clickable": true, "isError": false },
+        { "id": "s6", "text": "efficiency.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The verb 'suggest' is followed by a gerund (or a that-clause), not an infinitive. Therefore, 'implementing' is the correct form.",
@@ -941,7 +941,7 @@
         { "id": "s3", "text": "the investigating officers ", "clickable": false },
         { "id": "s4", "text": "was", "clickable": true, "isError": true, "correctAnswers": ["were"] },
         { "id": "s5", "text": "aware of the new protocol ", "clickable": false },
-        { "id": "s6", "text": "before the operation.", "clickable": true, "isError": false },
+        { "id": "s6", "text": "before the operation.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The correlative conjunction is 'neither... nor'. With 'neither... nor', the verb agrees with the subject closest to it ('officers', which is plural), requiring 'were'.",
