@@ -5,9 +5,11 @@
     "info": "This test evaluates reading comprehension, advanced vocabulary, and grammatical accuracy using passages and sentences related to the latest roles of the Indonesian Police, Military, and Civil Servants.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
+      "show_answer": true,
+      "show_explanation": true,
+      "timer_disabler": true,
+      "configure_test": true,
+      "show_waiting": true,
       "active": true
     }
   },
