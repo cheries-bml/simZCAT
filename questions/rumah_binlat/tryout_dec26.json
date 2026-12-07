@@ -5,7 +5,7 @@
     "info": "This test evaluates English grammar skills using contexts related to the Indonesian Police, Military, and Civil Servants, featuring simpler question stems with longer, more complex options.",
     "author": "Qwen3.7",
     "config": {
-      "no_timer": true,
+      "timer_disabler": true,
       "active": true
     }
   },
