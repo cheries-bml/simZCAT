@@ -652,11 +652,11 @@
         "question": "The dedicated police officer ___ the complex cybercrime case after months of investigation."
       },
       "options": {
-        "A": { "text": "has finally solved" },
+        "A": { "text": "has finally solved", "correct": true },
         "B": { "text": "finally has solved" },
         "C": { "text": "has solved finally" },
         "D": { "text": "solved has finally" },
-        "E": { "text": "finally solved has", "correct": true }
+        "E": { "text": "finally solved has" }
       },
       "explanation": {
         "text": "The correct word order for adverbs of certainty/completion with present perfect is: auxiliary (has) + adverb (finally) + past participle (solved).",
@@ -777,7 +777,7 @@
       },
       "options": {
         "A": { "text": "yesterday delivered" },
-        "B": { "text": "delivered a speech yesterday", "correct": true },
+        "B": { "text": "delivered a speech yesterday,", "correct": true },
         "C": { "text": "a speech delivered yesterday" },
         "D": { "text": "delivered yesterday a speech" },
         "E": { "text": "was yesterday delivered a speech" }
