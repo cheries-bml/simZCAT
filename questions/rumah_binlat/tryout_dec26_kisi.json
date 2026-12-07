@@ -1,15 +1,13 @@
 {
   "meta": {
-    "title": "TryOut Dec 2026 - Test Blueprint",
+    "title": "TryOut Dec 2026 - Outline Test",
     "description": "Comprehensive English test focusing on reading comprehension, advanced vocabulary, and grammar within the context of Indonesian security forces and civil servants.",
     "info": "This test evaluates reading comprehension, advanced vocabulary, and grammatical accuracy using passages and sentences related to the latest roles of the Indonesian Police, Military, and Civil Servants.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": true,
-      "show_explanation": true,
-      "timer_disabler": true,
-      "configure_test": true,
-      "show_waiting": true,
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
       "active": true
     }
   },
