@@ -263,8 +263,8 @@ function introBody(ctx, test, opts, canConfigure, canWait) {
     if (startInput || endInput) {
       summaryEl = el("span", { className: "muted" });
       rows.push(el("div", { className: "range-row" },
-        startInput ? el("label", { className: "count-row" }, el("span", { textContent: "From question" }), startInput) : null,
-        endInput ? el("label", { className: "count-row" }, el("span", { textContent: startInput ? "to" : "Up to question" }), endInput) : null,
+        startInput ? el("label", { className: "count-row" }, el("span", { textContent: "from" }), startInput) : null,
+        endInput ? el("label", { className: "count-row" }, el("span", { textContent: startInput ? " to  " : "Up to question" }), endInput) : null,
         summaryEl));
     }
     if (rows.length) options = el("fieldset", { className: "config" }, el("legend", { textContent: "Test options" }), ...rows);
