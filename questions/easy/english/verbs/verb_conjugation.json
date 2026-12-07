@@ -5,9 +5,6 @@
     "info": "This test evaluates basic verb conjugation and usage related to beauty routines, family, weather, places, food, time, animals, transportation, colors/objects, and emotions.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

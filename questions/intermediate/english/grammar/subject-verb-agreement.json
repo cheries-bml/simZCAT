@@ -5,9 +5,6 @@
     "info": "This test covers various rules of subject-verb agreement using contexts related to Papua, its culture, geography, and wildlife.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

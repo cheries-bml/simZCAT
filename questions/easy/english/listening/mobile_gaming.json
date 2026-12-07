@@ -7,12 +7,6 @@
     "created": "2026-12-01",
     "soundpath": "./qsound/easy/english/listening/mobile_gaming/",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "allow_random": true,
-      "allow_start": true,
-      "allow_end": true,
-      "no_timer": false,
       "active": true
     }
   },

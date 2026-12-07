@@ -5,9 +5,6 @@
     "info": "This test includes 30 correction-type questions focusing on combined B1-B2 level grammar structures involving verb patterns, gerunds, infinitives, and related topics.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

@@ -5,9 +5,6 @@
     "info": "This test evaluates basic verb+preposition usage (e.g., listen to, look at, talk about) related to books, daily routines, family, weather, places, food, time, animals, transportation, colors/objects, and emotions.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

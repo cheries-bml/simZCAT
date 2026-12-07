@@ -5,9 +5,6 @@
     "info": "This test contains 30 questions designed for A1-A2 learners, featuring short passages (80-100 words) about various sports.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

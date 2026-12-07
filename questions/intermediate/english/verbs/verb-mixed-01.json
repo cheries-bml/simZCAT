@@ -5,9 +5,6 @@
     "info": "Navigate the treacherous waters of campaign promises and wedding dowries while mastering verb patterns. Good luck, you'll need it more than a lucky charm!",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },

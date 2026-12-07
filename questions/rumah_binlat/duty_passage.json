@@ -5,9 +5,6 @@
     "info": "This test evaluates advanced reading comprehension skills using passages related to the latest roles of the Indonesian Police, Military, and Civil Servants. Questions require inference rather than direct word-matching.",
     "author": "Qwen3.7",
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },
