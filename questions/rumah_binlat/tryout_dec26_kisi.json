@@ -1,0 +1,962 @@
+{
+  "meta": {
+    "title": "TryOut Dec 2026 - Test Blueprint",
+    "description": "Comprehensive English test focusing on reading comprehension, advanced vocabulary, and grammar within the context of Indonesian security forces and civil servants.",
+    "info": "This test evaluates reading comprehension, advanced vocabulary, and grammatical accuracy using passages and sentences related to the latest roles of the Indonesian Police, Military, and Civil Servants.",
+    "author": "Qwen3.7",
+    "config": {
+      "show_answer": true,
+      "show_explanation": true,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "In Indonesia, the National Police (Polri) increasingly emphasizes 'Polmas' or community policing. This proactive approach shifts the focus from mere law enforcement to building public trust, ensuring social security, and fostering cooperation between officers and local communities to prevent crime effectively.",
+        "question": "What is the primary goal of the 'Polmas' approach mentioned in the passage?"
+      },
+      "options": {
+        "A": { "text": "To increase strict law enforcement operations" },
+        "B": { "text": "To build public trust and ensure social security", "correct": true },
+        "C": { "text": "To reduce the number of police officers on duty" },
+        "D": { "text": "To focus solely on criminal investigations" },
+        "E": { "text": "To expand the physical footprint of police stations" }
+      },
+      "explanation": {
+        "text": "The passage explicitly states that the 'Polmas' approach aims to build public trust and ensure social security through proactive engagement, rather than just strict law enforcement.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Main Ideas",
+        "formula": "Passage Statement + Direct Inference = Correct Answer",
+        "examples": [
+          "The text states 'building public trust', which directly matches option B.",
+          "Proactive engagement is contrasted with 'mere law enforcement', eliminating option A."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "The Indonesian National Armed Forces (TNI) demonstrate profound dedication beyond traditional defense. In recent years, they have played a pivotal role in natural disaster relief operations across the archipelago, showcasing their commitment to protecting citizens and supporting national resilience during crises.",
+        "question": "According to the passage, how has the TNI demonstrated its dedication in recent years?"
+      },
+      "options": {
+        "A": { "text": "By focusing exclusively on border patrols" },
+        "B": { "text": "By participating actively in natural disaster relief operations", "correct": true },
+        "C": { "text": "By reducing their involvement in civilian matters" },
+        "D": { "text": "By increasing military spending significantly" },
+        "E": { "text": "By withdrawing from international peacekeeping missions" }
+      },
+      "explanation": {
+        "text": "The passage highlights that the TNI has played a 'pivotal role in natural disaster relief operations', showcasing their commitment to protecting citizens beyond traditional defense.",
+        "topic": "Reading Comprehension",
+        "concept": "Detail Extraction",
+        "formula": "Locate Keyword in Passage + Match with Option = Correct Answer",
+        "examples": [
+          "The keyword 'natural disaster relief operations' in the passage directly supports option B.",
+          "The phrase 'beyond traditional defense' contradicts focusing 'exclusively' on border patrols."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "Indonesian Civil Servants (ASN) are undergoing a significant transformation to adapt to digital governance. Their responsibility now includes mastering new technologies to deliver efficient, transparent, and accessible public services, thereby reducing bureaucracy and enhancing overall citizen satisfaction.",
+        "question": "What is a key responsibility of Indonesian Civil Servants (ASN) in the current digital era?"
+      },
+      "options": {
+        "A": { "text": "Avoiding the use of new technologies" },
+        "B": { "text": "Mastering new technologies to deliver efficient public services", "correct": true },
+        "C": { "text": "Increasing bureaucratic procedures for transparency" },
+        "D": { "text": "Focusing only on traditional administrative tasks" },
+        "E": { "text": "Eliminating the need for human civil servants entirely" }
+      },
+      "explanation": {
+        "text": "The passage clearly states that the responsibility of ASN now includes 'mastering new technologies to deliver efficient, transparent, and accessible public services'.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Specific Responsibilities",
+        "formula": "Subject + Current Action/Responsibility in Text = Correct Answer",
+        "examples": [
+          "The phrase 'mastering new technologies' directly aligns with option B.",
+          "The text mentions 'reducing bureaucracy', which makes option C incorrect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "With the rise of digital threats, the Indonesian Police have established specialized cyber crime units. These dedicated officers are responsible for investigating online fraud, protecting national data infrastructure, and educating the public about digital safety to maintain a secure cyberspace.",
+        "question": "What is a primary responsibility of the specialized cyber crime units?"
+      },
+      "options": {
+        "A": { "text": "Patrolling physical city streets" },
+        "B": { "text": "Investigating online fraud and protecting data infrastructure", "correct": true },
+        "C": { "text": "Managing traditional traffic violations" },
+        "D": { "text": "Reducing the national police budget" },
+        "E": { "text": "Outsourcing all cybersecurity duties to foreign entities" }
+      },
+      "explanation": {
+        "text": "The passage explicitly lists 'investigating online fraud, protecting national data infrastructure, and educating the public' as the responsibilities of these units.",
+        "topic": "Reading Comprehension",
+        "concept": "Detail Extraction",
+        "formula": "Identify Subject's Duty + Match Descriptive Actions = Correct Answer",
+        "examples": [
+          "The phrase 'investigating online fraud' directly supports option B.",
+          "The context is 'digital threats', eliminating physical patrolling."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "The Indonesian Military is currently advancing its Minimum Essential Force (MEF) program. This strategic modernization aims to upgrade defense technology, enhance troop readiness, and ensure the archipelago's sovereignty is protected against both traditional and emerging non-traditional security threats.",
+        "question": "What is the main objective of the Minimum Essential Force (MEF) program?"
+      },
+      "options": {
+        "A": { "text": "To reduce the size of the military" },
+        "B": { "text": "To upgrade defense technology and enhance troop readiness", "correct": true },
+        "C": { "text": "To focus solely on traditional warfare" },
+        "D": { "text": "To decrease international military cooperation" },
+        "E": { "text": "To privatize national defense manufacturing" }
+      },
+      "explanation": {
+        "text": "The passage states that the MEF program aims to 'upgrade defense technology, enhance troop readiness, and ensure the archipelago's sovereignty is protected'.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Objectives",
+        "formula": "Program Name + Stated Aim in Text = Correct Answer",
+        "examples": [
+          "The text explicitly mentions 'upgrade defense technology', matching option B.",
+          "The passage mentions 'emerging non-traditional security threats', making option C incorrect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "The Indonesian government enforces a strict merit system for Civil Servant (ASN) recruitment and promotion. This ensures that positions are filled based on competence, qualifications, and performance, rather than personal connections, thereby fostering a professional and highly capable public workforce.",
+        "question": "How does the merit system improve the Indonesian Civil Service?"
+      },
+      "options": {
+        "A": { "text": "By prioritizing personal connections" },
+        "B": { "text": "By filling positions based on competence and performance", "correct": true },
+        "C": { "text": "By eliminating performance evaluations" },
+        "D": { "text": "By reducing the number of required qualifications" },
+        "E": { "text": "By allowing direct appointments from private sectors" }
+      },
+      "explanation": {
+        "text": "The passage clearly explains that the merit system ensures positions are filled 'based on competence, qualifications, and performance, rather than personal connections'.",
+        "topic": "Reading Comprehension",
+        "concept": "Cause and Effect",
+        "formula": "System Feature + Resulting Benefit = Correct Answer",
+        "examples": [
+          "The phrase 'based on competence and performance' directly supports option B.",
+          "The text explicitly rejects 'personal connections', eliminating option A."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "Collaboration between the Indonesian Police and Military is essential for maintaining national stability. Their shared dedication ensures that both internal security and external defense are handled cohesively, fostering a safe environment for economic growth and social harmony.",
+        "question": "Why is collaboration between the Indonesian Police and Military considered essential?"
+      },
+      "options": {
+        "A": { "text": "To compete for national budget allocations" },
+        "B": { "text": "To ensure cohesive handling of internal security and external defense", "correct": true },
+        "C": { "text": "To separate their duties completely" },
+        "D": { "text": "To focus solely on external threats" },
+        "E": { "text": "To reduce the overall number of security personnel" }
+      },
+      "explanation": {
+        "text": "The passage states that their shared dedication ensures 'both internal security and external defense are handled cohesively', which is the core reason their collaboration is essential.",
+        "topic": "Reading Comprehension",
+        "concept": "Cause and Effect Relationship",
+        "formula": "Identify the 'Why' (Reason) + Match with Passage Outcome = Correct Answer",
+        "examples": [
+          "The text explicitly mentions 'handled cohesively', matching option B perfectly.",
+          "The passage promotes unity, making 'compete' and 'separate' incorrect."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "The Indonesian National Police actively encourages the recruitment and promotion of female officers. Women in the police force bring diverse perspectives to community engagement, handle cases involving women and children with greater empathy, and strengthen institutional inclusivity.",
+        "question": "What is a stated benefit of having female officers in the Indonesian Police?"
+      },
+      "options": {
+        "A": { "text": "They reduce the overall police budget" },
+        "B": { "text": "They handle cases involving women and children with greater empathy", "correct": true },
+        "C": { "text": "They focus exclusively on administrative tasks" },
+        "D": { "text": "They eliminate the need for male officers" },
+        "E": { "text": "They prioritize physical strength over investigative skills" }
+      },
+      "explanation": {
+        "text": "The passage explicitly mentions that female officers 'handle cases involving women and children with greater empathy' and bring diverse perspectives.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Benefits",
+        "formula": "Subject + Positive Outcome in Text = Correct Answer",
+        "examples": [
+          "The phrase 'greater empathy' directly supports option B.",
+          "The text mentions 'community engagement', contradicting the idea of focusing 'exclusively on administrative tasks'."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "Indonesian Military personnel frequently participate in United Nations peacekeeping missions. Their dedication to global stability involves monitoring ceasefires, protecting civilians, and supporting post-conflict reconstruction, which simultaneously enhances Indonesia's diplomatic reputation and military expertise.",
+        "question": "How does participating in UN peacekeeping missions benefit Indonesia?"
+      },
+      "options": {
+        "A": { "text": "It reduces the need for domestic military training" },
+        "B": { "text": "It enhances Indonesia's diplomatic reputation and military expertise", "correct": true },
+        "C": { "text": "It allows the military to avoid domestic duties" },
+        "D": { "text": "It decreases international cooperation" },
+        "E": { "text": "It mandates the military to take over civilian governance" }
+      },
+      "explanation": {
+        "text": "The passage clearly states that these missions 'simultaneously enhances Indonesia's diplomatic reputation and military expertise'.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Outcomes",
+        "formula": "Action + Stated Benefit in Text = Correct Answer",
+        "examples": [
+          "The phrase 'enhances Indonesia's diplomatic reputation' directly matches option B.",
+          "The text emphasizes 'dedication to global stability', contradicting the idea of avoiding duties."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Read the passage carefully and choose the best answer.",
+        "passage": "The Indonesian Police increasingly apply a restorative justice approach for minor offenses. Instead of immediate incarceration, this method focuses on mediation and reconciliation between the offender and the victim, promoting social harmony and reducing prison overcrowding.",
+        "question": "What is the main focus of the restorative justice approach for minor offenses?"
+      },
+      "options": {
+        "A": { "text": "Immediate incarceration of the offender" },
+        "B": { "text": "Mediation and reconciliation between the offender and the victim", "correct": true },
+        "C": { "text": "Increasing prison overcrowding" },
+        "D": { "text": "Ignoring minor offenses completely" },
+        "E": { "text": "Transferring all cases to military courts" }
+      },
+      "explanation": {
+        "text": "The passage explicitly states that this method 'focuses on mediation and reconciliation between the offender and the victim' instead of immediate incarceration.",
+        "topic": "Reading Comprehension",
+        "concept": "Identifying Main Focus",
+        "formula": "Approach Name + Descriptive Focus in Text = Correct Answer",
+        "examples": [
+          "The phrase 'mediation and reconciliation' directly supports option B.",
+          "The text explicitly contrasts this with 'immediate incarceration', eliminating option A."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What does 'jurisdiction' mean in the context of Indonesian law enforcement?"
+      },
+      "options": {
+        "A": { "text": "The physical equipment used by police officers during patrols" },
+        "B": { "text": "The official power to make legal decisions and judgments within a specific area", "correct": true },
+        "C": { "text": "The process of negotiating treaties with foreign nations" },
+        "D": { "text": "The financial budget allocated for national defense" },
+        "E": { "text": "The voluntary resignation of a public official" }
+      },
+      "explanation": {
+        "text": "Jurisdiction refers to the official authority or power to interpret and apply the law within a specific geographic area or subject matter.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal Terminology",
+        "formula": "Jurisdiction = Official power + legal authority + specific area",
+        "examples": [
+          "The local police have jurisdiction over crimes committed within their city limits.",
+          "Military courts have jurisdiction over active-duty personnel."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which term describes an individual within the Indonesian Civil Service who exposes illicit activities or corruption to the authorities?"
+      },
+      "options": {
+        "A": { "text": "Bureaucrat" },
+        "B": { "text": "Whistleblower", "correct": true },
+        "C": { "text": "Mediator" },
+        "D": { "text": "Incumbent" },
+        "E": { "text": "Constituent" }
+      },
+      "explanation": {
+        "text": "A whistleblower is a person who informs on a person or organization engaged in illicit activity, often protected by specific laws to encourage transparency.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Organizational Roles",
+        "formula": "Exposing illicit activity + internal source = Whistleblower",
+        "examples": [
+          "The whistleblower reported the embezzlement of public funds to the Corruption Eradication Commission (KPK).",
+          "Indonesia has strengthened protections for whistleblowers in the public sector."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is the principle of 'meritocracy' in the context of Indonesian Civil Servant (ASN) recruitment?"
+      },
+      "options": {
+        "A": { "text": "Promoting individuals based on their family connections and political affiliations" },
+        "B": { "text": "Advancing individuals based on their ability, talent, and performance rather than connections", "correct": true },
+        "C": { "text": "Randomly assigning government positions to ensure demographic representation" },
+        "D": { "text": "Prioritizing seniority and age over actual job performance" },
+        "E": { "text": "Allowing private corporations to directly appoint civil servants" }
+      },
+      "explanation": {
+        "text": "Meritocracy is a system where advancement is based on individual ability or achievement, which is a core principle of modern ASN reform in Indonesia.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Principles",
+        "formula": "Meritocracy = Advancement + based on ability/performance",
+        "examples": [
+          "The implementation of the CAT system supports a meritocracy in civil service recruitment.",
+          "A true meritocracy rewards hard work and competence over nepotism."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to the supreme authority of the Indonesian state to govern itself and its territories without external interference?"
+      },
+      "options": {
+        "A": { "text": "Autonomy" },
+        "B": { "text": "Sovereignty", "correct": true },
+        "C": { "text": "Hegemony" },
+        "D": { "text": "Bureaucracy" },
+        "E": { "text": "Diplomacy" }
+      },
+      "explanation": {
+        "text": "Sovereignty is the full right and power of a governing body over itself, without any interference from outside sources or bodies, a core duty of the TNI to protect.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Political Terminology",
+        "formula": "Supreme authority + no external interference = Sovereignty",
+        "examples": [
+          "The military's primary duty is to defend the sovereignty of the Republic of Indonesia.",
+          "Territorial integrity and sovereignty are non-negotiable principles of the state."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase describes excessive regulation or rigid conformity to formal rules that hinders efficient public service delivery?"
+      },
+      "options": {
+        "A": { "text": "Red tape", "correct": true },
+        "B": { "text": "Chain of command" },
+        "C": { "text": "Standard operating procedure" },
+        "D": { "text": "Due process" },
+        "E": { "text": "Checks and balances" }
+      },
+      "explanation": {
+        "text": "Red tape refers to excessive bureaucracy or adherence to rules and formalities, especially in public business, which the Indonesian government aims to cut through digitalization.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Administrative Idioms",
+        "formula": "Excessive regulation + hindering efficiency = Red tape",
+        "examples": [
+          "The new e-government system was designed to cut through the red tape of traditional licensing.",
+          "Citizens often complain about the red tape involved in obtaining official documents."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What is the 'chain of command' in a military organization like the Indonesian National Armed Forces (TNI)?"
+      },
+      "options": {
+        "A": { "text": "The informal social network among soldiers" },
+        "B": { "text": "The hierarchical structure through which orders are passed and accountability is maintained", "correct": true },
+        "C": { "text": "The logistical supply line for military equipment" },
+        "D": { "text": "The diplomatic communication channel with foreign militaries" },
+        "E": { "text": "The recruitment pipeline for new cadets" }
+      },
+      "explanation": {
+        "text": "The chain of command is the formal line of authority, communication, and responsibility within an organization, crucial for military discipline and operations.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military Terminology",
+        "formula": "Hierarchical structure + order transmission = Chain of command",
+        "examples": [
+          "Soldiers must report issues through the proper chain of command.",
+          "A breakdown in the chain of command can lead to operational failures."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What term refers to unintended injury, death, or damage to civilians or property caused during a legitimate military operation?"
+      },
+      "options": {
+        "A": { "text": "Strategic advantage" },
+        "B": { "text": "Collateral damage", "correct": true },
+        "C": { "text": "Friendly fire" },
+        "D": { "text": "Tactical retreat" },
+        "E": { "text": "Force multiplication" }
+      },
+      "explanation": {
+        "text": "Collateral damage refers to the incidental and unintentional damage or casualties that occur during a military attack on a legitimate target.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Military Terminology",
+        "formula": "Unintended harm + during legitimate operation = Collateral damage",
+        "examples": [
+          "The military planned the operation carefully to minimize collateral damage.",
+          "International humanitarian law requires measures to avoid excessive collateral damage."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "Which advanced vocabulary word describes the fraudulent appropriation of public funds by a civil servant entrusted with their management?"
+      },
+      "options": {
+        "A": { "text": "Embezzlement", "correct": true },
+        "B": { "text": "Philanthropy" },
+        "C": { "text": "Litigation" },
+        "D": { "text": "Arbitration" },
+        "E": { "text": "Subsidization" }
+      },
+      "explanation": {
+        "text": "Embezzlement is the act of withholding assets for the purpose of conversion of such assets, by one or more persons to whom the assets were entrusted.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Financial Terminology",
+        "formula": "Fraudulent appropriation + entrusted funds = Embezzlement",
+        "examples": [
+          "The civil servant was charged with embezzlement after diverting project funds to a personal account.",
+          "Strict audits are necessary to prevent embezzlement in government agencies."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What phrase denotes cooperative efforts and information sharing between different Indonesian government departments, such as the Police and the Ministry of Defense?"
+      },
+      "options": {
+        "A": { "text": "Interagency collaboration", "correct": true },
+        "B": { "text": "Jurisdictional dispute" },
+        "C": { "text": "Bureaucratic siloing" },
+        "D": { "text": "Unilateral action" },
+        "E": { "text": "Administrative deadlock" }
+      },
+      "explanation": {
+        "text": "Interagency collaboration refers to the process of different government agencies working together to achieve a common goal, essential for national security and public service.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Governance Terminology",
+        "formula": "Cooperative efforts + different departments = Interagency collaboration",
+        "examples": [
+          "Interagency collaboration was key to the successful disaster relief operation.",
+          "The task force relies on interagency collaboration to combat transnational crime."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer that defines the advanced vocabulary in context.",
+        "question": "What does 'impunity' mean in the context of human rights or law enforcement violations?"
+      },
+      "options": {
+        "A": { "text": "The swift and fair punishment of offenders" },
+        "B": { "text": "Exemption from punishment or freedom from the injurious consequences of an action", "correct": true },
+        "C": { "text": "The public acknowledgment of a mistake by an official" },
+        "D": { "text": "The legal process of appealing a court decision" },
+        "E": { "text": "The voluntary surrender of a suspect to authorities" }
+      },
+      "explanation": {
+        "text": "Impunity means exemption from punishment or loss, often used in contexts where officials or powerful entities commit violations without facing consequences.",
+        "topic": "Advanced Vocabulary",
+        "concept": "Legal and Human Rights Terminology",
+        "formula": "Exemption + from punishment = Impunity",
+        "examples": [
+          "The government pledged to end the culture of impunity within the security forces.",
+          "Acts of corruption committed with impunity undermine public trust."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The team of Indonesian police officers ___ patrolling the border daily to ensure national security."
+      },
+      "options": {
+        "A": { "text": "are" },
+        "B": { "text": "is", "correct": true },
+        "C": { "text": "were" },
+        "D": { "text": "have" },
+        "E": { "text": "be" }
+      },
+      "explanation": {
+        "text": "The subject is 'The team', which is a singular collective noun. Therefore, it requires the singular verb 'is'.",
+        "topic": "Grammar",
+        "concept": "Subject-Verb Agreement",
+        "formula": "Singular Collective Noun + Singular Verb = Correct",
+        "examples": [
+          "'The team' is singular, so 'is' is the correct verb.",
+          "'Officers' is part of the prepositional phrase and does not determine the verb number."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The civil servant is responsible for drafting policies, reviewing budgets, and ___ public inquiries promptly."
+      },
+      "options": {
+        "A": { "text": "answer" },
+        "B": { "text": "to answer" },
+        "C": { "text": "answering", "correct": true },
+        "D": { "text": "answered" },
+        "E": { "text": "has answered" }
+      },
+      "explanation": {
+        "text": "The sentence uses a parallel structure with gerunds: 'drafting', 'reviewing', and 'answering'.",
+        "topic": "Grammar",
+        "concept": "Parallel Structure",
+        "formula": "List of items must share the same grammatical form (gerund + gerund + gerund).",
+        "examples": [
+          "'Drafting' and 'reviewing' are gerunds, so 'answering' must also be a gerund.",
+          "Mixing infinitives or base verbs breaks the parallel structure."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The new anti-corruption regulation ___ by the parliament last month to strengthen institutional integrity."
+      },
+      "options": {
+        "A": { "text": "is passed" },
+        "B": { "text": "was passed", "correct": true },
+        "C": { "text": "has passed" },
+        "D": { "text": "passed" },
+        "E": { "text": "will be passed" }
+      },
+      "explanation": {
+        "text": "The action happened in the past ('last month') and the subject ('regulation') receives the action, requiring the past passive voice ('was passed').",
+        "topic": "Grammar",
+        "concept": "Passive Voice",
+        "formula": "Subject + was/were + past participle (for past passive).",
+        "examples": [
+          "'Last month' indicates simple past tense.",
+          "The regulation receives the action, so passive voice 'was passed' is required."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "If the military ___ more advanced radar systems, they would detect illegal fishing vessels more effectively."
+      },
+      "options": {
+        "A": { "text": "has" },
+        "B": { "text": "had", "correct": true },
+        "C": { "text": "has had" },
+        "D": { "text": "will have" },
+        "E": { "text": "would have" }
+      },
+      "explanation": {
+        "text": "This is a Type 2 conditional (unreal present). The 'if' clause requires the simple past tense ('had') to match the 'would + base verb' in the main clause.",
+        "topic": "Grammar",
+        "concept": "Conditional Sentences",
+        "formula": "If + subject + simple past, subject + would + base verb.",
+        "examples": [
+          "Type 2 conditionals use simple past in the if-clause.",
+          "'Would detect' in the main clause signals the need for 'had' in the if-clause."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The police officer ___ arrested the suspect is widely known for his dedication to community policing."
+      },
+      "options": {
+        "A": { "text": "which" },
+        "B": { "text": "whom" },
+        "C": { "text": "who", "correct": true },
+        "D": { "text": "whose" },
+        "E": { "text": "where" }
+      },
+      "explanation": {
+        "text": "'Who' is the correct relative pronoun to refer to a person ('the police officer') acting as the subject of the relative clause.",
+        "topic": "Grammar",
+        "concept": "Relative Clauses",
+        "formula": "Person (subject) + who + verb.",
+        "examples": [
+          "'Who' is used for people as subjects.",
+          "'Whom' is for objects, and 'which' is for things."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
+        "question": "Identify and correct the grammatical errors in the sentence regarding civil servants."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The group of civil servants ", "clickable": false },
+        { "id": "s2", "text": "are", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+        { "id": "s3", "text": "preparing their report, which ", "clickable": false },
+        { "id": "s4", "text": "show", "clickable": true, "isError": true, "correctAnswers": ["shows"] },
+        { "id": "s5", "text": "significant progress in their ", "clickable": false },
+        { "id": "s6", "text": "daily duties", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The subject 'group' is singular, requiring the singular verb 'is'. The relative pronoun 'which' refers to the singular 'report', requiring the singular verb 'shows'.",
+        "topic": "Grammar",
+        "concept": "Subject-Verb Agreement",
+        "formula": "Singular subject + singular verb.",
+        "examples": [
+          "The group is preparing a report.",
+          "The report shows significant progress."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
+        "question": "Identify and correct the grammatical errors in the sentence regarding military dedication."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The military is dedicated ", "clickable": false },
+        { "id": "s2", "text": "to protect", "clickable": true, "isError": true, "correctAnswers": ["to protecting", "protecting"] },
+        { "id": "s3", "text": "the nation, ", "clickable": false },
+        { "id": "s4", "text": "securing", "clickable": true, "isError": false },
+        { "id": "s5", "text": "the borders, and ", "clickable": false },
+        { "id": "s6", "text": "to maintain", "clickable": true, "isError": true, "correctAnswers": ["maintaining"] },
+        { "id": "s7", "text": "peace.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The phrase 'dedicated to' requires a gerund ('protecting'). To maintain parallel structure with 'securing', the final item must also be a gerund ('maintaining').",
+        "topic": "Grammar",
+        "concept": "Parallel Structure and Gerunds",
+        "formula": "Dedicated to + gerund; parallel list of gerunds.",
+        "examples": [
+          "Dedicated to protecting the nation.",
+          "Securing the borders and maintaining peace."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
+        "question": "Identify and correct the grammatical errors in the sentence regarding police response."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "Yesterday, the police chief ", "clickable": false },
+        { "id": "s2", "text": "has quickly responded", "clickable": true, "isError": true, "correctAnswers": ["quickly responded", "responded quickly"] },
+        { "id": "s3", "text": "to the incident ", "clickable": false },
+        { "id": "s4", "text": "at the border", "clickable": true, "isError": false },
+        { "id": "s5", "text": "with full ", "clickable": false },
+        { "id": "s6", "text": "authority", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The time marker 'Yesterday' requires the simple past tense ('responded'), not the present perfect ('has responded').",
+        "topic": "Grammar",
+        "concept": "Verb Tenses",
+        "formula": "Specific past time marker + simple past tense.",
+        "examples": [
+          "Yesterday, he responded quickly.",
+          "Last week, the team arrived on time."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 45, "normal": 75, "easy": 105 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "The diligent civil servant avoided ___ the confidential document to unauthorized personnel."
+      },
+      "options": {
+        "A": { "text": "to leak" },
+        "B": { "text": "leaking", "correct": true },
+        "C": { "text": "leak" },
+        "D": { "text": "leaked" },
+        "E": { "text": "to leaking" }
+      },
+      "explanation": {
+        "text": "The verb 'avoid' is always followed by a gerund (verb + -ing), not an infinitive.",
+        "topic": "Grammar",
+        "concept": "Gerunds and Infinitives",
+        "formula": "Avoid + gerund.",
+        "examples": [
+          "'Avoid' requires a gerund object ('leaking').",
+          "Verbs like 'enjoy', 'avoid', and 'consider' take gerunds."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the best answer to complete or correct the sentence.",
+        "question": "All police officers ___ wear their official uniforms while on duty to maintain public trust and professionalism."
+      },
+      "options": {
+        "A": { "text": "might" },
+        "B": { "text": "could" },
+        "C": { "text": "must", "correct": true },
+        "D": { "text": "would" },
+        "E": { "text": "may" }
+      },
+      "explanation": {
+        "text": "'Must' expresses a strong obligation or rule, which fits the requirement for police officers to wear uniforms on duty.",
+        "topic": "Grammar",
+        "concept": "Modal Verbs",
+        "formula": "Modal + base verb (for obligation).",
+        "examples": [
+          "'Must' indicates a strict rule or obligation.",
+          "'Might' or 'may' suggest possibility, not obligation."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 60, "easy": 90 }
+      }
+    }
+  ]
+}
