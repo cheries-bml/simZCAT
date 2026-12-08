@@ -14,7 +14,7 @@
       "id": 1,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I ___ a book every morning before breakfast."
       },
       "options": {
@@ -49,7 +49,7 @@
       "id": 2,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "My sister ___ fairy tales to me every night."
       },
       "options": {
@@ -119,7 +119,7 @@
       "id": 4,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "We go to the library ___ quietly."
       },
       "options": {
@@ -154,7 +154,7 @@
       "id": 5,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I need ___ a snack before I start to read."
       },
       "options": {
@@ -222,7 +222,7 @@
       "id": 7,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "She ___ books about wild animals."
       },
       "options": {
@@ -259,7 +259,7 @@
       "id": 8,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I hope ___ my novel on the train."
       },
       "options": {
@@ -330,7 +330,7 @@
       "id": 10,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I am excited ___ the next chapter of the story."
       },
       "options": {
@@ -364,7 +364,7 @@
       "id": 11,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I remember ___ my book before I go to sleep."
       },
       "options": {
@@ -435,7 +435,7 @@
       "id": 13,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "She asks the librarian ___ her find a good book."
       },
       "options": {
@@ -470,7 +470,7 @@
       "id": 14,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "We often forget ___ apples when we go to the bookstore."
       },
       "options": {
@@ -538,7 +538,7 @@
       "id": 16,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "The boy learns ___ about dogs in his new book."
       },
       "options": {
@@ -572,7 +572,7 @@
       "id": 17,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "We plan ___ on the bus to school."
       },
       "options": {
@@ -639,7 +639,7 @@
       "id": 19,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "He is afraid ___ the scary story alone at night."
       },
       "options": {
@@ -673,7 +673,7 @@
       "id": 20,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "She tries ___ one page of her book every day."
       },
       "options": {
@@ -742,7 +742,7 @@
       "id": 22,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "It is important ___ quiet in the library."
       },
       "options": {
@@ -777,7 +777,7 @@
       "id": 23,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I would like ___ tea while I read my book."
       },
       "options": {
@@ -847,7 +847,7 @@
       "id": 25,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "We choose ___ a book about birds for our project."
       },
       "options": {
@@ -881,7 +881,7 @@
       "id": 26,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "They seem ___ their books on the airplane."
       },
       "options": {
@@ -952,7 +952,7 @@
       "id": 28,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I am happy ___ new things from this book."
       },
       "options": {
@@ -987,7 +987,7 @@
       "id": 29,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct to-infinitive form to complete the sentence.",
+        "hint": "Choose the correct form to complete the sentence.",
         "question": "I continue ___ after dinner every evening."
       },
       "options": {

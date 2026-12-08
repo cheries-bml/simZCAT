@@ -3,7 +3,8 @@
     "title": "Verb Conjugation",
     "description": "A comprehensive A1/A2 level English grammar test focusing on verb conjugations for regular and irregular verbs, combined with everyday topics related to beauty and self-care.",
     "info": "This test evaluates basic verb conjugation and usage related to beauty routines, family, weather, places, food, time, animals, transportation, colors/objects, and emotions.",
-    "author": "Qwen3.7",
+    "author": "#Checked",
+    "verified": true,
     "config": {
       "active": true
     }
@@ -18,9 +19,9 @@
       },
       "options": {
         "A": { "text": "wash", "correct": false },
-        "B": { "text": "washes", "correct": true },
-        "C": { "text": "washing", "correct": false },
-        "D": { "text": "washed", "correct": false },
+        "B": { "text": "washed", "correct": false },
+        "C": { "text": "washes", "correct": true },
+        "D": { "text": "washing", "correct": false },
         "E": { "text": "always washes", "correct": true }
       },
       "explanation": {
@@ -48,18 +49,17 @@
       "id": 2,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "Yesterday, I ___ two hours at the beauty salon."
       },
       "options": {
         "A": { "text": "spend", "correct": false },
         "B": { "text": "spends", "correct": false },
-        "C": { "text": "spent", "correct": true },
-        "D": { "text": "spending", "correct": false },
-        "E": { "text": "have spent", "correct": true }
+        "C": { "text": "spending", "correct": false },
+        "D": { "text": "spent", "correct": true }
       },
       "explanation": {
-        "text": "The time marker 'Yesterday' requires the simple past tense. 'Spent' is the irregular V2 form of 'spend'. 'Have spent' is also grammatically correct as a present perfect form, though 'spent' is the most direct fit for 'yesterday'.",
+        "text": "The time marker 'Yesterday' requires the simple past tense. 'Spent' is the irregular V2 form of 'spend'.",
         "topic": "Beauty + Time",
         "concept": "Irregular Verb Past Tense (V2)",
         "formula": "Subject + Irregular Verb (V2)",
@@ -86,11 +86,11 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "She ", "clickable": false },
-        { "id": "s2", "text": "paint ", "clickable": true, "isError": true, "correctAnswers": ["paints "] },
-        { "id": "s3", "text": "her nails ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "red and ", "clickable": false },
-        { "id": "s5", "text": "love ", "clickable": true, "isError": true, "correctAnswers": ["loves "] },
+        { "id": "s1", "text": "She", "clickable": false },
+        { "id": "s2", "text": "paint", "clickable": true, "isError": true, "correctAnswers": ["paints"] },
+        { "id": "s3", "text": "her nails", "clickable": true, "isError": false },
+        { "id": "s4", "text": "red and", "clickable": false },
+        { "id": "s5", "text": "love", "clickable": true, "isError": true, "correctAnswers": ["loves"] },
         { "id": "s6", "text": "showing them.", "clickable": false }
       ],
       "explanation": {
@@ -153,7 +153,7 @@
       "id": 5,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past participle verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "I have ___ my new perfume, and it smells great."
       },
       "options": {
@@ -223,7 +223,7 @@
       "id": 7,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct gerund verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "I enjoy ___ the local beauty store on weekends."
       },
       "options": {
@@ -258,7 +258,7 @@
       "id": 8,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct base verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "We ___ lots of water every day to keep our skin healthy."
       },
       "options": {
@@ -335,17 +335,15 @@
         "A": { "text": "avoid", "correct": false },
         "B": { "text": "avoids", "correct": true },
         "C": { "text": "avoiding", "correct": false },
-        "D": { "text": "avoided", "correct": false },
-        "E": { "text": "has avoided", "correct": true }
+        "D": { "text": "avoided", "correct": false }
       },
       "explanation": {
-        "text": "The singular subject 'This brand' requires the third-person singular verb 'avoids' (V s/es). 'Has avoided' is also correct for present perfect.",
+        "text": "The singular subject 'This brand' requires the third-person singular verb 'avoids' (V s/es).",
         "topic": "Beauty + Animals",
         "concept": "Third-Person Singular Verb + s/es (Regular Verb)",
         "formula": "Singular Subject + Verb (base form + s/es)",
         "examples": [
-          "The brand <b>avoids</b> animal testing.",
-          "It <b>has avoided</b> harm."
+          "The brand <b>avoids</b> animal testing."
         ]
       },
       "config": {
@@ -363,7 +361,7 @@
       "id": 11,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past participle verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "She has ___ her makeup before the party."
       },
       "options": {
@@ -433,15 +431,14 @@
       "id": 13,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "We ___ to the pharmacy to buy some face cream yesterday."
       },
       "options": {
         "A": { "text": "go", "correct": false },
         "B": { "text": "goes", "correct": false },
         "C": { "text": "going", "correct": false },
-        "D": { "text": "went", "correct": true },
-        "E": { "text": "have gone", "correct": true }
+        "D": { "text": "went", "correct": true }
       },
       "explanation": {
         "text": "The time marker 'yesterday' requires the simple past tense. 'Went' is the irregular V2 form of 'go'.",
@@ -449,8 +446,7 @@
         "concept": "Irregular Verb Past Tense (V2)",
         "formula": "Subject + Irregular Verb (V2)",
         "examples": [
-          "We <b>went</b> to the pharmacy.",
-          "They <b>have gone</b> to the store."
+          "We <b>went</b> to the pharmacy."
         ]
       },
       "config": {
@@ -468,15 +464,14 @@
       "id": 14,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct gerund verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "She spends thirty minutes ___ her skincare routine."
       },
       "options": {
         "A": { "text": "do", "correct": false },
         "B": { "text": "does", "correct": false },
         "C": { "text": "doing", "correct": true },
-        "D": { "text": "did", "correct": false },
-        "E": { "text": "always doing", "correct": true }
+        "D": { "text": "did", "correct": false }
       },
       "explanation": {
         "text": "The verb 'spend' (time) is followed by a gerund (Ving). 'Doing' is the correct form.",
@@ -543,10 +538,9 @@
       },
       "options": {
         "A": { "text": "brush", "correct": false },
-        "B": { "text": "brushes", "correct": true },
+        "E": { "text": "always brushes", "correct": true },
         "C": { "text": "brushing", "correct": false },
-        "D": { "text": "brushed", "correct": false },
-        "E": { "text": "always brushes", "correct": true }
+        "D": { "text": "brushed", "correct": false }
       },
       "explanation": {
         "text": "The third-person singular subject 'My sister' requires the verb form 'brushes' (V s/es) in the simple present tense.",
@@ -573,15 +567,14 @@
       "id": 17,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "It was cold, so she ___ a thick scarf to protect her neck."
       },
       "options": {
         "A": { "text": "wear", "correct": false },
         "B": { "text": "wears", "correct": false },
         "C": { "text": "wearing", "correct": false },
-        "D": { "text": "wore", "correct": true },
-        "E": { "text": "has worn", "correct": true }
+        "D": { "text": "wore", "correct": true }
       },
       "explanation": {
         "text": "The past context ('was cold') requires the irregular past tense (V2) 'wore'.",
@@ -589,8 +582,7 @@
         "concept": "Irregular Verb Past Tense (V2)",
         "formula": "Subject + Irregular Verb (V2)",
         "examples": [
-          "She <b>wore</b> a scarf.",
-          "He <b>has worn</b> a coat."
+          "She <b>wore</b> a scarf."
         ]
       },
       "config": {
@@ -643,15 +635,14 @@
       "id": 19,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct base verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "They ___ the bus to the beauty store every Saturday."
       },
       "options": {
         "A": { "text": "take", "correct": true },
         "B": { "text": "takes", "correct": false },
         "C": { "text": "taking", "correct": false },
-        "D": { "text": "took", "correct": false },
-        "E": { "text": "always take", "correct": true }
+        "D": { "text": "took", "correct": false }
       },
       "explanation": {
         "text": "The plural subject 'They' requires the base verb form 'take' (V1) in the simple present tense.",
@@ -678,15 +669,14 @@
       "id": 20,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
-        "question": "The company ___ a new cruelty-free shampoo last month."
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "The company ___ a new shampoo last month."
       },
       "options": {
         "A": { "text": "make", "correct": false },
         "B": { "text": "makes", "correct": false },
         "C": { "text": "making", "correct": false },
-        "D": { "text": "made", "correct": true },
-        "E": { "text": "has made", "correct": true }
+        "D": { "text": "made", "correct": true }
       },
       "explanation": {
         "text": "The time marker 'last month' requires the simple past tense. 'Made' is the irregular V2 form of 'make'.",
@@ -694,8 +684,7 @@
         "concept": "Irregular Verb Past Tense (V2)",
         "formula": "Subject + Irregular Verb (V2)",
         "examples": [
-          "The company <b>made</b> a new product.",
-          "They <b>have made</b> it cruelty-free."
+          "The company <b>made</b> a new product."
         ]
       },
       "config": {
@@ -748,15 +737,14 @@
       "id": 22,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct gerund verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "She loves ___ new makeup looks on the weekend."
       },
       "options": {
         "A": { "text": "try", "correct": false },
         "B": { "text": "tries", "correct": false },
         "C": { "text": "trying", "correct": true },
-        "D": { "text": "tried", "correct": false },
-        "E": { "text": "always trying", "correct": true }
+        "D": { "text": "tried", "correct": false }
       },
       "explanation": {
         "text": "The verb 'love' can be followed by a gerund (Ving). 'Trying' is the correct form.",
@@ -790,8 +778,7 @@
         "A": { "text": "open", "correct": false },
         "B": { "text": "opens", "correct": true },
         "C": { "text": "opening", "correct": false },
-        "D": { "text": "opened", "correct": false },
-        "E": { "text": "has opened", "correct": true }
+        "D": { "text": "opened", "correct": false }
       },
       "explanation": {
         "text": "The singular subject 'The beauty shop' requires the third-person singular verb 'opens' (V s/es) for a daily schedule.",
@@ -854,15 +841,15 @@
       "id": 25,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past participle verb form to complete the sentence.",
+        "hint": "Choose the correct verb form to complete the sentence.",
         "question": "I have ___ my favorite red lipstick in my bag."
       },
       "options": {
         "A": { "text": "put", "correct": true },
         "B": { "text": "puts", "correct": false },
         "C": { "text": "putting", "correct": false },
-        "D": { "text": "puts", "correct": false },
-        "E": { "text": "already put", "correct": true }
+        "D": { "text": "putted", "correct": false },
+        "E": { "text": "putten", "correct": false }
       },
       "explanation": {
         "text": "The present perfect tense ('have') requires the past participle (V3). 'Put' is an irregular verb where V1, V2, and V3 are all 'put'.",
@@ -889,8 +876,8 @@
       "id": 26,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
-        "question": "My dad ___ me a nice perfume for my birthday."
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "My dad ___ me a new smartphone for my birthday."
       },
       "options": {
         "A": { "text": "buy", "correct": false },
@@ -900,7 +887,7 @@
         "E": { "text": "has bought", "correct": true }
       },
       "explanation": {
-        "text": "The past context requires the irregular past tense (V2) 'bought'.",
+        "text": "The past context requires the irregular past tense (V2) 'bought'. Present perfect 'has bought' is also correct if the action has relevance to the present.",
         "topic": "Beauty + Family",
         "concept": "Irregular Verb Past Tense (V2)",
         "formula": "Subject + Irregular Verb (V2)",
@@ -927,20 +914,19 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "When it rains, ", "clickable": false },
+        { "id": "s1", "text": "When it rain, ", "clickable": true, "isError": true, "correctAnswers": ["rains "] },
         { "id": "s2", "text": "I wear ", "clickable": true, "isError": false },
         { "id": "s3", "text": "my hood and ", "clickable": false },
-        { "id": "s4", "text": "have ", "clickable": false },
-        { "id": "s5", "text": "protect ", "clickable": true, "isError": true, "correctAnswers": ["protected "] },
+        { "id": "s5", "text": "protects ", "clickable": true, "isError": true, "correctAnswers": ["protect "] },
         { "id": "s6", "text": "my hair.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The present perfect tense ('have') requires the regular past participle (V3) 'protected'.",
+        "text": "The singular subject 'it' requires the third-person singular verb form 'rains' (V s/es). The verb 'protects' should be in base form 'protect' after 'I'.",
         "topic": "Beauty + Weather",
         "concept": "Regular Verb Past Participle (V3)",
         "formula": "Subject + have/has + Regular Verb (V3)",
         "examples": [
-          "I have <b>protected</b> my hair.",
+          "I <b>protect</b> my hair.",
           "I <b>wear</b> my hood."
         ]
       },
@@ -959,24 +945,22 @@
       "id": 28,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct past tense verb form to complete the sentence.",
-        "question": "She ___ a healthy salad for lunch to help her skin."
+        "hint": "Choose the correct verb form to complete the sentence.",
+        "question": "She ___ a healthy salad today to help her skin."
       },
       "options": {
         "A": { "text": "eat", "correct": false },
-        "B": { "text": "eats", "correct": false },
+        "B": { "text": "eaten", "correct": false },
         "C": { "text": "eating", "correct": false },
-        "D": { "text": "ate", "correct": true },
-        "E": { "text": "has eaten", "correct": true }
+        "D": { "text": "ate", "correct": true }
       },
       "explanation": {
-        "text": "The past context requires the irregular past tense (V2) 'ate', or present perfect 'has eaten'.",
+        "text": "The past context requires the irregular past tense (V2) 'ate'",
         "topic": "Beauty + Food",
         "concept": "Irregular Verb Past Tense (V2) / Present Perfect (V3)",
         "formula": "Subject + Irregular Verb (V2) OR Subject + has/have + V3",
         "examples": [
-          "She <b>ate</b> a salad.",
-          "She <b>has eaten</b> well."
+          "She <b>ate</b> a salad."
         ]
       },
       "config": {
@@ -1000,9 +984,9 @@
       "options": {
         "A": { "text": "drive", "correct": false },
         "B": { "text": "drives", "correct": true },
-        "C": { "text": "driving", "correct": false },
-        "D": { "text": "drove", "correct": false },
-        "E": { "text": "always drives", "correct": true }
+        "C": { "text": "always drives", "correct": true },
+        "D": { "text": "driving", "correct": false },
+        "E": { "text": "drove", "correct": false }
       },
       "explanation": {
         "text": "The third-person singular subject 'He' requires the verb form 'drives' (V s/es) in the simple present tense.",
