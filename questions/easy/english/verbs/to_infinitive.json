@@ -157,10 +157,10 @@
         "question": "I need ___ a snack before I start to read."
       },
       "options": {
-        "A": { "text": "eat", "correct": false },
-        "B": { "text": "to eat", "correct": true },
+        "A": { "text": "eats", "correct": false },
+        "B": { "text": "eat", "correct": false },
         "C": { "text": "eating", "correct": false },
-        "D": { "text": "eats", "correct": false }
+        "D": { "text": "to eat", "correct": true }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb 'need' or 'want' followed by the to-infinitive 'to eat'.",
@@ -191,14 +191,13 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He ", "clickable": false },
-        { "id": "s2", "text": "plan ", "clickable": true, "isError": true, "correctAnswers": ["plans "] },
-        { "id": "s3", "text": "to reads ", "clickable": true, "isError": true, "correctAnswers": ["to read "] },
-        { "id": "s4", "text": "the book ", "clickable": false },
-        { "id": "s5", "text": "at five ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "o'clock. ", "clickable": false }
+        { "id": "s2", "text": "plan to reads", "clickable": true, "isError": true, "correctAnswers": ["plans to read"] },
+        { "id": "s3", "text": "the book ", "clickable": false },
+        { "id": "s4", "text": "on five ", "clickable": true, "isError": true, "correctAnswers": ["at five"] },
+        { "id": "s5", "text": "o'clock. ", "clickable": false }
       ],
       "explanation": {
-        "text": "The singular subject 'He' requires 'plans'. The verb 'plan' is followed by the to-infinitive 'to read', not 'to reads'.",
+        "text": "The singular subject 'He' requires 'plans'. The verb 'plan' is followed by the to-infinitive 'to read', not 'to reads'. The preposition 'at' is used for specific times, not 'on'.",
         "topic": "Books + Time",
         "concept": "Third-Person Singular Verb + To-Infinitive",
         "formula": "Subject (He/She/It) + Verb (base form + s) + To-Infinitive",
@@ -228,9 +227,11 @@
       "options": {
         "A": { "text": "like to read", "correct": false },
         "B": { "text": "likes to read", "correct": true },
-        "C": { "text": "liking to read", "correct": false },
-        "D": { "text": "liked to read", "correct": false },
-        "E": { "text": "loves to read", "correct": true }
+        "C": { "text": "like reading", "correct": false },
+        "D": { "text": "love to read", "correct": false },
+        "E": { "text": "likes reading", "correct": true },
+        "F": { "text": "loves to read", "correct": true },
+        "G": { "text": "loves reading", "correct": true }
       },
       "explanation": {
         "text": "The third-person singular subject 'She' requires 'likes' or 'loves' followed by the to-infinitive 'to read'.",
@@ -261,11 +262,11 @@
         "question": "I hope ___ my novel on the train."
       },
       "options": {
-        "A": { "text": "read", "correct": false },
-        "B": { "text": "to read", "correct": true },
+        "A": { "text": "to read", "correct": true },
+        "B": { "text": "read", "correct": false },
         "C": { "text": "reading", "correct": false },
         "D": { "text": "reads", "correct": false },
-        "E": { "text": "plan to read", "correct": true }
+        "E": { "text": "/plan to read", "correct": true }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb 'hope' or 'plan' followed by the to-infinitive 'to read'.",
@@ -298,18 +299,19 @@
         { "id": "s1", "text": "He ", "clickable": false },
         { "id": "s2", "text": "choose ", "clickable": true, "isError": true, "correctAnswers": ["chooses "] },
         { "id": "s3", "text": "to read ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "the red ", "clickable": false },
-        { "id": "s5", "text": "book ", "clickable": true, "isError": false },
+        { "id": "s4", "text": "the", "clickable": false },
+        { "id": "s5", "text": "book red", "clickable": true, "isError": true, "correctAnswers": ["the red book"] },
         { "id": "s6", "text": "today. ", "clickable": false }
       ],
       "explanation": {
-        "text": "The singular subject 'He' requires the third-person singular verb form 'chooses' followed by the to-infinitive 'to read'.",
+        "text": "The singular subject 'He' requires the third-person singular verb form 'chooses' followed by the to-infinitive 'to read'. The adjective 'red' should precede the noun 'book'.",
         "topic": "Books + Colors/Objects",
         "concept": "Third-Person Singular Verb + To-Infinitive",
         "formula": "Subject (He/She/It) + Verb (base form + s) + To-Infinitive",
         "examples": [
-          "He <b>chooses to read</b> the red book.",
-          "She <b>decides to buy</b> the blue pen."
+          "He <b>chooses to read</b> the <b>red book</b>.",
+          "She <b>decides to buy</b> the <b>blue pen</b>.",
+          "My sister <b>prefers to use</b> the green notebook."
         ]
       },
       "config": {
@@ -365,11 +367,10 @@
         "question": "I remember ___ my book before I go to sleep."
       },
       "options": {
-        "A": { "text": "read", "correct": false },
-        "B": { "text": "to read", "correct": true },
-        "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
-        "E": { "text": "need to read", "correct": true }
+        "A": { "text": "reading", "correct": false },
+        "B": { "text": "read", "correct": false },
+        "C": { "text": "to read", "correct": true },
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "The verb 'remember' or 'need' is followed by the to-infinitive 'to read' to indicate a future or habitual action.",
@@ -399,21 +400,23 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "My parents ", "clickable": false },
-        { "id": "s2", "text": "tells me ", "clickable": true, "isError": true, "correctAnswers": ["tell me "] },
-        { "id": "s3", "text": "to reads ", "clickable": true, "isError": true, "correctAnswers": ["to read "] },
-        { "id": "s4", "text": "more ", "clickable": false },
-        { "id": "s5", "text": "books ", "clickable": true, "isError": false },
+        { "id": "s1", "text": "My parents", "clickable": false },
+        { "id": "s2", "text": "tells", "clickable": true, "isError": true, "correctAnswers": ["tell"] },
+        { "id": "s2", "text": "me", "clickable": false },
+        { "id": "s3", "text": "to reads", "clickable": true, "isError": true, "correctAnswers": ["to read"] },
+        { "id": "s4", "text": "more", "clickable": false },
+        { "id": "s5", "text": "book", "clickable": true, "isError": true, "correctAnswers": ["books"] },
         { "id": "s6", "text": "every week. ", "clickable": false }
       ],
       "explanation": {
-        "text": "The plural subject 'My parents' requires the base verb 'tell'. The verb 'tell' is followed by an object and the to-infinitive 'to read'.",
+        "text": "The plural subject 'My parents' requires the base verb 'tell'. The verb 'tell' is followed by an object and the to-infinitive 'to read'. More than one book should be referred to as 'books'.",
         "topic": "Books + Family",
         "concept": "Plural Subject-Verb Agreement and Verb + Object + To-Infinitive",
         "formula": "Plural Subject + Base Verb + Object + To-Infinitive",
         "examples": [
           "My parents <b>tell me to read</b> more.",
-          "They <b>ask him to study</b> hard."
+          "They <b>ask him to study</b> hard.",
+          "He <b>always likes to read</b> comics."
         ]
       },
       "config": {
@@ -470,11 +473,10 @@
         "question": "We often forget ___ apples when we go to the bookstore."
       },
       "options": {
-        "A": { "text": "buy", "correct": false },
-        "B": { "text": "to buy", "correct": true },
-        "C": { "text": "buying", "correct": false },
-        "D": { "text": "buys", "correct": false },
-        "E": { "text": "need to buy", "correct": true }
+        "A": { "text": "buys", "correct": false },
+        "B": { "text": "buying", "correct": false },
+        "C": { "text": "to buy", "correct": true },
+        "D": { "text": "buy", "correct": false }
       },
       "explanation": {
         "text": "The verb 'forget' or 'need' is followed by the to-infinitive 'to buy' to indicate an action that was not done or is necessary.",
@@ -505,11 +507,10 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "They ", "clickable": false },
-        { "id": "s2", "text": "decides ", "clickable": true, "isError": true, "correctAnswers": ["decide "] },
-        { "id": "s3", "text": "to reads ", "clickable": true, "isError": true, "correctAnswers": ["to read "] },
+        { "id": "s2", "text": "decides ", "clickable": true, "isError": true, "correctAnswers": ["decide"] },
+        { "id": "s3", "text": "to reads ", "clickable": true, "isError": true, "correctAnswers": ["to read"] },
         { "id": "s4", "text": "the chapter ", "clickable": false },
-        { "id": "s5", "text": "tomorrow ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "morning. ", "clickable": false }
+        { "id": "s5", "text": "tomorrow morning. ", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The plural subject 'They' requires the base verb 'decide'. The verb 'decide' is followed by the to-infinitive 'to read'.",
@@ -541,10 +542,9 @@
       },
       "options": {
         "A": { "text": "read", "correct": false },
-        "B": { "text": "to read", "correct": true },
-        "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
-        "E": { "text": "wants to read", "correct": true }
+        "B": { "text": "reading", "correct": false },
+        "C": { "text": "to read", "correct": true },
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "The verb 'learns' or 'wants' is followed by the to-infinitive 'to read' to express acquiring a skill or a desire.",
@@ -578,8 +578,7 @@
         "A": { "text": "read", "correct": false },
         "B": { "text": "to read", "correct": true },
         "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
-        "E": { "text": "hope to read", "correct": true }
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "The verb 'plan' or 'hope' is followed by the to-infinitive 'to read' to express an intention.",
@@ -609,12 +608,11 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "I ", "clickable": false },
-        { "id": "s2", "text": "wants ", "clickable": true, "isError": true, "correctAnswers": ["want "] },
-        { "id": "s3", "text": "to buys ", "clickable": true, "isError": true, "correctAnswers": ["to buy "] },
-        { "id": "s4", "text": "a blue ", "clickable": false },
-        { "id": "s5", "text": "pen ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "today. ", "clickable": false }
+        { "id": "s1", "text": "I", "clickable": false },
+        { "id": "s2", "text": "want", "clickable": true, "isError": false },
+        { "id": "s3", "text": "to buys", "clickable": true, "isError": true, "correctAnswers": ["to buy "] },
+        { "id": "s4", "text": "a blue", "clickable": false },
+        { "id": "s5", "text": "pen today", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The subject 'I' requires the base verb 'want'. The verb 'want' is followed by the to-infinitive 'to buy'.",
