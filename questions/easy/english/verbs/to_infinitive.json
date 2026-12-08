@@ -608,11 +608,10 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "I", "clickable": false },
-        { "id": "s2", "text": "want", "clickable": true, "isError": false },
-        { "id": "s3", "text": "to buys", "clickable": true, "isError": true, "correctAnswers": ["to buy "] },
-        { "id": "s4", "text": "a blue", "clickable": false },
-        { "id": "s5", "text": "pen today", "clickable": true, "isError": false }
+        { "id": "s1", "text": "I want", "clickable": false },
+        { "id": "s2", "text": "to buys", "clickable": true, "isError": true, "correctAnswers": ["to buy "] },
+        { "id": "s3", "text": "a blue", "clickable": false },
+        { "id": "s4", "text": "pen today", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The subject 'I' requires the base verb 'want'. The verb 'want' is followed by the to-infinitive 'to buy'.",
@@ -678,10 +677,9 @@
       },
       "options": {
         "A": { "text": "read", "correct": false },
-        "B": { "text": "to read", "correct": true },
-        "C": { "text": "reading", "correct": false },
         "D": { "text": "reads", "correct": false },
-        "E": { "text": "wants to read", "correct": true }
+        "C": { "text": "reading", "correct": false },
+        "B": { "text": "to read", "correct": true }
       },
       "explanation": {
         "text": "The verb 'tries' or 'wants' is followed by the to-infinitive 'to read' to express an effort or desire.",
@@ -711,12 +709,12 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "My brother ", "clickable": false },
-        { "id": "s2", "text": "promise ", "clickable": true, "isError": true, "correctAnswers": ["promises "] },
-        { "id": "s3", "text": "to read ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "the ", "clickable": false },
-        { "id": "s5", "text": "story ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "tonight. ", "clickable": false }
+        { "id": "s1", "text": "My brother", "clickable": false },
+        { "id": "s2", "text": "promise", "clickable": true, "isError": true, "correctAnswers": ["promises "] },
+        { "id": "s3", "text": "to read", "clickable": true, "isError": false },
+        { "id": "s4", "text": "the", "clickable": false },
+        { "id": "s5", "text": "story", "clickable": true, "isError": false },
+        { "id": "s6", "text": "tonight.", "clickable": false }
       ],
       "explanation": {
         "text": "The singular subject 'My brother' requires the third-person singular verb form 'promises' followed by the to-infinitive 'to read'.",
@@ -747,11 +745,11 @@
         "question": "It is important ___ quiet in the library."
       },
       "options": {
-        "A": { "text": "be", "correct": false },
-        "B": { "text": "to be", "correct": true },
-        "C": { "text": "being", "correct": false },
-        "D": { "text": "is", "correct": false },
-        "E": { "text": "to stay", "correct": true }
+        "A": { "text": "is", "correct": false },
+        "B": { "text": "be", "correct": false },
+        "C": { "text": "to be", "correct": true },
+        "D": { "text": "to stay", "correct": true },
+        "E": { "text": "being", "correct": false }
       },
       "explanation": {
         "text": "The adjective 'important' is followed by the to-infinitive 'to be' or 'to stay' to express a rule or necessity.",
@@ -816,12 +814,12 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "He ", "clickable": false },
-        { "id": "s2", "text": "need ", "clickable": true, "isError": true, "correctAnswers": ["needs "] },
-        { "id": "s3", "text": "to finish ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "reading by ", "clickable": false },
-        { "id": "s5", "text": "five ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "o'clock. ", "clickable": false }
+        { "id": "s1", "text": "He", "clickable": false },
+        { "id": "s2", "text": "need", "clickable": true, "isError": true, "correctAnswers": ["needs"] },
+        { "id": "s3", "text": "to finish", "clickable": true, "isError": false },
+        { "id": "s4", "text": "reads", "clickable": true, "isError": true, "correctAnswers": ["reading"] },
+        { "id": "s5", "text": "by five", "clickable": true, "isError": false },
+        { "id": "s6", "text": "o'clock.", "clickable": false }
       ],
       "explanation": {
         "text": "The singular subject 'He' requires the third-person singular verb form 'needs' followed by the to-infinitive 'to finish'.",
@@ -852,11 +850,10 @@
         "question": "We choose ___ a book about birds for our project."
       },
       "options": {
-        "A": { "text": "read", "correct": false },
-        "B": { "text": "to read", "correct": true },
+        "A": { "text": "to read", "correct": true },
+        "B": { "text": "read", "correct": false },
         "C": { "text": "reading", "correct": false },
-        "D": { "text": "reads", "correct": false },
-        "E": { "text": "plan to read", "correct": true }
+        "D": { "text": "reads", "correct": false }
       },
       "explanation": {
         "text": "The verb 'choose' or 'plan' is followed by the to-infinitive 'to read' to express a decision or intention.",
@@ -889,9 +886,10 @@
       "options": {
         "A": { "text": "enjoy", "correct": false },
         "B": { "text": "to enjoy", "correct": true },
-        "C": { "text": "enjoying", "correct": false },
-        "D": { "text": "enjoys", "correct": false },
-        "E": { "text": "to love", "correct": true }
+        "C": { "text": "to love", "correct": true },
+        "D": { "text": "enjoying", "correct": false },
+        "E": { "text": "loving", "correct": false },
+        "F": { "text": "enjoys", "correct": false }
       },
       "explanation": {
         "text": "The verb 'seem' is followed by the to-infinitive 'to enjoy' or 'to love' to express an appearance or impression.",
@@ -921,12 +919,12 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "She ", "clickable": false },
-        { "id": "s2", "text": "prefer ", "clickable": true, "isError": true, "correctAnswers": ["prefers "] },
-        { "id": "s3", "text": "to use ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "a pencil ", "clickable": false },
-        { "id": "s5", "text": "to mark ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "her book. ", "clickable": false }
+        { "id": "s1", "text": "She", "clickable": false },
+        { "id": "s2", "text": "prefer", "clickable": true, "isError": true, "correctAnswers": ["prefers"] },
+        { "id": "s3", "text": "using", "clickable": true, "isError": true, "correctAnswers": ["to use"] },
+        { "id": "s4", "text": "a pencil", "clickable": false },
+        { "id": "s5", "text": "to mark", "clickable": true, "isError": false },
+        { "id": "s6", "text": "her book.", "clickable": false }
       ],
       "explanation": {
         "text": "The singular subject 'She' requires the third-person singular verb form 'prefers' followed by the to-infinitive 'to use'.",
@@ -961,7 +959,7 @@
         "B": { "text": "to learn", "correct": true },
         "C": { "text": "learning", "correct": false },
         "D": { "text": "learns", "correct": false },
-        "E": { "text": "excited to learn", "correct": true }
+        "E": { "text": "and excited to learn", "correct": true }
       },
       "explanation": {
         "text": "Adjectives like 'happy' or 'excited' are followed by the to-infinitive 'to learn' to express the cause of the positive emotion.",
@@ -996,16 +994,16 @@
         "B": { "text": "to read", "correct": true },
         "C": { "text": "reads", "correct": false },
         "D": { "text": "to reading", "correct": false },
-        "E": { "text": "want to read", "correct": true }
+        "E": { "text": "reading", "correct": true }
       },
       "explanation": {
-        "text": "The verb 'continue' or 'want' is followed by the to-infinitive 'to read' to express an ongoing action or desire.",
+        "text": "The verb 'continue' is followed by the to-infinitive 'to read' or by gerund 'reading' to express an ongoing action or desire.",
         "topic": "Books + Daily Routine",
         "concept": "Verb + To-Infinitive (continue/want + to + verb)",
         "formula": "Subject + Base Verb + To-Infinitive",
         "examples": [
           "I <b>continue to read</b> after dinner.",
-          "I <b>want to read</b> every evening."
+          "I <b>continue reading</b> after dinner."
         ]
       },
       "config": {
@@ -1026,12 +1024,11 @@
         "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "My mom ", "clickable": false },
-        { "id": "s2", "text": "ask me ", "clickable": true, "isError": true, "correctAnswers": ["asks me "] },
-        { "id": "s3", "text": "to read ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "one ", "clickable": false },
-        { "id": "s5", "text": "chapter ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "every night. ", "clickable": false }
+        { "id": "s1", "text": "My mom", "clickable": false },
+        { "id": "s2", "text": "ask me", "clickable": true, "isError": true, "correctAnswers": ["asks me"] },
+        { "id": "s3", "text": "to read", "clickable": true, "isError": false },
+        { "id": "s4", "text": "one", "clickable": false },
+        { "id": "s5", "text": "chapter every night.", "clickable": true, "isError": false }
       ],
       "explanation": {
         "text": "The singular subject 'My mom' requires the third-person singular verb form 'asks'. The verb 'ask' is followed by an object and the to-infinitive 'to read'.",
