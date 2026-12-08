@@ -145,11 +145,12 @@ async function showCatalog(root, ctx) {
 }
 
 function card(t, last, fav, onOpen, onFav) {
+  const verified = t.meta.verified ? el("span", { className: "verified", title: "Verified by the test author", textContent: "✔️" }) : null;
   const where = [t.course, t.topic].filter(Boolean).map(E.facetLabel).join(" › ");
   const title = t.meta.title || t.path;
   return el("div", { className: "card-wrap" },
     el("button", { className: "card", type: "button", onclick: onOpen },
-      el("span", { className: "card-tags" },
+      el("span", { className: "card-tags" }, verified,
         t.level ? el("span", { className: `level-pill lv-${t.level}`, textContent: E.facetLabel(t.level) }) : null,
         el("span", { className: "card-folder" }, icon("file", { size: 16 }), where || "General")),
       el("span", { className: "card-title", textContent: title }),

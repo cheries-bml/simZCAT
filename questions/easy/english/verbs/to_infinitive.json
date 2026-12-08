@@ -4,6 +4,7 @@
     "description": "A comprehensive A1/A2 level English grammar test focusing on to-infinitive structures related to books.",
     "info": "This test evaluates basic to-infinitive usage (e.g., want to read, need to eat, happy to learn) related to books, daily routines, family, weather, places, food, time, animals, transportation, colors/objects, and emotions.",
     "author": "#Checked",
+    "verified": true,
     "config": {
       "active": true
     }
