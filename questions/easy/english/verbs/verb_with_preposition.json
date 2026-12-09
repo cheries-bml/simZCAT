@@ -3,7 +3,8 @@
     "title": "Verb+Preposition",
     "description": "A comprehensive A1/A2 level English vocabulary and grammar test focusing on books and verb+preposition combinations.",
     "info": "This test evaluates basic verb+preposition usage (e.g., listen to, look at, talk about) related to books, daily routines, family, weather, places, food, time, animals, transportation, colors/objects, and emotions.",
-    "author": "Qwen3.7",
+    "author": "#Checked",
+    "verified": true,
     "config": {
       "active": true
     }
@@ -18,10 +19,9 @@
       },
       "options": {
         "A": { "text": "listen", "correct": false },
-        "B": { "text": "listens to", "correct": true },
-        "C": { "text": "listening", "correct": false },
-        "D": { "text": "listened", "correct": false },
-        "E": { "text": "always listens to", "correct": true }
+        "B": { "text": "listening", "correct": false },
+        "C": { "text": "listens to", "correct": true },
+        "D": { "text": "listened", "correct": false }
       },
       "explanation": {
         "text": "The third-person singular subject 'She' requires the verb form 'listens' + preposition 'to' in the simple present tense. 'Always listens to' is also correct as it indicates a habitual action.",
@@ -53,13 +53,12 @@
       },
       "options": {
         "A": { "text": "talk about", "correct": false },
-        "B": { "text": "talks about", "correct": true },
-        "C": { "text": "talking about", "correct": false },
-        "D": { "text": "talked about", "correct": false },
-        "E": { "text": "often talks about", "correct": true }
+        "B": { "text": "talking about", "correct": false },
+        "C": { "text": "talked about", "correct": false },
+        "D": { "text": "talks about", "correct": true }
       },
       "explanation": {
-        "text": "The subject 'My brother' is third-person singular, so it requires 'talks' + 'about'. Adding 'often' correctly describes a frequent habit.",
+        "text": "The subject 'My brother' is third-person singular, so it requires 'talks' + 'about'.",
         "topic": "Books + Family",
         "concept": "Verb + Preposition (talk about) and Frequency Adverbs",
         "formula": "Subject (He/She/It) + Adverb + Verb (base form + s) + Preposition",
@@ -88,13 +87,12 @@
       "multiErrorSegments": [
         { "id": "s1", "text": "When it is ", "clickable": false },
         { "id": "s2", "text": "rain, ", "clickable": true, "isError": true, "correctAnswers": ["raining, "] },
-        { "id": "s3", "text": "we waits ", "clickable": true, "isError": true, "correctAnswers": ["wait "] },
-        { "id": "s4", "text": "for the ", "clickable": false },
-        { "id": "s5", "text": "library to ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "open. ", "clickable": false }
+        { "id": "s3", "text": "we waits ", "clickable": true, "isError": true, "correctAnswers": ["we wait for"] },
+        { "id": "s4", "text": "the library to ", "clickable": true, "isError": false },
+        { "id": "s5", "text": "open. ", "clickable": false }
       ],
       "explanation": {
-        "text": "The correct forms are 'raining' (present continuous for weather) and 'wait' (plural subject 'we' takes the base verb form).",
+        "text": "The correct forms are 'raining' (present continuous for weather) and 'wait for' (plural subject 'we' takes the base verb form).",
         "topic": "Books + Weather",
         "concept": "Present Continuous for Weather and Plural Subject-Verb Agreement",
         "formula": "It is + Verb-ing / Plural Subject + Base Verb + Preposition",
@@ -159,8 +157,7 @@
         "A": { "text": "think about", "correct": false },
         "B": { "text": "thinks about", "correct": false },
         "C": { "text": "am thinking about", "correct": true },
-        "D": { "text": "thought about", "correct": false },
-        "E": { "text": "always think about", "correct": true }
+        "D": { "text": "thought about", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' pairs with 'am thinking about' for an action happening now, or 'always think about' for a habitual action.",
@@ -229,8 +226,7 @@
         "A": { "text": "read about", "correct": false },
         "B": { "text": "reads about", "correct": true },
         "C": { "text": "reading about", "correct": false },
-        "D": { "text": "readed about", "correct": false },
-        "E": { "text": "loves reading about", "correct": true }
+        "D": { "text": "readed about", "correct": false }
       },
       "explanation": {
         "text": "The subject 'He' requires 'reads'. 'Loves reading about' is also correct as 'love' can be followed by a gerund.",
@@ -328,17 +324,16 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "question": "I ___ the scary ending of the horror story."
+        "question": "I am ___ the scary ending of the horror story."
       },
       "options": {
         "A": { "text": "worry about", "correct": false },
         "B": { "text": "worries about", "correct": false },
-        "C": { "text": "am worrying about", "correct": true },
-        "D": { "text": "worried about", "correct": false },
-        "E": { "text": "always worry about", "correct": true }
+        "C": { "text": "worrying about", "correct": true },
+        "D": { "text": "worried about", "correct": false }
       },
       "explanation": {
-        "text": "The subject 'I' pairs with 'am worrying about' (present continuous) or 'always worry about' (simple present with frequency adverb).",
+        "text": "The subject with tobe 'I am' pairs with 'worrying about' (present continuous).",
         "topic": "Books + Emotions",
         "concept": "Verb + Preposition (worry about) and Subject-Verb Agreement",
         "formula": "Subject (I) + am + Verb-ing + Preposition OR Subject + Adverb + Base Verb + Preposition",
@@ -366,7 +361,7 @@
         "question": "I ___ a good book recommendation from the librarian."
       },
       "options": {
-        "A": { "text": "ask for", "correct": false },
+        "A": { "text": "ask", "correct": false },
         "B": { "text": "asks for", "correct": false },
         "C": { "text": "am asking for", "correct": true },
         "D": { "text": "asked for", "correct": false },
@@ -437,10 +432,9 @@
       },
       "options": {
         "A": { "text": "belong to", "correct": false },
-        "B": { "text": "belongs to", "correct": true },
-        "C": { "text": "belonging to", "correct": false },
-        "D": { "text": "belonged to", "correct": false },
-        "E": { "text": "clearly belongs to", "correct": true }
+        "B": { "text": "belonging to", "correct": false },
+        "C": { "text": "belongs to", "correct": true },
+        "D": { "text": "belonged to", "correct": false }
       },
       "explanation": {
         "text": "The singular subject 'This book' requires the third-person singular verb 'belongs' + 'to'.",
@@ -471,11 +465,11 @@
         "question": "She ___ ancient history in her favorite textbook."
       },
       "options": {
-        "A": { "text": "learn about", "correct": false },
-        "B": { "text": "learns about", "correct": true },
+        "A": { "text": "learns about", "correct": true },
+        "B": { "text": "learn about", "correct": false },
         "C": { "text": "learning about", "correct": false },
         "D": { "text": "learned about", "correct": false },
-        "E": { "text": "loves learning about", "correct": true }
+        "E": { "text": "learns to", "correct": false }
       },
       "explanation": {
         "text": "The subject 'She' requires 'learns'. 'Loves learning about' is also correct as 'love' can be followed by a gerund.",
@@ -506,14 +500,13 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "My brother ", "clickable": false },
-        { "id": "s2", "text": "are ", "clickable": true, "isError": true, "correctAnswers": ["is "] },
-        { "id": "s3", "text": "good at ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "reading ", "clickable": false },
-        { "id": "s5", "text": "very ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "fast. ", "clickable": false }
+        { "id": "s2", "text": "are ", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+        { "id": "s3", "text": "good", "clickable": false },
+        { "id": "s4", "text": "to reads", "clickable": true, "isError": true, "correctAnswers": ["at reading"] },
+        { "id": "s5", "text": "very fast", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The singular subject 'My brother' requires the singular verb 'is' to form the adjective phrase 'is good at'.",
+        "text": "The singular subject 'My brother' requires the singular verb 'is' to form the adjective phrase 'is good at reading'.",
         "topic": "Books + Emotions",
         "concept": "Singular Subject-Verb Agreement with Adjective Phrases",
         "formula": "Singular Subject + is + Adjective + Preposition",
@@ -538,14 +531,14 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence.",
-        "question": "My sister ___ science books about wild animals."
+        "question": "My sister is interested ___ science books about wild animals."
       },
       "options": {
-        "A": { "text": "are interested in", "correct": false },
-        "B": { "text": "is interested in", "correct": true },
-        "C": { "text": "am interested in", "correct": false },
-        "D": { "text": "be interested in", "correct": false },
-        "E": { "text": "is very interested in", "correct": true }
+        "A": { "text": "at", "correct": false },
+        "B": { "text": "in", "correct": true },
+        "C": { "text": "on", "correct": false },
+        "D": { "text": "about", "correct": false },
+        "E": { "text": "to", "correct": false }
       },
       "explanation": {
         "text": "The singular subject 'My sister' requires the singular verb 'is' + 'interested in'.",
@@ -572,24 +565,25 @@
       "id": 17,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "question": "My father ___ the author's opinion on the story."
+        "hint": "Choose all the correct sentences.",
+        "question": "My father ______________"
       },
       "options": {
-        "A": { "text": "agree with", "correct": false },
-        "B": { "text": "agrees with", "correct": true },
-        "C": { "text": "agreeing with", "correct": false },
-        "D": { "text": "agreed with", "correct": false },
-        "E": { "text": "always agrees with", "correct": true }
+        "A": { "text": "agree with my opinion.", "correct": false },
+        "B": { "text": "agrees with my opinion.", "correct": true },
+        "C": { "text": "agrees on my opinion", "correct": false },
+        "D": { "text": "agreed with my opinion", "correct": true },
+        "E": { "text": "agrees to help me", "correct": false }
       },
       "explanation": {
-        "text": "The singular subject 'My father' requires the third-person singular verb 'agrees' + 'with'.",
+        "text": "The singular subject 'My father' requires the third-person singular verb 'agrees' + 'with' or 'agreed' + 'with' or 'agrees to help' + 'me'.",
         "topic": "Books + Family",
         "concept": "Third-Person Singular Subject-Verb Agreement",
         "formula": "Singular Subject + Verb (base form + s) + Preposition",
         "examples": [
           "He <b>agrees with</b> me.",
-          "She <b>always agrees with</b> the rules."
+          "She <b>always agrees with</b> the rules.",
+          "The agreed to help me with my homework."
         ]
       },
       "config": {
@@ -611,20 +605,21 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "We ", "clickable": false },
-        { "id": "s2", "text": "waits ", "clickable": true, "isError": true, "correctAnswers": ["wait "] },
-        { "id": "s3", "text": "for the ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "bus and ", "clickable": false },
-        { "id": "s5", "text": "read ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "books. ", "clickable": false }
+        { "id": "s2", "text": "waits to", "clickable": true, "isError": true, "correctAnswers": ["wait for"] },
+        { "id": "s3", "text": "the bus", "clickable": true, "isError": false },
+        { "id": "s4", "text": "and ", "clickable": false },
+        { "id": "s5", "text": "read book", "clickable": true, "isError": true, "correctAnswers": ["read books"] },
+        { "id": "s6", "text": "while we wait.", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The plural subject 'We' requires the base verb form 'wait' in the simple present tense.",
+        "text": "The plural subject 'We' requires the base verb form 'wait for' in the simple present tense. Also, 'read books' is the correct plural form, or 'read a book'.",
         "topic": "Books + Transportation",
         "concept": "Plural Subject-Verb Agreement",
         "formula": "Plural Subject + Base Verb + Preposition",
         "examples": [
-          "We <b>wait for</b> the train.",
-          "They <b>wait for</b> their friends."
+          "They <b>wait for</b> their friends.",
+          "She reads <b>the book</b> while waiting for the bus.",
+          "She reads <b>a book</b> while waiting for the bus."
         ]
       },
       "config": {
@@ -649,8 +644,7 @@
         "A": { "text": "think about", "correct": true },
         "B": { "text": "thinks about", "correct": false },
         "C": { "text": "thinking about", "correct": false },
-        "D": { "text": "thought about", "correct": false },
-        "E": { "text": "always think about", "correct": true }
+        "D": { "text": "thought about", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb form 'think' + 'about'.",
@@ -684,8 +678,7 @@
         "A": { "text": "listen to", "correct": true },
         "B": { "text": "listens to", "correct": false },
         "C": { "text": "listening to", "correct": false },
-        "D": { "text": "listened to", "correct": false },
-        "E": { "text": "love listening to", "correct": true }
+        "D": { "text": "listened to", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb form 'listen' + 'to'. 'Love listening to' is also correct.",
@@ -716,20 +709,19 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "She ", "clickable": false },
-        { "id": "s2", "text": "talk ", "clickable": true, "isError": true, "correctAnswers": ["talks "] },
-        { "id": "s3", "text": "to the ", "clickable": true, "isError": false },
-        { "id": "s4", "text": "librarian ", "clickable": false },
-        { "id": "s5", "text": "about the ", "clickable": true, "isError": false },
+        { "id": "s2", "text": "talk to", "clickable": true, "isError": true, "correctAnswers": ["talks to", "talks with"] },
+        { "id": "s3", "text": "the librarian", "clickable": true, "isError": false },
+        { "id": "s5", "text": "to the ", "clickable": true, "isError": true, "correctAnswers": ["about the"] },
         { "id": "s6", "text": "book. ", "clickable": false }
       ],
       "explanation": {
-        "text": "The singular subject 'She' requires the third-person singular verb form 'talks' in the simple present tense.",
+        "text": "The singular subject 'She' requires the third-person singular verb form 'talks' in the simple present tense. The preposition 'to' can be replaced with 'with' in this context. Also, 'talks about' is more appropriate when discussing a book.",
         "topic": "Books + Places",
         "concept": "Third-Person Singular Subject-Verb Agreement",
         "formula": "Subject (He/She/It) + Verb (base form + s) + Preposition",
         "examples": [
-          "She <b>talks to</b> her friend.",
-          "He <b>talks to</b> the teacher."
+          "She <b>talks to</b> her friend about the movie.",
+          "He <b>talks with</b> the teacher about the book."
         ]
       },
       "config": {
@@ -751,11 +743,11 @@
         "question": "I ___ my reading glasses every morning."
       },
       "options": {
-        "A": { "text": "look for", "correct": true },
+        "A": { "text": "look after", "correct": true },
         "B": { "text": "looks for", "correct": false },
         "C": { "text": "looking for", "correct": false },
         "D": { "text": "looked for", "correct": false },
-        "E": { "text": "always look for", "correct": true }
+        "E": { "text": "look for", "correct": true }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb form 'look' + 'for'.",
@@ -782,24 +774,28 @@
       "id": 23,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct verb form to complete the sentence.",
-        "question": "She ___ stories to her pet cat every night."
+        "hint": "Choose the correct verb(s) form to complete the sentence.",
+        "question": "She ___ to her pet cat every night."
       },
       "options": {
-        "A": { "text": "read to", "correct": false },
-        "B": { "text": "reads to", "correct": true },
-        "C": { "text": "reading to", "correct": false },
-        "D": { "text": "readed to", "correct": false },
-        "E": { "text": "loves reading to", "correct": true }
+        "A": { "text": "read to stories", "correct": false },
+        "B": { "text": "read stories", "correct": false },
+        "C": { "text": "reads to stories", "correct": false },
+        "D": { "text": "reads stories", "correct": true },
+        "E": { "text": "reads story", "correct": false },
+        "F": { "text": "reads the story", "correct": true },
+        "G": { "text": "reads a story", "correct": true }
       },
       "explanation": {
-        "text": "The singular subject 'She' requires the third-person singular verb 'reads' + 'to'.",
+        "text": "The singular subject 'She' requires the third-person singular verb 'reads' + 'to'. Also 'reads the story' and 'reads a story' are correct as they specify the object being read.",
         "topic": "Books + Animals",
         "concept": "Third-Person Singular Subject-Verb Agreement",
         "formula": "Subject (He/She/It) + Verb (base form + s) + Preposition",
         "examples": [
           "He <b>reads to</b> his children.",
-          "She <b>loves reading to</b> her dog."
+          "She <b>loves reading to</b> her dog.",
+          "He <b>reads a story</b> to his son.",
+          "She <b>reads the story</b> to her cat."
         ]
       },
       "config": {
@@ -859,8 +855,7 @@
         "A": { "text": "dream about", "correct": true },
         "B": { "text": "dreams about", "correct": false },
         "C": { "text": "dreaming about", "correct": false },
-        "D": { "text": "dreamed about", "correct": false },
-        "E": { "text": "always dream about", "correct": true }
+        "D": { "text": "dreamed about", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb form 'dream' + 'about'.",
@@ -894,8 +889,7 @@
         "A": { "text": "ask about", "correct": true },
         "B": { "text": "asks about", "correct": false },
         "C": { "text": "asking about", "correct": false },
-        "D": { "text": "asked about", "correct": false },
-        "E": { "text": "often ask about", "correct": true }
+        "D": { "text": "asked about", "correct": false }
       },
       "explanation": {
         "text": "The subject 'I' requires the base verb form 'ask' + 'about'.",
@@ -927,13 +921,12 @@
       "multiErrorSegments": [
         { "id": "s1", "text": "This ", "clickable": false },
         { "id": "s2", "text": "books ", "clickable": true, "isError": true, "correctAnswers": ["book "] },
-        { "id": "s3", "text": "belongs to ", "clickable": true, "isError": false },
+        { "id": "s3", "text": "belong to ", "clickable": true, "isError": true, "correctAnswers": ["belongs to "] },
         { "id": "s4", "text": "the ", "clickable": false },
-        { "id": "s5", "text": "school ", "clickable": true, "isError": false },
-        { "id": "s6", "text": "library. ", "clickable": false }
+        { "id": "s5", "text": "school library", "clickable": true, "isError": false }
       ],
       "explanation": {
-        "text": "The demonstrative 'This' requires a singular noun 'book' to agree with the singular verb 'belongs'.",
+        "text": "The demonstrative 'This' requires a singular noun 'book' to agree with the singular verb 'belongs'. Also 'belong' should be 'belongs' to match the singular subject.",
         "topic": "Books + Places",
         "concept": "Singular Noun and Demonstrative Agreement",
         "formula": "This + Singular Noun + Singular Verb",
@@ -963,18 +956,19 @@
       "options": {
         "A": { "text": "laugh at", "correct": false },
         "B": { "text": "laughs at", "correct": true },
-        "C": { "text": "laughing at", "correct": false },
+        "C": { "text": "is laughing at", "correct": true },
         "D": { "text": "laughed at", "correct": false },
-        "E": { "text": "always laughs at", "correct": true }
+        "E": { "text": "laughs on", "correct": false }
       },
       "explanation": {
-        "text": "The singular subject 'He' requires the third-person singular verb 'laughs' + 'at'.",
+        "text": "The singular subject 'He' requires the third-person singular verb 'laughs' + 'at'. 'Is laughing at' is also correct as it is present continuous in this context. 'Laugh on' is incorrect because the preposition 'on' does not fit with 'laugh'.",
         "topic": "Books + Food",
         "concept": "Third-Person Singular Subject-Verb Agreement",
         "formula": "Subject (He/She/It) + Verb (base form + s) + Preposition",
         "examples": [
           "He <b>laughs at</b> the movie.",
-          "She <b>always laughs at</b> his jokes."
+          "She <b>always laughs at</b> his jokes.",
+          "He <b>is laughing at</b> the funny scene."
         ]
       },
       "config": {
@@ -999,8 +993,7 @@
         "A": { "text": "learn from", "correct": false },
         "B": { "text": "learns from", "correct": true },
         "C": { "text": "learning from", "correct": false },
-        "D": { "text": "learned from", "correct": false },
-        "E": { "text": "loves learning from", "correct": true }
+        "D": { "text": "learned from", "correct": false }
       },
       "explanation": {
         "text": "The singular subject 'She' requires the third-person singular verb 'learns' + 'from'.",
