@@ -282,8 +282,10 @@ export function buildGenTest(gen, tests) {
     used.add(src);
     const m = src.meta?.config || {};
     const sound = soundFile(src, q);
+    const listening = typeof src.meta?.soundpath === "string" && src.meta.soundpath.trim() !== ""; // a generated test has no soundpath of its own
+    const baked = { ...(sound ? { soundUrl: sound } : {}), ...(listening ? { listening: true, ...(src.meta.speechLang ? { speechLang: src.meta.speechLang } : {}) } : {}) };
     questions.push({
-      ...q, ...(sound ? { data: { ...q.data, soundUrl: sound } } : {}), id: `${it.path}#${it.id}`,
+      ...q, ...(Object.keys(baked).length ? { data: { ...q.data, ...baked } } : {}), id: `${it.path}#${it.id}`,
       config: { ...q.config, show_answer: q.config?.show_answer ?? m.show_answer ?? false, show_explanation: q.config?.show_explanation ?? m.show_explanation ?? false },
     });
   }
@@ -382,6 +384,93 @@ function mergeConfig(sources) {
     const values = sources.map((t) => t.meta?.config?.[key]);
     if (values.some((v) => v === false)) out[key] = false;
     else if (values.length && values.every((v) => v === true)) out[key] = true;
+  }
+  return out;
+}
+
+// ----- reading a passage aloud (listening questions without a usable sound file) -----
+const ENTITIES = { "&nbsp;": " ", "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&apos;": "'" };
+
+/** A passage (light HTML) as plain text for speech. A leading "Transcript:" label is not read out. */
+export function speechText(html) {
+  if (typeof html !== "string") return "";
+  return html
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<\/(p|div|li|h[1-6])>/gi, " ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&(nbsp|amp|lt|gt|quot|apos|#39);/g, (m) => ENTITIES[m] ?? m)
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/^transcript\s*:\s*/i, "");
+}
+
+/** Sentences grouped into pieces of at most `max` characters: long texts are spoken piece by piece (browsers cut off long utterances). */
+export function speechChunks(text, max = 200) {
+  const out = [];
+  let cur = "";
+  const push = (part) => {
+    if (!part) return;
+    if ((cur + " " + part).trim().length <= max) cur = (cur + " " + part).trim();
+    else { if (cur) out.push(cur); cur = part; }
+  };
+  for (const sentence of String(text).split(/(?<=[.!?])\s+/)) {
+    let part = sentence.trim();
+    while (part.length > max) { // one very long sentence: break at a space
+      const at = part.lastIndexOf(" ", max);
+      const cut = at > 0 ? at : max;
+      push(part.slice(0, cut).trim());
+      part = part.slice(cut).trim();
+    }
+    push(part);
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/**
+ * What the Listen button plays for a question, or null when it is a regular question:
+ *  - path: the sound file (meta.soundpath + data.sound), if the question has one;
+ *  - text: the passage, read aloud by the browser (Web Speech API) when the test has a soundpath but the question has no
+ *    sound, or when its sound file cannot be used.
+ */
+export function listenSource(test, q) {
+  const path = soundFile(test, q);
+  const inListeningTest = (typeof test.meta?.soundpath === "string" && test.meta.soundpath.trim() !== "") || q.data?.listening === true;
+  const text = inListeningTest ? speechText(q.data?.passage) : "";
+  if (!path && !text) return null;
+  const lang = test.meta?.speechLang || q.data?.speechLang;
+  return { path, text, ...(lang ? { lang } : {}) };
+}
+
+// ----- search and pages on the Test page -----
+/** Every word of the query must appear in the test's title, description, info, author, level, course or topic. */
+export function matchesTestQuery(t, query) {
+  const words = String(query).trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) return true;
+  const hay = [t.meta?.title, t.meta?.description, t.meta?.info, t.meta?.author, t.level, t.course, t.topic].join(" ").toLowerCase();
+  return words.every((w) => hay.includes(w));
+}
+
+/** One page of a list. size < 1 (or not a number) means no paging. */
+export function paginate(items, page = 1, size = 0) {
+  const total = items.length;
+  if (!Number.isInteger(size) || size < 1) return { items, page: 1, pageCount: 1, from: total ? 1 : 0, to: total, total };
+  const pageCount = Math.max(1, Math.ceil(total / size));
+  const p = Math.min(Math.max(Math.floor(page) || 1, 1), pageCount);
+  const start = (p - 1) * size;
+  return { items: items.slice(start, start + size), page: p, pageCount, from: total ? start + 1 : 0, to: Math.min(start + size, total), total };
+}
+
+/** Page numbers to show, with "…" for gaps: first, last, and the pages around the current one. */
+export function pageWindow(page, count, around = 1) {
+  const keep = new Set([1, count]);
+  for (let i = page - around; i <= page + around; i++) if (i >= 1 && i <= count) keep.add(i);
+  const out = [];
+  let last = 0;
+  for (const n of [...keep].sort((a, b) => a - b)) {
+    if (n - last > 1) out.push(n - last === 2 ? last + 1 : "…");
+    out.push(n);
+    last = n;
   }
   return out;
 }

@@ -636,13 +636,22 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .gen-params .gen-name { flex: 1; min-width: 16rem; max-width: none; }
 .gen-name input { width: 100%; }
 
-/*----my custom style---*/
-.range-row {
-    display: flex;
-    align-items: center;
-    gap: .7rem;
-}
+/* ---------- Start dialog: question range ---------- */
+.range-row { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .8rem; }
+.range-row .count-row { gap: .5rem; }
 
+/* ---------- Pagination ---------- */
+.pagination { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem 1rem; margin-top: 1.5rem; }
+.page-info { font-size: .85rem; }
+.page-buttons { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem; }
+.page-btn { display: inline-flex; align-items: center; justify-content: center; gap: .2rem; min-width: 2.3rem; height: 2.3rem; padding: 0 .65rem; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; }
+.page-btn:hover:not(:disabled):not(.is-current) { border-color: var(--accent); color: var(--accent-text); }
+.page-btn.is-current { font-weight: 700; color: var(--accent-ink); background: var(--accent); border-color: var(--accent); cursor: default; }
+.page-btn:disabled { opacity: .45; cursor: not-allowed; }
+.page-prev svg { transform: scaleX(-1); }
+.page-gap { padding: 0 .25rem; color: var(--muted); }
+
+/* ------------- My custom style ------------*/
 .modal-fullscreen {
   position: fixed;
   inset: 0; /* Shorthand for top: 0, right: 0, bottom: 0, left: 0 */
@@ -662,8 +671,6 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
   border: none;
   background-image: var(--clickable-background-image);
   background-size: 200% 100%;
-  /*background-position: 100% 0;*/
-  /*border-bottom: var(--clickable-border-bottom);*/
   background-position: 0% 0;
   border-bottom: none;
   -webkit-background-clip: text;

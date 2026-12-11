@@ -6,12 +6,12 @@ import { icon } from "./icons.js";
 import { sounds } from "./sound.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { renderToolbar, openFilterWindow } from "./filters.js";
+import { renderPagination } from "./pagination.js";
 import { getFavorites, toggleFavorite } from "./favorites.js";
 import { openGenTest } from "./gentest.js";
 import { listMyTests, saveMyTest, deleteMyTest } from "./mytests.js";
 import { addAttempt, lastAttempt } from "./results.js";
 import * as E from "./test-engine.js";
-import { themeControls } from "./theme.js";
 
 let run = null; // the test currently in progress (or just finished)
 
@@ -68,6 +68,8 @@ async function openTest(root, ctx, { path, gen }) {
 // Filters and the current view are kept while the page stays open.
 const filters = { level: new Set(), course: new Set(), topic: new Set() };
 let view = "all"; // "all" | "favorites" | "mytest"
+let testQuery = ""; // the search box
+let page = 1;
 
 async function showCatalog(root, ctx) {
   stop();
@@ -87,9 +89,19 @@ async function showCatalog(root, ctx) {
   }
 
   const user = ctx.session.username;
+  const pageSize = ctx.config.testsPerPage; // tests per page, from data/config.json (not a number = no paging)
   const barSlot = el("div");
   const gridSlot = el("div");
   mount(root, heading("Tests", "Pick a test to begin."), barSlot, gridSlot);
+
+  const clearFilters = () => E.FACETS.forEach(({ key }) => filters[key].clear());
+  // Using the search box clears every filter (and leaves Favorites / MyTest): the search covers all tests.
+  const searchInput = el("input", {
+    type: "search", className: "search-input", placeholder: "Search tests", "aria-label": "Search tests", value: testQuery,
+    oninput: (e) => { testQuery = e.target.value; clearFilters(); view = "all"; page = 1; draw(); },
+  });
+  const searchBox = el("span", { className: "search-wrap" }, icon("search", { size: 18 }), searchInput);
+  const resetSearch = () => { testQuery = ""; searchInput.value = ""; };
 
   async function generate() {
     const res = await openGenTest(tests, { initialCourse: filters.course.size === 1 ? [...filters.course][0] : undefined });
@@ -97,6 +109,8 @@ async function showCatalog(root, ctx) {
     if (res.action === "save") {
       saveMyTest(user, { ...res.gen, createdAt: Date.now() });
       view = "mytest";
+      resetSearch();
+      page = 1;
       draw();
     } else {
       openIntro(root, ctx, E.buildGenTest(res.gen, tests).test);
@@ -111,35 +125,47 @@ async function showCatalog(root, ctx) {
   }
 
   function draw(focusSelector) {
+    const typing = document.activeElement === searchInput;
     const favs = getFavorites(user);
     const mine = listMyTests(user);
     const favTests = tests.filter((t) => favs.has(t.path)); // only favorites that still exist
-    const pool = tests;
-    const shown = view === "favorites" ? favTests : E.applyFilters(pool, filters);
+    const matching = tests.filter((t) => E.matchesTestQuery(t, testQuery)); // the search box
+    const list = view === "mytest" ? mine : view === "favorites" ? favTests : E.applyFilters(matching, filters);
+    const pg = E.paginate(list, page, pageSize);
+    page = pg.page; // a list that got shorter pulls the page back
+
     mount(barSlot, renderToolbar({
-      filters, view, favCount: favTests.length, myCount: mine.length, shown: shown.length, total: tests.length,
-      onOpenFilter: async () => { await openFilterWindow(pool, filters); draw(".js-filter-btn"); },
-      onToggleFav: () => { view = view === "favorites" ? "all" : "favorites"; draw(); },
-      onToggleMy: () => { view = view === "mytest" ? "all" : "mytest"; draw(); },
+      filters, view, favCount: favTests.length, myCount: mine.length, shown: list.length, total: tests.length,
+      search: searchBox, hasQuery: testQuery.trim() !== "",
+      onOpenFilter: async () => { await openFilterWindow(matching, filters); page = 1; draw(".js-filter-btn"); },
+      onToggleFav: () => { view = view === "favorites" ? "all" : "favorites"; resetSearch(); page = 1; draw(); },
+      onToggleMy: () => { view = view === "mytest" ? "all" : "mytest"; resetSearch(); page = 1; draw(); },
       onGen: generate,
-      onChange: () => draw(),
+      onChange: () => { page = 1; draw(); },
+      onClear: () => { clearFilters(); resetSearch(); page = 1; draw(); },
     }));
 
-    if (view === "mytest") {
-      mount(gridSlot, mine.length
-        ? el("div", { className: "cards" }, ...mine.map((entry) => myCard(entry, lastAttempt(user, `gen:${entry.id}`), () => openMine(entry), async () => {
-            const ok = await confirmModal("Delete this test?", `“${entry.title}” will be removed from MyTest.`, { confirmLabel: "Delete", danger: true });
-            if (ok) { deleteMyTest(user, entry.id); draw(); }
-          })))
-        : el("p", { className: "panel", textContent: "No saved tests yet. Use GenTest to create one." }));
-    } else {
-      mount(gridSlot, shown.length
-        ? el("div", { className: "cards" }, ...shown.map((t) => card(t, lastAttempt(user, t.path), favs.has(t.path),
-            () => openIntro(root, ctx, t),
-            () => { toggleFavorite(user, t.path); draw(`.fav-btn[data-path="${CSS.escape(t.path)}"]`); })))
-        : el("p", { className: "panel", textContent: view === "favorites" && !favTests.length ? "No favorites yet. Tap the star on a test to add it." : "No tests match." }));
+    const cards = view === "mytest"
+      ? (mine.length
+          ? el("div", { className: "cards" }, ...pg.items.map((entry) => myCard(entry, lastAttempt(user, `gen:${entry.id}`), () => openMine(entry), async () => {
+              const ok = await confirmModal("Delete this test?", `“${entry.title}” will be removed from MyTest.`, { confirmLabel: "Delete", danger: true });
+              if (ok) { deleteMyTest(user, entry.id); draw(); }
+            })))
+          : el("p", { className: "panel", textContent: "No saved tests yet. Use GenTest to create one." }))
+      : (list.length
+          ? el("div", { className: "cards" }, ...pg.items.map((t) => card(t, lastAttempt(user, t.path), favs.has(t.path),
+              () => openIntro(root, ctx, t),
+              () => { toggleFavorite(user, t.path); draw(`.fav-btn[data-path="${CSS.escape(t.path)}"]`); })))
+          : el("p", { className: "panel", textContent: view === "favorites" && !favTests.length ? "No favorites yet. Tap the star on a test to add it." : "No tests match." }));
+    mount(gridSlot, cards, renderPagination({ ...pg, onPage: (n) => { page = n; draw(`.page-btn[data-page="${n}"]`); window.scrollTo({ top: 0 }); } }));
+
+    if (typing) { // the toolbar was rebuilt around the search box: give it back the cursor
+      searchInput.focus();
+      const end = searchInput.value.length;
+      searchInput.setSelectionRange?.(end, end);
+    } else if (focusSelector) {
+      (root.querySelector(focusSelector) ?? root.querySelector(".page-btn.is-current"))?.focus();
     }
-    if (focusSelector) root.querySelector(focusSelector)?.focus();
   }
   draw();
 }
@@ -430,9 +456,9 @@ function startRun(root, ctx, test, pace, settings = {}) {
 
   function drawQuestion() {
     const i = r.index, q = test.questions[i], d = q.data || {};
-    const sound = E.soundFile(test, q); // null = a regular question, no Listen button
-    const nextSound = test.questions[i + 1] ? E.soundFile(test, test.questions[i + 1]) : null;
-    if (nextSound) sounds.preload(nextSound); // fetched one question ahead
+    const listen = E.listenSource(test, q); // null = a regular question, no Listen button
+    const next = test.questions[i + 1] ? E.listenSource(test, test.questions[i + 1]) : null;
+    if (next?.path) sounds.preload(next.path); // fetched one question ahead
     const flagBtn = el("button", {
       type: "button", className: "chip-btn", textContent: "Flag", "aria-pressed": String(r.flagged.has(i)),
       onclick: () => {
@@ -472,9 +498,9 @@ function startRun(root, ctx, test, pace, settings = {}) {
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
         flagBtn, answerBtn, explainBtn),
       d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
-      sound ? createSoundPlayer(sound) : null,
+      listen ? createSoundPlayer(listen) : null,
       image(d.image),
-      d.passage && (!sound || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
+      d.passage && (!listen || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer
       d.question ? richText(d.question, "h2", "q-text") : null,
       q.type === "correction" ? correctionInput(q, i) : mcInput(q, i),
       r.reveal
@@ -751,7 +777,7 @@ function reviewItem(test, q, i, a, status) {
       el("span", { className: "mark", textContent: { correct: "✓", incorrect: "✗", unanswered: "–" }[status], "aria-label": status }),
       el("span", { textContent: `${i + 1}. ${E.questionTitle(q)}` })),
     el("div", { className: "review-body" },
-      E.soundFile(test, q) ? createSoundPlayer(E.soundFile(test, q), { preload: false }) : null,
+      E.listenSource(test, q) ? createSoundPlayer(E.listenSource(test, q), { preload: false }) : null,
       row("Your answer:", E.userAnswerText(q, a)),
       f.showAnswer ? row("Correct answer:", E.correctAnswerText(q)) : null,
       f.showExplanation && E.hasExplanation(q) ? explanationNode(q.explanation) : null));

@@ -66,6 +66,11 @@ questions/advanced/math/algebra/quadratics.json
 - The app reads the list of files from `manifests/questions-manifest.json`. Browsers cannot list folders on GitHub Pages, so rebuild the manifest after adding files: run `python3 scripts/build_manifest.py` (it scans `questions/` and `files/` recursively and rebuilds both manifests), or let the GitHub Action do it on every push that touches `questions/`. You can also edit the manifest by hand.
 - Files without `meta` and a `questions` array are ignored, and `meta.config.active: false` hides a test.
 
+## Search and pages on the Test page
+
+- **Search:** the box next to the buttons finds tests by title, description, info, author, level, course and topic (every word you type must match). Typing in it **clears all filters** and leaves the Favorites / MyTest view, because the search looks through all tests. A filter chosen afterwards combines with the search; **Clear** resets both. Opening Favorites or MyTest clears the search box.
+- **Pages:** the list of tests is split into pages of `testsPerPage` (in `data/config.json`, default 8) with Previous / Next and page numbers. Searching, filtering and switching view return to page 1. A value that is not a positive whole number turns paging off.
+
 ## Finding tests
 
 - **Filter:** the Filter button on the Test page opens a window with chips for Level, Course and Topic. Several chips in one group match any of them; chips from different groups combine (Easy + Math). Counts and available topics update as you choose; Apply saves it. Active filters show as removable chips next to the button.
@@ -108,13 +113,15 @@ A question can have a sound, played with a **Listen** button. Two keys in the qu
 ```
 
 - The sound file is `meta.soundpath` + `data.sound`, here `./qsound/easy/english/listening/sample/q1.mp3`. Each question has its own file.
-- If `meta.soundpath` is missing, or the question has no `data.sound`, the question is a regular one with no Listen button. You can mix both kinds in one test.
+- **No sound file? The passage is read aloud.** If the test has `meta.soundpath` but a question has no `data.sound`, or its sound file is missing, broken or in a format the browser cannot play, the question's `data.passage` is read aloud by the browser's own voice (the Web Speech API, `window.speechSynthesis`) when Listen is pressed. The player shows "Read aloud" instead of the time. A broken file is remembered, so the next press reads at once. If the browser has no speech support, a message says so.
+- If the test has no `meta.soundpath`, or a question has neither a sound nor a passage, it is a regular question with no Listen button. You can mix all kinds in one test.
+- Speech settings: `speech.lang` and `speech.rate` in `data/config.json` (default `en-US`, 1). A test can set its own language with `meta.speechLang` (for example `"fr-FR"`). The browser picks an installed voice for that language, preferring one that runs on the device; which voices exist depends on the device and browser. Long passages are read sentence by sentence.
 - Put the files in `qsound/` at the **root of the repository** (next to `questions/` and `files/`). The path is relative to the page, so it works at `https://user.github.io/` and at a project site such as `https://user.github.io/my-repo/`. File and folder names are case-sensitive on GitHub Pages, so `q1.mp3` and `Q1.mp3` are different files.
 - Formats: **mp3, wav, ogg** (also oga, opus, m4a, aac, flac). The browser is asked whether it supports the format; if not, the button is disabled with a message. A missing file shows "The sound could not be loaded" and a Try again button, without revealing the path.
 - The button shows Listen, Pause, Resume and Listen again, with a progress bar and the time. Only one sound plays at a time; moving to another question, pausing the test, submitting or leaving the page stops it. The player also appears in the results review, and generated tests (GenTest / MyTest) keep the sounds of the questions they use.
 - `soundpath` may also be an `https://` address. Other protocols are ignored.
 - **The start of a sound is not cut off.** The file is fetched as soon as its question opens (and the next question's file one step ahead), and Listen starts only once the browser has the whole sound. Audio outputs that were idle (Bluetooth, HDMI, laptop power saving) swallow the first moments of a sound while they wake up, so the first press wakes the output with an inaudible signal and waits `soundLeadInMs` (default 300 ms in `data/config.json`; use 0 to turn it off, or 600-1000 for a slow Bluetooth headset). The signal keeps running for a few seconds after a sound, so pressing Resume or Listen again straight away starts at once.
-- **Transcripts stay hidden.** On a listening question (one with a sound), `data.passage` is not shown while answering; it appears when the user presses **Show answer** (the `show_answer` special feature) and disappears with **Hide answer**. Users without that feature never see it during the test. Regular questions show their passage as usual.
+- **Transcripts stay hidden.** On a listening question (one with a sound file, or a passage that is read aloud), `data.passage` is not shown while answering; it appears when the user presses **Show answer** (permission from the test's `meta.config` or the `show_answer` special feature) and disappears with **Hide answer**. Without that permission it is never shown during the test. Regular questions show their passage as usual.
 - `python3 scripts/build_manifest.py` prints a warning for every sound file that a question refers to but that is missing from the repository.
 - Code: `assets/js/sound.js` is a reusable `SoundManager` (play / pause / stop / toggle, state events, one shared instance) built on the browser's `Audio` object.
 
@@ -189,8 +196,6 @@ Demo accounts:
 
 | Username | Password  | Roles             |
 |----------|-----------|-------------------|
-| teacher  | teacher123 | teacher          |
-| student  | student123 | student          |
 
 ## Branding, home page and icons
 

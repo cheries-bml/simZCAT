@@ -1,13 +1,17 @@
-// SoundManager: a small reusable sound player built on the browser's Audio API (HTMLAudioElement).
-// One shared instance plays one sound at a time, caches the audio it has loaded, and tells anyone who listens
+// SoundManager: a small reusable sound player built on the browser's Audio API (HTMLAudioElement),
+// with the Web Speech API (window.speechSynthesis) as a fallback that reads a text aloud.
+// One shared instance plays one thing at a time, caches the audio it has loaded, and tells anyone who listens
 // what is happening (idle / loading / playing / paused / ended / error), so any button or bar can follow it.
 //
 // Starting a sound without losing its first moments:
 //  1. preload(): the file is fetched as soon as its question is shown (and the next question's file one step ahead).
 //  2. play() waits until the browser says the whole sound can be played through before it starts.
 //  3. Audio outputs that were idle (Bluetooth, HDMI, laptop power saving) swallow the first moments of a sound while they
-//     wake up. play() first wakes the output with an inaudible signal and gives it `leadInMs` to get ready; the signal
-//     is kept going for a few seconds afterwards, so a sound that follows soon after starts straight away.
+//     wake up. play() / speak() first wake the output with an inaudible signal and give it `leadInMs` to get ready; the
+//     signal is kept going for a few seconds afterwards, so a sound that follows soon after starts straight away.
+//
+// Reading a text aloud: playSource({ path, text }) plays the file; if there is no file, it cannot be played or it fails to
+// load, the text is read aloud by the browser's voice instead.
 
 // File type -> MIME type, used to ask the browser whether it can play the format before trying.
 const MIME = {
@@ -17,23 +21,30 @@ const MIME = {
   m4a: "audio/mp4", aac: "audio/aac", flac: "audio/flac",
 };
 
+import { speechChunks } from "./test-engine.js";
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const KEEP_AWAKE_MS = 10000;   // how long the output is held after a sound stops
+const KEEP_AWAKE_MS = 10000;    // how long the output is held after a sound stops
 const READY_TIMEOUT_MS = 15000; // never wait for the buffer forever
 const CACHE_LIMIT = 24;
 
 export class SoundManager {
   #cache = new Map();   // absolute url -> HTMLAudioElement
-  #audio = null;        // the sound that is current
-  #url = null;
+  #audio = null;        // the audio element that is current (file mode)
+  #url = null;          // identifies what is current: the file's url, or "speech:<lang>:<text>"
+  #mode = "file";       // "file" | "speech"
   #state = "idle";      // "idle" | "loading" | "playing" | "paused" | "ended" | "error"
-  #reason = "";         // for "error": "unsupported" | "load" | "blocked"
+  #reason = "";         // for "error": "unsupported" | "load" | "blocked" | "nospeech" | "speech"
   #listeners = new Set();
-  #token = 0;           // bumped by play / pause / stop, so a play() that is still getting ready knows it was overtaken
+  #token = 0;           // bumped by play / pause / stop, so something still getting ready knows it was overtaken
+  #bad = new Set();     // files that failed to load: next time the text is read aloud at once
+  #quiet = false;       // a text can take over if the file fails, so do not show the failure
+  #speech = null;       // { chunks, index, done, total, progress }
   #ctx = null;          // keep-alive: an AudioContext with an inaudible signal holds the output open
   #keep = null;
   #keepTimer = 0;
   leadInMs = 300;       // pause before a sound starts when the output may be asleep (0 = none)
+  speech = { lang: "en-US", rate: 1 }; // defaults for reading text aloud
 
   /** File extension of a path or URL, lowercase, without query or hash. */
   static extension(path) { return (String(path).split(/[?#]/)[0].split(".").pop() || "").toLowerCase(); }
@@ -48,13 +59,45 @@ export class SoundManager {
     try { return new Audio().canPlayType(mime) !== ""; } catch { return false; }
   }
 
-  configure({ leadInMs } = {}) {
+  /** Can this browser read text aloud? */
+  static speechSupported() {
+    return typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
+  }
+
+  static speechKey(text, lang) { return `speech:${lang}:${text}`; }
+
+  /** Loads the browser's voice list ahead of time (many browsers fill it in late). */
+  static warmSpeech() {
+    try { if (SoundManager.speechSupported()) window.speechSynthesis.getVoices(); } catch { /* ignore */ }
+  }
+
+  /** A voice for the language, preferring one that runs on this device (online voices tend to cut off long texts). */
+  static pickVoice(lang) {
+    try {
+      const voices = window.speechSynthesis.getVoices() || [];
+      const want = String(lang).toLowerCase();
+      const prefer = (list) => list.find((v) => v.localService) ?? list[0];
+      return prefer(voices.filter((v) => v.lang?.toLowerCase() === want)) ?? prefer(voices.filter((v) => v.lang?.toLowerCase().startsWith(want.split("-")[0])));
+    } catch { return undefined; }
+  }
+
+  configure({ leadInMs, speech } = {}) {
     if (Number.isFinite(leadInMs)) this.leadInMs = Math.min(Math.max(leadInMs, 0), 3000);
+    if (speech && typeof speech === "object") {
+      if (typeof speech.lang === "string" && speech.lang) this.speech.lang = speech.lang;
+      if (Number.isFinite(speech.rate)) this.speech.rate = Math.min(Math.max(speech.rate, 0.5), 2);
+    }
   }
 
   get info() {
     const a = this.#audio;
-    return { url: this.#url, state: this.#state, reason: this.#reason, currentTime: a?.currentTime ?? 0, duration: Number.isFinite(a?.duration) ? a.duration : 0 };
+    const speaking = this.#mode === "speech";
+    return {
+      url: this.#url, state: this.#state, reason: this.#reason, mode: this.#mode,
+      currentTime: speaking ? 0 : a?.currentTime ?? 0,
+      duration: speaking ? 0 : Number.isFinite(a?.duration) ? a.duration : 0,
+      progress: speaking ? (this.#state === "ended" ? 1 : this.#speech?.progress ?? 0) : undefined,
+    };
   }
 
   /** fn(info) is called on every change. Returns a function that stops listening. */
@@ -85,7 +128,10 @@ export class SoundManager {
     audio.addEventListener("playing", () => { if (current()) this.#set("playing"); });
     audio.addEventListener("pause", () => { if (current() && !audio.ended && this.#state === "playing") this.#set("paused"); });
     audio.addEventListener("ended", () => { if (current()) this.#set("ended"); });
-    audio.addEventListener("error", () => { if (current()) this.#set("error", "load"); });
+    audio.addEventListener("error", () => {
+      this.#bad.add(url);
+      if (current() && !this.#quiet) this.#set("error", "load");
+    });
     for (const evt of ["timeupdate", "loadedmetadata", "durationchange"]) audio.addEventListener(evt, () => { if (current()) this.#emit(); });
     audio.src = url;
     audio.load();
@@ -152,24 +198,39 @@ export class SoundManager {
   }
 
   #halt() {
+    if (this.#mode === "speech") {
+      try { window.speechSynthesis?.cancel(); } catch { /* ignore */ }
+      return;
+    }
     if (!this.#audio) return;
     this.#audio.pause();
     try { this.#audio.currentTime = 0; } catch { /* not seekable yet */ }
   }
 
-  /** Starts (or restarts) a sound. Resolves true when playback started. Must be called from a click or key press. */
-  async play(path) {
-    const url = SoundManager.resolve(path);
-    const token = ++this.#token;
-    if (this.#url && this.#url !== url) { // another sound was current: stop it and tell its player
+  /** Stops whatever is current when something else is about to start, and tells its player. */
+  #replace(nextKey) {
+    if (this.#url && this.#url !== nextKey) {
       const old = this.#url;
       this.#halt();
-      this.#emit({ url: old, state: "idle", reason: "", currentTime: 0, duration: 0 });
+      this.#emit({ url: old, state: "idle", reason: "", mode: this.#mode, currentTime: 0, duration: 0 });
     }
+  }
+
+  /**
+   * Starts (or restarts) a sound file. Resolves true when playback started. Must be called from a click or key press.
+   * quiet: a text will be read instead if this fails, so the failure is not shown as an error.
+   */
+  async play(path, { quiet = false } = {}) {
+    const url = SoundManager.resolve(path);
+    const token = ++this.#token;
+    this.#replace(url);
+    if (this.#mode === "speech") this.#halt();
     this.#url = url;
+    this.#mode = "file";
+    this.#quiet = quiet;
     if (!SoundManager.canPlay(path)) {
       this.#audio = null;
-      this.#set("error", "unsupported");
+      if (!quiet) this.#set("error", "unsupported");
       return false;
     }
     let audio = this.#cache.get(url);
@@ -183,12 +244,18 @@ export class SoundManager {
     await this.#warmUp();
     await Promise.all([this.#ready(audio), outputWasAwake || !this.leadInMs ? null : sleep(this.leadInMs)]);
     if (token !== this.#token) return false; // stopped, paused or replaced while getting ready
-    if (audio.error) { this.#set("error", "load"); return false; }
+    if (audio.error) {
+      this.#bad.add(url);
+      if (!quiet) this.#set("error", "load");
+      return false;
+    }
     try {
       await audio.play();
       return true;
     } catch (err) {
-      if (err?.name !== "AbortError") { // AbortError = another play() or pause() took over
+      if (err?.name === "AbortError") return false; // another play() or pause() took over
+      this.#bad.add(url);
+      if (!quiet) {
         console.error(err);
         this.#set("error", err?.name === "NotAllowedError" ? "blocked" : "load");
       }
@@ -196,11 +263,96 @@ export class SoundManager {
     }
   }
 
-  /** Pauses a playing sound, or cancels one that is still getting ready. */
+  /** Reads a text aloud with the browser's voice (Web Speech API). Resumes if it was paused. */
+  async speak(text, { lang, rate } = {}) {
+    lang ||= this.speech.lang;
+    rate ||= this.speech.rate;
+    const key = SoundManager.speechKey(text, lang);
+    if (this.#url === key && this.#state === "paused" && SoundManager.speechSupported()) {
+      window.speechSynthesis.resume();
+      this.#set("playing");
+      return true;
+    }
+    const token = ++this.#token;
+    this.#replace(key);
+    if (this.#mode === "speech") this.#halt(); // restart
+    this.#url = key;
+    this.#mode = "speech";
+    this.#audio = null;
+    this.#quiet = false;
+    if (!SoundManager.speechSupported()) {
+      this.#set("error", "nospeech");
+      return false;
+    }
+    this.#set("loading");
+    const outputWasAwake = !!this.#keep;
+    await this.#warmUp();
+    if (!outputWasAwake && this.leadInMs) await sleep(this.leadInMs);
+    if (token !== this.#token) return false;
+    this.#speech = { chunks: speechChunks(text), index: 0, done: 0, total: text.length || 1, progress: 0 };
+    this.#say(token, lang, rate);
+    return true;
+  }
+
+  /** Speaks the next piece of the text. Long texts are spoken piece by piece, because browsers cut off long utterances. */
+  #say(token, lang, rate) {
+    const sp = this.#speech;
+    if (!sp || token !== this.#token) return;
+    const chunk = sp.chunks[sp.index];
+    const utterance = new window.SpeechSynthesisUtterance(chunk);
+    utterance.lang = lang;
+    utterance.rate = rate;
+    const voice = SoundManager.pickVoice(lang);
+    if (voice) utterance.voice = voice;
+    utterance.onstart = () => { if (token === this.#token && this.#state !== "playing") this.#set("playing"); };
+    utterance.onboundary = (e) => {
+      if (token !== this.#token) return;
+      sp.progress = Math.min(1, (sp.done + (e.charIndex || 0)) / sp.total);
+      this.#emit();
+    };
+    utterance.onend = () => {
+      if (token !== this.#token) return;
+      sp.done += chunk.length + 1;
+      sp.index += 1;
+      sp.progress = Math.min(1, sp.done / sp.total);
+      if (sp.index < sp.chunks.length) this.#say(token, lang, rate);
+      else this.#set("ended");
+    };
+    utterance.onerror = (e) => {
+      if (token !== this.#token || e?.error === "canceled" || e?.error === "interrupted") return;
+      this.#set("error", "speech");
+    };
+    window.speechSynthesis.speak(utterance);
+  }
+
+  /**
+   * src: { path?, text?, lang?, rate? }. Plays the file; when there is none, or it cannot be used, reads the text aloud.
+   * Resolves true when something started.
+   */
+  async playSource(src) {
+    const text = src.text && SoundManager.speechSupported() ? src.text : "";
+    const speechKey = text ? SoundManager.speechKey(text, src.lang || this.speech.lang) : null;
+    if (speechKey && this.#url === speechKey) return this.speak(text, src); // resume / replay the reading
+    const fileUsable = src.path && SoundManager.canPlay(src.path) && !this.#bad.has(SoundManager.resolve(src.path));
+    if (fileUsable) {
+      const ok = await this.play(src.path, { quiet: !!text });
+      if (ok || !text) return ok;
+      // the file did not work out: read the passage instead
+    } else if (!text) {
+      return src.path ? this.play(src.path) : false; // nothing to fall back on: show the error
+    }
+    return this.speak(text, src);
+  }
+
+  /** Pauses what is playing, or cancels one that is still getting ready. */
   pause() {
-    if (this.#audio && this.#state === "playing") {
-      this.#token++;
-      this.#audio.pause();
+    if (this.#state === "playing") {
+      if (this.#mode === "speech") {
+        try { window.speechSynthesis.pause(); } catch { /* ignore */ }
+      } else if (this.#audio) {
+        this.#token++;
+        this.#audio.pause();
+      }
       this.#set("paused");
     } else if (this.#state === "loading") {
       this.#token++;
@@ -211,15 +363,21 @@ export class SoundManager {
   /** Stops and rewinds. */
   stop() {
     this.#token++;
-    if (!this.#audio && this.#state === "idle") return;
+    if (this.#state === "idle" && !this.#audio && this.#mode === "file") return;
     this.#halt();
     this.#set("idle");
   }
 
-  /** Plays the sound, or pauses it if it is the one playing. */
+  /** Plays the sound file, or pauses it if it is the one playing. */
   toggle(path) {
-    if (this.#url === SoundManager.resolve(path) && this.#state === "playing") { this.pause(); return Promise.resolve(false); }
-    return this.play(path);
+    return this.toggleSource({ path });
+  }
+
+  /** Like playSource, but pauses when this source is the one playing. */
+  toggleSource(src) {
+    const keys = [src.path && SoundManager.resolve(src.path), src.text && SoundManager.speechKey(src.text, src.lang || this.speech.lang)];
+    if (keys.includes(this.#url) && this.#state === "playing") { this.pause(); return Promise.resolve(false); }
+    return this.playSource(src);
   }
 
   destroy() {

@@ -25,6 +25,12 @@
     "default": 0,
     "max": 30
   },
+  "soundLeadInMs": 300,
+  "speech": {
+    "lang": "en-US",
+    "rate": 1
+  },
+  "testsPerPage": 12,
   "defaultPage": "dashboard.html",
   "loginPage": "index.html",
   "questionsDir": "questions",

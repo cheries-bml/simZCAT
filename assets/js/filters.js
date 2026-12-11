@@ -9,7 +9,7 @@ const countActive = (filters, facets = E.FACETS) => facets.reduce((n, { key }) =
  * One compact row: Filter, Favorites, MyTest, GenTest, removable filter chips and the result count.
  * view: "all" | "favorites" | "mytest" (Filter and its chips only apply to the first two).
  */
-export function renderToolbar({ filters, view, favCount, myCount, shown, total, onOpenFilter, onToggleFav, onToggleMy, onGen, onChange }) {
+export function renderToolbar({ filters, view, favCount, myCount, shown, total, search, hasQuery, onOpenFilter, onToggleFav, onToggleMy, onGen, onChange, onClear }) {
   const active = countActive(filters);
   const chips = E.FACETS.flatMap(({ key, label }) => [...filters[key]].map((value) =>
     el("button", {
@@ -34,9 +34,10 @@ export function renderToolbar({ filters, view, favCount, myCount, shown, total, 
       // icon("folder", { size: 16 }), `MyTest ${myCount}`),
       icon("folder", { size: 16 }), `${myCount}`),
     el("button", { type: "button", className: "btn js-gentest-btn", onclick: onGen }, icon("wand", { size: 18 }), "GenTest"),
+    search,
     filterable && chips.length ? el("div", { className: "active-chips" }, ...chips) : null,
     el("span", { className: "muted toolbar-count", textContent: countText }),
-    filterable && active ? el("button", { type: "button", className: "link-btn", textContent: "Clear", onclick: () => { E.FACETS.forEach(({ key }) => filters[key].clear()); onChange(); } }) : null);
+    (filterable && active) || hasQuery ? el("button", { type: "button", className: "link-btn", textContent: "Clear", onclick: onClear }) : null);
 }
 
 /**

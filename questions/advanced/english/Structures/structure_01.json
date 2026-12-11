@@ -81,7 +81,8 @@
    "id": 3,
    "type": "correction",
    "data": {
-    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error.",
+    "question": "Terjemahan: Setelah selesai dengan laporannya, si manager mengunci kantornya tepat waktu di tengah malam."
    },
    "multiErrorSegments": [
     { "id": "s1", "text": "Having finished", "clickable": true, "isError": false },
@@ -119,12 +120,13 @@
     "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
    },
    "multiErrorSegments": [
-    { "id": "s1", "text": "Had I knew", "clickable": true, "isError": true, "correctAnswers": ["Had I known"] },
-    { "id": "s2", "text": "about the", "clickable": true, "isError": false },
-    { "id": "s3", "text": "delay, I", "clickable": true, "isError": false },
-    { "id": "s4", "text": "would have", "clickable": false },
-    { "id": "s5", "text": "left earlier.", "clickable": false },
-    { "id": "s6", "text": "Next time,", "clickable": false }
+    { "id": "s1", "text": "Had", "clickable": false },
+    { "id": "s1", "text": "knew I", "clickable": true, "isError": true, "correctAnswers": ["I known"] },
+    { "id": "s2", "text": "about", "clickable": false },
+    { "id": "s3", "text": "a delay,", "clickable": true, "isError": true, "correctAnswers": ["the delay"]},
+    { "id": "s4", "text": "I would have", "clickable": false },
+    { "id": "s5", "text": "left more early ", "clickable": true, "isError": true, "correctAnswers": ["left earlier"] },
+    { "id": "s6", "text": "next time.", "clickable": false }
    ],
    "explanation": {
     "text": "This is a third conditional sentence using inversion. The correct form requires the past participle 'known' after the auxiliary 'Had', not the past simple 'knew'.",
@@ -155,10 +157,10 @@
    },
    "multiErrorSegments": [
     { "id": "s1", "text": "It was", "clickable": false },
-    { "id": "s2", "text": "John which", "clickable": true, "isError": true, "correctAnswers": ["John who", "John that"] },
-    { "id": "s3", "text": "broke the", "clickable": true, "isError": false },
-    { "id": "s4", "text": "window yesterday.", "clickable": true, "isError": false },
-    { "id": "s5", "text": "He apologized", "clickable": false },
+    { "id": "s2", "text": "John which break", "clickable": true, "isError": true, "correctAnswers": ["John who broke", "John that broke"] },
+    { "id": "s3", "text": "the window", "clickable": true, "isError": false },
+    { "id": "s4", "text": "yesterday. He then", "clickable": true, "isError": false },
+    { "id": "s5", "text": "apologizes", "clickable": true, "isError": true, "correctAnswers": ["apologized"] },
     { "id": "s6", "text": "immediately.", "clickable": false }
    ],
    "explanation": {
@@ -194,7 +196,7 @@
     { "id": "s3", "text": "do the", "clickable": true, "isError": true, "correctAnswers": ["doing the"] },
     { "id": "s4", "text": "task efficiently.", "clickable": true, "isError": false },
     { "id": "s5", "text": "Her skills", "clickable": false },
-    { "id": "s6", "text": "are impressive.", "clickable": false }
+    { "id": "s6", "text": "is impressive.", "clickable": true, "isError":true, "correctAnswers": ["are impressive"] }
    ],
    "explanation": {
     "text": "The adjective 'capable' is followed by the preposition 'of' and a gerund, not the infinitive 'to'. This creates two necessary corrections in sequence.",
@@ -225,11 +227,11 @@
    },
    "multiErrorSegments": [
     { "id": "s1", "text": "The man", "clickable": false },
-    { "id": "s2", "text": "whom I", "clickable": true, "isError": false },
-    { "id": "s3", "text": "saw him", "clickable": true, "isError": true, "correctAnswers": ["saw"] },
-    { "id": "s4", "text": "was tall", "clickable": true, "isError": false },
+    { "id": "s2", "text": "who I", "clickable": true, "isError": true, "correctAnswers":["whom I"] },
+    { "id": "s3", "text": "see him", "clickable": true, "isError": true, "correctAnswers": ["saw"] },
+    { "id": "s4", "text": "was tall", "clickable": false },
     { "id": "s5", "text": "and very", "clickable": false },
-    { "id": "s6", "text": "intimidating.", "clickable": false }
+    { "id": "s6", "text": "intimidate.", "clickable": true, "isError": true, "correctAnswers": ["intimidating", "scary", "imposing", "formidable", "menacing"]}
    ],
    "explanation": {
     "text": "In a relative clause, the relative pronoun ('whom') already acts as the object of the verb 'saw'. Adding the object pronoun 'him' creates a double object error.",
@@ -262,9 +264,7 @@
     { "id": "s1", "text": "He likes", "clickable": false },
     { "id": "s2", "text": "swimming, hiking,", "clickable": true, "isError": false },
     { "id": "s3", "text": "and to", "clickable": true, "isError": true, "correctAnswers": ["and"] },
-    { "id": "s4", "text": "read books.", "clickable": true, "isError": true, "correctAnswers": ["reading books"] },
-    { "id": "s5", "text": "He spends", "clickable": false },
-    { "id": "s6", "text": "hours doing", "clickable": false }
+    { "id": "s4", "text": "read books.", "clickable": true, "isError": true, "correctAnswers": ["reading books"] }
    ],
    "explanation": {
     "text": "Parallel structure requires all items in a list to have the same grammatical form. Since 'swimming' and 'hiking' are gerunds, 'to read' must be corrected to the gerund 'reading', requiring two segment adjustments.",
@@ -751,7 +751,7 @@
    "multiErrorSegments": [
     { "id": "s1", "text": "Each of", "clickable": false },
     { "id": "s2", "text": "the boys", "clickable": true, "isError": false },
-    { "id": "s3", "text": "have their", "clickable": true, "isError": true, "correctAnswers": ["has his", "has his or her"] },
+    { "id": "s3", "text": "have their", "clickable": true, "isError": true, "correctAnswers": ["has his"] },
     { "id": "s4", "text": "own room", "clickable": true, "isError": false },
     { "id": "s5", "text": "in the", "clickable": false },
     { "id": "s6", "text": "large house.", "clickable": false }
@@ -819,9 +819,8 @@
     "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
    },
    "multiErrorSegments": [
-    { "id": "s1", "text": "In spite", "clickable": false },
-    { "id": "s2", "text": "of he", "clickable": true, "isError": true, "correctAnswers": ["Although he", "Despite him being"] },
-    { "id": "s3", "text": "was tired,", "clickable": true, "isError": false },
+    { "id": "s1", "text": "In spite of", "clickable": true, "correctAnswers": ["Although", "Though", "Despite the fact that", "For all that"] },
+    { "id": "s3", "text": "he was tired,", "clickable": true, "isError": false },
     { "id": "s4", "text": "he worked", "clickable": true, "isError": false },
     { "id": "s5", "text": "late into", "clickable": false },
     { "id": "s6", "text": "the night.", "clickable": false }
@@ -889,9 +888,8 @@
     "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
    },
    "multiErrorSegments": [
-    { "id": "s1", "text": "She bought", "clickable": false },
-    { "id": "s2", "text": "a red", "clickable": true, "isError": false },
-    { "id": "s3", "text": "beautiful car", "clickable": true, "isError": true, "correctAnswers": ["beautiful red car"] },
+    { "id": "s1", "text": "She bought a", "clickable": false },
+    { "id": "s3", "text": "red beautiful car", "clickable": true, "isError": true, "correctAnswers": ["beautiful red car"] },
     { "id": "s4", "text": "yesterday morning.", "clickable": true, "isError": false },
     { "id": "s5", "text": "It runs", "clickable": false },
     { "id": "s6", "text": "perfectly.", "clickable": false }
@@ -962,9 +960,7 @@
     { "id": "s1", "text": "It's high", "clickable": false },
     { "id": "s2", "text": "time we", "clickable": true, "isError": false },
     { "id": "s3", "text": "go to", "clickable": true, "isError": true, "correctAnswers": ["went to"] },
-    { "id": "s4", "text": "bed now.", "clickable": true, "isError": false },
-    { "id": "s5", "text": "We have", "clickable": false },
-    { "id": "s6", "text": "an early", "clickable": false }
+    { "id": "s4", "text": "bed now.", "clickable": true, "isError": false }
    ],
    "explanation": {
     "text": "The expression 'It's high time' is followed by a clause in the past subjunctive (which looks like the past simple) to indicate that something should have been done already.",
@@ -998,8 +994,7 @@
     { "id": "s2", "text": "sending yesterday", "clickable": true, "isError": true, "correctAnswers": ["sent yesterday"] },
     { "id": "s3", "text": "arrived this", "clickable": true, "isError": false },
     { "id": "s4", "text": "morning without", "clickable": true, "isError": false },
-    { "id": "s5", "text": "any damage.", "clickable": false },
-    { "id": "s6", "text": "I was", "clickable": false }
+    { "id": "s5", "text": "any damage.", "clickable": false }
    ],
    "explanation": {
     "text": "The letter received the action of sending, so a past participle ('sent') is required to form a reduced passive relative clause, not the present participle ('sending').",
@@ -1032,10 +1027,7 @@
     { "id": "s1", "text": "Had I", "clickable": true, "isError": false },
     { "id": "s2", "text": "known, I", "clickable": true, "isError": false },
     { "id": "s3", "text": "would have", "clickable": true, "isError": false },
-    { "id": "s4", "text": "helped.", "clickable": false },
-    { "id": "s5", "text": "Please note", "clickable": false },
-    { "id": "s6", "text": "this fact.", "clickable": false },
-    { "id": "s7", "text": "No Error", "clickable": true, "isError": false, "correctAnswers": ["No Error"] }
+    { "id": "s4", "text": "helped.", "clickable": false }
    ],
    "explanation": {
     "text": "This sentence is grammatically correct. It properly uses third conditional inversion ('Had I known') followed by the correct conditional main clause ('I would have helped'). There are zero errors to correct.",
