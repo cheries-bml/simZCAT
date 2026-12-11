@@ -12,6 +12,7 @@ import { openGenTest } from "./gentest.js";
 import { listMyTests, saveMyTest, deleteMyTest } from "./mytests.js";
 import { addAttempt, lastAttempt } from "./results.js";
 import * as E from "./test-engine.js";
+import { themeControls } from "./theme.js";
 
 let run = null; // the test currently in progress (or just finished)
 
