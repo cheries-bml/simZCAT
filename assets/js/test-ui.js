@@ -213,7 +213,7 @@ function myCard(entry, last, onOpen, onDelete) {
 
 // ================= Intro (modal) =================
 async function openIntro(root, ctx, test) {
-  if (waitMessage !== null) {
+  if (waitMessage === null) {
       waitMessage = ctx.config.waitMessage;
   }
   const special = new Set(specialsOf(ctx.session, ctx.roles));
