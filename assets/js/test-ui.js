@@ -15,6 +15,7 @@ import * as E from "./test-engine.js";
 import { themeControls } from "./theme.js";
 
 let run = null; // the test currently in progress (or just finished)
+let waitMessage = null;
 
 // The top menu is hidden while a test runs, to leave more room.
 const setTesting = (on) => document.body.classList.toggle("testing", on);
@@ -212,6 +213,9 @@ function myCard(entry, last, onOpen, onDelete) {
 
 // ================= Intro (modal) =================
 async function openIntro(root, ctx, test) {
+  if (waitMessage !== null) {
+      waitMessage = ctx.config.waitMessage;
+  }
   const special = new Set(specialsOf(ctx.session, ctx.roles));
   // The test's own meta.config decides first; only keys it does not set are left to the user's roles.
   const canConfigure = E.allowed(test, special, "configure_test");
@@ -678,6 +682,7 @@ function openWaitModal(seconds) {
   const timer = setInterval(() => { remaining -= 1; left.textContent = String(Math.max(remaining, 0)); }, 1000);
   const body = el("div", { className: "wait" },
     el("div", { className: "wait-spinner", "aria-hidden": "true" }),
+    el("p", { className: "wait-info"}, waitMessage),
     el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
     el("div", { className: "wait-track" }, bar));
   return openModal({ title: "Please wait", body, persistent: true, autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));

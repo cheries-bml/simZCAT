@@ -31,6 +31,7 @@
     "rate": 1
   },
   "testsPerPage": 12,
+  "waitMessage": "Tap, tap, tap! Show some love! Hit follow and join our little community! ❤️",
   "defaultPage": "dashboard.html",
   "loginPage": "index.html",
   "questionsDir": "questions",
