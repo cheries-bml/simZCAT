@@ -709,7 +709,7 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 }
 
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
-.wait-text {
+.wait-message {
   display: inline-block;
   font-weight: 800;
   line-height: 1.25;
