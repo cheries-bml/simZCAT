@@ -182,11 +182,12 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
   background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent);
   border-radius: var(--radius); padding: 1.1rem;
   transition: transform .12s ease, box-shadow .12s ease;
+  padding: .5rem;
 }
 .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px var(--shadow); }
 .card-folder { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 700; }
 .card-title { font-size: 1.1rem; font-weight: 700; letter-spacing: -.01em; }
-.card-desc { color: var(--muted); font-size: .9rem; flex: 1; }
+.card-desc { color: var(--muted); font-size: .9rem; flex: 1; font-size: .7rem; }
 .card-meta { font-size: .8rem; color: var(--muted); }
 .card-last { font-size: .8rem; font-weight: 600; color: var(--accent-text); }
 .link-btn { font: inherit; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; margin-bottom: 1rem; }
