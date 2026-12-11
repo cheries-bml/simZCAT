@@ -4,12 +4,7 @@
   "description": "Identify and correct grammatical errors in advanced English sentences.",
   "info": "This test evaluates C1/C2 level English structural knowledge, including inversion, subjunctive mood, participle clauses, and advanced syntax. Click on the incorrect segments to correct them. Some questions may have multiple errors or no errors at all.",
   "author": "Qwen3.7",
-  "config": {
-   "show_answer": false,
-   "show_explanation": false,
-   "no_timer": false,
-   "active": true
-  }
+  "config": { "active": true }
  },
  "questions": [
   {

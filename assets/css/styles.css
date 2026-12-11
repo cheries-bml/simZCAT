@@ -669,6 +669,9 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  border:#846b6b 1px solid;
+  padding-inline: .3rem;
+  border-radius: .3rem;
   transition: background-position 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
 }
 
