@@ -1,0 +1,1067 @@
+{
+ "meta": {
+  "title": "Advanced English Structure Correction 01",
+  "description": "Identify and correct grammatical errors in advanced English sentences.",
+  "info": "This test evaluates C1/C2 level English structural knowledge, including inversion, subjunctive mood, participle clauses, and advanced syntax. Click on the incorrect segments to correct them. Some questions may have multiple errors or no errors at all.",
+  "author": "Qwen3.7",
+  "config": {
+   "show_answer": false,
+   "show_explanation": false,
+   "no_timer": false,
+   "active": true
+  }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Rarely I have", "clickable": true, "isError": true, "correctAnswers": ["Rarely have I"] },
+    { "id": "s2", "text": "seen such", "clickable": true, "isError": false },
+    { "id": "s3", "text": "a beautiful", "clickable": true, "isError": false },
+    { "id": "s4", "text": "sight.", "clickable": false },
+    { "id": "s5", "text": "It was", "clickable": false },
+    { "id": "s6", "text": "amazing.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "When a sentence begins with a negative adverb like 'Rarely', subject-auxiliary inversion is required. 'Rarely I have' is incorrect; it must be 'Rarely have I'.",
+    "topic": "Inversion",
+    "concept": "Negative adverbial inversion",
+    "formula": "Negative Adverb + Auxiliary Verb + Subject + Main Verb",
+    "examples": [
+     "Never <b>have I</b> seen such a mess.",
+     "Seldom <b>does he</b> arrive on time."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 2,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It is", "clickable": false },
+    { "id": "s2", "text": "essential that", "clickable": true, "isError": false },
+    { "id": "s3", "text": "he is", "clickable": true, "isError": true, "correctAnswers": ["he be"] },
+    { "id": "s4", "text": "present at", "clickable": true, "isError": false },
+    { "id": "s5", "text": "the meeting.", "clickable": false },
+    { "id": "s6", "text": "Please ensure", "clickable": false }
+   ],
+   "explanation": {
+    "text": "After expressions of necessity or importance like 'It is essential that', the subjunctive mood is used, which requires the base form of the verb ('be') regardless of the subject.",
+    "topic": "Subjunctive Mood",
+    "concept": "Mandative subjunctive",
+    "formula": "It is + adjective + that + Subject + Base Verb",
+    "examples": [
+     "It is crucial that she <b>be</b> informed.",
+     "I demand that he <b>leave</b> immediately."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 3,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Having finished", "clickable": true, "isError": false },
+    { "id": "s2", "text": "the report,", "clickable": false },
+    { "id": "s3", "text": "the office", "clickable": true, "isError": true, "correctAnswers": ["the manager", "she"] },
+    { "id": "s4", "text": "was locked", "clickable": true, "isError": true, "correctAnswers": ["locked it", "locked the office"] },
+    { "id": "s5", "text": "promptly at", "clickable": false },
+    { "id": "s6", "text": "midnight.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The sentence contains a dangling modifier. The subject of the main clause must be the one who performed the action in the participle clause ('Having finished'). 'The office' cannot finish a report. This question contains two errors to fix the clause structure.",
+    "topic": "Participle Clauses",
+    "concept": "Dangling modifiers",
+    "formula": "Participle Phrase + Subject (doer of the action) + Verb",
+    "examples": [
+     "Walking down the street, <b>I</b> saw an old friend.",
+     "Having studied all night, <b>she</b> felt confident."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 4,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Had I knew", "clickable": true, "isError": true, "correctAnswers": ["Had I known"] },
+    { "id": "s2", "text": "about the", "clickable": true, "isError": false },
+    { "id": "s3", "text": "delay, I", "clickable": true, "isError": false },
+    { "id": "s4", "text": "would have", "clickable": false },
+    { "id": "s5", "text": "left earlier.", "clickable": false },
+    { "id": "s6", "text": "Next time,", "clickable": false }
+   ],
+   "explanation": {
+    "text": "This is a third conditional sentence using inversion. The correct form requires the past participle 'known' after the auxiliary 'Had', not the past simple 'knew'.",
+    "topic": "Conditionals",
+    "concept": "Third conditional with inversion",
+    "formula": "Had + Subject + Past Participle, Subject + would have + Past Participle",
+    "examples": [
+     "<b>Had I known</b>, I would have helped.",
+     "Had she <b>studied</b>, she would have passed."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 5,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It was", "clickable": false },
+    { "id": "s2", "text": "John which", "clickable": true, "isError": true, "correctAnswers": ["John who", "John that"] },
+    { "id": "s3", "text": "broke the", "clickable": true, "isError": false },
+    { "id": "s4", "text": "window yesterday.", "clickable": true, "isError": false },
+    { "id": "s5", "text": "He apologized", "clickable": false },
+    { "id": "s6", "text": "immediately.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In a cleft sentence emphasizing a person ('John'), the relative pronoun 'who' or 'that' must be used, not 'which'. 'Which' is reserved for things or animals.",
+    "topic": "Cleft Sentences",
+    "concept": "Relative pronouns in cleft structures",
+    "formula": "It + be + emphasized noun (person) + who/that + clause",
+    "examples": [
+     "It was Mary <b>who</b> called.",
+     "It is the teacher <b>that</b> decides."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 6,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She is", "clickable": false },
+    { "id": "s2", "text": "capable to", "clickable": true, "isError": true, "correctAnswers": ["capable of"] },
+    { "id": "s3", "text": "do the", "clickable": true, "isError": true, "correctAnswers": ["doing the"] },
+    { "id": "s4", "text": "task efficiently.", "clickable": true, "isError": false },
+    { "id": "s5", "text": "Her skills", "clickable": false },
+    { "id": "s6", "text": "are impressive.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The adjective 'capable' is followed by the preposition 'of' and a gerund, not the infinitive 'to'. This creates two necessary corrections in sequence.",
+    "topic": "Prepositions",
+    "concept": "Adjective + preposition collocations",
+    "formula": "Subject + be + capable + of + noun/gerund",
+    "examples": [
+     "He is <b>capable of</b> winning.",
+     "They are <b>capable of</b> great things."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 7,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The man", "clickable": false },
+    { "id": "s2", "text": "whom I", "clickable": true, "isError": false },
+    { "id": "s3", "text": "saw him", "clickable": true, "isError": true, "correctAnswers": ["saw"] },
+    { "id": "s4", "text": "was tall", "clickable": true, "isError": false },
+    { "id": "s5", "text": "and very", "clickable": false },
+    { "id": "s6", "text": "intimidating.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In a relative clause, the relative pronoun ('whom') already acts as the object of the verb 'saw'. Adding the object pronoun 'him' creates a double object error.",
+    "topic": "Relative Clauses",
+    "concept": "Object relative pronouns",
+    "formula": "Noun + whom/who/that + Subject + Verb (no extra object pronoun)",
+    "examples": [
+     "The book <b>that</b> I read was good.",
+     "The woman <b>whom</b> I met was kind."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 8,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He likes", "clickable": false },
+    { "id": "s2", "text": "swimming, hiking,", "clickable": true, "isError": false },
+    { "id": "s3", "text": "and to", "clickable": true, "isError": true, "correctAnswers": ["and"] },
+    { "id": "s4", "text": "read books.", "clickable": true, "isError": true, "correctAnswers": ["reading books"] },
+    { "id": "s5", "text": "He spends", "clickable": false },
+    { "id": "s6", "text": "hours doing", "clickable": false }
+   ],
+   "explanation": {
+    "text": "Parallel structure requires all items in a list to have the same grammatical form. Since 'swimming' and 'hiking' are gerunds, 'to read' must be corrected to the gerund 'reading', requiring two segment adjustments.",
+    "topic": "Parallelism",
+    "concept": "Parallel structure in lists",
+    "formula": "Verb + gerund, gerund, and gerund",
+    "examples": [
+     "She enjoys <b>cooking</b>, <b>baking</b>, and <b>eating</b>.",
+     "He is <b>smart</b>, <b>funny</b>, and <b>kind</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 9,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The information", "clickable": false },
+    { "id": "s2", "text": "provided was", "clickable": true, "isError": false },
+    { "id": "s3", "text": "very usefulness.", "clickable": true, "isError": true, "correctAnswers": ["very useful"] },
+    { "id": "s4", "text": "It helped", "clickable": true, "isError": false },
+    { "id": "s5", "text": "us make", "clickable": false },
+    { "id": "s6", "text": "a decision.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "After the linking verb 'was' and the adverb 'very', an adjective ('useful') is required to describe the subject, not a noun ('usefulness').",
+    "topic": "Word Formation",
+    "concept": "Adjective vs. Noun usage",
+    "formula": "Subject + linking verb + adverb + adjective",
+    "examples": [
+     "The movie was <b>very interesting</b>.",
+     "His answer was <b>completely wrong</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 10,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He is", "clickable": false },
+    { "id": "s2", "text": "a honest", "clickable": true, "isError": true, "correctAnswers": ["an honest"] },
+    { "id": "s3", "text": "man who", "clickable": true, "isError": false },
+    { "id": "s4", "text": "helps others", "clickable": true, "isError": false },
+    { "id": "s5", "text": "without expecting", "clickable": false },
+    { "id": "s6", "text": "return.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The word 'honest' begins with a vowel sound (the 'h' is silent), so it must be preceded by the indefinite article 'an', not 'a'.",
+    "topic": "Articles",
+    "concept": "Indefinite articles before vowel sounds",
+    "formula": "a/an + noun (based on sound, not spelling)",
+    "examples": [
+     "She is <b>an</b> hour late.",
+     "He ate <b>an</b> apple."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 11,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The number", "clickable": false },
+    { "id": "s2", "text": "of students", "clickable": true, "isError": false },
+    { "id": "s3", "text": "are increasing", "clickable": true, "isError": true, "correctAnswers": ["is increasing"] },
+    { "id": "s4", "text": "rapidly this", "clickable": true, "isError": false },
+    { "id": "s5", "text": "semester due", "clickable": false },
+    { "id": "s6", "text": "to new", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The phrase 'The number of' takes a singular verb because the grammatical subject is 'number', not 'students'. ('A number of' takes a plural verb).",
+    "topic": "Subject-Verb Agreement",
+    "concept": "Collective nouns and quantifiers",
+    "formula": "The number of + plural noun + singular verb",
+    "examples": [
+     "The number of cars <b>is</b> rising.",
+     "A number of issues <b>remain</b> unresolved."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 12,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "I look", "clickable": false },
+    { "id": "s2", "text": "forward to", "clickable": true, "isError": false },
+    { "id": "s3", "text": "see you", "clickable": true, "isError": true, "correctAnswers": ["seeing you"] },
+    { "id": "s4", "text": "soon at", "clickable": true, "isError": false },
+    { "id": "s5", "text": "the conference.", "clickable": false },
+    { "id": "s6", "text": "Please let", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In the phrasal verb 'look forward to', the word 'to' is a preposition, not part of an infinitive. Therefore, it must be followed by a gerund ('seeing') or a noun.",
+    "topic": "Gerunds and Infinitives",
+    "concept": "Preposition + gerund",
+    "formula": "look forward to + noun/gerund",
+    "examples": [
+     "I look forward to <b>hearing</b> from you.",
+     "She is committed to <b>improving</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 13,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She is", "clickable": false },
+    { "id": "s2", "text": "more smarter", "clickable": true, "isError": true, "correctAnswers": ["smarter", "much smarter"] },
+    { "id": "s3", "text": "than her", "clickable": true, "isError": false },
+    { "id": "s4", "text": "brother in", "clickable": true, "isError": false },
+    { "id": "s5", "text": "every possible", "clickable": false },
+    { "id": "s6", "text": "academic subject.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "This is a double comparative error. 'Smarter' already contains the comparative '-er' suffix, so adding 'more' is redundant and grammatically incorrect. Use 'much' for emphasis instead.",
+    "topic": "Comparatives",
+    "concept": "Double comparatives",
+    "formula": "Subject + be + comparative adjective (not 'more' + '-er')",
+    "examples": [
+     "He is <b>taller</b>, not more taller.",
+     "This is <b>worse</b>, not more worse."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 14,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The book", "clickable": false },
+    { "id": "s2", "text": "was wrote", "clickable": true, "isError": true, "correctAnswers": ["was written"] },
+    { "id": "s3", "text": "by a", "clickable": true, "isError": false },
+    { "id": "s4", "text": "famous author", "clickable": true, "isError": false },
+    { "id": "s5", "text": "last century.", "clickable": false },
+    { "id": "s6", "text": "It remains", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The passive voice requires the past participle form of the verb. The past participle of 'write' is 'written', not the past simple 'wrote'.",
+    "topic": "Passive Voice",
+    "concept": "Past participle in passive constructions",
+    "formula": "Subject + was/were + past participle",
+    "examples": [
+     "The song was <b>sung</b> by her.",
+     "The window was <b>broken</b> by the ball."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 15,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Although it", "clickable": false },
+    { "id": "s2", "text": "was raining,", "clickable": true, "isError": false },
+    { "id": "s3", "text": "but we", "clickable": true, "isError": true, "correctAnswers": ["we"] },
+    { "id": "s4", "text": "went out", "clickable": true, "isError": false },
+    { "id": "s5", "text": "anyway to", "clickable": false },
+    { "id": "s6", "text": "enjoy the", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In English, 'although' and 'but' cannot be used in the same sentence to connect two clauses. Using 'although' already establishes the contrast, making 'but' redundant.",
+    "topic": "Conjunctions",
+    "concept": "Redundant conjunctions",
+    "formula": "Although + clause, + main clause (no 'but')",
+    "examples": [
+     "<b>Although</b> it was cold, we went out.",
+     "It was cold, <b>but</b> we went out."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 16,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "You must", "clickable": false },
+    { "id": "s2", "text": "to finish", "clickable": true, "isError": true, "correctAnswers": ["finish"] },
+    { "id": "s3", "text": "this assignment", "clickable": true, "isError": false },
+    { "id": "s4", "text": "today before", "clickable": true, "isError": false },
+    { "id": "s5", "text": "the deadline", "clickable": false },
+    { "id": "s6", "text": "approaches.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "Modal verbs (must, can, should, etc.) are followed directly by the base form of the verb without 'to'.",
+    "topic": "Modal Verbs",
+    "concept": "Bare infinitive after modals",
+    "formula": "Subject + modal verb + base verb",
+    "examples": [
+     "You <b>must go</b> now.",
+     "She <b>can swim</b> well."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 17,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He gave", "clickable": false },
+    { "id": "s2", "text": "up to", "clickable": true, "isError": true, "correctAnswers": ["up"] },
+    { "id": "s3", "text": "smoke last", "clickable": true, "isError": true, "correctAnswers": ["smoking last"] },
+    { "id": "s4", "text": "year after", "clickable": true, "isError": false },
+    { "id": "s5", "text": "a long", "clickable": false },
+    { "id": "s6", "text": "struggle.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The phrasal verb 'give up' meaning 'to quit' is followed by a gerund, not an infinitive. Therefore, 'to smoke' must be split and corrected to 'smoking', requiring two segment adjustments.",
+    "topic": "Phrasal Verbs",
+    "concept": "Phrasal verb + gerund",
+    "formula": "give up + gerund",
+    "examples": [
+     "She gave up <b>eating</b> sugar.",
+     "He kept on <b>talking</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 18,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "There are", "clickable": false },
+    { "id": "s2", "text": "less people", "clickable": true, "isError": true, "correctAnswers": ["fewer people"] },
+    { "id": "s3", "text": "here than", "clickable": true, "isError": false },
+    { "id": "s4", "text": "yesterday morning.", "clickable": true, "isError": false },
+    { "id": "s5", "text": "The event", "clickable": false },
+    { "id": "s6", "text": "was poorly", "clickable": false }
+   ],
+   "explanation": {
+    "text": "'People' is a countable noun. 'Fewer' must be used with countable nouns, while 'less' is reserved for uncountable nouns (e.g., less water).",
+    "topic": "Quantifiers",
+    "concept": "Fewer vs. Less",
+    "formula": "Fewer + countable plural noun",
+    "examples": [
+     "There are <b>fewer</b> cars today.",
+     "I have <b>less</b> time now."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 19,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He runs", "clickable": false },
+    { "id": "s2", "text": "very quicklyly", "clickable": true, "isError": true, "correctAnswers": ["very quickly"] },
+    { "id": "s3", "text": "during the", "clickable": true, "isError": false },
+    { "id": "s4", "text": "race every", "clickable": true, "isError": false },
+    { "id": "s5", "text": "single weekend.", "clickable": false },
+    { "id": "s6", "text": "His stamina", "clickable": false }
+   ],
+   "explanation": {
+    "text": "'Quickly' is already an adverb. Adding '-ly' to an adverb is a morphological error. The correct form is simply 'quickly'.",
+    "topic": "Word Formation",
+    "concept": "Adverb formation",
+    "formula": "Adjective + ly = Adverb (do not add 'ly' twice)",
+    "examples": [
+     "She sings <b>beautifully</b>.",
+     "He works <b>hard</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 20,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She said", "clickable": false },
+    { "id": "s2", "text": "she will", "clickable": true, "isError": true, "correctAnswers": ["she would"] },
+    { "id": "s3", "text": "come to", "clickable": true, "isError": false },
+    { "id": "s4", "text": "the party", "clickable": true, "isError": false },
+    { "id": "s5", "text": "if she", "clickable": false },
+    { "id": "s6", "text": "finished work.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In reported speech, when the reporting verb ('said') is in the past tense, the verb in the subordinate clause must shift back in time (future 'will' becomes conditional 'would').",
+    "topic": "Reported Speech",
+    "concept": "Backshifting of tenses",
+    "formula": "Past reporting verb + that + subject + would + base verb",
+    "examples": [
+     "He said he <b>would</b> call.",
+     "They thought it <b>would</b> rain."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 21,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "I don't", "clickable": false },
+    { "id": "s2", "text": "need no", "clickable": true, "isError": true, "correctAnswers": ["need any"] },
+    { "id": "s3", "text": "help with", "clickable": true, "isError": false },
+    { "id": "s4", "text": "this complex", "clickable": true, "isError": false },
+    { "id": "s5", "text": "project right", "clickable": false },
+    { "id": "s6", "text": "now.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "Standard English avoids double negatives. Since 'don't' is already negative, the second negative 'no' must be changed to the positive 'any'.",
+    "topic": "Negation",
+    "concept": "Double negatives",
+    "formula": "Negative verb + any + noun",
+    "examples": [
+     "I don't have <b>any</b> money.",
+     "She didn't see <b>anything</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 22,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Each of", "clickable": false },
+    { "id": "s2", "text": "the boys", "clickable": true, "isError": false },
+    { "id": "s3", "text": "have their", "clickable": true, "isError": true, "correctAnswers": ["has his", "has his or her"] },
+    { "id": "s4", "text": "own room", "clickable": true, "isError": false },
+    { "id": "s5", "text": "in the", "clickable": false },
+    { "id": "s6", "text": "large house.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "'Each' is a singular subject, requiring a singular verb ('has') and a singular pronoun ('his' or 'his or her') in formal C1/C2 English.",
+    "topic": "Subject-Verb Agreement",
+    "concept": "Indefinite pronouns",
+    "formula": "Each of + plural noun + singular verb + singular pronoun",
+    "examples": [
+     "Each of the students <b>has</b> a book.",
+     "Everyone <b>is</b> here."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 23,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He drives", "clickable": false },
+    { "id": "s2", "text": "careful on", "clickable": true, "isError": true, "correctAnswers": ["carefully on"] },
+    { "id": "s3", "text": "the highway", "clickable": true, "isError": false },
+    { "id": "s4", "text": "every single", "clickable": true, "isError": false },
+    { "id": "s5", "text": "day without", "clickable": false },
+    { "id": "s6", "text": "incident.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "An adverb is required to modify the verb 'drives'. 'Careful' is an adjective; the correct adverbial form is 'carefully'.",
+    "topic": "Word Formation",
+    "concept": "Adjective vs. Adverb usage",
+    "formula": "Subject + Verb + Adverb",
+    "examples": [
+     "She sings <b>beautifully</b>.",
+     "He drives <b>carefully</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 24,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "In spite", "clickable": false },
+    { "id": "s2", "text": "of he", "clickable": true, "isError": true, "correctAnswers": ["Although he", "Despite him being"] },
+    { "id": "s3", "text": "was tired,", "clickable": true, "isError": false },
+    { "id": "s4", "text": "he worked", "clickable": true, "isError": false },
+    { "id": "s5", "text": "late into", "clickable": false },
+    { "id": "s6", "text": "the night.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "'In spite of' is a preposition and must be followed by a noun or gerund, not a full clause ('he was tired'). To introduce a clause, use the conjunction 'Although' or the phrase 'Despite him being'.",
+    "topic": "Concessions",
+    "concept": "Prepositional phrases vs. conjunctions",
+    "formula": "Although + subject + verb, main clause",
+    "examples": [
+     "<b>Although</b> it rained, we played.",
+     "In spite of <b>the rain</b>, we played."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 25,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "I wonder", "clickable": false },
+    { "id": "s2", "text": "what is", "clickable": true, "isError": true, "correctAnswers": ["what he is"] },
+    { "id": "s3", "text": "he doing", "clickable": true, "isError": true, "correctAnswers": ["doing"] },
+    { "id": "s4", "text": "right now", "clickable": true, "isError": false },
+    { "id": "s5", "text": "in the", "clickable": false },
+    { "id": "s6", "text": "other room.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "In an embedded question (noun clause), the word order must be statement order (Subject + Verb), not question order (Verb + Subject). This requires adjusting two segments to form 'what he is doing'.",
+    "topic": "Noun Clauses",
+    "concept": "Embedded questions",
+    "formula": "Question word + Subject + Verb",
+    "examples": [
+     "I know <b>where he is</b>.",
+     "Tell me <b>what you want</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 26,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She bought", "clickable": false },
+    { "id": "s2", "text": "a red", "clickable": true, "isError": false },
+    { "id": "s3", "text": "beautiful car", "clickable": true, "isError": true, "correctAnswers": ["beautiful red car"] },
+    { "id": "s4", "text": "yesterday morning.", "clickable": true, "isError": false },
+    { "id": "s5", "text": "It runs", "clickable": false },
+    { "id": "s6", "text": "perfectly.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "Adjectives must follow a specific order: Opinion, Size, Age, Shape, Color, Origin, Material, Purpose. 'Beautiful' (opinion) must come before 'red' (color).",
+    "topic": "Syntax",
+    "concept": "Adjective order",
+    "formula": "Opinion + Color + Noun",
+    "examples": [
+     "A <b>lovely blue</b> sky.",
+     "An <b>ugly old</b> building."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 27,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He plays", "clickable": false },
+    { "id": "s2", "text": "the guitar,", "clickable": true, "isError": false },
+    { "id": "s3", "text": "and she", "clickable": true, "isError": false },
+    { "id": "s4", "text": "does the", "clickable": true, "isError": true, "correctAnswers": ["plays the"] },
+    { "id": "s5", "text": "piano very", "clickable": false },
+    { "id": "s6", "text": "well.", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The verb 'do' cannot be used as a pro-verb for 'play' when referring to musical instruments. The verb 'plays' must be repeated or implied correctly.",
+    "topic": "Lexical Choice",
+    "concept": "Verb collocations with instruments",
+    "formula": "Subject + play + the + instrument",
+    "examples": [
+     "He <b>plays</b> the drums, and she <b>plays</b> the flute.",
+     "I <b>play</b> the violin."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 28,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It's high", "clickable": false },
+    { "id": "s2", "text": "time we", "clickable": true, "isError": false },
+    { "id": "s3", "text": "go to", "clickable": true, "isError": true, "correctAnswers": ["went to"] },
+    { "id": "s4", "text": "bed now.", "clickable": true, "isError": false },
+    { "id": "s5", "text": "We have", "clickable": false },
+    { "id": "s6", "text": "an early", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The expression 'It's high time' is followed by a clause in the past subjunctive (which looks like the past simple) to indicate that something should have been done already.",
+    "topic": "Subjunctive Mood",
+    "concept": "'It's time' structures",
+    "formula": "It's (high) time + Subject + Past Simple verb",
+    "examples": [
+     "It's time we <b>left</b>.",
+     "It's high time you <b>got</b> a job."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 29,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The letter", "clickable": false },
+    { "id": "s2", "text": "sending yesterday", "clickable": true, "isError": true, "correctAnswers": ["sent yesterday"] },
+    { "id": "s3", "text": "arrived this", "clickable": true, "isError": false },
+    { "id": "s4", "text": "morning without", "clickable": true, "isError": false },
+    { "id": "s5", "text": "any damage.", "clickable": false },
+    { "id": "s6", "text": "I was", "clickable": false }
+   ],
+   "explanation": {
+    "text": "The letter received the action of sending, so a past participle ('sent') is required to form a reduced passive relative clause, not the present participle ('sending').",
+    "topic": "Participle Clauses",
+    "concept": "Reduced passive relative clauses",
+    "formula": "Noun + past participle (passive meaning)",
+    "examples": [
+     "The book <b>written</b> by him is famous.",
+     "The car <b>made</b> in Japan is reliable."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 30,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Had I", "clickable": true, "isError": false },
+    { "id": "s2", "text": "known, I", "clickable": true, "isError": false },
+    { "id": "s3", "text": "would have", "clickable": true, "isError": false },
+    { "id": "s4", "text": "helped.", "clickable": false },
+    { "id": "s5", "text": "Please note", "clickable": false },
+    { "id": "s6", "text": "this fact.", "clickable": false },
+    { "id": "s7", "text": "No Error", "clickable": true, "isError": false, "correctAnswers": ["No Error"] }
+   ],
+   "explanation": {
+    "text": "This sentence is grammatically correct. It properly uses third conditional inversion ('Had I known') followed by the correct conditional main clause ('I would have helped'). There are zero errors to correct.",
+    "topic": "Conditionals",
+    "concept": "Third conditional with inversion (Correct Usage)",
+    "formula": "Had + Subject + Past Participle, Subject + would have + Past Participle",
+    "examples": [
+     "<b>Had I known</b>, I would have helped.",
+     "Had she <b>studied</b>, she would have passed."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  }
+ ]
+}
