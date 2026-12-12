@@ -532,7 +532,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
           paint();
         },
       });
-      const label = el("label", { className: "opt" }, input, el("span", { className: "opt-key", textContent: o.key }), richText(o.text, "span", "opt-text"), tag);
+      const label = el("label", { className: "opt" }, input, el("span", { className: "opt-key", textContent: o.key }), richText(o.text, "span", "opt-text"), tag, marker);
       return { o, label, tag };
     });
 
