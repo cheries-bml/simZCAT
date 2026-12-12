@@ -5,7 +5,7 @@
     "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
     "author": "Cheries",
     "created": "2026-12-12",
-    "soundpath": "./qsound/advanced/english/listening/general/",
+    "soundpath": "./qsound/advanced/english/Listening/adv_listening_01/",
     "config": {
       "active": true
     }
