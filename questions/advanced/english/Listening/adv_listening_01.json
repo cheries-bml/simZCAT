@@ -5,7 +5,7 @@
     "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
     "author": "Cheries",
     "created": "2026-12-12",
-    "soundpath": "./qsound/advanced/english/listening/adv_listening_01/",
+    "soundpath": "./qsound/advanced/english/listening/general/",
     "config": {
       "active": true
     }
@@ -22,8 +22,8 @@
       },
       "options": {
         "A": { "text": "Reduced domestic sales" },
-        "B": { "text": "Changing international conditions and rules", "correct": true },
-        "C": { "text": "Employee strikes" },
+        "B": { "text": "Employee strikes" },
+        "C": { "text": "Changing international conditions and rules", "correct": true },
         "D": { "text": "Technological obsolescence" }
       },
       "explanation": {
@@ -48,8 +48,8 @@
         "sound": "advanced_q2.mp3"
       },
       "options": {
-        "A": { "text": "They are too slow to process data" },
-        "B": { "text": "They compromise personal data security and fairness", "correct": true },
+        "A": { "text": "They compromise personal data security and fairness", "correct": true },
+        "B": { "text": "They are too slow to process data" },
         "C": { "text": "They require excessive hardware" },
         "D": { "text": "They only work on small datasets" }
       },
@@ -77,8 +77,8 @@
       "options": {
         "A": { "text": "Building stronger concrete structures" },
         "B": { "text": "Relocating inland communities" },
-        "C": { "text": "Utilizing ecological restoration methods", "correct": true },
-        "D": { "text": "Ignoring the issue entirely" }
+        "C": { "text": "Ignoring the issue entirely" },
+        "D": { "text": "Utilizing ecological restoration methods", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...implementing natural barriers, such as restored mangrove forests...' This is paraphrased as utilizing ecological restoration methods.",
@@ -130,8 +130,8 @@
       },
       "options": {
         "A": { "text": "Taking frequent naps during the day" },
-        "B": { "text": "Adhering to a regular rest routine", "correct": true },
-        "C": { "text": "Increasing caffeine intake" },
+        "B": { "text": "Increasing caffeine intake" },
+        "C": { "text": "Adhering to a regular rest routine", "correct": true },
         "D": { "text": "Exercising vigorously before bed" }
       },
       "explanation": {
@@ -156,8 +156,8 @@
         "sound": "advanced_q6.mp3"
       },
       "options": {
-        "A": { "text": "It caused massive financial losses" },
-        "B": { "text": "It improved logistical effectiveness and market position", "correct": true },
+        "A": { "text": "It improved logistical effectiveness and market position", "correct": true },
+        "B": { "text": "It caused massive financial losses" },
         "C": { "text": "It led to government antitrust lawsuits" },
         "D": { "text": "It was canceled due to disagreements" }
       },
@@ -184,9 +184,9 @@
       },
       "options": {
         "A": { "text": "Modern artistic expressions" },
-        "B": { "text": "Historical farming and writing developments", "correct": true },
-        "C": { "text": "Contemporary political movements" },
-        "D": { "text": "Extraterrestrial theories" }
+        "B": { "text": "Contemporary political movements" },
+        "C": { "text": "Extraterrestrial theories" },
+        "D": { "text": "Historical farming and writing developments", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...insights into their agricultural practices and early forms of written communication.' This is paraphrased as historical farming and writing developments.",
@@ -264,8 +264,8 @@
         "sound": "advanced_q10.mp3"
       },
       "options": {
-        "A": { "text": "By prescribing higher doses of medication" },
-        "B": { "text": "By modifying detrimental mental frameworks", "correct": true },
+        "A": { "text": "By modifying detrimental mental frameworks", "correct": true },
+        "B": { "text": "By prescribing higher doses of medication" },
         "C": { "text": "By encouraging avoidance of stressful situations" },
         "D": { "text": "By analyzing childhood dreams exclusively" }
       },
@@ -292,9 +292,9 @@
       },
       "options": {
         "A": { "text": "Increased consumer spending" },
-        "B": { "text": "A widespread economic downturn", "correct": true },
-        "C": { "text": "Lower unemployment rates" },
-        "D": { "text": "Enhanced global trade agreements" }
+        "B": { "text": "Lower unemployment rates" },
+        "C": { "text": "Enhanced global trade agreements" },
+        "D": { "text": "A widespread economic downturn", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...risks triggering a broader economic recession.' This is paraphrased as a widespread economic downturn.",
@@ -346,8 +346,8 @@
       },
       "options": {
         "A": { "text": "To confuse the reader intentionally" },
-        "B": { "text": "To reflect the main character's disjointed recollections", "correct": true },
-        "C": { "text": "To reduce the overall word count" },
+        "B": { "text": "To reduce the overall word count" },
+        "C": { "text": "To reflect the main character's disjointed recollections", "correct": true },
         "D": { "text": "To adhere to traditional storytelling conventions" }
       },
       "explanation": {
@@ -372,8 +372,8 @@
         "sound": "advanced_q14.mp3"
       },
       "options": {
-        "A": { "text": "By flooding fields with excess water" },
-        "B": { "text": "By targeting resource application precisely", "correct": true },
+        "A": { "text": "By targeting resource application precisely", "correct": true },
+        "B": { "text": "By flooding fields with excess water" },
         "C": { "text": "By eliminating the use of all technology" },
         "D": { "text": "By planting a single crop variety exclusively" }
       },
@@ -400,9 +400,9 @@
       },
       "options": {
         "A": { "text": "Ignore consumer complaints" },
-        "B": { "text": "Upgrade their digital security and transparency", "correct": true },
-        "C": { "text": "Sell user data to third parties" },
-        "D": { "text": "Reduce their workforce significantly" }
+        "B": { "text": "Sell user data to third parties" },
+        "C": { "text": "Reduce their workforce significantly" },
+        "D": { "text": "Upgrade their digital security and transparency", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...overhaul their cybersecurity infrastructure and adopt transparent data governance protocols.' This is paraphrased as upgrading their digital security and transparency.",
@@ -454,8 +454,8 @@
       },
       "options": {
         "A": { "text": "It fails to reach the intended audience" },
-        "B": { "text": "It exploits psychological profiles to influence decisions", "correct": true },
-        "C": { "text": "It is too expensive for small businesses" },
+        "B": { "text": "It is too expensive for small businesses" },
+        "C": { "text": "It exploits psychological profiles to influence decisions", "correct": true },
         "D": { "text": "It relies on broad, generic messaging" }
       },
       "explanation": {
@@ -480,8 +480,8 @@
         "sound": "advanced_q18.mp3"
       },
       "options": {
-        "A": { "text": "The discovery of new viruses" },
-        "B": { "text": "Excessive use of antimicrobial drugs", "correct": true },
+        "A": { "text": "Excessive use of antimicrobial drugs", "correct": true },
+        "B": { "text": "The discovery of new viruses" },
         "C": { "text": "Improved global sanitation standards" },
         "D": { "text": "The decline of agricultural production" }
       },
@@ -508,9 +508,9 @@
       },
       "options": {
         "A": { "text": "Increased affordability for original residents" },
-        "B": { "text": "The displacement of established, lower-income populations", "correct": true },
-        "C": { "text": "The preservation of historical cultural practices" },
-        "D": { "text": "A decrease in local property taxes" }
+        "B": { "text": "The preservation of historical cultural practices" },
+        "C": { "text": "A decrease in local property taxes" },
+        "D": { "text": "The displacement of established, lower-income populations", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...displaces long-term, low-income residents...' This is paraphrased as the displacement of established, lower-income populations.",
@@ -562,8 +562,8 @@
       },
       "options": {
         "A": { "text": "Strict grammatical drilling" },
-        "B": { "text": "Abundant interactive communication", "correct": true },
-        "C": { "text": "Isolation from diverse dialects" },
+        "B": { "text": "Isolation from diverse dialects" },
+        "C": { "text": "Abundant interactive communication", "correct": true },
         "D": { "text": "Early introduction to foreign scripts" }
       },
       "explanation": {
@@ -588,8 +588,8 @@
         "sound": "advanced_q22.mp3"
       },
       "options": {
-        "A": { "text": "Changes in global weather patterns" },
-        "B": { "text": "The interaction of Earth's crustal sections", "correct": true },
+        "A": { "text": "The interaction of Earth's crustal sections", "correct": true },
+        "B": { "text": "Changes in global weather patterns" },
         "C": { "text": "Human mining operations" },
         "D": { "text": "Fluctuations in ocean currents" }
       },
@@ -616,9 +616,9 @@
       },
       "options": {
         "A": { "text": "To create highly detailed, photographic replicas" },
-        "B": { "text": "To depict transient light and personal perception", "correct": true },
-        "C": { "text": "To focus exclusively on historical events" },
-        "D": { "text": "To use only monochromatic color palettes" }
+        "B": { "text": "To focus exclusively on historical events" },
+        "C": { "text": "To use only monochromatic color palettes" },
+        "D": { "text": "To depict transient light and personal perception", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...capture the fleeting effects of light and atmosphere... convey the subjective experience...' This is paraphrased as depicting transient light and personal perception.",
@@ -670,8 +670,8 @@
       },
       "options": {
         "A": { "text": "They have confirmed all previous assumptions" },
-        "B": { "text": "They are forcing a reevaluation of cosmic development timelines", "correct": true },
-        "C": { "text": "They prove the universe is shrinking" },
+        "B": { "text": "They prove the universe is shrinking" },
+        "C": { "text": "They are forcing a reevaluation of cosmic development timelines", "correct": true },
         "D": { "text": "They indicate that galaxies are static" }
       },
       "explanation": {
@@ -696,8 +696,8 @@
         "sound": "advanced_q26.mp3"
       },
       "options": {
-        "A": { "text": "Eating a variety of plant-based foods" },
-        "B": { "text": "Consuming large amounts of heavily manufactured items", "correct": true },
+        "A": { "text": "Consuming large amounts of heavily manufactured items", "correct": true },
+        "B": { "text": "Eating a variety of plant-based foods" },
         "C": { "text": "Prioritizing lean protein sources" },
         "D": { "text": "Drinking plenty of water daily" }
       },
@@ -724,9 +724,9 @@
       },
       "options": {
         "A": { "text": "By ignoring all external communications" },
-        "B": { "text": "Through continuous employee education on identifying suspicious indicators", "correct": true },
-        "C": { "text": "By disabling all email accounts permanently" },
-        "D": { "text": "By relying solely on automated spam filters" }
+        "B": { "text": "By disabling all email accounts permanently" },
+        "C": { "text": "By relying solely on automated spam filters" },
+        "D": { "text": "Through continuous employee education on identifying suspicious indicators", "correct": true }
       },
       "explanation": {
         "text": "Transcript: '...undergo regular training to recognize subtle red flags...' This is paraphrased as continuous employee education on identifying suspicious indicators.",
@@ -778,8 +778,8 @@
       },
       "options": {
         "A": { "text": "To create random, unstructured soundscapes" },
-        "B": { "text": "To organize musical ideas through thematic introduction and resolution", "correct": true },
-        "C": { "text": "To limit the length of the composition" },
+        "B": { "text": "To limit the length of the composition" },
+        "C": { "text": "To organize musical ideas through thematic introduction and resolution", "correct": true },
         "D": { "text": "To exclude the use of melodic variations" }
       },
       "explanation": {
@@ -804,8 +804,8 @@
         "sound": "advanced_q30.mp3"
       },
       "options": {
-        "A": { "text": "To make the software run faster" },
-        "B": { "text": "To guarantee that decisions can be reviewed and are fair", "correct": true },
+        "A": { "text": "To guarantee that decisions can be reviewed and are fair", "correct": true },
+        "B": { "text": "To make the software run faster" },
         "C": { "text": "To hide the source code from competitors" },
         "D": { "text": "To reduce the computational power required" }
       },
