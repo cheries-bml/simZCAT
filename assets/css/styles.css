@@ -2,6 +2,8 @@
   color-scheme: light;
   --clickable-border-bottom: 1.5px solid rgba(234, 88, 12, 0.35);
   --clickable-background-image: linear-gradient(90deg, #ea580c 0%, #db2777 50%, #0f172a 50%);
+  --opt-mark-bg: #ffddf2;
+  --opt-mark-border: #a03c88;
   --bg: #eef1f5;
   --surface: #ffffff;
   --ink: #121a2b;
@@ -47,6 +49,8 @@ html[data-mode="dark"] {
   color-scheme: dark;
   --clickable-border-bottom: 1.5px solid rgba(251, 146, 60, 0.45);
   --clickable-background-image: linear-gradient(90deg, #38bdf8 0%, #f472b6 50%, #f8fafc 50%);
+  --opt-mark-bg: #3d0427;
+  --opt-mark-border: #88627f;
   --bg: #0c1017;
   --surface: #151b25;
   --ink: #e7ecf4;

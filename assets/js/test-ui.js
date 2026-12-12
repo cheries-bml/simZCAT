@@ -541,7 +541,11 @@ function startRun(root, ctx, test, pace, settings = {}) {
       const chosen = new Set(a.selected);
       for (const { o, label, tag } of rows) {
         const state = !r.reveal ? "" : o.correct ? "reveal-correct" : chosen.has(o.key) ? "reveal-wrong" : "";
-        label.className = `opt${state ? ` ${state}` : ""}`;
+        if (label.className.includes("opt-marked")) {
+          label.className = `opt opt-marked${state ? ` ${state}` : ""}`;
+        } else {
+          label.className = `opt${state ? ` ${state}` : ""}`;
+        }
         tag.className = `opt-tag${state === "reveal-wrong" ? " bad" : ""}`;
         tag.textContent = state === "reveal-correct" ? "✓ Correct" : state === "reveal-wrong" ? "✗ Incorrect" : "";
       }
