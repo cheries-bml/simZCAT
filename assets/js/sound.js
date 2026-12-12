@@ -302,6 +302,7 @@ export class SoundManager {
     const utterance = new window.SpeechSynthesisUtterance(chunk);
     utterance.lang = lang;
     utterance.rate = rate;
+    utterance.pitch = .6;
     const voice = SoundManager.pickVoice(lang);
     if (voice) utterance.voice = voice;
     utterance.onstart = () => { if (token === this.#token && this.#state !== "playing") this.#set("playing"); };
