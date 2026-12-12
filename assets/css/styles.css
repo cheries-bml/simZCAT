@@ -713,8 +713,8 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 }
 
 .opt.opt-marked:has(input:checked) {
-    background-color: mediumvioletred;
-    border: 1px solid greenyellow;
+    background-color: var(--opt-mark-bg);
+    border: 1px solid var(--opt-mark-border);
 }
 
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
