@@ -523,6 +523,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     const a = (r.answers[i] ??= { selected: [] });
     const rows = opts.map((o) => {
       const tag = el("span", { className: "opt-tag" });
+      const marker = el("checkbox", { className: "cb-marker", onChange:"this.parentElement.classList.toggle('opt-marked', this.checked)" });
       const input = el("input", {
         type: multi ? "checkbox" : "radio", name: `q${i}`, value: o.key, checked: a.selected.includes(o.key),
         onchange: (e) => {

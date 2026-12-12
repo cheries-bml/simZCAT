@@ -708,6 +708,11 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
     margin-bottom: .2rem;
 }
 
+.opt-marked {
+    background-color: mediumvioletred;
+    border: 1px solid greenyellow;
+}
+
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
 .wait-message {
   display: inline-block;
