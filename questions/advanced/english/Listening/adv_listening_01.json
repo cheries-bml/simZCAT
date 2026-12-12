@@ -1,0 +1,825 @@
+{
+  "meta": {
+    "title": "Listening: Advanced 01",
+    "description": "Listen to short recordings about advanced topics and answer the questions. The correct answers require inference and paraphrasing.",
+    "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
+    "author": "Cheries",
+    "created": "2026-12-12",
+    "soundpath": "./qsound/advanced/english/listening/adv_listening_01/",
+    "config": {
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the primary reason for the company's financial downturn?",
+        "passage": "The quarterly financial report indicates a substantial decline in overseas revenue, primarily due to shifting market dynamics and increased regulatory compliance costs in the European sector, prompting a strategic realignment of our global operations.",
+        "sound": "advanced_q1.mp3"
+      },
+      "options": {
+        "A": { "text": "Reduced domestic sales" },
+        "B": { "text": "Changing international conditions and rules", "correct": true },
+        "C": { "text": "Employee strikes" },
+        "D": { "text": "Technological obsolescence" }
+      },
+      "explanation": {
+        "text": "Transcript: '...primarily due to shifting market dynamics and increased regulatory compliance costs...' This is paraphrased as changing international conditions and rules.",
+        "topic": "Listening",
+        "concept": "Listening for inference and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a major drawback of advanced predictive algorithms?",
+        "passage": "Artificial intelligence algorithms are increasingly capable of synthesizing complex datasets to predict consumer behavior with unprecedented accuracy. However, this predictive power raises significant ethical concerns regarding user privacy and the potential for algorithmic bias in decision-making processes.",
+        "sound": "advanced_q2.mp3"
+      },
+      "options": {
+        "A": { "text": "They are too slow to process data" },
+        "B": { "text": "They compromise personal data security and fairness", "correct": true },
+        "C": { "text": "They require excessive hardware" },
+        "D": { "text": "They only work on small datasets" }
+      },
+      "explanation": {
+        "text": "Transcript: '...raises significant ethical concerns regarding user privacy and the potential for algorithmic bias...' This is paraphrased as compromising personal data security and fairness.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What solution do environmentalists advocate for coastal protection?",
+        "passage": "Coastal erosion has accelerated dramatically over the past decade, threatening local infrastructure and biodiversity. Conservationists argue that implementing natural barriers, such as restored mangrove forests, is far more sustainable than constructing rigid concrete seawalls.",
+        "sound": "advanced_q3.mp3"
+      },
+      "options": {
+        "A": { "text": "Building stronger concrete structures" },
+        "B": { "text": "Relocating inland communities" },
+        "C": { "text": "Utilizing ecological restoration methods", "correct": true },
+        "D": { "text": "Ignoring the issue entirely" }
+      },
+      "explanation": {
+        "text": "Transcript: '...implementing natural barriers, such as restored mangrove forests...' This is paraphrased as utilizing ecological restoration methods.",
+        "topic": "Listening",
+        "concept": "Listening for context clues"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is expected of students in the new educational model?",
+        "passage": "The university is transitioning from traditional lecture-based instruction to a flipped classroom model. Students are now expected to review foundational materials independently before attending interactive sessions focused on collaborative problem-solving and critical analysis.",
+        "sound": "advanced_q4.mp3"
+      },
+      "options": {
+        "A": { "text": "Memorizing facts during class" },
+        "B": { "text": "Preparing foundational content prior to class", "correct": true },
+        "C": { "text": "Avoiding group work" },
+        "D": { "text": "Attending fewer interactive sessions" }
+      },
+      "explanation": {
+        "text": "Transcript: '...review foundational materials independently before attending interactive sessions...' This is paraphrased as preparing foundational content prior to class.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What do medical experts recommend for overall health?",
+        "passage": "Chronic sleep deprivation has been linked to a myriad of health issues, including compromised immune function and cognitive decline. Medical professionals emphasize that maintaining a consistent sleep schedule is crucial for long-term physiological and psychological well-being.",
+        "sound": "advanced_q5.mp3"
+      },
+      "options": {
+        "A": { "text": "Taking frequent naps during the day" },
+        "B": { "text": "Adhering to a regular rest routine", "correct": true },
+        "C": { "text": "Increasing caffeine intake" },
+        "D": { "text": "Exercising vigorously before bed" }
+      },
+      "explanation": {
+        "text": "Transcript: '...maintaining a consistent sleep schedule is crucial...' This is paraphrased as adhering to a regular rest routine.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What was the outcome of the corporate merger?",
+        "passage": "The merger between the two tech giants was initially met with skepticism by industry analysts. However, the subsequent integration of their supply chains has resulted in unprecedented operational efficiencies and a dominant market share in the renewable energy sector.",
+        "sound": "advanced_q6.mp3"
+      },
+      "options": {
+        "A": { "text": "It caused massive financial losses" },
+        "B": { "text": "It improved logistical effectiveness and market position", "correct": true },
+        "C": { "text": "It led to government antitrust lawsuits" },
+        "D": { "text": "It was canceled due to disagreements" }
+      },
+      "explanation": {
+        "text": "Transcript: '...integration of their supply chains has resulted in unprecedented operational efficiencies and a dominant market share...' This is paraphrased as improving logistical effectiveness and market position.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the main focus of the museum exhibition?",
+        "passage": "The exhibition showcases artifacts from ancient Mesopotamian civilizations, offering profound insights into their agricultural practices and early forms of written communication. Curators have meticulously arranged the displays to highlight the continuity of human innovation across millennia.",
+        "sound": "advanced_q7.mp3"
+      },
+      "options": {
+        "A": { "text": "Modern artistic expressions" },
+        "B": { "text": "Historical farming and writing developments", "correct": true },
+        "C": { "text": "Contemporary political movements" },
+        "D": { "text": "Extraterrestrial theories" }
+      },
+      "explanation": {
+        "text": "Transcript: '...insights into their agricultural practices and early forms of written communication.' This is paraphrased as historical farming and writing developments.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a necessary condition for ecotourism to benefit local areas?",
+        "passage": "Ecotourism has surged in popularity as travelers seek authentic experiences while minimizing their environmental footprint. Local communities benefit economically, provided that visitor numbers are strictly regulated to prevent ecological degradation and cultural commodification.",
+        "sound": "advanced_q8.mp3"
+      },
+      "options": {
+        "A": { "text": "Maximizing tourist arrivals at all costs" },
+        "B": { "text": "Controlling the volume of visitors", "correct": true },
+        "C": { "text": "Building large luxury resorts" },
+        "D": { "text": "Eliminating all traditional customs" }
+      },
+      "explanation": {
+        "text": "Transcript: '...provided that visitor numbers are strictly regulated...' This is paraphrased as controlling the volume of visitors.",
+        "topic": "Listening",
+        "concept": "Listening for conditionals and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What do most scientists believe is the source of the radio signals?",
+        "passage": "Recent astronomical observations have detected anomalous radio signals originating from a distant galaxy. While some speculate about extraterrestrial origins, the scientific consensus currently attributes these phenomena to highly magnetized, rotating neutron stars known as pulsars.",
+        "sound": "advanced_q9.mp3"
+      },
+      "options": {
+        "A": { "text": "Alien civilizations" },
+        "B": { "text": "Instrumental malfunctions" },
+        "C": { "text": "Specific types of celestial bodies", "correct": true },
+        "D": { "text": "Solar flares from our sun" }
+      },
+      "explanation": {
+        "text": "Transcript: '...attributes these phenomena to highly magnetized, rotating neutron stars known as pulsars.' This is paraphrased as specific types of celestial bodies.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does this therapeutic approach help patients?",
+        "passage": "Cognitive behavioral therapy focuses on identifying and restructuring maladaptive thought patterns. By challenging irrational beliefs, patients can develop healthier coping mechanisms, ultimately reducing symptoms of anxiety and depression without relying solely on pharmacological interventions.",
+        "sound": "advanced_q10.mp3"
+      },
+      "options": {
+        "A": { "text": "By prescribing higher doses of medication" },
+        "B": { "text": "By modifying detrimental mental frameworks", "correct": true },
+        "C": { "text": "By encouraging avoidance of stressful situations" },
+        "D": { "text": "By analyzing childhood dreams exclusively" }
+      },
+      "explanation": {
+        "text": "Transcript: '...identifying and restructuring maladaptive thought patterns.' This is paraphrased as modifying detrimental mental frameworks.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a potential negative consequence of the central bank's policy?",
+        "passage": "Inflation has eroded the purchasing power of the middle class, prompting central banks to implement contractionary monetary policies. Raising interest rates aims to cool down an overheated economy, though it risks triggering a broader economic recession.",
+        "sound": "advanced_q11.mp3"
+      },
+      "options": {
+        "A": { "text": "Increased consumer spending" },
+        "B": { "text": "A widespread economic downturn", "correct": true },
+        "C": { "text": "Lower unemployment rates" },
+        "D": { "text": "Enhanced global trade agreements" }
+      },
+      "explanation": {
+        "text": "Transcript: '...risks triggering a broader economic recession.' This is paraphrased as a widespread economic downturn.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a key benefit of the building's design philosophy?",
+        "passage": "The architect designed the building to maximize natural light and ventilation, significantly reducing the need for artificial climate control. This biophilic design philosophy not only lowers energy consumption but also enhances the occupants' overall well-being and productivity.",
+        "sound": "advanced_q12.mp3"
+      },
+      "options": {
+        "A": { "text": "It increases reliance on mechanical heating" },
+        "B": { "text": "It promotes occupant health and energy efficiency", "correct": true },
+        "C": { "text": "It maximizes the use of concrete materials" },
+        "D": { "text": "It isolates workers from the outside environment" }
+      },
+      "explanation": {
+        "text": "Transcript: '...lowers energy consumption but also enhances the occupants' overall well-being...' This is paraphrased as promoting occupant health and energy efficiency.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the author use a non-linear narrative?",
+        "passage": "The author employs a non-linear narrative structure, frequently shifting between past and present timelines. This technique effectively mirrors the protagonist's fragmented memory, forcing the reader to piece together the underlying trauma that drives the character's current behavior.",
+        "sound": "advanced_q13.mp3"
+      },
+      "options": {
+        "A": { "text": "To confuse the reader intentionally" },
+        "B": { "text": "To reflect the main character's disjointed recollections", "correct": true },
+        "C": { "text": "To reduce the overall word count" },
+        "D": { "text": "To adhere to traditional storytelling conventions" }
+      },
+      "explanation": {
+        "text": "Transcript: '...mirrors the protagonist's fragmented memory...' This is paraphrased as reflecting the main character's disjointed recollections.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does precision farming achieve sustainability?",
+        "passage": "Precision farming utilizes satellite imagery and soil sensors to optimize crop yields while minimizing resource waste. By applying water and fertilizers only where strictly necessary, farmers can achieve sustainable production levels and reduce their environmental impact.",
+        "sound": "advanced_q14.mp3"
+      },
+      "options": {
+        "A": { "text": "By flooding fields with excess water" },
+        "B": { "text": "By targeting resource application precisely", "correct": true },
+        "C": { "text": "By eliminating the use of all technology" },
+        "D": { "text": "By planting a single crop variety exclusively" }
+      },
+      "explanation": {
+        "text": "Transcript: '...applying water and fertilizers only where strictly necessary...' This is paraphrased as targeting resource application precisely.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What must companies do to avoid penalties under the new law?",
+        "passage": "The new legislation mandates stricter data protection measures for corporations handling sensitive consumer information. Non-compliance will result in severe financial penalties, compelling organizations to overhaul their cybersecurity infrastructure and adopt transparent data governance protocols.",
+        "sound": "advanced_q15.mp3"
+      },
+      "options": {
+        "A": { "text": "Ignore consumer complaints" },
+        "B": { "text": "Upgrade their digital security and transparency", "correct": true },
+        "C": { "text": "Sell user data to third parties" },
+        "D": { "text": "Reduce their workforce significantly" }
+      },
+      "explanation": {
+        "text": "Transcript: '...overhaul their cybersecurity infrastructure and adopt transparent data governance protocols.' This is paraphrased as upgrading their digital security and transparency.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What was a negative consequence of rapid urbanization during this era?",
+        "passage": "The Industrial Revolution fundamentally transformed societal structures, shifting populations from agrarian communities to densely populated urban centers. This rapid urbanization brought about unprecedented economic growth, but also introduced severe public health crises and labor exploitation.",
+        "sound": "advanced_q16.mp3"
+      },
+      "options": {
+        "A": { "text": "Decreased economic output" },
+        "B": { "text": "Widespread disease and worker mistreatment", "correct": true },
+        "C": { "text": "A return to farming lifestyles" },
+        "D": { "text": "Improved working conditions for all" }
+      },
+      "explanation": {
+        "text": "Transcript: '...introduced severe public health crises and labor exploitation.' This is paraphrased as widespread disease and worker mistreatment.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a criticism of micro-targeted advertising?",
+        "passage": "Modern marketing strategies increasingly rely on micro-targeting, utilizing granular demographic data to deliver personalized advertisements. While this approach boosts conversion rates, critics argue it creates echo chambers and manipulates consumer choices through psychological profiling.",
+        "sound": "advanced_q17.mp3"
+      },
+      "options": {
+        "A": { "text": "It fails to reach the intended audience" },
+        "B": { "text": "It exploits psychological profiles to influence decisions", "correct": true },
+        "C": { "text": "It is too expensive for small businesses" },
+        "D": { "text": "It relies on broad, generic messaging" }
+      },
+      "explanation": {
+        "text": "Transcript: '...manipulates consumer choices through psychological profiling.' This is paraphrased as exploiting psychological profiles to influence decisions.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What has accelerated the development of drug-resistant bacteria?",
+        "passage": "Antibiotic resistance is emerging as a critical global health threat. The overprescription of these medications in both human medicine and agriculture has accelerated the evolution of superbugs, rendering many conventional treatments ineffective and necessitating the development of novel therapeutics.",
+        "sound": "advanced_q18.mp3"
+      },
+      "options": {
+        "A": { "text": "The discovery of new viruses" },
+        "B": { "text": "Excessive use of antimicrobial drugs", "correct": true },
+        "C": { "text": "Improved global sanitation standards" },
+        "D": { "text": "The decline of agricultural production" }
+      },
+      "explanation": {
+        "text": "Transcript: 'The overprescription of these medications in both human medicine and agriculture...' This is paraphrased as excessive use of antimicrobial drugs.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a common social impact of neighborhood gentrification?",
+        "passage": "Gentrification often displaces long-term, low-income residents as property values and living costs escalate in historically marginalized neighborhoods. While it may bring improved infrastructure, the social fabric of the community is frequently irreparably altered by the influx of wealthier demographics.",
+        "sound": "advanced_q19.mp3"
+      },
+      "options": {
+        "A": { "text": "Increased affordability for original residents" },
+        "B": { "text": "The displacement of established, lower-income populations", "correct": true },
+        "C": { "text": "The preservation of historical cultural practices" },
+        "D": { "text": "A decrease in local property taxes" }
+      },
+      "explanation": {
+        "text": "Transcript: '...displaces long-term, low-income residents...' This is paraphrased as the displacement of established, lower-income populations.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a major flaw of utilitarian ethics according to its critics?",
+        "passage": "Utilitarianism posits that the most ethical action is the one that maximizes overall happiness and minimizes suffering for the greatest number of people. Critics, however, argue that this framework can justify the oppression of minority groups for the greater good.",
+        "sound": "advanced_q20.mp3"
+      },
+      "options": {
+        "A": { "text": "It focuses too much on individual rights" },
+        "B": { "text": "It may permit the mistreatment of minorities for collective benefit", "correct": true },
+        "C": { "text": "It ignores the concept of happiness entirely" },
+        "D": { "text": "It is too difficult to understand" }
+      },
+      "explanation": {
+        "text": "Transcript: '...justify the oppression of minority groups for the greater good.' This is paraphrased as permitting the mistreatment of minorities for collective benefit.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is crucial for optimal language development in young children?",
+        "passage": "Language acquisition in early childhood is heavily influenced by environmental exposure and social interaction. Children who engage in rich, conversational environments develop robust vocabulary and grammatical skills, whereas linguistic deprivation can lead to permanent cognitive and communicative deficits.",
+        "sound": "advanced_q21.mp3"
+      },
+      "options": {
+        "A": { "text": "Strict grammatical drilling" },
+        "B": { "text": "Abundant interactive communication", "correct": true },
+        "C": { "text": "Isolation from diverse dialects" },
+        "D": { "text": "Early introduction to foreign scripts" }
+      },
+      "explanation": {
+        "text": "Transcript: '...engage in rich, conversational environments...' This is paraphrased as abundant interactive communication.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What causes earthquakes and volcanic activity?",
+        "passage": "Tectonic plate movements are responsible for the formation of major mountain ranges and the occurrence of seismic activity. When these massive slabs of the Earth's crust collide or diverge, they release immense energy, resulting in earthquakes and volcanic eruptions.",
+        "sound": "advanced_q22.mp3"
+      },
+      "options": {
+        "A": { "text": "Changes in global weather patterns" },
+        "B": { "text": "The interaction of Earth's crustal sections", "correct": true },
+        "C": { "text": "Human mining operations" },
+        "D": { "text": "Fluctuations in ocean currents" }
+      },
+      "explanation": {
+        "text": "Transcript: 'Tectonic plate movements... When these massive slabs of the Earth's crust collide or diverge...' This is paraphrased as the interaction of Earth's crustal sections.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What was the primary goal of the Impressionist movement?",
+        "passage": "Impressionist painters sought to capture the fleeting effects of light and atmosphere rather than precise, realistic details. By employing loose brushwork and vibrant colors, they aimed to convey the subjective experience of a moment, revolutionizing the trajectory of modern art.",
+        "sound": "advanced_q23.mp3"
+      },
+      "options": {
+        "A": { "text": "To create highly detailed, photographic replicas" },
+        "B": { "text": "To depict transient light and personal perception", "correct": true },
+        "C": { "text": "To focus exclusively on historical events" },
+        "D": { "text": "To use only monochromatic color palettes" }
+      },
+      "explanation": {
+        "text": "Transcript: '...capture the fleeting effects of light and atmosphere... convey the subjective experience...' This is paraphrased as depicting transient light and personal perception.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is an advantage of proportional representation?",
+        "passage": "The implementation of proportional representation ensures that legislative seats are allocated based on the percentage of votes each party receives. This system promotes political diversity and prevents a single party from dominating the government, unlike winner-takes-all electoral models.",
+        "sound": "advanced_q24.mp3"
+      },
+      "options": {
+        "A": { "text": "It guarantees a two-party system" },
+        "B": { "text": "It fosters a wider array of political voices", "correct": true },
+        "C": { "text": "It simplifies the voting process for citizens" },
+        "D": { "text": "It allows the winning party to control everything" }
+      },
+      "explanation": {
+        "text": "Transcript: '...promotes political diversity and prevents a single party from dominating...' This is paraphrased as fostering a wider array of political voices.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How have recent telescope observations impacted scientific theories?",
+        "passage": "The James Webb Space Telescope has provided unprecedented views of the early universe, detecting galaxies that formed merely hundreds of millions of years after the Big Bang. These observations are challenging existing cosmological models regarding the rate of galactic evolution.",
+        "sound": "advanced_q25.mp3"
+      },
+      "options": {
+        "A": { "text": "They have confirmed all previous assumptions" },
+        "B": { "text": "They are forcing a reevaluation of cosmic development timelines", "correct": true },
+        "C": { "text": "They prove the universe is shrinking" },
+        "D": { "text": "They indicate that galaxies are static" }
+      },
+      "explanation": {
+        "text": "Transcript: '...challenging existing cosmological models regarding the rate of galactic evolution.' This is paraphrased as forcing a reevaluation of cosmic development timelines.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What dietary habit is linked to metabolic and heart problems?",
+        "passage": "A diet rich in whole grains, lean proteins, and diverse plant-based foods is associated with a reduced risk of chronic diseases. Conversely, excessive consumption of ultra-processed foods high in refined sugars and saturated fats contributes to metabolic syndrome and cardiovascular issues.",
+        "sound": "advanced_q26.mp3"
+      },
+      "options": {
+        "A": { "text": "Eating a variety of plant-based foods" },
+        "B": { "text": "Consuming large amounts of heavily manufactured items", "correct": true },
+        "C": { "text": "Prioritizing lean protein sources" },
+        "D": { "text": "Drinking plenty of water daily" }
+      },
+      "explanation": {
+        "text": "Transcript: '...excessive consumption of ultra-processed foods high in refined sugars and saturated fats...' This is paraphrased as consuming large amounts of heavily manufactured items.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How can organizations best defend against advanced phishing attempts?",
+        "passage": "Phishing attacks have become increasingly sophisticated, utilizing artificial intelligence to craft highly convincing, personalized emails. Employees must undergo regular training to recognize subtle red flags, such as urgent requests for credentials or mismatched sender domains, to prevent data breaches.",
+        "sound": "advanced_q27.mp3"
+      },
+      "options": {
+        "A": { "text": "By ignoring all external communications" },
+        "B": { "text": "Through continuous employee education on identifying suspicious indicators", "correct": true },
+        "C": { "text": "By disabling all email accounts permanently" },
+        "D": { "text": "By relying solely on automated spam filters" }
+      },
+      "explanation": {
+        "text": "Transcript: '...undergo regular training to recognize subtle red flags...' This is paraphrased as continuous employee education on identifying suspicious indicators.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is a major requirement for the successful expansion of electric vehicles?",
+        "passage": "The transition to electric vehicles is accelerating, driven by stringent emissions regulations and advancements in battery technology. However, the widespread adoption of EVs necessitates a massive expansion of charging infrastructure and sustainable methods for sourcing critical minerals like lithium.",
+        "sound": "advanced_q28.mp3"
+      },
+      "options": {
+        "A": { "text": "The elimination of all public transportation" },
+        "B": { "text": "Developing extensive recharging networks and ethical mining", "correct": true },
+        "C": { "text": "Reverting to gasoline-powered engines" },
+        "D": { "text": "Banning the use of personal cars entirely" }
+      },
+      "explanation": {
+        "text": "Transcript: '...necessitates a massive expansion of charging infrastructure and sustainable methods for sourcing critical minerals...' This is paraphrased as developing extensive recharging networks and ethical mining.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the purpose of sonata form in classical music?",
+        "passage": "Classical composers often utilized sonata form to structure their instrumental works, featuring an exposition, development, and recapitulation. This architectural approach to music allows for the introduction of contrasting themes, their subsequent transformation, and a satisfying return to the original material.",
+        "sound": "advanced_q29.mp3"
+      },
+      "options": {
+        "A": { "text": "To create random, unstructured soundscapes" },
+        "B": { "text": "To organize musical ideas through thematic introduction and resolution", "correct": true },
+        "C": { "text": "To limit the length of the composition" },
+        "D": { "text": "To exclude the use of melodic variations" }
+      },
+      "explanation": {
+        "text": "Transcript: '...allows for the introduction of contrasting themes, their subsequent transformation, and a satisfying return...' This is paraphrased as organizing musical ideas through thematic introduction and resolution.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why is algorithmic transparency considered essential in critical AI applications?",
+        "passage": "As autonomous systems become more prevalent in critical sectors like healthcare and criminal justice, the demand for algorithmic transparency grows. Stakeholders insist that AI decision-making processes must be interpretable and auditable to ensure accountability and prevent discriminatory outcomes.",
+        "sound": "advanced_q30.mp3"
+      },
+      "options": {
+        "A": { "text": "To make the software run faster" },
+        "B": { "text": "To guarantee that decisions can be reviewed and are fair", "correct": true },
+        "C": { "text": "To hide the source code from competitors" },
+        "D": { "text": "To reduce the computational power required" }
+      },
+      "explanation": {
+        "text": "Transcript: '...must be interpretable and auditable to ensure accountability and prevent discriminatory outcomes.' This is paraphrased as guaranteeing that decisions can be reviewed and are fair.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": { "fast": 30, "normal": 50, "easy": 90 }
+      }
+    }
+  ]
+}
