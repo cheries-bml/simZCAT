@@ -559,8 +559,7 @@
         "topic": "Family + Actions",
         "concept": "Noun and Verb Collocation",
         "formula": "My + Family Member + can + Verb",
-        "examples": [ "My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
-  “examples”: [ "My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
+        "examples": [ "My <b>sister</b> is smart.", "She can <b>sing</b> well.","My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -1235,8 +1234,7 @@
         "topic": "Hygiene + Body Parts",
         "concept": "Verb and Noun Collocation",
         "formula": "Subject + Verb + Possessive + Noun",
-        "examples": [ "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
-  “examples”: [ "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
+        "examples": [ "<b>Brush</b> well.", "Protect your <b>teeth</b>.", "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
