@@ -4,6 +4,7 @@
     "description": "Test your knowledge of Subject-Verb Agreement with a Papua theme.",
     "info": "This test covers various rules of subject-verb agreement using contexts related to Papua, its culture, geography, and wildlife.",
     "author": "Qwen3.7",
+    "verified": true,
     "config": {
       "active": true
     }

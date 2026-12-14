@@ -1,0 +1,285 @@
+{
+  "title": "Intermediate Reading Passages",
+  "description": "This JSON file contains a collection of reading passages, vocabulary, grammar points, and comprehension questions for intermediate-level learners. Each passage is accompanied by an audio file for listening practice.",
+  "author": "Language Learning Team",
+  "soundpath": "./qsound/interactive/easy/english/iread/",
+  "config": {
+    "active": true
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "School Announcement - Library Closure",
+      "type": "reading",
+      "level": "Intermediate",
+      "audio": "passage-01.mp3",
+      "passage": "Announcement: Library Closure\n\nDear students,\n\nPlease note that the school library will be closed temporarily from Monday, June 9 to Friday, June 13 for annual maintenance.\n\nDuring this period, all books currently borrowed must be returned by Friday, June 6. The return desk will be open from 8 a.m. to 3 p.m. No new books will be lent during the closure.\n\nStudents who need study materials are advised to borrow books before the closure. Digital resources, however, will still be available through the school website. You can access e-books and journals with your student account.\n\nWe apologize for any inconvenience. The library will be reopened on Monday, June 16 with new books and better facilities.\n\nThank you for your understanding.\n\nSchool Library Team",
+      "vocab": [
+        {
+          "word": "announce",
+          "pos": "verb",
+          "meaning": "To tell people officially",
+          "example": "The school will announce the result tomorrow."
+        },
+        {
+          "word": "temporarily",
+          "pos": "adverb",
+          "meaning": "For a short time only",
+          "example": "The library will be closed temporarily."
+        },
+        {
+          "word": "borrow",
+          "pos": "verb",
+          "meaning": "To take something for a short time and return it",
+          "example": "You can borrow books before the closure."
+        },
+        {
+          "word": "return",
+          "pos": "verb",
+          "meaning": "To give something back",
+          "example": "All books must be returned by Friday, June 6."
+        },
+        {
+          "word": "available",
+          "pos": "adjective",
+          "meaning": "Ready to use",
+          "example": "Digital resources will still be available."
+        },
+        {
+          "word": "access",
+          "pos": "verb",
+          "meaning": "To be able to use or enter",
+          "example": "You can access e-books with your student account."
+        },
+        {
+          "word": "apologize",
+          "pos": "verb",
+          "meaning": "To say sorry",
+          "example": "We apologize for any inconvenience."
+        },
+        {
+          "word": "inconvenience",
+          "pos": "noun",
+          "meaning": "A problem that causes difficulty",
+          "example": "We apologize for any inconvenience."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Parallelism + and",
+          "formula": "noun + and + noun",
+          "explanation": ".",
+          "examples": [ "You can access <b>e-books</b> <em>and</em> <b>journals</b> with your student account." ]
+        },
+        {
+          "title": "Passive Voice with will",
+          "formula": "Subject + will be + Verb-ed",
+          "explanation": "We use this when the action is more important than who does it.",
+          "examples": [
+            "The library <em>will be</em> closed temporarily.",
+            "No new books <em>will be</em> lent during the closure.",
+            "The library <em>will be</em> reopened on Monday, June 16."
+          ]
+        }
+      ],
+      "question": [
+        {
+          "id": 1,
+          "question": "What will happen from June 9 to June 13?",
+          "answer": "The library will be closed"
+        },
+        {
+          "id": 2,
+          "question": "When must borrowed books be returned?",
+          "answerIndex": "By Friday, June 6"
+        },
+        {
+          "id": 3,
+          "question": "What will still be available during the closure?",
+          "answerIndex": "Digital resources"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = details.</li>",
+        "<li>Ask: What is the announcement about? When is it closed?</li>",
+        "<li>Drill vocabulary with flashcards before reading.</li>",
+        "<li>Ask students to make 2 passive sentences about their school.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id ": 2,
+      "title ": "Business Email - Office Relocation ",
+      "type ": "reading",
+      "level ": "Intermediate ",
+      "audio ": "passage-02.mp3 ",
+      "passage ": "Subject: Important Update Regarding Our Office Relocation\n\nDear Team,\n\nI am writing to inform you that our company will be relocating to a new office building next month. The move is scheduled to take place from Friday, October 20 to Sunday, October 22.\n\nDuring this transition, regular office operations will be suspended. All employees are required to pack their personal items and work materials by Thursday, October 19. Moving boxes and labels will be provided by the facilities department.\n\nPlease note that remote work will be permitted on Monday, October 23, while we finalize the setup at the new location. The new office is equipped with modern meeting rooms and a larger cafeteria.\n\nWe appreciate your cooperation during this exciting transition. If you have any questions, please contact the HR department.\n\nBest regards,\nManagement Team ",
+      "vocab ": [
+        {
+          "word ": "relocate ",
+          "pos ": "verb ",
+          "meaning ": "To move to a new place ",
+          "example ": "Our company will relocate next month. "
+        },
+        {
+          "word ": "transition ",
+          "pos ": "noun ",
+          "meaning ": "The process of changing from one state to another ",
+          "example ": "During this transition, operations will be suspended. "
+        },
+        {
+          "word ": "suspend ",
+          "pos ": "verb ",
+          "meaning ": "To stop something temporarily ",
+          "example ": "Regular office operations will be suspended. "
+        },
+        {
+          "word ": "require ",
+          "pos ": "verb ",
+          "meaning ": "To need something or make something necessary ",
+          "example ": "All employees are required to pack their items. "
+        },
+        {
+          "word ": "permit ",
+          "pos ": "verb ",
+          "meaning ": "To allow something ",
+          "example ": "Remote work will be permitted on Monday. "
+        },
+        {
+          "word ": "cooperation ",
+          "pos ": "noun ",
+          "meaning ": "The process of working together to achieve a goal ",
+          "example ": "We appreciate your cooperation during this move. "
+        }
+      ],
+      "grammar ": [
+        {
+          "title ": "Passive Voice with will ",
+          "formula ": "Subject + will be + Verb-ed ",
+          "explanation ": "We use this when the action is more important than who does it, especially for future events. ",
+          "examples ": [
+            "Regular office operations <em>will be</em> <b>suspended</b>. ",
+            "Moving boxes <em>will be</em> <b>provided</b> by the facilities department. "
+          ]
+        },
+        {
+          "title ": "Verb + to + infinitive ",
+          "formula ": "Verb + to + base verb ",
+          "explanation ": "Used to express necessity, obligation, or purpose after certain verbs like 'require' or 'write'. ",
+          "examples ": [
+            "I am writing <b>to inform</b> you about the move. ",
+            "All employees are required <b>to pack</b> their personal items. "
+          ]
+        }
+      ],
+      "question ": [
+        {
+          "id ": 1,
+          "question ": "When is the office move scheduled to take place? ",
+          "answer ": "From Friday, October 20 to Sunday, October 22 "
+        },
+        {
+          "id ": 2,
+          "question ": "What must employees do by Thursday, October 19? ",
+          "answer ": "Pack their personal items and work materials "
+        },
+        {
+          "id ": 3,
+          "question ": "What will be permitted on Monday, October 23? ",
+          "answer ": "Remote work "
+        }
+      ],
+      "notes ": [
+        " <ul > ",
+        " <li >Play audio twice. 1st = gist, 2nd = details. </li > ",
+        " <li >Ask: What is the email about? When is the move happening? </li > ",
+        " <li >Drill vocabulary with flashcards before reading. </li > ",
+        " <li >Ask students to write a short email announcing a change in their workplace. </li > ",
+        " </ul > "
+      ]
+    },
+    {
+      "id": 3,
+      "title": "At the Library - Borrowing Books",
+      "type": "dialogue",
+      "level": "Intermediate",
+      "audio": "audio/lesson-02.mp3",
+      "speakers": [
+        {
+          "id": "rina", "name": "Rina", "role": "Student", "color": "Violet"
+        },
+        {
+          "id": "dimas", "name": "Dimas", "role": "Student", "color": "green"
+        },
+        {
+          "id": "putri", "name": "Ms. Putri", "role": "Librarian", "color": "Orange"
+        }
+      ],
+      "dialogue": [
+        { "speaker": "rina", "text": "Excuse me, Ms. Putri. Can I borrow these two books?" },
+        { "speaker": "putri", "text": "Of course, Rina. Do you have your library card?" },
+        { "speaker": "rina", "text": "Yes, here it is." },
+        { "speaker": "putri", "text": "Thank you. You must return them by Friday, June 6." },
+        { "speaker": "dimas", "text": "Ms. Putri, is the history book available? I need it for my assignment." },
+        { "speaker": "putri", "text": "Let me check. Sorry, it is borrowed by another student. It will be returned next Monday." },
+        { "speaker": "dimas", "text": "Oh no. Can I reserve it?" },
+        { "speaker": "putri", "text": "Yes, you can. I will write your name on the list." },
+        { "speaker": "rina", "text": "Dimas, we can share my book. I will finish it tonight." },
+        { "speaker": "dimas", "text": "Really? Thank you, Rina! That helps a lot." },
+        { "speaker": "putri", "text": "That is a good idea. Please remember, you must return the books on time." },
+        { "speaker": "rina", "text": "We will, Ms. Putri. Thank you!" }
+      ],
+      "vocabulary": [
+        {
+          "word": "borrow", "pos": "verb", "meaning": "To take something for a short time and return it",
+          "example": [ "Can I <b>borrow</b> these books?", "She <b>borrowed</b> a pen from her friend." ]
+        },
+        {
+          "word": "reserve", "pos": "verb", "meaning": "To ask to keep something for you",
+          "example": ["Can I <b>reserve</b> it?", "She <b>reserved</b> a table at the restaurant.", "Please <b>reserve</b> a seat for me."]
+        },
+        {
+          "word": "assignment", "pos": "noun", "meaning": "School work you must do",
+          "example": ["I need it for my <b>assignment</b>."]
+        },
+        {
+          "word": "available", "pos": "adjective", "meaning": "Ready to use",
+          "example": ["Is the history book available?", "The library is available for students."]
+        }
+      ],
+      "grammar": {
+        "title": "Modals - Can / Must / Will",
+        "formula": "Can / Must / Will + Verb (base form)",
+        "explanation": "Use <b>Can</b> for requests, <b>Must</b> for obligation, <b>Will</b> for future promise.",
+        "examples": [
+          "<strong>Can</strong> I borrow these two books?",
+          "You <strong>must</strong> return them by Friday.",
+          "I <strong>will</strong> write your name on the list."
+        ]
+      },
+      "practice": [
+        {
+          "question": "What does Rina want to borrow?",
+          "answer": "Two books"
+        },
+        {
+          "question": "When must Rina return the books?",
+          "answer": "By Friday, June 6"
+        },
+        {
+          "question": "Why can't Dimas borrow the history book now?",
+          "answer": "It is borrowed by another student"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = who says what.</li>",
+        "<li>Ask: Who are the speakers? What does Dimas need?</li>",
+        "<li>Do role-play: students read in pairs/groups of 3.</li>",
+        "<li>Drill Can I...? / You must... with their own examples.</li>",
+        "</ul>"
+      ]
+    }
+  ]
+}
