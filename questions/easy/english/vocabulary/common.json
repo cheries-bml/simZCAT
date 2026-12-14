@@ -1,11 +1,14 @@
 {
   "meta": {
     "title": "Common English Vocabulary",
-    "description": "A comprehensive test covering common English vocabulary pairs, combining multiple topics.",
-    "info": "This test evaluates basic to intermediate common vocabulary, including nouns, verbs, and adjectives, with Indonesian translations and examples.",
+    "description": "A comprehensive test covering common English vocabulary, combining multiple everyday topics.",
+    "info": "This test evaluates basic to intermediate common vocabulary, including nouns, verbs, and adjectives, with Indonesian translations and examples in the explanations.",
     "author": "Qwen3.7",
     "verified": true,
     "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
       "active": true
     }
   },
@@ -15,44 +18,48 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/red-apple.jpg", "orientation": "landscape" },
         "passage": "I like eating healthy fruits every day.",
-        "question": "I eat a red ___ and a yellow ___ for breakfast."
+        "question": "I eat a ___ ___ for breakfast."
       },
       "options": {
-        "A": { "text": "apple / banana", "correct": true },
-        "B": { "text": "banana / apple", "correct": false },
-        "C": { "text": "car / bus", "correct": false },
-        "D": { "text": "table / chair", "correct": false },
-        "E": { "text": "dog / cat", "correct": false }
+        "A": { "text": "red apple", "correct": true },
+        "B": { "text": "blue car", "correct": false },
+        "C": { "text": "green dog", "correct": false },
+        "D": { "text": "yellow book", "correct": false },
+        "E": { "text": "black table", "correct": false }
       },
       "explanation": {
-        "text": "Apple (Apel): I eat a red apple. Banana (Pisang): The monkey eats a yellow banana.",
-        "topic": "Food / Fruits",
-        "concept": "Common Nouns",
+        "text": "Red (Merah): The apple is red and sweet. Apple (Apel): I eat a red apple every day.",
+        "topic": "Food + Colors",
+        "concept": "Adjective and Noun Collocation",
         "formula": "Adjective + Noun",
-        "examples": [ "I eat an <b>apple</b>.", "She likes a <b>banana</b>." ]
+        "examples": [ "A <b>red apple</b>.", "A <b>blue car</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 2,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "He ", "clickable": false },
-        { "id": "s2", "text": "drive", "clickable": true, "isError": true, "correctAnswers": ["drives"] },
-        { "id": "s3", "text": " a red ", "clickable": false },
-        { "id": "s4", "text": "car", "clickable": true, "isError": true, "correctAnswers": ["cars"] },
-        { "id": "s5", "text": " and a big ", "clickable": false },
-        { "id": "s6", "text": "bus", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/raining-umbrella.jpg", "orientation": "square" },
+        "passage": "The weather is bad today, so I need protection.",
+        "question": "When it ___, I use an ___."
+      },
+      "options": {
+        "A": { "text": "rains / umbrella", "correct": true },
+        "B": { "text": "snows / hat", "correct": false },
+        "C": { "text": "shines / coat", "correct": false },
+        "D": { "text": "blows / shoe", "correct": false },
+        "E": { "text": "freezes / glove", "correct": false }
+      },
       "explanation": {
-        "text": "Car (Mobil): He drives a red car. Bus (Bus): We take a big bus to school.",
-        "topic": "Transportation",
-        "concept": "Vehicle Nouns & Subject-Verb Agreement",
-        "formula": "Subject + Verb(s) + Vehicle",
-        "examples": [ "My <b>car</b> is fast.", "The <b>bus</b> is late." ]
+        "text": "Rain (Hujan): It rains heavily today. Umbrella (Payung): I open my umbrella in the rain.",
+        "topic": "Weather + Objects",
+        "concept": "Verb and Noun Collocation",
+        "formula": "When it + Verb, I use + Noun",
+        "examples": [ "It <b>rains</b> a lot.", "I use an <b>umbrella</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -60,45 +67,49 @@
       "id": 3,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct adjectives.",
-        "passage": "Winning the game makes us smile.",
-        "question": "She is very ___ when she wins, but ___ when she loses."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/dog-barking.jpg", "orientation": "portrait" },
+        "passage": "My pet makes a loud sound to alert me.",
+        "question": "The ___ likes to ___ at the mail carrier."
       },
       "options": {
-        "A": { "text": "happy / sad", "correct": true },
-        "B": { "text": "sad / happy", "correct": false },
-        "C": { "text": "big / small", "correct": false },
-        "D": { "text": "hot / cold", "correct": false },
-        "E": { "text": "fast / slow", "correct": false }
+        "A": { "text": "dog / bark", "correct": true },
+        "B": { "text": "cat / meow", "correct": false },
+        "C": { "text": "bird / fly", "correct": false },
+        "D": { "text": "fish / swim", "correct": false },
+        "E": { "text": "horse / run", "correct": false }
       },
       "explanation": {
-        "text": "Happy (Senang): I am happy today. Sad (Sedih): He is sad because he lost.",
-        "topic": "Emotions",
-        "concept": "Emotion Adjectives",
-        "formula": "Subject + be + Adjective",
-        "examples": [ "She is <b>happy</b>.", "He looks <b>sad</b>." ]
+        "text": "Dog (Anjing): The dog is my best friend. Bark (Menggonggong): Dogs bark to communicate.",
+        "topic": "Animals + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "Noun + Verb",
+        "examples": [ "The <b>dog</b> is friendly.", "It will <b>bark</b> loudly." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 4,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The ", "clickable": false },
-        { "id": "s2", "text": "big", "clickable": true, "isError": true, "correctAnswers": ["small"] },
-        { "id": "s3", "text": " elephant is ", "clickable": false },
-        { "id": "s4", "text": "small", "clickable": true, "isError": true, "correctAnswers": ["big"] },
-        { "id": "s5", "text": " and the mouse is very ", "clickable": false },
-        { "id": "s6", "text": "tiny", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/library-reading.jpg", "orientation": "landscape" },
+        "passage": "I spend my free time learning new stories.",
+        "question": "I go to the ___ to ___ a good book."
+      },
+      "options": {
+        "A": { "text": "library / read", "correct": true },
+        "B": { "text": "gym / lift", "correct": false },
+        "C": { "text": "park / run", "correct": false },
+        "D": { "text": "store / buy", "correct": false },
+        "E": { "text": "kitchen / cook", "correct": false }
+      },
       "explanation": {
-        "text": "Big (Besar): The elephant is big. Small (Kecil): The mouse is small.",
-        "topic": "Size / Adjectives",
-        "concept": "Opposite Adjectives",
-        "formula": "Noun + be + Adjective",
-        "examples": [ "A <b>big</b> house.", "A <b>small</b> box." ]
+        "text": "Library (Perpustakaan): The library is very quiet. Read (Membaca): I read a book every night.",
+        "topic": "Places + Actions",
+        "concept": "Place and Action Collocation",
+        "formula": "Go to + Place + to + Verb",
+        "examples": [ "Visit the <b>library</b>.", "I love to <b>read</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -106,45 +117,49 @@
       "id": 5,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct verbs.",
-        "passage": "I need to exercise every day.",
-        "question": "I ___ to the park and then I ___ back home."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/driving-car.jpg", "orientation": "square" },
+        "passage": "I travel to work using a four-wheeled vehicle.",
+        "question": "My father likes to ___ his ___ to the office."
       },
       "options": {
-        "A": { "text": "run / walk", "correct": true },
-        "B": { "text": "walk / run", "correct": false },
-        "C": { "text": "eat / drink", "correct": false },
-        "D": { "text": "sleep / wake", "correct": false },
-        "E": { "text": "read / write", "correct": false }
+        "A": { "text": "drive / car", "correct": true },
+        "B": { "text": "ride / bike", "correct": false },
+        "C": { "text": "fly / plane", "correct": false },
+        "D": { "text": "sail / boat", "correct": false },
+        "E": { "text": "walk / street", "correct": false }
       },
       "explanation": {
-        "text": "Run (Berlari): I run very fast. Walk (Berjalan): I walk to school slowly.",
-        "topic": "Movement / Verbs",
-        "concept": "Action Verbs",
-        "formula": "Subject + Verb",
-        "examples": [ "They <b>run</b> daily.", "We <b>walk</b> together." ]
+        "text": "Drive (Mengemudi): He can drive very well. Car (Mobil): The car is fast and safe.",
+        "topic": "Transportation + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Verb + Vehicle",
+        "examples": [ "I <b>drive</b> carefully.", "My <b>car</b> is new." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 6,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I sit on a ", "clickable": false },
-        { "id": "s2", "text": "table", "clickable": true, "isError": true, "correctAnswers": ["chair"] },
-        { "id": "s3", "text": " and put my book on the ", "clickable": false },
-        { "id": "s4", "text": "chair", "clickable": true, "isError": true, "correctAnswers": ["table"] },
-        { "id": "s5", "text": " in the ", "clickable": false },
-        { "id": "s6", "text": "room", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/happy-smile.jpg", "orientation": "portrait" },
+        "passage": "When I get a good grade, I feel very positive.",
+        "question": "I am very ___, so I ___ at everyone."
+      },
+      "options": {
+        "A": { "text": "happy / smile", "correct": true },
+        "B": { "text": "sad / cry", "correct": false },
+        "C": { "text": "angry / shout", "correct": false },
+        "D": { "text": "tired / sleep", "correct": false },
+        "E": { "text": "scared / run", "correct": false }
+      },
       "explanation": {
-        "text": "Table (Meja): The book is on the table. Chair (Kursi): I sit on the chair.",
-        "topic": "Furniture",
-        "concept": "Furniture Nouns",
-        "formula": "Preposition + Furniture",
-        "examples": [ "On the <b>table</b>.", "In the <b>chair</b>." ]
+        "text": "Happy (Senang): I am happy today. Smile (Tersenyum): She smiles when she is happy.",
+        "topic": "Emotions + Actions",
+        "concept": "Adjective and Verb Collocation",
+        "formula": "Subject + be + Adjective, so + Subject + Verb",
+        "examples": [ "I feel <b>happy</b>.", "Please <b>smile</b> for the camera." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -152,45 +167,49 @@
       "id": 7,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct animals.",
-        "passage": "I love animals and I have two pets.",
-        "question": "My ___ barks loudly, but my ___ meows softly."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/teacher-school.jpg", "orientation": "landscape" },
+        "passage": "This person helps students learn in a building.",
+        "question": "The ___ works at the ___ every day."
       },
       "options": {
-        "A": { "text": "dog / cat", "correct": true },
-        "B": { "text": "cat / dog", "correct": false },
-        "C": { "text": "bird / fish", "correct": false },
-        "D": { "text": "cow / pig", "correct": false },
-        "E": { "text": "lion / tiger", "correct": false }
+        "A": { "text": "teacher / school", "correct": true },
+        "B": { "text": "doctor / hospital", "correct": false },
+        "C": { "text": "chef / restaurant", "correct": false },
+        "D": { "text": "farmer / field", "correct": false },
+        "E": { "text": "pilot / airport", "correct": false }
       },
       "explanation": {
-        "text": "Dog (Anjing): The dog barks. Cat (Kucing): The cat meows.",
-        "topic": "Animals / Pets",
-        "concept": "Pet Nouns",
-        "formula": "Animal + Verb",
-        "examples": [ "The <b>dog</b> runs.", "The <b>cat</b> sleeps." ]
+        "text": "Teacher (Guru): The teacher explains the lesson. School (Sekolah): Children go to school to learn.",
+        "topic": "Jobs + Places",
+        "concept": "Profession and Workplace Collocation",
+        "formula": "The + Profession + works at + Place",
+        "examples": [ "My <b>teacher</b> is kind.", "The <b>school</b> is big." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 8,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The sky is ", "clickable": false },
-        { "id": "s2", "text": "red", "clickable": true, "isError": true, "correctAnswers": ["blue"] },
-        { "id": "s3", "text": " and the ocean is ", "clickable": false },
-        { "id": "s4", "text": "blue", "clickable": true, "isError": true, "correctAnswers": ["red"] },
-        { "id": "s5", "text": " at ", "clickable": false },
-        { "id": "s6", "text": "sunset", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/bed-sleep.jpg", "orientation": "square" },
+        "passage": "At night, I rest in my bedroom.",
+        "question": "I go to ___ in my ___ at 10 PM."
+      },
+      "options": {
+        "A": { "text": "sleep / bed", "correct": true },
+        "B": { "text": "wake / chair", "correct": false },
+        "C": { "text": "eat / table", "correct": false },
+        "D": { "text": "read / desk", "correct": false },
+        "E": { "text": "play / floor", "correct": false }
+      },
       "explanation": {
-        "text": "Red (Merah): The apple is red. Blue (Biru): The sky is blue.",
-        "topic": "Colors",
-        "concept": "Color Adjectives",
-        "formula": "Noun + be + Color",
-        "examples": [ "A <b>red</b> car.", "A <b>blue</b> shirt." ]
+        "text": "Sleep (Tidur): I need to sleep early. Bed (Kasur): My bed is very comfortable.",
+        "topic": "Daily Routine + Furniture",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Go to + Verb + in + Noun",
+        "examples": [ "I <b>sleep</b> well.", "The <b>bed</b> is soft." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -198,45 +217,49 @@
       "id": 9,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct clothing items.",
-        "passage": "I need to get dressed for work.",
-        "question": "I wear a white ___ and black ___ to the office."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/water-drink.jpg", "orientation": "portrait" },
+        "passage": "When I am thirsty, I need this clear liquid.",
+        "question": "Please ___ a glass of ___."
       },
       "options": {
-        "A": { "text": "shirt / pants", "correct": true },
-        "B": { "text": "pants / shirt", "correct": false },
-        "C": { "text": "shoes / socks", "correct": false },
-        "D": { "text": "hat / coat", "correct": false },
-        "E": { "text": "dress / skirt", "correct": false }
+        "A": { "text": "drink / water", "correct": true },
+        "B": { "text": "eat / bread", "correct": false },
+        "C": { "text": "pour / juice", "correct": false },
+        "D": { "text": "buy / milk", "correct": false },
+        "E": { "text": "make / tea", "correct": false }
       },
       "explanation": {
-        "text": "Shirt (Kemeja): I wear a shirt. Pants (Celana): He wears black pants.",
-        "topic": "Clothing",
-        "concept": "Clothing Nouns",
-        "formula": "Wear + Clothing",
-        "examples": [ "A clean <b>shirt</b>.", "Long <b>pants</b>." ]
+        "text": "Drink (Minum): I drink water every day. Water (Air): The water is cold and fresh.",
+        "topic": "Food/Drink + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Verb + Noun",
+        "examples": [ "I <b>drink</b> daily.", "Clean <b>water</b> is important." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 10,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I wake up in the ", "clickable": false },
-        { "id": "s2", "text": "night", "clickable": true, "isError": true, "correctAnswers": ["morning"] },
-        { "id": "s3", "text": " and sleep at ", "clickable": false },
-        { "id": "s4", "text": "morning", "clickable": true, "isError": true, "correctAnswers": ["night"] },
-        { "id": "s5", "text": " every ", "clickable": false },
-        { "id": "s6", "text": "day", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/sun-hot.jpg", "orientation": "landscape" },
+        "passage": "In summer, the sky is bright and the temperature is high.",
+        "question": "The ___ is very ___ in the summer."
+      },
+      "options": {
+        "A": { "text": "sun / hot", "correct": true },
+        "B": { "text": "moon / cold", "correct": false },
+        "C": { "text": "wind / fast", "correct": false },
+        "D": { "text": "rain / wet", "correct": false },
+        "E": { "text": "snow / white", "correct": false }
+      },
       "explanation": {
-        "text": "Morning (Pagi): I drink coffee in the morning. Night (Malam): I sleep at night.",
-        "topic": "Time",
-        "concept": "Time Nouns",
-        "formula": "In the / At + Time",
-        "examples": [ "In the <b>morning</b>.", "At <b>night</b>." ]
+        "text": "Sun (Matahari): The sun rises in the east. Hot (Panas): The weather is very hot today.",
+        "topic": "Weather + Nature",
+        "concept": "Noun and Adjective Collocation",
+        "formula": "The + Noun + is + Adjective",
+        "examples": [ "The <b>sun</b> is bright.", "It is very <b>hot</b> outside." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -244,45 +267,49 @@
       "id": 11,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct temperature adjectives.",
-        "passage": "The weather changes every season.",
-        "question": "In summer it is ___, but in winter it is ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/cat-milk.jpg", "orientation": "square" },
+        "passage": "My pet loves to drink this white liquid.",
+        "question": "The ___ likes to drink ___."
       },
       "options": {
-        "A": { "text": "hot / cold", "correct": true },
-        "B": { "text": "cold / hot", "correct": false },
-        "C": { "text": "wet / dry", "correct": false },
-        "D": { "text": "loud / quiet", "correct": false },
-        "E": { "text": "hard / soft", "correct": false }
+        "A": { "text": "cat / milk", "correct": true },
+        "B": { "text": "dog / bone", "correct": false },
+        "C": { "text": "bird / seed", "correct": false },
+        "D": { "text": "fish / water", "correct": false },
+        "E": { "text": "mouse / cheese", "correct": false }
       },
       "explanation": {
-        "text": "Hot (Panas): The sun is hot. Cold (Dingin): The ice is cold.",
-        "topic": "Weather / Temperature",
-        "concept": "Temperature Adjectives",
-        "formula": "It is + Temperature",
-        "examples": [ "The tea is <b>hot</b>.", "The water is <b>cold</b>." ]
+        "text": "Cat (Kucing): The cat is sleeping. Milk (Susu): Cats love to drink milk.",
+        "topic": "Animals + Food",
+        "concept": "Noun and Noun Collocation",
+        "formula": "The + Animal + likes + Noun",
+        "examples": [ "My <b>cat</b> is cute.", "Give it some <b>milk</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 12,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I read a ", "clickable": false },
-        { "id": "s2", "text": "pen", "clickable": true, "isError": true, "correctAnswers": ["book"] },
-        { "id": "s3", "text": " and write with a ", "clickable": false },
-        { "id": "s4", "text": "book", "clickable": true, "isError": true, "correctAnswers": ["pen"] },
-        { "id": "s5", "text": " in ", "clickable": false },
-        { "id": "s6", "text": "class", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/shoe-foot.jpg", "orientation": "portrait" },
+        "passage": "I wear this on my lower limb before going out.",
+        "question": "I put a ___ on my ___."
+      },
+      "options": {
+        "A": { "text": "shoe / foot", "correct": true },
+        "B": { "text": "hat / head", "correct": false },
+        "C": { "text": "glove / hand", "correct": false },
+        "D": { "text": "sock / leg", "correct": false },
+        "E": { "text": "ring / finger", "correct": false }
+      },
       "explanation": {
-        "text": "Book (Buku): I read a book. Pen (Pena): I write with a pen.",
-        "topic": "Stationery / School",
-        "concept": "School Nouns",
-        "formula": "Verb + Stationery",
-        "examples": [ "Open your <b>book</b>.", "Use a <b>pen</b>." ]
+        "text": "Shoe (Sepatu): I need new shoes. Foot (Kaki): My foot hurts after walking.",
+        "topic": "Clothing + Body Parts",
+        "concept": "Noun and Noun Collocation",
+        "formula": "Put + Clothing + on + Body Part",
+        "examples": [ "Tie your <b>shoe</b>.", "My left <b>foot</b> is tired." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -290,45 +317,49 @@
       "id": 13,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct rooms.",
-        "passage": "My house has many different rooms.",
-        "question": "I cook in the ___ and sleep in the ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/bird-flying.jpg", "orientation": "landscape" },
+        "passage": "This animal has wings and moves through the air.",
+        "question": "The ___ can ___ high in the sky."
       },
       "options": {
-        "A": { "text": "kitchen / bedroom", "correct": true },
-        "B": { "text": "bedroom / kitchen", "correct": false },
-        "C": { "text": "bathroom / living room", "correct": false },
-        "D": { "text": "garage / attic", "correct": false },
-        "E": { "text": "garden / roof", "correct": false }
+        "A": { "text": "bird / fly", "correct": true },
+        "B": { "text": "fish / swim", "correct": false },
+        "C": { "text": "dog / run", "correct": false },
+        "D": { "text": "cat / jump", "correct": false },
+        "E": { "text": "horse / gallop", "correct": false }
       },
       "explanation": {
-        "text": "Kitchen (Dapur): We cook in the kitchen. Bedroom (Kamar tidur): I sleep in the bedroom.",
-        "topic": "Rooms / House",
-        "concept": "Room Nouns",
-        "formula": "In the + Room",
-        "examples": [ "The <b>kitchen</b> is clean.", "My <b>bedroom</b> is small." ]
+        "text": "Bird (Burung): The bird is singing. Fly (Terbang): Birds fly in the sky.",
+        "topic": "Animals + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "The + Animal + can + Verb",
+        "examples": [ "A colorful <b>bird</b>.", "It can <b>fly</b> very high." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 14,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The ", "clickable": false },
-        { "id": "s2", "text": "teacher", "clickable": true, "isError": true, "correctAnswers": ["doctor"] },
-        { "id": "s3", "text": " works at the hospital and the ", "clickable": false },
-        { "id": "s4", "text": "doctor", "clickable": true, "isError": true, "correctAnswers": ["teacher"] },
-        { "id": "s5", "text": " works at the ", "clickable": false },
-        { "id": "s6", "text": "school", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/green-tree.jpg", "orientation": "square" },
+        "passage": "This plant grows in the park and has leaves.",
+        "question": "The ___ has ___ leaves."
+      },
+      "options": {
+        "A": { "text": "tree / green", "correct": true },
+        "B": { "text": "flower / red", "correct": false },
+        "C": { "text": "grass / yellow", "correct": false },
+        "D": { "text": "bush / brown", "correct": false },
+        "E": { "text": "weed / dry", "correct": false }
+      },
       "explanation": {
-        "text": "Doctor (Dokter): The doctor helps sick people. Teacher (Guru): The teacher helps students.",
-        "topic": "Professions / Jobs",
-        "concept": "Job Nouns",
-        "formula": "The + Job + works at",
-        "examples": [ "See a <b>doctor</b>.", "Listen to the <b>teacher</b>." ]
+        "text": "Tree (Pohon): The tree is very tall. Green (Hijau): The leaves are green in spring.",
+        "topic": "Nature + Colors",
+        "concept": "Noun and Adjective Collocation",
+        "formula": "The + Noun + has + Adjective + Noun",
+        "examples": [ "Plant a <b>tree</b>.", "The color is <b>green</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -336,45 +367,49 @@
       "id": 15,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct drinks.",
-        "passage": "I need to stay hydrated every day.",
-        "question": "I drink ___ when I am thirsty and ___ before bed."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/fish-swimming.jpg", "orientation": "portrait" },
+        "passage": "This animal lives in water and moves using fins.",
+        "question": "The ___ likes to ___ in the ocean."
       },
       "options": {
-        "A": { "text": "water / milk", "correct": true },
-        "B": { "text": "milk / water", "correct": false },
-        "C": { "text": "juice / soda", "correct": false },
-        "D": { "text": "coffee / tea", "correct": false },
-        "E": { "text": "wine / beer", "correct": false }
+        "A": { "text": "fish / swim", "correct": true },
+        "B": { "text": "bird / fly", "correct": false },
+        "C": { "text": "dog / bark", "correct": false },
+        "D": { "text": "cat / sleep", "correct": false },
+        "E": { "text": "frog / jump", "correct": false }
       },
       "explanation": {
-        "text": "Water (Air): Drink water daily. Milk (Susu): Children drink milk.",
-        "topic": "Drinks / Beverages",
-        "concept": "Beverage Nouns",
-        "formula": "Drink + Beverage",
-        "examples": [ "Cold <b>water</b>.", "Warm <b>milk</b>." ]
+        "text": "Fish (Ikan): The fish is small. Swim (Berenang): Fish swim in the water.",
+        "topic": "Animals + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "The + Animal + likes to + Verb",
+        "examples": [ "Catch a <b>fish</b>.", "I can <b>swim</b> well." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 16,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The rabbit is very ", "clickable": false },
-        { "id": "s2", "text": "slow", "clickable": true, "isError": true, "correctAnswers": ["fast"] },
-        { "id": "s3", "text": " but the turtle is ", "clickable": false },
-        { "id": "s4", "text": "fast", "clickable": true, "isError": true, "correctAnswers": ["slow"] },
-        { "id": "s5", "text": " in the ", "clickable": false },
-        { "id": "s6", "text": "race", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/bread-eating.jpg", "orientation": "landscape" },
+        "passage": "I consume this baked food in the morning.",
+        "question": "I like to ___ fresh ___ for breakfast."
+      },
+      "options": {
+        "A": { "text": "eat / bread", "correct": true },
+        "B": { "text": "drink / water", "correct": false },
+        "C": { "text": "buy / milk", "correct": false },
+        "D": { "text": "cook / rice", "correct": false },
+        "E": { "text": "make / cake", "correct": false }
+      },
       "explanation": {
-        "text": "Fast (Cepat): The car is fast. Slow (Lambat): The turtle is slow.",
-        "topic": "Speed / Adjectives",
-        "concept": "Speed Adjectives",
-        "formula": "Noun + be + Speed",
-        "examples": [ "A <b>fast</b> runner.", "A <b>slow</b> walker." ]
+        "text": "Eat (Makan): I eat breakfast at 7 AM. Bread (Roti): The bread is fresh and warm.",
+        "topic": "Food + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + Adjective + Noun",
+        "examples": [ "I <b>eat</b> healthy food.", "I love fresh <b>bread</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -382,45 +417,49 @@
       "id": 17,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct appearance adjectives.",
-        "passage": "Nature has many different things to see.",
-        "question": "The rose is ___, but the dead tree is ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/pen-writing.jpg", "orientation": "square" },
+        "passage": "I use this tool to put words on paper.",
+        "question": "I use a ___ to ___ my name."
       },
       "options": {
-        "A": { "text": "beautiful / ugly", "correct": true },
-        "B": { "text": "ugly / beautiful", "correct": false },
-        "C": { "text": "tall / short", "correct": false },
-        "D": { "text": "new / old", "correct": false },
-        "E": { "text": "clean / dirty", "correct": false }
+        "A": { "text": "pen / write", "correct": true },
+        "B": { "text": "brush / paint", "correct": false },
+        "C": { "text": "scissor / cut", "correct": false },
+        "D": { "text": "eraser / clean", "correct": false },
+        "E": { "text": "ruler / measure", "correct": false }
       },
       "explanation": {
-        "text": "Beautiful (Cantik/Indah): The flower is beautiful. Ugly (Jelek): The monster is ugly.",
-        "topic": "Appearance / Adjectives",
-        "concept": "Appearance Adjectives",
-        "formula": "Noun + be + Appearance",
-        "examples": [ "A <b>beautiful</b> view.", "An <b>ugly</b> bug." ]
+        "text": "Pen (Pena): I lost my blue pen. Write (Menulis): Please write your name here.",
+        "topic": "Stationery + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "Use + Noun + to + Verb",
+        "examples": [ "Give me a <b>pen</b>.", "I need to <b>write</b> a letter." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 18,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The gold ring is ", "clickable": false },
-        { "id": "s2", "text": "cheap", "clickable": true, "isError": true, "correctAnswers": ["expensive"] },
-        { "id": "s3", "text": " and the plastic toy is ", "clickable": false },
-        { "id": "s4", "text": "expensive", "clickable": true, "isError": true, "correctAnswers": ["cheap"] },
-        { "id": "s5", "text": " at the ", "clickable": false },
-        { "id": "s6", "text": "store", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/open-door.jpg", "orientation": "portrait" },
+        "passage": "I move this barrier to enter the room.",
+        "question": "Please ___ the ___ for me."
+      },
+      "options": {
+        "A": { "text": "open / door", "correct": true },
+        "B": { "text": "close / window", "correct": false },
+        "C": { "text": "lock / gate", "correct": false },
+        "D": { "text": "clean / floor", "correct": false },
+        "E": { "text": "paint / wall", "correct": false }
+      },
       "explanation": {
-        "text": "Expensive (Mahal): The car is expensive. Cheap (Murah): The pen is cheap.",
-        "topic": "Cost / Adjectives",
-        "concept": "Price Adjectives",
-        "formula": "Noun + be + Price",
-        "examples": [ "An <b>expensive</b> watch.", "A <b>cheap</b> shirt." ]
+        "text": "Open (Membuka): Open the box, please. Door (Pintu): The door is made of wood.",
+        "topic": "Objects + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Please + Verb + the + Noun",
+        "examples": [ "<b>Open</b> your book.", "The front <b>door</b> is locked." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -428,45 +467,49 @@
       "id": 19,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct condition adjectives.",
-        "passage": "We must keep our house tidy.",
-        "question": "After washing, the clothes are ___, but before washing, they are ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/close-window.jpg", "orientation": "landscape" },
+        "passage": "It is cold, so I shut this glass panel.",
+        "question": "It is cold, so I ___ the ___."
       },
       "options": {
-        "A": { "text": "clean / dirty", "correct": true },
-        "B": { "text": "dirty / clean", "correct": false },
-        "C": { "text": "wet / dry", "correct": false },
-        "D": { "text": "full / empty", "correct": false },
-        "E": { "text": "hard / soft", "correct": false }
+        "A": { "text": "close / window", "correct": true },
+        "B": { "text": "open / door", "correct": false },
+        "C": { "text": "break / glass", "correct": false },
+        "D": { "text": "clean / mirror", "correct": false },
+        "E": { "text": "cover / curtain", "correct": false }
       },
       "explanation": {
-        "text": "Clean (Bersih): The room is clean. Dirty (Kotor): The shoes are dirty.",
-        "topic": "Condition / Adjectives",
-        "concept": "Cleanliness Adjectives",
-        "formula": "Noun + be + Condition",
-        "examples": [ "Wash the <b>dirty</b> plate.", "Keep it <b>clean</b>." ]
+        "text": "Close (Menutup): Close the book now. Window (Jendela): Look out the window.",
+        "topic": "Objects + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Subject + Verb + the + Noun",
+        "examples": [ "<b>Close</b> the gate.", "The <b>window</b> is dirty." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 20,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The music is too ", "clickable": false },
-        { "id": "s2", "text": "quiet", "clickable": true, "isError": true, "correctAnswers": ["loud"] },
-        { "id": "s3", "text": " so I cannot hear, but the library is very ", "clickable": false },
-        { "id": "s4", "text": "loud", "clickable": true, "isError": true, "correctAnswers": ["quiet"] },
-        { "id": "s5", "text": " for ", "clickable": false },
-        { "id": "s6", "text": "reading", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/clock-time.jpg", "orientation": "square" },
+        "passage": "I look at this device to know what hour it is.",
+        "question": "I check the ___ to know the ___."
+      },
+      "options": {
+        "A": { "text": "clock / time", "correct": true },
+        "B": { "text": "watch / date", "correct": false },
+        "C": { "text": "calendar / day", "correct": false },
+        "D": { "text": "phone / number", "correct": false },
+        "E": { "text": "map / place", "correct": false }
+      },
       "explanation": {
-        "text": "Loud (Keras/Bising): The drum is loud. Quiet (Sepi/Tenang): The library is quiet.",
-        "topic": "Sound / Adjectives",
-        "concept": "Volume Adjectives",
-        "formula": "Noun + be + Volume",
-        "examples": [ "A <b>loud</b> noise.", "A <b>quiet</b> place." ]
+        "text": "Clock (Jam dinding): The clock is on the wall. Time (Waktu): What time is it now?",
+        "topic": "Objects + Concepts",
+        "concept": "Noun and Noun Collocation",
+        "formula": "Check the + Noun + to know the + Noun",
+        "examples": [ "The <b>clock</b> is loud.", "I have no <b>time</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -474,45 +517,50 @@
       "id": 21,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct relationship nouns.",
-        "passage": "People have different types of relationships.",
-        "question": "A ___ helps you, but an ___ fights against you."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/brother-playing.jpg", "orientation": "portrait" },
+        "passage": "My male sibling and I have fun together.",
+        "question": "My ___ likes to ___ video games."
       },
       "options": {
-        "A": { "text": "friend / enemy", "correct": true },
-        "B": { "text": "enemy / friend", "correct": false },
-        "C": { "text": "teacher / student", "correct": false },
-        "D": { "text": "mother / father", "correct": false },
-        "E": { "text": "brother / sister", "correct": false }
+        "A": { "text": "brother / play", "correct": true },
+        "B": { "text": "sister / read", "correct": false },
+        "C": { "text": "father / work", "correct": false },
+        "D": { "text": "mother / cook", "correct": false },
+        "E": { "text": "baby / sleep", "correct": false }
       },
       "explanation": {
-        "text": "Friend (Teman): My friend plays with me. Enemy (Musuh): The hero fights the enemy.",
-        "topic": "Relationships",
-        "concept": "Relationship Nouns",
-        "formula": "A / An + Relationship",
-        "examples": [ "A good <b>friend</b>.", "A bad <b>enemy</b>." ]
+        "text": "Brother (Saudara laki-laki): My brother is older than me. Play (Bermain): Children love to play games.",
+        "topic": "Family + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "My + Family Member + likes to + Verb",
+        "examples": [ "My <b>brother</b> is tall.", "Let's <b>play</b> together." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 22,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The ", "clickable": false },
-        { "id": "s2", "text": "moon", "clickable": true, "isError": true, "correctAnswers": ["sun"] },
-        { "id": "s3", "text": " shines during the day and the ", "clickable": false },
-        { "id": "s4", "text": "sun", "clickable": true, "isError": true, "correctAnswers": ["moon"] },
-        { "id": "s5", "text": " shines at ", "clickable": false },
-        { "id": "s6", "text": "night", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/sister-singing.jpg", "orientation": "landscape" },
+        "passage": "My female sibling makes music with her voice.",
+        "question": "My ___ can ___ very beautifully."
+      },
+      "options": {
+        "A": { "text": "sister / sing", "correct": true },
+        "B": { "text": "brother / dance", "correct": false },
+        "C": { "text": "friend / talk", "correct": false },
+        "D": { "text": "teacher / speak", "correct": false },
+        "E": { "text": "doctor / heal", "correct": false }
+      },
       "explanation": {
-        "text": "Sun (Matahari): The sun is hot. Moon (Bulan): The moon is bright at night.",
-        "topic": "Nature / Space",
-        "concept": "Celestial Nouns",
-        "formula": "The + Celestial Noun",
-        "examples": [ "Look at the <b>sun</b>.", "See the <b>moon</b>." ]
+        "text": "Sister (Saudara perempuan): My sister is very kind. Sing (Bernyanyi): Birds sing in the morning.",
+        "topic": "Family + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "My + Family Member + can + Verb",
+        "examples": [ "My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
+  “examples”: [ "My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -520,45 +568,49 @@
       "id": 23,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct staple foods.",
-        "passage": "Different cultures eat different staple foods.",
-        "question": "In the West, people eat ___ with butter, but in Asia, they eat ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/flower-smelling.jpg", "orientation": "square" },
+        "passage": "I use my nose to enjoy the scent of this plant.",
+        "question": "I like to ___ the ___ in the garden."
       },
       "options": {
-        "A": { "text": "bread / rice", "correct": true },
-        "B": { "text": "rice / bread", "correct": false },
-        "C": { "text": "meat / fish", "correct": false },
-        "D": { "text": "pasta / noodles", "correct": false },
-        "E": { "text": "potato / corn", "correct": false }
+        "A": { "text": "smell / flower", "correct": true },
+        "B": { "text": "touch / leaf", "correct": false },
+        "C": { "text": "cut / grass", "correct": false },
+        "D": { "text": "water / plant", "correct": false },
+        "E": { "text": "pick / fruit", "correct": false }
       },
       "explanation": {
-        "text": "Bread (Roti): I eat bread for breakfast. Rice (Nasi): We eat rice with chicken.",
-        "topic": "Food / Staples",
-        "concept": "Staple Food Nouns",
-        "formula": "Eat + Staple",
-        "examples": [ "Fresh <b>bread</b>.", "White <b>rice</b>." ]
+        "text": "Smell (Mencium bau): I can smell the food cooking. Flower (Bunga): The flower is very beautiful.",
+        "topic": "Nature + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + the + Noun",
+        "examples": [ "I <b>smell</b> something good.", "A red <b>flower</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 24,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I wear ", "clickable": false },
-        { "id": "s2", "text": "socks", "clickable": true, "isError": true, "correctAnswers": ["shoes"] },
-        { "id": "s3", "text": " on my feet outside and ", "clickable": false },
-        { "id": "s4", "text": "shoes", "clickable": true, "isError": true, "correctAnswers": ["socks"] },
-        { "id": "s5", "text": " inside the ", "clickable": false },
-        { "id": "s6", "text": "house", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/moon-night.jpg", "orientation": "portrait" },
+        "passage": "This celestial body shines when it is dark outside.",
+        "question": "The ___ shines brightly at ___."
+      },
+      "options": {
+        "A": { "text": "moon / night", "correct": true },
+        "B": { "text": "sun / day", "correct": false },
+        "C": { "text": "star / evening", "correct": false },
+        "D": { "text": "cloud / morning", "correct": false },
+        "E": { "text": "rain / afternoon", "correct": false }
+      },
       "explanation": {
-        "text": "Shoes (Sepatu): Wear shoes outside. Socks (Kaus kaki): Wear socks inside.",
-        "topic": "Footwear / Clothing",
-        "concept": "Footwear Nouns",
-        "formula": "Wear + Footwear",
-        "examples": [ "Tie your <b>shoes</b>.", "Put on <b>socks</b>." ]
+        "text": "Moon (Bulan): The moon is full tonight. Night (Malam): I sleep at night.",
+        "topic": "Nature + Time",
+        "concept": "Noun and Noun Collocation",
+        "formula": "The + Noun + shines at + Time",
+        "examples": [ "Look at the <b>moon</b>.", "It is dark at <b>night</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -566,45 +618,49 @@
       "id": 25,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct body parts.",
-        "passage": "We use our senses to experience the world.",
-        "question": "I see with my ___ and hear with my ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/star-sky.jpg", "orientation": "landscape" },
+        "passage": "These tiny lights are visible above us after sunset.",
+        "question": "I can see a ___ in the ___."
       },
       "options": {
-        "A": { "text": "eyes / ears", "correct": true },
-        "B": { "text": "ears / eyes", "correct": false },
-        "C": { "text": "nose / mouth", "correct": false },
-        "D": { "text": "hands / feet", "correct": false },
-        "E": { "text": "head / shoulders", "correct": false }
+        "A": { "text": "star / sky", "correct": true },
+        "B": { "text": "bird / tree", "correct": false },
+        "C": { "text": "fish / sea", "correct": false },
+        "D": { "text": "cloud / air", "correct": false },
+        "E": { "text": "plane / airport", "correct": false }
       },
       "explanation": {
-        "text": "Eyes (Mata): I have brown eyes. Ears (Telinga): I hear with my ears.",
-        "topic": "Body Parts",
-        "concept": "Sense Organ Nouns",
-        "formula": "My + Body Part",
-        "examples": [ "Blue <b>eyes</b>.", "Clean your <b>ears</b>." ]
+        "text": "Star (Bintang): The star is twinkling. Sky (Langit): The sky is blue during the day.",
+        "topic": "Nature + Places",
+        "concept": "Noun and Noun Collocation",
+        "formula": "See a + Noun + in the + Noun",
+        "examples": [ "A bright <b>star</b>.", "The <b>sky</b> is clear." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 26,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "Please ", "clickable": false },
-        { "id": "s2", "text": "close", "clickable": true, "isError": true, "correctAnswers": ["open"] },
-        { "id": "s3", "text": " the door to let air in, and ", "clickable": false },
-        { "id": "s4", "text": "open", "clickable": true, "isError": true, "correctAnswers": ["close"] },
-        { "id": "s5", "text": " the window when it ", "clickable": false },
-        { "id": "s6", "text": "rains", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/mountain-climbing.jpg", "orientation": "square" },
+        "passage": "I enjoy hiking up this large natural elevation.",
+        "question": "We like to ___ the ___ on weekends."
+      },
+      "options": {
+        "A": { "text": "climb / mountain", "correct": true },
+        "B": { "text": "swim / river", "correct": false },
+        "C": { "text": "walk / street", "correct": false },
+        "D": { "text": "drive / road", "correct": false },
+        "E": { "text": "sail / ocean", "correct": false }
+      },
       "explanation": {
-        "text": "Open (Buka): Open the door. Close (Tutup): Close the window.",
-        "topic": "Actions / Verbs",
-        "concept": "Opposite Action Verbs",
-        "formula": "Verb + Noun",
-        "examples": [ "<b>Open</b> the box.", "<b>Close</b> the gate." ]
+        "text": "Climb (Mendaki): We climb the hill. Mountain (Gunung): The mountain is very high.",
+        "topic": "Nature + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + the + Noun",
+        "examples": [ "I can <b>climb</b> fast.", "The <b>mountain</b> is snowy." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -612,45 +668,49 @@
       "id": 27,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct action verbs.",
-        "passage": "We use our hands to interact with objects.",
-        "question": "I will ___ you a gift, and you can ___ it from me."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/river-flowing.jpg", "orientation": "portrait" },
+        "passage": "This body of water moves continuously towards the sea.",
+        "question": "The ___ continues to ___ towards the sea."
       },
       "options": {
-        "A": { "text": "give / take", "correct": true },
-        "B": { "text": "take / give", "correct": false },
-        "C": { "text": "push / pull", "correct": false },
-        "D": { "text": "buy / sell", "correct": false },
-        "E": { "text": "win / lose", "correct": false }
+        "A": { "text": "river / flow", "correct": true },
+        "B": { "text": "lake / stay", "correct": false },
+        "C": { "text": "ocean / wave", "correct": false },
+        "D": { "text": "pond / sit", "correct": false },
+        "E": { "text": "stream / stop", "correct": false }
       },
       "explanation": {
-        "text": "Give (Memberi): Give me the book. Take (Mengambil): Take your time.",
-        "topic": "Actions / Verbs",
-        "concept": "Transfer Verbs",
-        "formula": "Verb + Object",
-        "examples": [ "<b>Give</b> it to me.", "<b>Take</b> the pen." ]
+        "text": "River (Sungai): The river is wide. Flow (Mengalir): Water flows downstream.",
+        "topic": "Nature + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "The + Noun + continues to + Verb",
+        "examples": [ "Cross the <b>river</b>.", "Time will <b>flow</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 28,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The giraffe is very ", "clickable": false },
-        { "id": "s2", "text": "short", "clickable": true, "isError": true, "correctAnswers": ["tall"] },
-        { "id": "s3", "text": " and the mouse is very ", "clickable": false },
-        { "id": "s4", "text": "tall", "clickable": true, "isError": true, "correctAnswers": ["short"] },
-        { "id": "s5", "text": " in ", "clickable": false },
-        { "id": "s6", "text": "height", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/snow-cold.jpg", "orientation": "landscape" },
+        "passage": "In winter, white frozen water falls, and the temperature drops.",
+        "question": "When it ___, the weather is very ___."
+      },
+      "options": {
+        "A": { "text": "snows / cold", "correct": true },
+        "B": { "text": "rains / hot", "correct": false },
+        "C": { "text": "shines / warm", "correct": false },
+        "D": { "text": "blows / mild", "correct": false },
+        "E": { "text": "storms / dry", "correct": false }
+      },
       "explanation": {
-        "text": "Tall (Tinggi): He is tall. Short (Pendek): She is short.",
-        "topic": "Height / Adjectives",
-        "concept": "Height Adjectives",
-        "formula": "Noun + be + Height",
-        "examples": [ "A <b>tall</b> building.", "A <b>short</b> story." ]
+        "text": "Snow (Salju): The snow is white and soft. Cold (Dingin): The water is very cold.",
+        "topic": "Weather + Conditions",
+        "concept": "Verb and Adjective Collocation",
+        "formula": "When it + Verb, the weather is + Adjective",
+        "examples": [ "It <b>snows</b> in winter.", "I feel <b>cold</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -658,45 +718,49 @@
       "id": 29,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct age/condition adjectives.",
-        "passage": "Things can be new or have existed for a long time.",
-        "question": "I bought a ___ car, but my brother drives an ___ truck."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/wind-blowing.jpg", "orientation": "square" },
+        "passage": "Moving air can move the leaves on the trees.",
+        "question": "The ___ can ___ the leaves off the trees."
       },
       "options": {
-        "A": { "text": "new / old", "correct": true },
-        "B": { "text": "old / new", "correct": false },
-        "C": { "text": "hard / soft", "correct": false },
-        "D": { "text": "light / heavy", "correct": false },
-        "E": { "text": "sharp / dull", "correct": false }
+        "A": { "text": "wind / blow", "correct": true },
+        "B": { "text": "rain / wash", "correct": false },
+        "C": { "text": "sun / burn", "correct": false },
+        "D": { "text": "snow / cover", "correct": false },
+        "E": { "text": "cloud / hide", "correct": false }
       },
       "explanation": {
-        "text": "New (Baru): This is a new phone. Old (Lama/Tua): That is an old house.",
-        "topic": "Age / Adjectives",
-        "concept": "Age Adjectives",
-        "formula": "Noun + be + Age",
-        "examples": [ "A <b>new</b> idea.", "An <b>old</b> friend." ]
+        "text": "Wind (Angin): The wind is strong today. Blow (Bertiup): The wind blows the leaves.",
+        "topic": "Weather + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "The + Noun + can + Verb",
+        "examples": [ "The <b>wind</b> is cold.", "Do not <b>blow</b> the candle." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 30,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I want to ", "clickable": false },
-        { "id": "s2", "text": "sell", "clickable": true, "isError": true, "correctAnswers": ["buy"] },
-        { "id": "s3", "text": " a new phone at the store, and they ", "clickable": false },
-        { "id": "s4", "text": "buy", "clickable": true, "isError": true, "correctAnswers": ["sell"] },
-        { "id": "s5", "text": " it to ", "clickable": false },
-        { "id": "s6", "text": "me", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/cloud-white.jpg", "orientation": "portrait" },
+        "passage": "These fluffy formations in the sky are often this color.",
+        "question": "The ___ in the sky is ___ and fluffy."
+      },
+      "options": {
+        "A": { "text": "cloud / white", "correct": true },
+        "B": { "text": "sun / yellow", "correct": false },
+        "C": { "text": "sky / blue", "correct": false },
+        "D": { "text": "rain / gray", "correct": false },
+        "E": { "text": "bird / black", "correct": false }
+      },
       "explanation": {
-        "text": "Buy (Membeli): I buy food. Sell (Menjual): They sell clothes.",
-        "topic": "Commerce / Verbs",
-        "concept": "Trade Verbs",
-        "formula": "Verb + Object",
-        "examples": [ "<b>Buy</b> a ticket.", "<b>Sell</b> the car." ]
+        "text": "Cloud (Awan): The cloud is blocking the sun. White (Putih): The paper is white.",
+        "topic": "Weather + Colors",
+        "concept": "Noun and Adjective Collocation",
+        "formula": "The + Noun + is + Adjective",
+        "examples": [ "A dark <b>cloud</b>.", "The color is <b>white</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -704,45 +768,49 @@
       "id": 31,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct weather nouns.",
-        "passage": "Water falls from the sky in different forms.",
-        "question": "In the city it ___ a lot, but in the mountains it ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/big-house.jpg", "orientation": "landscape" },
+        "passage": "My family lives in a large building.",
+        "question": "We live in a very ___ ___."
       },
       "options": {
-        "A": { "text": "rains / snows", "correct": true },
-        "B": { "text": "snows / rains", "correct": false },
-        "C": { "text": "shines / blows", "correct": false },
-        "D": { "text": "freezes / melts", "correct": false },
-        "E": { "text": "thunders / lightnings", "correct": false }
+        "A": { "text": "big / house", "correct": true },
+        "B": { "text": "small / apartment", "correct": false },
+        "C": { "text": "tall / building", "correct": false },
+        "D": { "text": "old / cabin", "correct": false },
+        "E": { "text": "new / tent", "correct": false }
       },
       "explanation": {
-        "text": "Rain (Hujan): It rains today. Snow (Salju): It snows in winter.",
-        "topic": "Weather",
-        "concept": "Weather Nouns/Verbs",
-        "formula": "It + Weather Verb",
-        "examples": [ "Heavy <b>rain</b>.", "White <b>snow</b>." ]
+        "text": "Big (Besar): The elephant is big. House (Rumah): My house has three bedrooms.",
+        "topic": "Places + Descriptions",
+        "concept": "Adjective and Noun Collocation",
+        "formula": "A + Adjective + Noun",
+        "examples": [ "A <b>big</b> dog.", "A nice <b>house</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 32,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "Flowers bloom in ", "clickable": false },
-        { "id": "s2", "text": "winter", "clickable": true, "isError": true, "correctAnswers": ["spring"] },
-        { "id": "s3", "text": " and leaves fall in ", "clickable": false },
-        { "id": "s4", "text": "spring", "clickable": true, "isError": true, "correctAnswers": ["winter"] },
-        { "id": "s5", "text": " every ", "clickable": false },
-        { "id": "s6", "text": "year", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/small-room.jpg", "orientation": "square" },
+        "passage": "This space inside the building is not very large.",
+        "question": "My ___ is very ___, but it is cozy."
+      },
+      "options": {
+        "A": { "text": "room / small", "correct": true },
+        "B": { "text": "hall / large", "correct": false },
+        "C": { "text": "garden / wide", "correct": false },
+        "D": { "text": "kitchen / spacious", "correct": false },
+        "E": { "text": "yard / huge", "correct": false }
+      },
       "explanation": {
-        "text": "Spring (Musim semi): Flowers grow in spring. Winter (Musim dingin): It is cold in winter.",
-        "topic": "Seasons",
-        "concept": "Season Nouns",
-        "formula": "In + Season",
-        "examples": [ "In the <b>spring</b>.", "In the <b>winter</b>." ]
+        "text": "Room (Kamar): My room is clean. Small (Kecil): The mouse is small.",
+        "topic": "Places + Descriptions",
+        "concept": "Noun and Adjective Collocation",
+        "formula": "My + Noun + is + Adjective",
+        "examples": [ "A quiet <b>room</b>.", "A <b>small</b> box." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -750,45 +818,49 @@
       "id": 33,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct days of the week.",
-        "passage": "We have different schedules for different days.",
-        "question": "___ is the first day of the work week, and ___ is the last day."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/table-chair.jpg", "orientation": "portrait" },
+        "passage": "I sit on this piece of furniture and put my food on that one.",
+        "question": "I sit on a ___ and eat at the ___."
       },
       "options": {
-        "A": { "text": "Monday / Friday", "correct": true },
-        "B": { "text": "Friday / Monday", "correct": false },
-        "C": { "text": "Sunday / Saturday", "correct": false },
-        "D": { "text": "Tuesday / Thursday", "correct": false },
-        "E": { "text": "Wednesday / Wednesday", "correct": false }
+        "A": { "text": "chair / table", "correct": true },
+        "B": { "text": "bed / desk", "correct": false },
+        "C": { "text": "sofa / floor", "correct": false },
+        "D": { "text": "stool / counter", "correct": false },
+        "E": { "text": "bench / wall", "correct": false }
       },
       "explanation": {
-        "text": "Monday (Senin): Monday is the start. Friday (Jumat): Friday is the end of the work week.",
-        "topic": "Days / Time",
-        "concept": "Day Nouns",
-        "formula": "On + Day",
-        "examples": [ "On <b>Monday</b>.", "On <b>Friday</b>." ]
+        "text": "Chair (Kursi): Please sit on the chair. Table (Meja): The book is on the table.",
+        "topic": "Furniture + Furniture",
+        "concept": "Noun and Noun Collocation",
+        "formula": "Sit on + Noun + and eat at + Noun",
+        "examples": [ "A wooden <b>chair</b>.", "A round <b>table</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 34,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The year starts in ", "clickable": false },
-        { "id": "s2", "text": "December", "clickable": true, "isError": true, "correctAnswers": ["January"] },
-        { "id": "s3", "text": " and ends in ", "clickable": false },
-        { "id": "s4", "text": "January", "clickable": true, "isError": true, "correctAnswers": ["December"] },
-        { "id": "s5", "text": " every ", "clickable": false },
-        { "id": "s6", "text": "year", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/kitchen-cooking.jpg", "orientation": "landscape" },
+        "passage": "This is the room where we prepare meals.",
+        "question": "My mother likes to ___ in the ___."
+      },
+      "options": {
+        "A": { "text": "cook / kitchen", "correct": true },
+        "B": { "text": "sleep / bedroom", "correct": false },
+        "C": { "text": "read / library", "correct": false },
+        "D": { "text": "wash / bathroom", "correct": false },
+        "E": { "text": "work / office", "correct": false }
+      },
       "explanation": {
-        "text": "January (Januari): January is the first month. December (Desember): December is the last month.",
-        "topic": "Months / Time",
-        "concept": "Month Nouns",
-        "formula": "In + Month",
-        "examples": [ "In <b>January</b>.", "In <b>December</b>." ]
+        "text": "Cook (Memasak): I cook dinner every night. Kitchen (Dapur): The kitchen smells good.",
+        "topic": "Rooms + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + in the + Noun",
+        "examples": [ "I can <b>cook</b> well.", "The <b>kitchen</b> is clean." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -796,45 +868,49 @@
       "id": 35,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct hot beverages.",
-        "passage": "Many people drink hot beverages to wake up or relax.",
-        "question": "I drink ___ to wake up, and my mom drinks ___ to relax."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/garden-plant.jpg", "orientation": "square" },
+        "passage": "I grow this living organism in my outdoor space.",
+        "question": "I water the ___ in my ___ every day."
       },
       "options": {
-        "A": { "text": "coffee / tea", "correct": true },
-        "B": { "text": "tea / coffee", "correct": false },
-        "C": { "text": "milk / water", "correct": false },
-        "D": { "text": "juice / soda", "correct": false },
-        "E": { "text": "wine / beer", "correct": false }
+        "A": { "text": "plant / garden", "correct": true },
+        "B": { "text": "tree / forest", "correct": false },
+        "C": { "text": "flower / vase", "correct": false },
+        "D": { "text": "grass / park", "correct": false },
+        "E": { "text": "weed / yard", "correct": false }
       },
       "explanation": {
-        "text": "Coffee (Kopi): I drink coffee. Tea (Teh): She drinks tea.",
-        "topic": "Beverages",
-        "concept": "Hot Drink Nouns",
-        "formula": "Drink + Hot Beverage",
-        "examples": [ "Black <b>coffee</b>.", "Green <b>tea</b>." ]
+        "text": "Plant (Tanaman): The plant needs water. Garden (Kebun): The garden is full of flowers.",
+        "topic": "Nature + Places",
+        "concept": "Noun and Noun Collocation",
+        "formula": "Water the + Noun + in my + Noun",
+        "examples": [ "A green <b>plant</b>.", "A beautiful <b>garden</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 36,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I eat ", "clickable": false },
-        { "id": "s2", "text": "fish", "clickable": true, "isError": true, "correctAnswers": ["chicken"] },
-        { "id": "s3", "text": " with rice, but my cat eats ", "clickable": false },
-        { "id": "s4", "text": "chicken", "clickable": true, "isError": true, "correctAnswers": ["fish"] },
-        { "id": "s5", "text": " every ", "clickable": false },
-        { "id": "s6", "text": "day", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/street-walking.jpg", "orientation": "portrait" },
+        "passage": "I move on foot along this paved public road.",
+        "question": "I like to ___ down the ___."
+      },
+      "options": {
+        "A": { "text": "walk / street", "correct": true },
+        "B": { "text": "drive / road", "correct": false },
+        "C": { "text": "run / track", "correct": false },
+        "D": { "text": "fly / sky", "correct": false },
+        "E": { "text": "sail / river", "correct": false }
+      },
       "explanation": {
-        "text": "Chicken (Ayam): I like fried chicken. Fish (Ikan): The fish is fresh.",
-        "topic": "Meat / Food",
-        "concept": "Meat Nouns",
-        "formula": "Eat + Meat",
-        "examples": [ "Roast <b>chicken</b>.", "Baked <b>fish</b>." ]
+        "text": "Walk (Berjalan): I walk to school. Street (Jalan): The street is busy.",
+        "topic": "Places + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + down the + Noun",
+        "examples": [ "I <b>walk</b> slowly.", "Cross the <b>street</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -842,45 +918,49 @@
       "id": 37,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct taste adjectives.",
-        "passage": "Food has many different flavors.",
-        "question": "Sugar is ___, but a lemon is very ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/park-running.jpg", "orientation": "landscape" },
+        "passage": "I exercise quickly in this public green area.",
+        "question": "I ___ in the ___ to stay healthy."
       },
       "options": {
-        "A": { "text": "sweet / sour", "correct": true },
-        "B": { "text": "sour / sweet", "correct": false },
-        "C": { "text": "salty / bitter", "correct": false },
-        "D": { "text": "hard / soft", "correct": false },
-        "E": { "text": "hot / cold", "correct": false }
+        "A": { "text": "run / park", "correct": true },
+        "B": { "text": "swim / pool", "correct": false },
+        "C": { "text": "play / field", "correct": false },
+        "D": { "text": "sit / bench", "correct": false },
+        "E": { "text": "read / library", "correct": false }
       },
       "explanation": {
-        "text": "Sweet (Manis): The cake is sweet. Sour (Asam): The lemon is sour.",
-        "topic": "Taste / Adjectives",
-        "concept": "Flavor Adjectives",
-        "formula": "Noun + be + Taste",
-        "examples": [ "A <b>sweet</b> apple.", "A <b>sour</b> lemon." ]
+        "text": "Run (Berlari): I run every morning. Park (Taman): The park has many trees.",
+        "topic": "Places + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Subject + Verb + in the + Noun",
+        "examples": [ "I can <b>run</b> fast.", "Let's go to the <b>park</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 38,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The rock is very ", "clickable": false },
-        { "id": "s2", "text": "soft", "clickable": true, "isError": true, "correctAnswers": ["hard"] },
-        { "id": "s3", "text": " and the pillow is very ", "clickable": false },
-        { "id": "s4", "text": "hard", "clickable": true, "isError": true, "correctAnswers": ["soft"] },
-        { "id": "s5", "text": " to the ", "clickable": false },
-        { "id": "s6", "text": "touch", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/hospital-doctor.jpg", "orientation": "square" },
+        "passage": "This medical professional works in a place for sick people.",
+        "question": "The ___ works at the ___."
+      },
+      "options": {
+        "A": { "text": "doctor / hospital", "correct": true },
+        "B": { "text": "teacher / school", "correct": false },
+        "C": { "text": "chef / restaurant", "correct": false },
+        "D": { "text": "pilot / airport", "correct": false },
+        "E": { "text": "farmer / farm", "correct": false }
+      },
       "explanation": {
-        "text": "Hard (Keras): The stone is hard. Soft (Lembut): The bed is soft.",
-        "topic": "Texture / Adjectives",
-        "concept": "Texture Adjectives",
-        "formula": "Noun + be + Texture",
-        "examples": [ "A <b>hard</b> surface.", "A <b>soft</b> blanket." ]
+        "text": "Doctor (Dokter): The doctor helps sick people. Hospital (Rumah Sakit): The hospital is very large.",
+        "topic": "Jobs + Places",
+        "concept": "Noun and Noun Collocation",
+        "formula": "The + Profession + works at + Place",
+        "examples": [ "See a <b>doctor</b>.", "Go to the <b>hospital</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -888,45 +968,49 @@
       "id": 39,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct weight adjectives.",
-        "passage": "Objects have different masses.",
-        "question": "A feather is very ___, but a rock is very ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/store-buying.jpg", "orientation": "portrait" },
+        "passage": "I go to this place to purchase goods.",
+        "question": "I go to the ___ to ___ some food."
       },
       "options": {
-        "A": { "text": "light / heavy", "correct": true },
-        "B": { "text": "heavy / light", "correct": false },
-        "C": { "text": "big / small", "correct": false },
-        "D": { "text": "thick / thin", "correct": false },
-        "E": { "text": "wide / narrow", "correct": false }
+        "A": { "text": "store / buy", "correct": true },
+        "B": { "text": "market / sell", "correct": false },
+        "C": { "text": "bank / save", "correct": false },
+        "D": { "text": "post / send", "correct": false },
+        "E": { "text": "library / borrow", "correct": false }
       },
       "explanation": {
-        "text": "Light (Ringan): The box is light. Heavy (Berat): The bag is heavy.",
-        "topic": "Weight / Adjectives",
-        "concept": "Weight Adjectives",
-        "formula": "Noun + be + Weight",
-        "examples": [ "A <b>light</b> load.", "A <b>heavy</b> box." ]
+        "text": "Store (Toko): The store is open. Buy (Membeli): I want to buy a new shirt.",
+        "topic": "Places + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "Go to + Place + to + Verb",
+        "examples": [ "The <b>store</b> is closed.", "I will <b>buy</b> it." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 40,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The knife is very ", "clickable": false },
-        { "id": "s2", "text": "dull", "clickable": true, "isError": true, "correctAnswers": ["sharp"] },
-        { "id": "s3", "text": " to cut meat, but the spoon is ", "clickable": false },
-        { "id": "s4", "text": "sharp", "clickable": true, "isError": true, "correctAnswers": ["dull"] },
-        { "id": "s5", "text": " and safe for ", "clickable": false },
-        { "id": "s6", "text": "soup", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/money-paying.jpg", "orientation": "landscape" },
+        "passage": "I use this currency to give to the cashier.",
+        "question": "I use ___ to ___ for the items."
+      },
+      "options": {
+        "A": { "text": "money / pay", "correct": true },
+        "B": { "text": "card / swipe", "correct": false },
+        "C": { "text": "time / wait", "correct": false },
+        "D": { "text": "effort / work", "correct": false },
+        "E": { "text": "energy / run", "correct": false }
+      },
       "explanation": {
-        "text": "Sharp (Tajam): The knife is sharp. Dull (Tumpul): The blade is dull.",
-        "topic": "Edge / Adjectives",
-        "concept": "Sharpness Adjectives",
-        "formula": "Noun + be + Edge",
-        "examples": [ "A <b>sharp</b> pencil.", "A <b>dull</b> edge." ]
+        "text": "Money (Uang): I need more money. Pay (Membayar): I will pay the bill.",
+        "topic": "Commerce + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "Use + Noun + to + Verb",
+        "examples": [ "Save your <b>money</b>.", "Please <b>pay</b> now." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -934,45 +1018,49 @@
       "id": 41,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct moisture adjectives.",
-        "passage": "Things can have water in them or not.",
-        "question": "After the rain, the ground is ___, but after the sun, it is ___."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/friend-talking.jpg", "orientation": "square" },
+        "passage": "I converse with this person I know well.",
+        "question": "I like to ___ with my ___."
       },
       "options": {
-        "A": { "text": "wet / dry", "correct": true },
-        "B": { "text": "dry / wet", "correct": false },
-        "C": { "text": "hot / cold", "correct": false },
-        "D": { "text": "clean / dirty", "correct": false },
-        "E": { "text": "full / empty", "correct": false }
+        "A": { "text": "talk / friend", "correct": true },
+        "B": { "text": "fight / enemy", "correct": false },
+        "C": { "text": "work / boss", "correct": false },
+        "D": { "text": "study / teacher", "correct": false },
+        "E": { "text": "play / child", "correct": false }
       },
       "explanation": {
-        "text": "Wet (Basah): The towel is wet. Dry (Kering): The clothes are dry.",
-        "topic": "Moisture / Adjectives",
-        "concept": "Moisture Adjectives",
-        "formula": "Noun + be + Moisture",
-        "examples": [ "A <b>wet</b> floor.", "A <b>dry</b> cloth." ]
+        "text": "Talk (Berbicara): We talk every day. Friend (Teman): My friend is very funny.",
+        "topic": "Relationships + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + with + Noun",
+        "examples": [ "Let's <b>talk</b> later.", "He is my best <b>friend</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 42,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "The glass is ", "clickable": false },
-        { "id": "s2", "text": "empty", "clickable": true, "isError": true, "correctAnswers": ["full"] },
-        { "id": "s3", "text": " of water, but the bottle is ", "clickable": false },
-        { "id": "s4", "text": "full", "clickable": true, "isError": true, "correctAnswers": ["empty"] },
-        { "id": "s5", "text": " of ", "clickable": false },
-        { "id": "s6", "text": "air", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/music-listening.jpg", "orientation": "portrait" },
+        "passage": "I enjoy sounds and melodies through my headphones.",
+        "question": "I like to ___ to ___ when I relax."
+      },
+      "options": {
+        "A": { "text": "listen / music", "correct": true },
+        "B": { "text": "hear / noise", "correct": false },
+        "C": { "text": "watch / video", "correct": false },
+        "D": { "text": "read / book", "correct": false },
+        "E": { "text": "play / game", "correct": false }
+      },
       "explanation": {
-        "text": "Full (Penuh): The cup is full. Empty (Kosong): The box is empty.",
-        "topic": "Capacity / Adjectives",
-        "concept": "Capacity Adjectives",
-        "formula": "Noun + be + Capacity",
-        "examples": [ "A <b>full</b> tank.", "An <b>empty</b> room." ]
+        "text": "Listen (Mendengarkan): I listen to the radio. Music (Musik): The music is very loud.",
+        "topic": "Entertainment + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + to + Noun",
+        "examples": [ "Please <b>listen</b> carefully.", "I love <b>music</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -980,45 +1068,49 @@
       "id": 43,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct force verbs.",
-        "passage": "We use force to move objects.",
-        "question": "To open the door, I ___ it, and to close it, I ___ it."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/movie-watching.jpg", "orientation": "landscape" },
+        "passage": "I look at the screen to enjoy a story.",
+        "question": "We like to ___ a ___ at the cinema."
       },
       "options": {
-        "A": { "text": "push / pull", "correct": true },
-        "B": { "text": "pull / push", "correct": false },
-        "C": { "text": "lift / drop", "correct": false },
-        "D": { "text": "throw / catch", "correct": false },
-        "E": { "text": "hit / kick", "correct": false }
+        "A": { "text": "watch / movie", "correct": true },
+        "B": { "text": "read / book", "correct": false },
+        "C": { "text": "play / sport", "correct": false },
+        "D": { "text": "eat / dinner", "correct": false },
+        "E": { "text": "buy / ticket", "correct": false }
       },
       "explanation": {
-        "text": "Push (Mendorong): Push the button. Pull (Menarik): Pull the rope.",
-        "topic": "Force / Verbs",
-        "concept": "Force Verbs",
-        "formula": "Verb + Object",
-        "examples": [ "<b>Push</b> the cart.", "<b>Pull</b> the handle." ]
+        "text": "Watch (Menonton): I watch TV every night. Movie (Film): The movie is very interesting.",
+        "topic": "Entertainment + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + a + Noun",
+        "examples": [ "<b>Watch</b> the show.", "A funny <b>movie</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 44,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "If you ", "clickable": false },
-        { "id": "s2", "text": "lose", "clickable": true, "isError": true, "correctAnswers": ["win"] },
-        { "id": "s3", "text": " the game, you get a trophy, but if you ", "clickable": false },
-        { "id": "s4", "text": "win", "clickable": true, "isError": true, "correctAnswers": ["lose"] },
-        { "id": "s5", "text": ", you go ", "clickable": false },
-        { "id": "s6", "text": "home", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/game-winning.jpg", "orientation": "square" },
+        "passage": "I participate in this activity and achieve first place.",
+        "question": "I want to ___ the ___."
+      },
+      "options": {
+        "A": { "text": "win / game", "correct": true },
+        "B": { "text": "lose / match", "correct": false },
+        "C": { "text": "play / sport", "correct": false },
+        "D": { "text": "start / race", "correct": false },
+        "E": { "text": "end / turn", "correct": false }
+      },
       "explanation": {
-        "text": "Win (Menang): We win the match. Lose (Kalah): They lose the game.",
-        "topic": "Competition / Verbs",
-        "concept": "Result Verbs",
-        "formula": "Subject + Win/Lose",
-        "examples": [ "<b>Win</b> the prize.", "<b>Lose</b> the bet." ]
+        "text": "Win (Menang): We will win the match. Game (Permainan): The game is fun.",
+        "topic": "Activities + Outcomes",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Want to + Verb + the + Noun",
+        "examples": [ "I want to <b>win</b>.", "Let's play a <b>game</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -1026,45 +1118,49 @@
       "id": 45,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct process verbs.",
-        "passage": "Every task has a beginning and an end.",
-        "question": "We ___ the race at 9 AM and ___ it at noon."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/ball-kicking.jpg", "orientation": "portrait" },
+        "passage": "I use my foot to strike this round object.",
+        "question": "I like to ___ the ___ in the park."
       },
       "options": {
-        "A": { "text": "start / finish", "correct": true },
-        "B": { "text": "finish / start", "correct": false },
-        "C": { "text": "begin / end", "correct": false },
-        "D": { "text": "open / close", "correct": false },
-        "E": { "text": "first / last", "correct": false }
+        "A": { "text": "kick / ball", "correct": true },
+        "B": { "text": "throw / frisbee", "correct": false },
+        "C": { "text": "catch / glove", "correct": false },
+        "D": { "text": "hit / bat", "correct": false },
+        "E": { "text": "drop / stone", "correct": false }
       },
       "explanation": {
-        "text": "Start (Mulai): Start the car. Finish (Selesai): Finish the homework.",
-        "topic": "Process / Verbs",
-        "concept": "Process Verbs",
-        "formula": "Verb + Noun",
-        "examples": [ "<b>Start</b> now.", "<b>Finish</b> later." ]
+        "text": "Kick (Menendang): Kick the ball hard. Ball (Bola): The ball is round.",
+        "topic": "Sports + Actions",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Like to + Verb + the + Noun",
+        "examples": [ "I can <b>kick</b> far.", "Pass the <b>ball</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 46,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I always ", "clickable": false },
-        { "id": "s2", "text": "forget", "clickable": true, "isError": true, "correctAnswers": ["remember"] },
-        { "id": "s3", "text": " my password, but I never ", "clickable": false },
-        { "id": "s4", "text": "remember", "clickable": true, "isError": true, "correctAnswers": ["forget"] },
-        { "id": "s5", "text": " my ", "clickable": false },
-        { "id": "s6", "text": "name", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/hand-washing.jpg", "orientation": "landscape" },
+        "passage": "I clean this body part with soap and water.",
+        "question": "I ___ my ___ before eating."
+      },
+      "options": {
+        "A": { "text": "wash / hands", "correct": true },
+        "B": { "text": "brush / teeth", "correct": false },
+        "C": { "text": "comb / hair", "correct": false },
+        "D": { "text": "wash / face", "correct": false },
+        "E": { "text": "clean / shoes", "correct": false }
+      },
       "explanation": {
-        "text": "Remember (Mengingat): I remember you. Forget (Lupa): Don't forget me.",
-        "topic": "Memory / Verbs",
-        "concept": "Memory Verbs",
-        "formula": "Subject + Remember/Forget",
-        "examples": [ "<b>Remember</b> the rule.", "<b>Forget</b> the past." ]
+        "text": "Wash (Mencuci): I wash the dishes. Hands (Tangan): My hands are dirty.",
+        "topic": "Hygiene + Body Parts",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Subject + Verb + Possessive + Body Part",
+        "examples": [ "Please <b>wash</b> them.", "Clap your <b>hands</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -1072,45 +1168,49 @@
       "id": 47,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct communication verbs.",
-        "passage": "We communicate using our mouths and ears.",
-        "question": "I ___ to my friend, and my friend ___ to me."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/face-cleaning.jpg", "orientation": "square" },
+        "passage": "I make this part of my head free from dirt.",
+        "question": "I keep my ___ very ___."
       },
       "options": {
-        "A": { "text": "speak / listens", "correct": true },
-        "B": { "text": "listens / speak", "correct": false },
-        "C": { "text": "hear / says", "correct": false },
-        "D": { "text": "talk / tells", "correct": false },
-        "E": { "text": "shout / whispers", "correct": false }
+        "A": { "text": "face / clean", "correct": true },
+        "B": { "text": "hair / long", "correct": false },
+        "C": { "text": "eyes / open", "correct": false },
+        "D": { "text": "nose / small", "correct": false },
+        "E": { "text": "mouth / wide", "correct": false }
       },
       "explanation": {
-        "text": "Speak (Berbicara): I speak English. Listen (Mendengarkan): Listen to the teacher.",
-        "topic": "Communication / Verbs",
-        "concept": "Communication Verbs",
-        "formula": "Speak to / Listen to",
-        "examples": [ "<b>Speak</b> clearly.", "<b>Listen</b> carefully." ]
+        "text": "Face (Wajah): She has a beautiful face. Clean (Bersih): The room is very clean.",
+        "topic": "Body Parts + Conditions",
+        "concept": "Noun and Adjective Collocation",
+        "formula": "Keep + Possessive + Noun + Adjective",
+        "examples": [ "My <b>face</b> is tired.", "Keep it <b>clean</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 48,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "I can ", "clickable": false },
-        { "id": "s2", "text": "write", "clickable": true, "isError": true, "correctAnswers": ["read"] },
-        { "id": "s3", "text": " a book without glasses, but I cannot ", "clickable": false },
-        { "id": "s4", "text": "read", "clickable": true, "isError": true, "correctAnswers": ["write"] },
-        { "id": "s5", "text": " my ", "clickable": false },
-        { "id": "s6", "text": "name", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/hair-brushing.jpg", "orientation": "portrait" },
+        "passage": "I use a tool to make the strands on my head neat.",
+        "question": "I ___ my ___ every morning."
+      },
+      "options": {
+        "A": { "text": "brush / hair", "correct": true },
+        "B": { "text": "wash / face", "correct": false },
+        "C": { "text": "cut / nails", "correct": false },
+        "D": { "text": "style / clothes", "correct": false },
+        "E": { "text": "dry / towel", "correct": false }
+      },
       "explanation": {
-        "text": "Read (Membaca): Read the sign. Write (Menulis): Write a letter.",
-        "topic": "Literacy / Verbs",
-        "concept": "Literacy Verbs",
-        "formula": "Read / Write + Noun",
-        "examples": [ "<b>Read</b> the text.", "<b>Write</b> the answer." ]
+        "text": "Brush (Menyisir): I brush my teeth. Hair (Rambut): My hair is black.",
+        "topic": "Hygiene + Body Parts",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Subject + Verb + Possessive + Noun",
+        "examples": [ "I <b>brush</b> daily.", "Long <b>hair</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -1118,45 +1218,50 @@
       "id": 49,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct rest verbs.",
-        "passage": "Our bodies need rest and activity.",
-        "question": "I ___ at 10 PM and ___ at 6 AM."
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/tooth-brushing.jpg", "orientation": "landscape" },
+        "passage": "I clean these white parts in my mouth to prevent cavities.",
+        "question": "I ___ my ___ twice a day."
       },
       "options": {
-        "A": { "text": "sleep / wake", "correct": true },
-        "B": { "text": "wake / sleep", "correct": false },
-        "C": { "text": "rest / work", "correct": false },
-        "D": { "text": "lie / stand", "correct": false },
-        "E": { "text": "close / open", "correct": false }
+        "A": { "text": "brush / teeth", "correct": true },
+        "B": { "text": "wash / hands", "correct": false },
+        "C": { "text": "clean / ears", "correct": false },
+        "D": { "text": "wash / face", "correct": false },
+        "E": { "text": "cut / nails", "correct": false }
       },
       "explanation": {
-        "text": "Sleep (Tidur): I sleep well. Wake (Bangun): Wake up early.",
-        "topic": "Rest / Verbs",
-        "concept": "Sleep Verbs",
-        "formula": "Sleep / Wake + up",
-        "examples": [ "Go to <b>sleep</b>.", "<b>Wake</b> up." ]
+        "text": "Brush (Menyikat): I brush my hair. Teeth (Gigi): My teeth are white.",
+        "topic": "Hygiene + Body Parts",
+        "concept": "Verb and Noun Collocation",
+        "formula": "Subject + Verb + Possessive + Noun",
+        "examples": [ "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
+  “examples”: [ "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 50,
-      "type": "correction",
-      "data": { "hint": "Click the incorrect parts and type the correct form." },
-      "multiErrorSegments": [
-        { "id": "s1", "text": "When she is happy, she ", "clickable": false },
-        { "id": "s2", "text": "cries", "clickable": true, "isError": true, "correctAnswers": ["smiles"] },
-        { "id": "s3", "text": ", but when she is sad, she ", "clickable": false },
-        { "id": "s4", "text": "smiles", "clickable": true, "isError": true, "correctAnswers": ["cries"] },
-        { "id": "s5", "text": " very ", "clickable": false },
-        { "id": "s6", "text": "loudly", "clickable": true, "isError": false },
-        { "id": "s7", "text": ".", "clickable": false }
-      ],
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/nose-smelling.jpg", "orientation": "square" },
+        "passage": "I use this facial feature to detect odors.",
+        "question": "I use my ___ to ___ the flowers."
+      },
+      "options": {
+        "A": { "text": "nose / smell", "correct": true },
+        "B": { "text": "eyes / see", "correct": false },
+        "C": { "text": "ears / hear", "correct": false },
+        "D": { "text": "mouth / taste", "correct": false },
+        "E": { "text": "hands / touch", "correct": false }
+      },
       "explanation": {
-        "text": "Smile (Tersenyum): She smiles at me. Cry (Menangis): The baby cries.",
-        "topic": "Expressions / Verbs",
-        "concept": "Facial Expression Verbs",
-        "formula": "Subject + Smile/Cry",
-        "examples": [ "<b>Smile</b> for the camera.", "Don't <b>cry</b>." ]
+        "text": "Nose (Hidung): My nose is small. Smell (Mencium): I can smell the dinner.",
+        "topic": "Body Parts + Actions",
+        "concept": "Noun and Verb Collocation",
+        "formula": "Use + Possessive + Noun + to + Verb",
+        "examples": [ "My <b>nose</b> is cold.", "I <b>smell</b> something." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     }
