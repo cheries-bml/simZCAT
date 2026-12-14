@@ -18,7 +18,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "image": { "url": "https://via.placeholder.com/400x200/fruits.jpg", "orientation": "landscape" },
         "passage": "I like eating healthy fruits every day.",
         "question": "I eat a red ___ and a yellow ___ for breakfast."
       },
@@ -65,7 +64,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/emotions.jpg", "orientation": "square" },
         "passage": "Winning the game makes us smile.",
         "question": "She is very ___ when she wins, but ___ when she loses."
       },
@@ -112,7 +110,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/movement.jpg", "orientation": "landscape" },
         "passage": "I need to exercise every day.",
         "question": "I ___ to the park and then I ___ back home."
       },
@@ -159,7 +156,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct animals.",
-        "image": { "url": "https://via.placeholder.com/400x200/pets.jpg", "orientation": "square" },
         "passage": "I love animals and I have two pets.",
         "question": "My ___ barks loudly, but my ___ meows softly."
       },
@@ -206,7 +202,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct clothing items.",
-        "image": { "url": "https://via.placeholder.com/400x200/clothes.jpg", "orientation": "portrait" },
         "passage": "I need to get dressed for work.",
         "question": "I wear a white ___ and black ___ to the office."
       },
@@ -253,7 +248,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct temperature adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/weather.jpg", "orientation": "landscape" },
         "passage": "The weather changes every season.",
         "question": "In summer it is ___, but in winter it is ___."
       },
@@ -300,7 +294,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct rooms.",
-        "image": { "url": "https://via.placeholder.com/400x200/house.jpg", "orientation": "square" },
         "passage": "My house has many different rooms.",
         "question": "I cook in the ___ and sleep in the ___."
       },
@@ -347,7 +340,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct drinks.",
-        "image": { "url": "https://via.placeholder.com/400x200/drinks.jpg", "orientation": "portrait" },
         "passage": "I need to stay hydrated every day.",
         "question": "I drink ___ when I am thirsty and ___ before bed."
       },
@@ -394,7 +386,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct appearance adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/flowers.jpg", "orientation": "landscape" },
         "passage": "Nature has many different things to see.",
         "question": "The rose is ___, but the dead tree is ___."
       },
@@ -441,7 +432,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct condition adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/cleaning.jpg", "orientation": "square" },
         "passage": "We must keep our house tidy.",
         "question": "After washing, the clothes are ___, but before washing, they are ___."
       },
@@ -488,7 +478,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct relationship nouns.",
-        "image": { "url": "https://via.placeholder.com/400x200/people.jpg", "orientation": "portrait" },
         "passage": "People have different types of relationships.",
         "question": "A ___ helps you, but an ___ fights against you."
       },
@@ -535,7 +524,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct staple foods.",
-        "image": { "url": "https://via.placeholder.com/400x200/food.jpg", "orientation": "landscape" },
         "passage": "Different cultures eat different staple foods.",
         "question": "In the West, people eat ___ with butter, but in Asia, they eat ___."
       },
@@ -582,7 +570,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct body parts.",
-        "image": { "url": "https://via.placeholder.com/400x200/face.jpg", "orientation": "square" },
         "passage": "We use our senses to experience the world.",
         "question": "I see with my ___ and hear with my ___."
       },
@@ -629,7 +616,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct action verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/hands.jpg", "orientation": "portrait" },
         "passage": "We use our hands to interact with objects.",
         "question": "I will ___ you a gift, and you can ___ it from me."
       },
@@ -676,7 +662,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct age/condition adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/watch.jpg", "orientation": "landscape" },
         "passage": "Things can be new or have existed for a long time.",
         "question": "I bought a ___ car, but my brother drives an ___ truck."
       },
@@ -723,7 +708,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct weather nouns.",
-        "image": { "url": "https://via.placeholder.com/400x200/rain.jpg", "orientation": "square" },
         "passage": "Water falls from the sky in different forms.",
         "question": "In the city it ___ a lot, but in the mountains it ___."
       },
@@ -770,7 +754,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct days of the week.",
-        "image": { "url": "https://via.placeholder.com/400x200/calendar.jpg", "orientation": "portrait" },
         "passage": "We have different schedules for different days.",
         "question": "___ is the first day of the work week, and ___ is the last day."
       },
@@ -817,7 +800,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct hot beverages.",
-        "image": { "url": "https://via.placeholder.com/400x200/cups.jpg", "orientation": "landscape" },
         "passage": "Many people drink hot beverages to wake up or relax.",
         "question": "I drink ___ to wake up, and my mom drinks ___ to relax."
       },
@@ -864,7 +846,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct taste adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/candy.jpg", "orientation": "square" },
         "passage": "Food has many different flavors.",
         "question": "Sugar is ___, but a lemon is very ___."
       },
@@ -911,7 +892,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct weight adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/weights.jpg", "orientation": "portrait" },
         "passage": "Objects have different masses.",
         "question": "A feather is very ___, but a rock is very ___."
       },
@@ -958,7 +938,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct moisture adjectives.",
-        "image": { "url": "https://via.placeholder.com/400x200/towel.jpg", "orientation": "landscape" },
         "passage": "Things can have water in them or not.",
         "question": "After the rain, the ground is ___, but after the sun, it is ___."
       },
@@ -1005,7 +984,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct force verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/door.jpg", "orientation": "square" },
         "passage": "We use force to move objects.",
         "question": "To open the door, I ___ it, and to close it, I ___ it."
       },
@@ -1052,7 +1030,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct process verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/flag.jpg", "orientation": "portrait" },
         "passage": "Every task has a beginning and an end.",
         "question": "We ___ the race at 9 AM and ___ it at noon."
       },
@@ -1099,7 +1076,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct communication verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/talking.jpg", "orientation": "landscape" },
         "passage": "We communicate using our mouths and ears.",
         "question": "I ___ to my friend, and my friend ___ to me."
       },
@@ -1146,7 +1122,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct rest verbs.",
-        "image": { "url": "https://via.placeholder.com/400x200/bed.jpg", "orientation": "square" },
         "passage": "Our bodies need rest and activity.",
         "question": "I ___ at 10 PM and ___ at 6 AM."
       },
