@@ -1,0 +1,1192 @@
+{
+  "meta": {
+    "title": "Common English Vocabulary",
+    "description": "A comprehensive test covering common English vocabulary pairs, combining multiple topics.",
+    "info": "This test evaluates basic to intermediate common vocabulary, including nouns, verbs, and adjectives, with Indonesian translations and examples.",
+    "author": "Qwen3.7",
+    "verified": true,
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct words to complete the sentence.",
+        "image": { "url": "https://via.placeholder.com/400x200/fruits.jpg", "orientation": "landscape" },
+        "passage": "I like eating healthy fruits every day.",
+        "question": "I eat a red ___ and a yellow ___ for breakfast."
+      },
+      "options": {
+        "A": { "text": "apple / banana", "correct": true },
+        "B": { "text": "banana / apple", "correct": false },
+        "C": { "text": "car / bus", "correct": false },
+        "D": { "text": "table / chair", "correct": false },
+        "E": { "text": "dog / cat", "correct": false }
+      },
+      "explanation": {
+        "text": "Apple (Apel): I eat a red apple. Banana (Pisang): The monkey eats a yellow banana.",
+        "topic": "Food / Fruits",
+        "concept": "Common Nouns",
+        "formula": "Adjective + Noun",
+        "examples": [ "I eat an <b>apple</b>.", "She likes a <b>banana</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 2,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He ", "clickable": false },
+        { "id": "s2", "text": "drive", "clickable": true, "isError": true, "correctAnswers": ["drives"] },
+        { "id": "s3", "text": " a red ", "clickable": false },
+        { "id": "s4", "text": "car", "clickable": true, "isError": true, "correctAnswers": ["cars"] },
+        { "id": "s5", "text": " and a big ", "clickable": false },
+        { "id": "s6", "text": "bus", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Car (Mobil): He drives a red car. Bus (Bus): We take a big bus to school.",
+        "topic": "Transportation",
+        "concept": "Vehicle Nouns & Subject-Verb Agreement",
+        "formula": "Subject + Verb(s) + Vehicle",
+        "examples": [ "My <b>car</b> is fast.", "The <b>bus</b> is late." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/emotions.jpg", "orientation": "square" },
+        "passage": "Winning the game makes us smile.",
+        "question": "She is very ___ when she wins, but ___ when she loses."
+      },
+      "options": {
+        "A": { "text": "happy / sad", "correct": true },
+        "B": { "text": "sad / happy", "correct": false },
+        "C": { "text": "big / small", "correct": false },
+        "D": { "text": "hot / cold", "correct": false },
+        "E": { "text": "fast / slow", "correct": false }
+      },
+      "explanation": {
+        "text": "Happy (Senang): I am happy today. Sad (Sedih): He is sad because he lost.",
+        "topic": "Emotions",
+        "concept": "Emotion Adjectives",
+        "formula": "Subject + be + Adjective",
+        "examples": [ "She is <b>happy</b>.", "He looks <b>sad</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 4,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The ", "clickable": false },
+        { "id": "s2", "text": "big", "clickable": true, "isError": true, "correctAnswers": ["small"] },
+        { "id": "s3", "text": " elephant is ", "clickable": false },
+        { "id": "s4", "text": "small", "clickable": true, "isError": true, "correctAnswers": ["big"] },
+        { "id": "s5", "text": " and the mouse is very ", "clickable": false },
+        { "id": "s6", "text": "tiny", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Big (Besar): The elephant is big. Small (Kecil): The mouse is small.",
+        "topic": "Size / Adjectives",
+        "concept": "Opposite Adjectives",
+        "formula": "Noun + be + Adjective",
+        "examples": [ "A <b>big</b> house.", "A <b>small</b> box." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/movement.jpg", "orientation": "landscape" },
+        "passage": "I need to exercise every day.",
+        "question": "I ___ to the park and then I ___ back home."
+      },
+      "options": {
+        "A": { "text": "run / walk", "correct": true },
+        "B": { "text": "walk / run", "correct": false },
+        "C": { "text": "eat / drink", "correct": false },
+        "D": { "text": "sleep / wake", "correct": false },
+        "E": { "text": "read / write", "correct": false }
+      },
+      "explanation": {
+        "text": "Run (Berlari): I run very fast. Walk (Berjalan): I walk to school slowly.",
+        "topic": "Movement / Verbs",
+        "concept": "Action Verbs",
+        "formula": "Subject + Verb",
+        "examples": [ "They <b>run</b> daily.", "We <b>walk</b> together." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 6,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I sit on a ", "clickable": false },
+        { "id": "s2", "text": "table", "clickable": true, "isError": true, "correctAnswers": ["chair"] },
+        { "id": "s3", "text": " and put my book on the ", "clickable": false },
+        { "id": "s4", "text": "chair", "clickable": true, "isError": true, "correctAnswers": ["table"] },
+        { "id": "s5", "text": " in the ", "clickable": false },
+        { "id": "s6", "text": "room", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Table (Meja): The book is on the table. Chair (Kursi): I sit on the chair.",
+        "topic": "Furniture",
+        "concept": "Furniture Nouns",
+        "formula": "Preposition + Furniture",
+        "examples": [ "On the <b>table</b>.", "In the <b>chair</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct animals.",
+        "image": { "url": "https://via.placeholder.com/400x200/pets.jpg", "orientation": "square" },
+        "passage": "I love animals and I have two pets.",
+        "question": "My ___ barks loudly, but my ___ meows softly."
+      },
+      "options": {
+        "A": { "text": "dog / cat", "correct": true },
+        "B": { "text": "cat / dog", "correct": false },
+        "C": { "text": "bird / fish", "correct": false },
+        "D": { "text": "cow / pig", "correct": false },
+        "E": { "text": "lion / tiger", "correct": false }
+      },
+      "explanation": {
+        "text": "Dog (Anjing): The dog barks. Cat (Kucing): The cat meows.",
+        "topic": "Animals / Pets",
+        "concept": "Pet Nouns",
+        "formula": "Animal + Verb",
+        "examples": [ "The <b>dog</b> runs.", "The <b>cat</b> sleeps." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 8,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The sky is ", "clickable": false },
+        { "id": "s2", "text": "red", "clickable": true, "isError": true, "correctAnswers": ["blue"] },
+        { "id": "s3", "text": " and the ocean is ", "clickable": false },
+        { "id": "s4", "text": "blue", "clickable": true, "isError": true, "correctAnswers": ["red"] },
+        { "id": "s5", "text": " at ", "clickable": false },
+        { "id": "s6", "text": "sunset", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Red (Merah): The apple is red. Blue (Biru): The sky is blue.",
+        "topic": "Colors",
+        "concept": "Color Adjectives",
+        "formula": "Noun + be + Color",
+        "examples": [ "A <b>red</b> car.", "A <b>blue</b> shirt." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct clothing items.",
+        "image": { "url": "https://via.placeholder.com/400x200/clothes.jpg", "orientation": "portrait" },
+        "passage": "I need to get dressed for work.",
+        "question": "I wear a white ___ and black ___ to the office."
+      },
+      "options": {
+        "A": { "text": "shirt / pants", "correct": true },
+        "B": { "text": "pants / shirt", "correct": false },
+        "C": { "text": "shoes / socks", "correct": false },
+        "D": { "text": "hat / coat", "correct": false },
+        "E": { "text": "dress / skirt", "correct": false }
+      },
+      "explanation": {
+        "text": "Shirt (Kemeja): I wear a shirt. Pants (Celana): He wears black pants.",
+        "topic": "Clothing",
+        "concept": "Clothing Nouns",
+        "formula": "Wear + Clothing",
+        "examples": [ "A clean <b>shirt</b>.", "Long <b>pants</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 10,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I wake up in the ", "clickable": false },
+        { "id": "s2", "text": "night", "clickable": true, "isError": true, "correctAnswers": ["morning"] },
+        { "id": "s3", "text": " and sleep at ", "clickable": false },
+        { "id": "s4", "text": "morning", "clickable": true, "isError": true, "correctAnswers": ["night"] },
+        { "id": "s5", "text": " every ", "clickable": false },
+        { "id": "s6", "text": "day", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Morning (Pagi): I drink coffee in the morning. Night (Malam): I sleep at night.",
+        "topic": "Time",
+        "concept": "Time Nouns",
+        "formula": "In the / At + Time",
+        "examples": [ "In the <b>morning</b>.", "At <b>night</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct temperature adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/weather.jpg", "orientation": "landscape" },
+        "passage": "The weather changes every season.",
+        "question": "In summer it is ___, but in winter it is ___."
+      },
+      "options": {
+        "A": { "text": "hot / cold", "correct": true },
+        "B": { "text": "cold / hot", "correct": false },
+        "C": { "text": "wet / dry", "correct": false },
+        "D": { "text": "loud / quiet", "correct": false },
+        "E": { "text": "hard / soft", "correct": false }
+      },
+      "explanation": {
+        "text": "Hot (Panas): The sun is hot. Cold (Dingin): The ice is cold.",
+        "topic": "Weather / Temperature",
+        "concept": "Temperature Adjectives",
+        "formula": "It is + Temperature",
+        "examples": [ "The tea is <b>hot</b>.", "The water is <b>cold</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 12,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I read a ", "clickable": false },
+        { "id": "s2", "text": "pen", "clickable": true, "isError": true, "correctAnswers": ["book"] },
+        { "id": "s3", "text": " and write with a ", "clickable": false },
+        { "id": "s4", "text": "book", "clickable": true, "isError": true, "correctAnswers": ["pen"] },
+        { "id": "s5", "text": " in ", "clickable": false },
+        { "id": "s6", "text": "class", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Book (Buku): I read a book. Pen (Pena): I write with a pen.",
+        "topic": "Stationery / School",
+        "concept": "School Nouns",
+        "formula": "Verb + Stationery",
+        "examples": [ "Open your <b>book</b>.", "Use a <b>pen</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct rooms.",
+        "image": { "url": "https://via.placeholder.com/400x200/house.jpg", "orientation": "square" },
+        "passage": "My house has many different rooms.",
+        "question": "I cook in the ___ and sleep in the ___."
+      },
+      "options": {
+        "A": { "text": "kitchen / bedroom", "correct": true },
+        "B": { "text": "bedroom / kitchen", "correct": false },
+        "C": { "text": "bathroom / living room", "correct": false },
+        "D": { "text": "garage / attic", "correct": false },
+        "E": { "text": "garden / roof", "correct": false }
+      },
+      "explanation": {
+        "text": "Kitchen (Dapur): We cook in the kitchen. Bedroom (Kamar tidur): I sleep in the bedroom.",
+        "topic": "Rooms / House",
+        "concept": "Room Nouns",
+        "formula": "In the + Room",
+        "examples": [ "The <b>kitchen</b> is clean.", "My <b>bedroom</b> is small." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 14,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The ", "clickable": false },
+        { "id": "s2", "text": "teacher", "clickable": true, "isError": true, "correctAnswers": ["doctor"] },
+        { "id": "s3", "text": " works at the hospital and the ", "clickable": false },
+        { "id": "s4", "text": "doctor", "clickable": true, "isError": true, "correctAnswers": ["teacher"] },
+        { "id": "s5", "text": " works at the ", "clickable": false },
+        { "id": "s6", "text": "school", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Doctor (Dokter): The doctor helps sick people. Teacher (Guru): The teacher helps students.",
+        "topic": "Professions / Jobs",
+        "concept": "Job Nouns",
+        "formula": "The + Job + works at",
+        "examples": [ "See a <b>doctor</b>.", "Listen to the <b>teacher</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct drinks.",
+        "image": { "url": "https://via.placeholder.com/400x200/drinks.jpg", "orientation": "portrait" },
+        "passage": "I need to stay hydrated every day.",
+        "question": "I drink ___ when I am thirsty and ___ before bed."
+      },
+      "options": {
+        "A": { "text": "water / milk", "correct": true },
+        "B": { "text": "milk / water", "correct": false },
+        "C": { "text": "juice / soda", "correct": false },
+        "D": { "text": "coffee / tea", "correct": false },
+        "E": { "text": "wine / beer", "correct": false }
+      },
+      "explanation": {
+        "text": "Water (Air): Drink water daily. Milk (Susu): Children drink milk.",
+        "topic": "Drinks / Beverages",
+        "concept": "Beverage Nouns",
+        "formula": "Drink + Beverage",
+        "examples": [ "Cold <b>water</b>.", "Warm <b>milk</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 16,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The rabbit is very ", "clickable": false },
+        { "id": "s2", "text": "slow", "clickable": true, "isError": true, "correctAnswers": ["fast"] },
+        { "id": "s3", "text": " but the turtle is ", "clickable": false },
+        { "id": "s4", "text": "fast", "clickable": true, "isError": true, "correctAnswers": ["slow"] },
+        { "id": "s5", "text": " in the ", "clickable": false },
+        { "id": "s6", "text": "race", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Fast (Cepat): The car is fast. Slow (Lambat): The turtle is slow.",
+        "topic": "Speed / Adjectives",
+        "concept": "Speed Adjectives",
+        "formula": "Noun + be + Speed",
+        "examples": [ "A <b>fast</b> runner.", "A <b>slow</b> walker." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct appearance adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/flowers.jpg", "orientation": "landscape" },
+        "passage": "Nature has many different things to see.",
+        "question": "The rose is ___, but the dead tree is ___."
+      },
+      "options": {
+        "A": { "text": "beautiful / ugly", "correct": true },
+        "B": { "text": "ugly / beautiful", "correct": false },
+        "C": { "text": "tall / short", "correct": false },
+        "D": { "text": "new / old", "correct": false },
+        "E": { "text": "clean / dirty", "correct": false }
+      },
+      "explanation": {
+        "text": "Beautiful (Cantik/Indah): The flower is beautiful. Ugly (Jelek): The monster is ugly.",
+        "topic": "Appearance / Adjectives",
+        "concept": "Appearance Adjectives",
+        "formula": "Noun + be + Appearance",
+        "examples": [ "A <b>beautiful</b> view.", "An <b>ugly</b> bug." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 18,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The gold ring is ", "clickable": false },
+        { "id": "s2", "text": "cheap", "clickable": true, "isError": true, "correctAnswers": ["expensive"] },
+        { "id": "s3", "text": " and the plastic toy is ", "clickable": false },
+        { "id": "s4", "text": "expensive", "clickable": true, "isError": true, "correctAnswers": ["cheap"] },
+        { "id": "s5", "text": " at the ", "clickable": false },
+        { "id": "s6", "text": "store", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Expensive (Mahal): The car is expensive. Cheap (Murah): The pen is cheap.",
+        "topic": "Cost / Adjectives",
+        "concept": "Price Adjectives",
+        "formula": "Noun + be + Price",
+        "examples": [ "An <b>expensive</b> watch.", "A <b>cheap</b> shirt." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct condition adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/cleaning.jpg", "orientation": "square" },
+        "passage": "We must keep our house tidy.",
+        "question": "After washing, the clothes are ___, but before washing, they are ___."
+      },
+      "options": {
+        "A": { "text": "clean / dirty", "correct": true },
+        "B": { "text": "dirty / clean", "correct": false },
+        "C": { "text": "wet / dry", "correct": false },
+        "D": { "text": "full / empty", "correct": false },
+        "E": { "text": "hard / soft", "correct": false }
+      },
+      "explanation": {
+        "text": "Clean (Bersih): The room is clean. Dirty (Kotor): The shoes are dirty.",
+        "topic": "Condition / Adjectives",
+        "concept": "Cleanliness Adjectives",
+        "formula": "Noun + be + Condition",
+        "examples": [ "Wash the <b>dirty</b> plate.", "Keep it <b>clean</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 20,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The music is too ", "clickable": false },
+        { "id": "s2", "text": "quiet", "clickable": true, "isError": true, "correctAnswers": ["loud"] },
+        { "id": "s3", "text": " so I cannot hear, but the library is very ", "clickable": false },
+        { "id": "s4", "text": "loud", "clickable": true, "isError": true, "correctAnswers": ["quiet"] },
+        { "id": "s5", "text": " for ", "clickable": false },
+        { "id": "s6", "text": "reading", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Loud (Keras/Bising): The drum is loud. Quiet (Sepi/Tenang): The library is quiet.",
+        "topic": "Sound / Adjectives",
+        "concept": "Volume Adjectives",
+        "formula": "Noun + be + Volume",
+        "examples": [ "A <b>loud</b> noise.", "A <b>quiet</b> place." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct relationship nouns.",
+        "image": { "url": "https://via.placeholder.com/400x200/people.jpg", "orientation": "portrait" },
+        "passage": "People have different types of relationships.",
+        "question": "A ___ helps you, but an ___ fights against you."
+      },
+      "options": {
+        "A": { "text": "friend / enemy", "correct": true },
+        "B": { "text": "enemy / friend", "correct": false },
+        "C": { "text": "teacher / student", "correct": false },
+        "D": { "text": "mother / father", "correct": false },
+        "E": { "text": "brother / sister", "correct": false }
+      },
+      "explanation": {
+        "text": "Friend (Teman): My friend plays with me. Enemy (Musuh): The hero fights the enemy.",
+        "topic": "Relationships",
+        "concept": "Relationship Nouns",
+        "formula": "A / An + Relationship",
+        "examples": [ "A good <b>friend</b>.", "A bad <b>enemy</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 22,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The ", "clickable": false },
+        { "id": "s2", "text": "moon", "clickable": true, "isError": true, "correctAnswers": ["sun"] },
+        { "id": "s3", "text": " shines during the day and the ", "clickable": false },
+        { "id": "s4", "text": "sun", "clickable": true, "isError": true, "correctAnswers": ["moon"] },
+        { "id": "s5", "text": " shines at ", "clickable": false },
+        { "id": "s6", "text": "night", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Sun (Matahari): The sun is hot. Moon (Bulan): The moon is bright at night.",
+        "topic": "Nature / Space",
+        "concept": "Celestial Nouns",
+        "formula": "The + Celestial Noun",
+        "examples": [ "Look at the <b>sun</b>.", "See the <b>moon</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct staple foods.",
+        "image": { "url": "https://via.placeholder.com/400x200/food.jpg", "orientation": "landscape" },
+        "passage": "Different cultures eat different staple foods.",
+        "question": "In the West, people eat ___ with butter, but in Asia, they eat ___."
+      },
+      "options": {
+        "A": { "text": "bread / rice", "correct": true },
+        "B": { "text": "rice / bread", "correct": false },
+        "C": { "text": "meat / fish", "correct": false },
+        "D": { "text": "pasta / noodles", "correct": false },
+        "E": { "text": "potato / corn", "correct": false }
+      },
+      "explanation": {
+        "text": "Bread (Roti): I eat bread for breakfast. Rice (Nasi): We eat rice with chicken.",
+        "topic": "Food / Staples",
+        "concept": "Staple Food Nouns",
+        "formula": "Eat + Staple",
+        "examples": [ "Fresh <b>bread</b>.", "White <b>rice</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 24,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I wear ", "clickable": false },
+        { "id": "s2", "text": "socks", "clickable": true, "isError": true, "correctAnswers": ["shoes"] },
+        { "id": "s3", "text": " on my feet outside and ", "clickable": false },
+        { "id": "s4", "text": "shoes", "clickable": true, "isError": true, "correctAnswers": ["socks"] },
+        { "id": "s5", "text": " inside the ", "clickable": false },
+        { "id": "s6", "text": "house", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Shoes (Sepatu): Wear shoes outside. Socks (Kaus kaki): Wear socks inside.",
+        "topic": "Footwear / Clothing",
+        "concept": "Footwear Nouns",
+        "formula": "Wear + Footwear",
+        "examples": [ "Tie your <b>shoes</b>.", "Put on <b>socks</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct body parts.",
+        "image": { "url": "https://via.placeholder.com/400x200/face.jpg", "orientation": "square" },
+        "passage": "We use our senses to experience the world.",
+        "question": "I see with my ___ and hear with my ___."
+      },
+      "options": {
+        "A": { "text": "eyes / ears", "correct": true },
+        "B": { "text": "ears / eyes", "correct": false },
+        "C": { "text": "nose / mouth", "correct": false },
+        "D": { "text": "hands / feet", "correct": false },
+        "E": { "text": "head / shoulders", "correct": false }
+      },
+      "explanation": {
+        "text": "Eyes (Mata): I have brown eyes. Ears (Telinga): I hear with my ears.",
+        "topic": "Body Parts",
+        "concept": "Sense Organ Nouns",
+        "formula": "My + Body Part",
+        "examples": [ "Blue <b>eyes</b>.", "Clean your <b>ears</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 26,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "Please ", "clickable": false },
+        { "id": "s2", "text": "close", "clickable": true, "isError": true, "correctAnswers": ["open"] },
+        { "id": "s3", "text": " the door to let air in, and ", "clickable": false },
+        { "id": "s4", "text": "open", "clickable": true, "isError": true, "correctAnswers": ["close"] },
+        { "id": "s5", "text": " the window when it ", "clickable": false },
+        { "id": "s6", "text": "rains", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Open (Buka): Open the door. Close (Tutup): Close the window.",
+        "topic": "Actions / Verbs",
+        "concept": "Opposite Action Verbs",
+        "formula": "Verb + Noun",
+        "examples": [ "<b>Open</b> the box.", "<b>Close</b> the gate." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct action verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/hands.jpg", "orientation": "portrait" },
+        "passage": "We use our hands to interact with objects.",
+        "question": "I will ___ you a gift, and you can ___ it from me."
+      },
+      "options": {
+        "A": { "text": "give / take", "correct": true },
+        "B": { "text": "take / give", "correct": false },
+        "C": { "text": "push / pull", "correct": false },
+        "D": { "text": "buy / sell", "correct": false },
+        "E": { "text": "win / lose", "correct": false }
+      },
+      "explanation": {
+        "text": "Give (Memberi): Give me the book. Take (Mengambil): Take your time.",
+        "topic": "Actions / Verbs",
+        "concept": "Transfer Verbs",
+        "formula": "Verb + Object",
+        "examples": [ "<b>Give</b> it to me.", "<b>Take</b> the pen." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 28,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The giraffe is very ", "clickable": false },
+        { "id": "s2", "text": "short", "clickable": true, "isError": true, "correctAnswers": ["tall"] },
+        { "id": "s3", "text": " and the mouse is very ", "clickable": false },
+        { "id": "s4", "text": "tall", "clickable": true, "isError": true, "correctAnswers": ["short"] },
+        { "id": "s5", "text": " in ", "clickable": false },
+        { "id": "s6", "text": "height", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Tall (Tinggi): He is tall. Short (Pendek): She is short.",
+        "topic": "Height / Adjectives",
+        "concept": "Height Adjectives",
+        "formula": "Noun + be + Height",
+        "examples": [ "A <b>tall</b> building.", "A <b>short</b> story." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct age/condition adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/watch.jpg", "orientation": "landscape" },
+        "passage": "Things can be new or have existed for a long time.",
+        "question": "I bought a ___ car, but my brother drives an ___ truck."
+      },
+      "options": {
+        "A": { "text": "new / old", "correct": true },
+        "B": { "text": "old / new", "correct": false },
+        "C": { "text": "hard / soft", "correct": false },
+        "D": { "text": "light / heavy", "correct": false },
+        "E": { "text": "sharp / dull", "correct": false }
+      },
+      "explanation": {
+        "text": "New (Baru): This is a new phone. Old (Lama/Tua): That is an old house.",
+        "topic": "Age / Adjectives",
+        "concept": "Age Adjectives",
+        "formula": "Noun + be + Age",
+        "examples": [ "A <b>new</b> idea.", "An <b>old</b> friend." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 30,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I want to ", "clickable": false },
+        { "id": "s2", "text": "sell", "clickable": true, "isError": true, "correctAnswers": ["buy"] },
+        { "id": "s3", "text": " a new phone at the store, and they ", "clickable": false },
+        { "id": "s4", "text": "buy", "clickable": true, "isError": true, "correctAnswers": ["sell"] },
+        { "id": "s5", "text": " it to ", "clickable": false },
+        { "id": "s6", "text": "me", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Buy (Membeli): I buy food. Sell (Menjual): They sell clothes.",
+        "topic": "Commerce / Verbs",
+        "concept": "Trade Verbs",
+        "formula": "Verb + Object",
+        "examples": [ "<b>Buy</b> a ticket.", "<b>Sell</b> the car." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct weather nouns.",
+        "image": { "url": "https://via.placeholder.com/400x200/rain.jpg", "orientation": "square" },
+        "passage": "Water falls from the sky in different forms.",
+        "question": "In the city it ___ a lot, but in the mountains it ___."
+      },
+      "options": {
+        "A": { "text": "rains / snows", "correct": true },
+        "B": { "text": "snows / rains", "correct": false },
+        "C": { "text": "shines / blows", "correct": false },
+        "D": { "text": "freezes / melts", "correct": false },
+        "E": { "text": "thunders / lightnings", "correct": false }
+      },
+      "explanation": {
+        "text": "Rain (Hujan): It rains today. Snow (Salju): It snows in winter.",
+        "topic": "Weather",
+        "concept": "Weather Nouns/Verbs",
+        "formula": "It + Weather Verb",
+        "examples": [ "Heavy <b>rain</b>.", "White <b>snow</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 32,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "Flowers bloom in ", "clickable": false },
+        { "id": "s2", "text": "winter", "clickable": true, "isError": true, "correctAnswers": ["spring"] },
+        { "id": "s3", "text": " and leaves fall in ", "clickable": false },
+        { "id": "s4", "text": "spring", "clickable": true, "isError": true, "correctAnswers": ["winter"] },
+        { "id": "s5", "text": " every ", "clickable": false },
+        { "id": "s6", "text": "year", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Spring (Musim semi): Flowers grow in spring. Winter (Musim dingin): It is cold in winter.",
+        "topic": "Seasons",
+        "concept": "Season Nouns",
+        "formula": "In + Season",
+        "examples": [ "In the <b>spring</b>.", "In the <b>winter</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct days of the week.",
+        "image": { "url": "https://via.placeholder.com/400x200/calendar.jpg", "orientation": "portrait" },
+        "passage": "We have different schedules for different days.",
+        "question": "___ is the first day of the work week, and ___ is the last day."
+      },
+      "options": {
+        "A": { "text": "Monday / Friday", "correct": true },
+        "B": { "text": "Friday / Monday", "correct": false },
+        "C": { "text": "Sunday / Saturday", "correct": false },
+        "D": { "text": "Tuesday / Thursday", "correct": false },
+        "E": { "text": "Wednesday / Wednesday", "correct": false }
+      },
+      "explanation": {
+        "text": "Monday (Senin): Monday is the start. Friday (Jumat): Friday is the end of the work week.",
+        "topic": "Days / Time",
+        "concept": "Day Nouns",
+        "formula": "On + Day",
+        "examples": [ "On <b>Monday</b>.", "On <b>Friday</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 34,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The year starts in ", "clickable": false },
+        { "id": "s2", "text": "December", "clickable": true, "isError": true, "correctAnswers": ["January"] },
+        { "id": "s3", "text": " and ends in ", "clickable": false },
+        { "id": "s4", "text": "January", "clickable": true, "isError": true, "correctAnswers": ["December"] },
+        { "id": "s5", "text": " every ", "clickable": false },
+        { "id": "s6", "text": "year", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "January (Januari): January is the first month. December (Desember): December is the last month.",
+        "topic": "Months / Time",
+        "concept": "Month Nouns",
+        "formula": "In + Month",
+        "examples": [ "In <b>January</b>.", "In <b>December</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct hot beverages.",
+        "image": { "url": "https://via.placeholder.com/400x200/cups.jpg", "orientation": "landscape" },
+        "passage": "Many people drink hot beverages to wake up or relax.",
+        "question": "I drink ___ to wake up, and my mom drinks ___ to relax."
+      },
+      "options": {
+        "A": { "text": "coffee / tea", "correct": true },
+        "B": { "text": "tea / coffee", "correct": false },
+        "C": { "text": "milk / water", "correct": false },
+        "D": { "text": "juice / soda", "correct": false },
+        "E": { "text": "wine / beer", "correct": false }
+      },
+      "explanation": {
+        "text": "Coffee (Kopi): I drink coffee. Tea (Teh): She drinks tea.",
+        "topic": "Beverages",
+        "concept": "Hot Drink Nouns",
+        "formula": "Drink + Hot Beverage",
+        "examples": [ "Black <b>coffee</b>.", "Green <b>tea</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 36,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I eat ", "clickable": false },
+        { "id": "s2", "text": "fish", "clickable": true, "isError": true, "correctAnswers": ["chicken"] },
+        { "id": "s3", "text": " with rice, but my cat eats ", "clickable": false },
+        { "id": "s4", "text": "chicken", "clickable": true, "isError": true, "correctAnswers": ["fish"] },
+        { "id": "s5", "text": " every ", "clickable": false },
+        { "id": "s6", "text": "day", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Chicken (Ayam): I like fried chicken. Fish (Ikan): The fish is fresh.",
+        "topic": "Meat / Food",
+        "concept": "Meat Nouns",
+        "formula": "Eat + Meat",
+        "examples": [ "Roast <b>chicken</b>.", "Baked <b>fish</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct taste adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/candy.jpg", "orientation": "square" },
+        "passage": "Food has many different flavors.",
+        "question": "Sugar is ___, but a lemon is very ___."
+      },
+      "options": {
+        "A": { "text": "sweet / sour", "correct": true },
+        "B": { "text": "sour / sweet", "correct": false },
+        "C": { "text": "salty / bitter", "correct": false },
+        "D": { "text": "hard / soft", "correct": false },
+        "E": { "text": "hot / cold", "correct": false }
+      },
+      "explanation": {
+        "text": "Sweet (Manis): The cake is sweet. Sour (Asam): The lemon is sour.",
+        "topic": "Taste / Adjectives",
+        "concept": "Flavor Adjectives",
+        "formula": "Noun + be + Taste",
+        "examples": [ "A <b>sweet</b> apple.", "A <b>sour</b> lemon." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 38,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The rock is very ", "clickable": false },
+        { "id": "s2", "text": "soft", "clickable": true, "isError": true, "correctAnswers": ["hard"] },
+        { "id": "s3", "text": " and the pillow is very ", "clickable": false },
+        { "id": "s4", "text": "hard", "clickable": true, "isError": true, "correctAnswers": ["soft"] },
+        { "id": "s5", "text": " to the ", "clickable": false },
+        { "id": "s6", "text": "touch", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Hard (Keras): The stone is hard. Soft (Lembut): The bed is soft.",
+        "topic": "Texture / Adjectives",
+        "concept": "Texture Adjectives",
+        "formula": "Noun + be + Texture",
+        "examples": [ "A <b>hard</b> surface.", "A <b>soft</b> blanket." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct weight adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/weights.jpg", "orientation": "portrait" },
+        "passage": "Objects have different masses.",
+        "question": "A feather is very ___, but a rock is very ___."
+      },
+      "options": {
+        "A": { "text": "light / heavy", "correct": true },
+        "B": { "text": "heavy / light", "correct": false },
+        "C": { "text": "big / small", "correct": false },
+        "D": { "text": "thick / thin", "correct": false },
+        "E": { "text": "wide / narrow", "correct": false }
+      },
+      "explanation": {
+        "text": "Light (Ringan): The box is light. Heavy (Berat): The bag is heavy.",
+        "topic": "Weight / Adjectives",
+        "concept": "Weight Adjectives",
+        "formula": "Noun + be + Weight",
+        "examples": [ "A <b>light</b> load.", "A <b>heavy</b> box." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 40,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The knife is very ", "clickable": false },
+        { "id": "s2", "text": "dull", "clickable": true, "isError": true, "correctAnswers": ["sharp"] },
+        { "id": "s3", "text": " to cut meat, but the spoon is ", "clickable": false },
+        { "id": "s4", "text": "sharp", "clickable": true, "isError": true, "correctAnswers": ["dull"] },
+        { "id": "s5", "text": " and safe for ", "clickable": false },
+        { "id": "s6", "text": "soup", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Sharp (Tajam): The knife is sharp. Dull (Tumpul): The blade is dull.",
+        "topic": "Edge / Adjectives",
+        "concept": "Sharpness Adjectives",
+        "formula": "Noun + be + Edge",
+        "examples": [ "A <b>sharp</b> pencil.", "A <b>dull</b> edge." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct moisture adjectives.",
+        "image": { "url": "https://via.placeholder.com/400x200/towel.jpg", "orientation": "landscape" },
+        "passage": "Things can have water in them or not.",
+        "question": "After the rain, the ground is ___, but after the sun, it is ___."
+      },
+      "options": {
+        "A": { "text": "wet / dry", "correct": true },
+        "B": { "text": "dry / wet", "correct": false },
+        "C": { "text": "hot / cold", "correct": false },
+        "D": { "text": "clean / dirty", "correct": false },
+        "E": { "text": "full / empty", "correct": false }
+      },
+      "explanation": {
+        "text": "Wet (Basah): The towel is wet. Dry (Kering): The clothes are dry.",
+        "topic": "Moisture / Adjectives",
+        "concept": "Moisture Adjectives",
+        "formula": "Noun + be + Moisture",
+        "examples": [ "A <b>wet</b> floor.", "A <b>dry</b> cloth." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 42,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The glass is ", "clickable": false },
+        { "id": "s2", "text": "empty", "clickable": true, "isError": true, "correctAnswers": ["full"] },
+        { "id": "s3", "text": " of water, but the bottle is ", "clickable": false },
+        { "id": "s4", "text": "full", "clickable": true, "isError": true, "correctAnswers": ["empty"] },
+        { "id": "s5", "text": " of ", "clickable": false },
+        { "id": "s6", "text": "air", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Full (Penuh): The cup is full. Empty (Kosong): The box is empty.",
+        "topic": "Capacity / Adjectives",
+        "concept": "Capacity Adjectives",
+        "formula": "Noun + be + Capacity",
+        "examples": [ "A <b>full</b> tank.", "An <b>empty</b> room." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct force verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/door.jpg", "orientation": "square" },
+        "passage": "We use force to move objects.",
+        "question": "To open the door, I ___ it, and to close it, I ___ it."
+      },
+      "options": {
+        "A": { "text": "push / pull", "correct": true },
+        "B": { "text": "pull / push", "correct": false },
+        "C": { "text": "lift / drop", "correct": false },
+        "D": { "text": "throw / catch", "correct": false },
+        "E": { "text": "hit / kick", "correct": false }
+      },
+      "explanation": {
+        "text": "Push (Mendorong): Push the button. Pull (Menarik): Pull the rope.",
+        "topic": "Force / Verbs",
+        "concept": "Force Verbs",
+        "formula": "Verb + Object",
+        "examples": [ "<b>Push</b> the cart.", "<b>Pull</b> the handle." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 44,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "If you ", "clickable": false },
+        { "id": "s2", "text": "lose", "clickable": true, "isError": true, "correctAnswers": ["win"] },
+        { "id": "s3", "text": " the game, you get a trophy, but if you ", "clickable": false },
+        { "id": "s4", "text": "win", "clickable": true, "isError": true, "correctAnswers": ["lose"] },
+        { "id": "s5", "text": ", you go ", "clickable": false },
+        { "id": "s6", "text": "home", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Win (Menang): We win the match. Lose (Kalah): They lose the game.",
+        "topic": "Competition / Verbs",
+        "concept": "Result Verbs",
+        "formula": "Subject + Win/Lose",
+        "examples": [ "<b>Win</b> the prize.", "<b>Lose</b> the bet." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct process verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/flag.jpg", "orientation": "portrait" },
+        "passage": "Every task has a beginning and an end.",
+        "question": "We ___ the race at 9 AM and ___ it at noon."
+      },
+      "options": {
+        "A": { "text": "start / finish", "correct": true },
+        "B": { "text": "finish / start", "correct": false },
+        "C": { "text": "begin / end", "correct": false },
+        "D": { "text": "open / close", "correct": false },
+        "E": { "text": "first / last", "correct": false }
+      },
+      "explanation": {
+        "text": "Start (Mulai): Start the car. Finish (Selesai): Finish the homework.",
+        "topic": "Process / Verbs",
+        "concept": "Process Verbs",
+        "formula": "Verb + Noun",
+        "examples": [ "<b>Start</b> now.", "<b>Finish</b> later." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 46,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I always ", "clickable": false },
+        { "id": "s2", "text": "forget", "clickable": true, "isError": true, "correctAnswers": ["remember"] },
+        { "id": "s3", "text": " my password, but I never ", "clickable": false },
+        { "id": "s4", "text": "remember", "clickable": true, "isError": true, "correctAnswers": ["forget"] },
+        { "id": "s5", "text": " my ", "clickable": false },
+        { "id": "s6", "text": "name", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Remember (Mengingat): I remember you. Forget (Lupa): Don't forget me.",
+        "topic": "Memory / Verbs",
+        "concept": "Memory Verbs",
+        "formula": "Subject + Remember/Forget",
+        "examples": [ "<b>Remember</b> the rule.", "<b>Forget</b> the past." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct communication verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/talking.jpg", "orientation": "landscape" },
+        "passage": "We communicate using our mouths and ears.",
+        "question": "I ___ to my friend, and my friend ___ to me."
+      },
+      "options": {
+        "A": { "text": "speak / listens", "correct": true },
+        "B": { "text": "listens / speak", "correct": false },
+        "C": { "text": "hear / says", "correct": false },
+        "D": { "text": "talk / tells", "correct": false },
+        "E": { "text": "shout / whispers", "correct": false }
+      },
+      "explanation": {
+        "text": "Speak (Berbicara): I speak English. Listen (Mendengarkan): Listen to the teacher.",
+        "topic": "Communication / Verbs",
+        "concept": "Communication Verbs",
+        "formula": "Speak to / Listen to",
+        "examples": [ "<b>Speak</b> clearly.", "<b>Listen</b> carefully." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 48,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "I can ", "clickable": false },
+        { "id": "s2", "text": "write", "clickable": true, "isError": true, "correctAnswers": ["read"] },
+        { "id": "s3", "text": " a book without glasses, but I cannot ", "clickable": false },
+        { "id": "s4", "text": "read", "clickable": true, "isError": true, "correctAnswers": ["write"] },
+        { "id": "s5", "text": " my ", "clickable": false },
+        { "id": "s6", "text": "name", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Read (Membaca): Read the sign. Write (Menulis): Write a letter.",
+        "topic": "Literacy / Verbs",
+        "concept": "Literacy Verbs",
+        "formula": "Read / Write + Noun",
+        "examples": [ "<b>Read</b> the text.", "<b>Write</b> the answer." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct rest verbs.",
+        "image": { "url": "https://via.placeholder.com/400x200/bed.jpg", "orientation": "square" },
+        "passage": "Our bodies need rest and activity.",
+        "question": "I ___ at 10 PM and ___ at 6 AM."
+      },
+      "options": {
+        "A": { "text": "sleep / wake", "correct": true },
+        "B": { "text": "wake / sleep", "correct": false },
+        "C": { "text": "rest / work", "correct": false },
+        "D": { "text": "lie / stand", "correct": false },
+        "E": { "text": "close / open", "correct": false }
+      },
+      "explanation": {
+        "text": "Sleep (Tidur): I sleep well. Wake (Bangun): Wake up early.",
+        "topic": "Rest / Verbs",
+        "concept": "Sleep Verbs",
+        "formula": "Sleep / Wake + up",
+        "examples": [ "Go to <b>sleep</b>.", "<b>Wake</b> up." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 10, "normal": 20, "easy": 40 } }
+    },
+    {
+      "id": 50,
+      "type": "correction",
+      "data": { "hint": "Click the incorrect parts and type the correct form." },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "When she is happy, she ", "clickable": false },
+        { "id": "s2", "text": "cries", "clickable": true, "isError": true, "correctAnswers": ["smiles"] },
+        { "id": "s3", "text": ", but when she is sad, she ", "clickable": false },
+        { "id": "s4", "text": "smiles", "clickable": true, "isError": true, "correctAnswers": ["cries"] },
+        { "id": "s5", "text": " very ", "clickable": false },
+        { "id": "s6", "text": "loudly", "clickable": true, "isError": false },
+        { "id": "s7", "text": ".", "clickable": false }
+      ],
+      "explanation": {
+        "text": "Smile (Tersenyum): She smiles at me. Cry (Menangis): The baby cries.",
+        "topic": "Expressions / Verbs",
+        "concept": "Facial Expression Verbs",
+        "formula": "Subject + Smile/Cry",
+        "examples": [ "<b>Smile</b> for the camera.", "Don't <b>cry</b>." ]
+      },
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+    }
+  ]
+}
