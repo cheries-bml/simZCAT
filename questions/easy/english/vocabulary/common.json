@@ -6,6 +6,9 @@
     "author": "Qwen3.7",
     "verified": true,
     "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": true,
       "active": true
     }
   },
@@ -18,9 +21,9 @@
         "question": "I eat a ___ ___ for breakfast."
       },
       "options": {
-        "A": { "text": "red apple", "correct": true },
-        "B": { "text": "blue car", "correct": false },
-        "C": { "text": "green dog", "correct": false },
+        "A": { "text": "blue car", "correct": false },
+        "B": { "text": "green dog", "correct": false },
+        "C": { "text": "red apple", "correct": true },
         "D": { "text": "yellow book", "correct": false },
         "E": { "text": "black table", "correct": false }
       },
@@ -41,8 +44,8 @@
         "question": "When it ___, I use an ___."
       },
       "options": {
-        "A": { "text": "rains / umbrella", "correct": true },
-        "B": { "text": "snows / hat", "correct": false },
+        "A": { "text": "snows / hat", "correct": false },
+        "B": { "text": "rains / umbrella", "correct": true },
         "C": { "text": "shines / coat", "correct": false },
         "D": { "text": "blows / shoe", "correct": false },
         "E": { "text": "freezes / glove", "correct": false }
@@ -64,10 +67,10 @@
         "question": "The ___ likes to ___ at the mail carrier."
       },
       "options": {
-        "A": { "text": "dog / bark", "correct": true },
-        "B": { "text": "cat / meow", "correct": false },
-        "C": { "text": "bird / fly", "correct": false },
-        "D": { "text": "fish / swim", "correct": false },
+        "A": { "text": "cat / meow", "correct": false },
+        "B": { "text": "bird / fly", "correct": false },
+        "C": { "text": "fish / swim", "correct": false },
+        "D": { "text": "dog / bark", "correct": true },
         "E": { "text": "horse / run", "correct": false }
       },
       "explanation": {
@@ -110,11 +113,11 @@
         "question": "My father likes to ___ his ___ to the office."
       },
       "options": {
-        "A": { "text": "drive / car", "correct": true },
-        "B": { "text": "ride / bike", "correct": false },
-        "C": { "text": "fly / plane", "correct": false },
-        "D": { "text": "sail / boat", "correct": false },
-        "E": { "text": "walk / street", "correct": false }
+        "A": { "text": "ride / bike", "correct": false },
+        "B": { "text": "fly / plane", "correct": false },
+        "C": { "text": "sail / boat", "correct": false },
+        "D": { "text": "walk / street", "correct": false },
+        "E": { "text": "drive / car", "correct": true }
       },
       "explanation": {
         "text": "Drive (Mengemudi): He can drive very well. Car (Mobil): The car is fast and safe.",
@@ -133,8 +136,8 @@
         "question": "I am very ___, so I ___ at everyone."
       },
       "options": {
-        "A": { "text": "happy / smile", "correct": true },
-        "B": { "text": "sad / cry", "correct": false },
+        "A": { "text": "sad / cry", "correct": false },
+        "B": { "text": "happy / smile", "correct": true },
         "C": { "text": "angry / shout", "correct": false },
         "D": { "text": "tired / sleep", "correct": false },
         "E": { "text": "scared / run", "correct": false }
@@ -156,9 +159,9 @@
         "question": "The ___ works at the ___ every day."
       },
       "options": {
-        "A": { "text": "teacher / school", "correct": true },
-        "B": { "text": "doctor / hospital", "correct": false },
-        "C": { "text": "chef / restaurant", "correct": false },
+        "A": { "text": "doctor / hospital", "correct": false },
+        "B": { "text": "chef / restaurant", "correct": false },
+        "C": { "text": "teacher / school", "correct": true },
         "D": { "text": "farmer / field", "correct": false },
         "E": { "text": "pilot / airport", "correct": false }
       },
@@ -179,10 +182,10 @@
         "question": "I go to ___ in my ___ at 10 PM."
       },
       "options": {
-        "A": { "text": "sleep / bed", "correct": true },
-        "B": { "text": "wake / chair", "correct": false },
-        "C": { "text": "eat / table", "correct": false },
-        "D": { "text": "read / desk", "correct": false },
+        "A": { "text": "wake / chair", "correct": false },
+        "B": { "text": "eat / table", "correct": false },
+        "C": { "text": "read / desk", "correct": false },
+        "D": { "text": "sleep / bed", "correct": true },
         "E": { "text": "play / floor", "correct": false }
       },
       "explanation": {
@@ -225,11 +228,11 @@
         "question": "The ___ is very ___ in the summer."
       },
       "options": {
-        "A": { "text": "sun / hot", "correct": true },
-        "B": { "text": "moon / cold", "correct": false },
-        "C": { "text": "wind / fast", "correct": false },
-        "D": { "text": "rain / wet", "correct": false },
-        "E": { "text": "snow / white", "correct": false }
+        "A": { "text": "moon / cold", "correct": false },
+        "B": { "text": "wind / fast", "correct": false },
+        "C": { "text": "rain / wet", "correct": false },
+        "D": { "text": "snow / white", "correct": false },
+        "E": { "text": "sun / hot", "correct": true }
       },
       "explanation": {
         "text": "Sun (Matahari): The sun rises in the east. Hot (Panas): The weather is very hot today.",
@@ -248,8 +251,8 @@
         "question": "The ___ likes to drink ___."
       },
       "options": {
-        "A": { "text": "cat / milk", "correct": true },
-        "B": { "text": "dog / bone", "correct": false },
+        "A": { "text": "dog / bone", "correct": false },
+        "B": { "text": "cat / milk", "correct": true },
         "C": { "text": "bird / seed", "correct": false },
         "D": { "text": "fish / water", "correct": false },
         "E": { "text": "mouse / cheese", "correct": false }
@@ -271,9 +274,9 @@
         "question": "I put a ___ on my ___."
       },
       "options": {
-        "A": { "text": "shoe / foot", "correct": true },
-        "B": { "text": "hat / head", "correct": false },
-        "C": { "text": "glove / hand", "correct": false },
+        "A": { "text": "hat / head", "correct": false },
+        "B": { "text": "glove / hand", "correct": false },
+        "C": { "text": "shoe / foot", "correct": true },
         "D": { "text": "sock / leg", "correct": false },
         "E": { "text": "ring / finger", "correct": false }
       },
@@ -294,10 +297,10 @@
         "question": "The ___ can ___ high in the sky."
       },
       "options": {
-        "A": { "text": "bird / fly", "correct": true },
-        "B": { "text": "fish / swim", "correct": false },
-        "C": { "text": "dog / run", "correct": false },
-        "D": { "text": "cat / jump", "correct": false },
+        "A": { "text": "fish / swim", "correct": false },
+        "B": { "text": "dog / run", "correct": false },
+        "C": { "text": "cat / jump", "correct": false },
+        "D": { "text": "bird / fly", "correct": true },
         "E": { "text": "horse / gallop", "correct": false }
       },
       "explanation": {
@@ -340,11 +343,11 @@
         "question": "The ___ likes to ___ in the ocean."
       },
       "options": {
-        "A": { "text": "fish / swim", "correct": true },
-        "B": { "text": "bird / fly", "correct": false },
-        "C": { "text": "dog / bark", "correct": false },
-        "D": { "text": "cat / sleep", "correct": false },
-        "E": { "text": "frog / jump", "correct": false }
+        "A": { "text": "bird / fly", "correct": false },
+        "B": { "text": "dog / bark", "correct": false },
+        "C": { "text": "cat / sleep", "correct": false },
+        "D": { "text": "frog / jump", "correct": false },
+        "E": { "text": "fish / swim", "correct": true }
       },
       "explanation": {
         "text": "Fish (Ikan): The fish is small. Swim (Berenang): Fish swim in the water.",
@@ -363,8 +366,8 @@
         "question": "I like to ___ fresh ___ for breakfast."
       },
       "options": {
-        "A": { "text": "eat / bread", "correct": true },
-        "B": { "text": "drink / water", "correct": false },
+        "A": { "text": "drink / water", "correct": false },
+        "B": { "text": "eat / bread", "correct": true },
         "C": { "text": "buy / milk", "correct": false },
         "D": { "text": "cook / rice", "correct": false },
         "E": { "text": "make / cake", "correct": false }
@@ -386,9 +389,9 @@
         "question": "I use a ___ to ___ my name."
       },
       "options": {
-        "A": { "text": "pen / write", "correct": true },
-        "B": { "text": "brush / paint", "correct": false },
-        "C": { "text": "scissor / cut", "correct": false },
+        "A": { "text": "brush / paint", "correct": false },
+        "B": { "text": "scissor / cut", "correct": false },
+        "C": { "text": "pen / write", "correct": true },
         "D": { "text": "eraser / clean", "correct": false },
         "E": { "text": "ruler / measure", "correct": false }
       },
@@ -409,10 +412,10 @@
         "question": "Please ___ the ___ for me."
       },
       "options": {
-        "A": { "text": "open / door", "correct": true },
-        "B": { "text": "close / window", "correct": false },
-        "C": { "text": "lock / gate", "correct": false },
-        "D": { "text": "clean / floor", "correct": false },
+        "A": { "text": "close / window", "correct": false },
+        "B": { "text": "lock / gate", "correct": false },
+        "C": { "text": "clean / floor", "correct": false },
+        "D": { "text": "open / door", "correct": true },
         "E": { "text": "paint / wall", "correct": false }
       },
       "explanation": {
@@ -455,11 +458,11 @@
         "question": "I check the ___ to know the ___."
       },
       "options": {
-        "A": { "text": "clock / time", "correct": true },
-        "B": { "text": "watch / date", "correct": false },
-        "C": { "text": "calendar / day", "correct": false },
-        "D": { "text": "phone / number", "correct": false },
-        "E": { "text": "map / place", "correct": false }
+        "A": { "text": "watch / date", "correct": false },
+        "B": { "text": "calendar / day", "correct": false },
+        "C": { "text": "phone / number", "correct": false },
+        "D": { "text": "map / place", "correct": false },
+        "E": { "text": "clock / time", "correct": true }
       },
       "explanation": {
         "text": "Clock (Jam dinding): The clock is on the wall. Time (Waktu): What time is it now?",
@@ -478,8 +481,8 @@
         "question": "My ___ likes to ___ video games."
       },
       "options": {
-        "A": { "text": "brother / play", "correct": true },
-        "B": { "text": "sister / read", "correct": false },
+        "A": { "text": "sister / read", "correct": false },
+        "B": { "text": "brother / play", "correct": true },
         "C": { "text": "father / work", "correct": false },
         "D": { "text": "mother / cook", "correct": false },
         "E": { "text": "baby / sleep", "correct": false }
@@ -501,9 +504,9 @@
         "question": "My ___ can ___ very beautifully."
       },
       "options": {
-        "A": { "text": "sister / sing", "correct": true },
-        "B": { "text": "brother / dance", "correct": false },
-        "C": { "text": "friend / talk", "correct": false },
+        "A": { "text": "brother / dance", "correct": false },
+        "B": { "text": "friend / talk", "correct": false },
+        "C": { "text": "sister / sing", "correct": true },
         "D": { "text": "teacher / speak", "correct": false },
         "E": { "text": "doctor / heal", "correct": false }
       },
@@ -512,7 +515,7 @@
         "topic": "Family + Actions",
         "concept": "Noun and Verb Collocation",
         "formula": "My + Family Member + can + Verb",
-        "examples": [ "My <b>sister</b> is smart.", "She can <b>sing</b> well.","My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
+        "examples": [ "My <b>sister</b> is smart.", "She can <b>sing</b> well." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -524,10 +527,10 @@
         "question": "I like to ___ the ___ in the garden."
       },
       "options": {
-        "A": { "text": "smell / flower", "correct": true },
-        "B": { "text": "touch / leaf", "correct": false },
-        "C": { "text": "cut / grass", "correct": false },
-        "D": { "text": "water / plant", "correct": false },
+        "A": { "text": "touch / leaf", "correct": false },
+        "B": { "text": "cut / grass", "correct": false },
+        "C": { "text": "water / plant", "correct": false },
+        "D": { "text": "smell / flower", "correct": true },
         "E": { "text": "pick / fruit", "correct": false }
       },
       "explanation": {
@@ -570,11 +573,11 @@
         "question": "I can see a ___ in the ___."
       },
       "options": {
-        "A": { "text": "star / sky", "correct": true },
-        "B": { "text": "bird / tree", "correct": false },
-        "C": { "text": "fish / sea", "correct": false },
-        "D": { "text": "cloud / air", "correct": false },
-        "E": { "text": "plane / airport", "correct": false }
+        "A": { "text": "bird / tree", "correct": false },
+        "B": { "text": "fish / sea", "correct": false },
+        "C": { "text": "cloud / air", "correct": false },
+        "D": { "text": "plane / airport", "correct": false },
+        "E": { "text": "star / sky", "correct": true }
       },
       "explanation": {
         "text": "Star (Bintang): The star is twinkling. Sky (Langit): The sky is blue during the day.",
@@ -593,8 +596,8 @@
         "question": "We like to ___ the ___ on weekends."
       },
       "options": {
-        "A": { "text": "climb / mountain", "correct": true },
-        "B": { "text": "swim / river", "correct": false },
+        "A": { "text": "swim / river", "correct": false },
+        "B": { "text": "climb / mountain", "correct": true },
         "C": { "text": "walk / street", "correct": false },
         "D": { "text": "drive / road", "correct": false },
         "E": { "text": "sail / ocean", "correct": false }
@@ -616,9 +619,9 @@
         "question": "The ___ continues to ___ towards the sea."
       },
       "options": {
-        "A": { "text": "river / flow", "correct": true },
-        "B": { "text": "lake / stay", "correct": false },
-        "C": { "text": "ocean / wave", "correct": false },
+        "A": { "text": "lake / stay", "correct": false },
+        "B": { "text": "ocean / wave", "correct": false },
+        "C": { "text": "river / flow", "correct": true },
         "D": { "text": "pond / sit", "correct": false },
         "E": { "text": "stream / stop", "correct": false }
       },
@@ -639,10 +642,10 @@
         "question": "When it ___, the weather is very ___."
       },
       "options": {
-        "A": { "text": "snows / cold", "correct": true },
-        "B": { "text": "rains / hot", "correct": false },
-        "C": { "text": "shines / warm", "correct": false },
-        "D": { "text": "blows / mild", "correct": false },
+        "A": { "text": "rains / hot", "correct": false },
+        "B": { "text": "shines / warm", "correct": false },
+        "C": { "text": "blows / mild", "correct": false },
+        "D": { "text": "snows / cold", "correct": true },
         "E": { "text": "storms / dry", "correct": false }
       },
       "explanation": {
@@ -685,11 +688,11 @@
         "question": "The ___ in the sky is ___ and fluffy."
       },
       "options": {
-        "A": { "text": "cloud / white", "correct": true },
-        "B": { "text": "sun / yellow", "correct": false },
-        "C": { "text": "sky / blue", "correct": false },
-        "D": { "text": "rain / gray", "correct": false },
-        "E": { "text": "bird / black", "correct": false }
+        "A": { "text": "sun / yellow", "correct": false },
+        "B": { "text": "sky / blue", "correct": false },
+        "C": { "text": "rain / gray", "correct": false },
+        "D": { "text": "bird / black", "correct": false },
+        "E": { "text": "cloud / white", "correct": true }
       },
       "explanation": {
         "text": "Cloud (Awan): The cloud is blocking the sun. White (Putih): The paper is white.",
@@ -708,8 +711,8 @@
         "question": "We live in a very ___ ___."
       },
       "options": {
-        "A": { "text": "big / house", "correct": true },
-        "B": { "text": "small / apartment", "correct": false },
+        "A": { "text": "small / apartment", "correct": false },
+        "B": { "text": "big / house", "correct": true },
         "C": { "text": "tall / building", "correct": false },
         "D": { "text": "old / cabin", "correct": false },
         "E": { "text": "new / tent", "correct": false }
@@ -731,9 +734,9 @@
         "question": "My ___ is very ___, but it is cozy."
       },
       "options": {
-        "A": { "text": "room / small", "correct": true },
-        "B": { "text": "hall / large", "correct": false },
-        "C": { "text": "garden / wide", "correct": false },
+        "A": { "text": "hall / large", "correct": false },
+        "B": { "text": "garden / wide", "correct": false },
+        "C": { "text": "room / small", "correct": true },
         "D": { "text": "kitchen / spacious", "correct": false },
         "E": { "text": "yard / huge", "correct": false }
       },
@@ -754,10 +757,10 @@
         "question": "I sit on a ___ and eat at the ___."
       },
       "options": {
-        "A": { "text": "chair / table", "correct": true },
-        "B": { "text": "bed / desk", "correct": false },
-        "C": { "text": "sofa / floor", "correct": false },
-        "D": { "text": "stool / counter", "correct": false },
+        "A": { "text": "bed / desk", "correct": false },
+        "B": { "text": "sofa / floor", "correct": false },
+        "C": { "text": "stool / counter", "correct": false },
+        "D": { "text": "chair / table", "correct": true },
         "E": { "text": "bench / wall", "correct": false }
       },
       "explanation": {
@@ -800,11 +803,11 @@
         "question": "I water the ___ in my ___ every day."
       },
       "options": {
-        "A": { "text": "plant / garden", "correct": true },
-        "B": { "text": "tree / forest", "correct": false },
-        "C": { "text": "flower / vase", "correct": false },
-        "D": { "text": "grass / park", "correct": false },
-        "E": { "text": "weed / yard", "correct": false }
+        "A": { "text": "tree / forest", "correct": false },
+        "B": { "text": "flower / vase", "correct": false },
+        "C": { "text": "grass / park", "correct": false },
+        "D": { "text": "weed / yard", "correct": false },
+        "E": { "text": "plant / garden", "correct": true }
       },
       "explanation": {
         "text": "Plant (Tanaman): The plant needs water. Garden (Kebun): The garden is full of flowers.",
@@ -823,8 +826,8 @@
         "question": "I like to ___ down the ___."
       },
       "options": {
-        "A": { "text": "walk / street", "correct": true },
-        "B": { "text": "drive / road", "correct": false },
+        "A": { "text": "drive / road", "correct": false },
+        "B": { "text": "walk / street", "correct": true },
         "C": { "text": "run / track", "correct": false },
         "D": { "text": "fly / sky", "correct": false },
         "E": { "text": "sail / river", "correct": false }
@@ -846,9 +849,9 @@
         "question": "I ___ in the ___ to stay healthy."
       },
       "options": {
-        "A": { "text": "run / park", "correct": true },
-        "B": { "text": "swim / pool", "correct": false },
-        "C": { "text": "play / field", "correct": false },
+        "A": { "text": "swim / pool", "correct": false },
+        "B": { "text": "play / field", "correct": false },
+        "C": { "text": "run / park", "correct": true },
         "D": { "text": "sit / bench", "correct": false },
         "E": { "text": "read / library", "correct": false }
       },
@@ -869,10 +872,10 @@
         "question": "The ___ works at the ___."
       },
       "options": {
-        "A": { "text": "doctor / hospital", "correct": true },
-        "B": { "text": "teacher / school", "correct": false },
-        "C": { "text": "chef / restaurant", "correct": false },
-        "D": { "text": "pilot / airport", "correct": false },
+        "A": { "text": "teacher / school", "correct": false },
+        "B": { "text": "chef / restaurant", "correct": false },
+        "C": { "text": "pilot / airport", "correct": false },
+        "D": { "text": "doctor / hospital", "correct": true },
         "E": { "text": "farmer / farm", "correct": false }
       },
       "explanation": {
@@ -915,11 +918,11 @@
         "question": "I use ___ to ___ for the items."
       },
       "options": {
-        "A": { "text": "money / pay", "correct": true },
-        "B": { "text": "card / swipe", "correct": false },
-        "C": { "text": "time / wait", "correct": false },
-        "D": { "text": "effort / work", "correct": false },
-        "E": { "text": "energy / run", "correct": false }
+        "A": { "text": "card / swipe", "correct": false },
+        "B": { "text": "time / wait", "correct": false },
+        "C": { "text": "effort / work", "correct": false },
+        "D": { "text": "energy / run", "correct": false },
+        "E": { "text": "money / pay", "correct": true }
       },
       "explanation": {
         "text": "Money (Uang): I need more money. Pay (Membayar): I will pay the bill.",
@@ -938,8 +941,8 @@
         "question": "I like to ___ with my ___."
       },
       "options": {
-        "A": { "text": "talk / friend", "correct": true },
-        "B": { "text": "fight / enemy", "correct": false },
+        "A": { "text": "fight / enemy", "correct": false },
+        "B": { "text": "talk / friend", "correct": true },
         "C": { "text": "work / boss", "correct": false },
         "D": { "text": "study / teacher", "correct": false },
         "E": { "text": "play / child", "correct": false }
@@ -961,9 +964,9 @@
         "question": "I like to ___ to ___ when I relax."
       },
       "options": {
-        "A": { "text": "listen / music", "correct": true },
-        "B": { "text": "hear / noise", "correct": false },
-        "C": { "text": "watch / video", "correct": false },
+        "A": { "text": "hear / noise", "correct": false },
+        "B": { "text": "watch / video", "correct": false },
+        "C": { "text": "listen / music", "correct": true },
         "D": { "text": "read / book", "correct": false },
         "E": { "text": "play / game", "correct": false }
       },
@@ -984,10 +987,10 @@
         "question": "We like to ___ a ___ at the cinema."
       },
       "options": {
-        "A": { "text": "watch / movie", "correct": true },
-        "B": { "text": "read / book", "correct": false },
-        "C": { "text": "play / sport", "correct": false },
-        "D": { "text": "eat / dinner", "correct": false },
+        "A": { "text": "read / book", "correct": false },
+        "B": { "text": "play / sport", "correct": false },
+        "C": { "text": "eat / dinner", "correct": false },
+        "D": { "text": "watch / movie", "correct": true },
         "E": { "text": "buy / ticket", "correct": false }
       },
       "explanation": {
@@ -1030,11 +1033,11 @@
         "question": "I like to ___ the ___ in the park."
       },
       "options": {
-        "A": { "text": "kick / ball", "correct": true },
-        "B": { "text": "throw / frisbee", "correct": false },
-        "C": { "text": "catch / glove", "correct": false },
-        "D": { "text": "hit / bat", "correct": false },
-        "E": { "text": "drop / stone", "correct": false }
+        "A": { "text": "throw / frisbee", "correct": false },
+        "B": { "text": "catch / glove", "correct": false },
+        "C": { "text": "hit / bat", "correct": false },
+        "D": { "text": "drop / stone", "correct": false },
+        "E": { "text": "kick / ball", "correct": true }
       },
       "explanation": {
         "text": "Kick (Menendang): Kick the ball hard. Ball (Bola): The ball is round.",
@@ -1053,8 +1056,8 @@
         "question": "I ___ my ___ before eating."
       },
       "options": {
-        "A": { "text": "wash / hands", "correct": true },
-        "B": { "text": "brush / teeth", "correct": false },
+        "A": { "text": "brush / teeth", "correct": false },
+        "B": { "text": "wash / hands", "correct": true },
         "C": { "text": "comb / hair", "correct": false },
         "D": { "text": "wash / face", "correct": false },
         "E": { "text": "clean / shoes", "correct": false }
@@ -1076,9 +1079,9 @@
         "question": "I keep my ___ very ___."
       },
       "options": {
-        "A": { "text": "face / clean", "correct": true },
-        "B": { "text": "hair / long", "correct": false },
-        "C": { "text": "eyes / open", "correct": false },
+        "A": { "text": "hair / long", "correct": false },
+        "B": { "text": "eyes / open", "correct": false },
+        "C": { "text": "face / clean", "correct": true },
         "D": { "text": "nose / small", "correct": false },
         "E": { "text": "mouth / wide", "correct": false }
       },
@@ -1099,10 +1102,10 @@
         "question": "I ___ my ___ every morning."
       },
       "options": {
-        "A": { "text": "brush / hair", "correct": true },
-        "B": { "text": "wash / face", "correct": false },
-        "C": { "text": "cut / nails", "correct": false },
-        "D": { "text": "style / clothes", "correct": false },
+        "A": { "text": "wash / face", "correct": false },
+        "B": { "text": "cut / nails", "correct": false },
+        "C": { "text": "style / clothes", "correct": false },
+        "D": { "text": "brush / hair", "correct": true },
         "E": { "text": "dry / towel", "correct": false }
       },
       "explanation": {
@@ -1133,7 +1136,7 @@
         "topic": "Hygiene + Body Parts",
         "concept": "Verb and Noun Collocation",
         "formula": "Subject + Verb + Possessive + Noun",
-        "examples": [ "<b>Brush</b> well.", "Protect your <b>teeth</b>.", "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
+        "examples": [ "<b>Brush</b> well.", "Protect your <b>teeth</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -1145,11 +1148,11 @@
         "question": "I use my ___ to ___ the flowers."
       },
       "options": {
-        "A": { "text": "nose / smell", "correct": true },
-        "B": { "text": "eyes / see", "correct": false },
-        "C": { "text": "ears / hear", "correct": false },
-        "D": { "text": "mouth / taste", "correct": false },
-        "E": { "text": "hands / touch", "correct": false }
+        "A": { "text": "eyes / see", "correct": false },
+        "B": { "text": "ears / hear", "correct": false },
+        "C": { "text": "mouth / taste", "correct": false },
+        "D": { "text": "hands / touch", "correct": false },
+        "E": { "text": "nose / smell", "correct": true }
       },
       "explanation": {
         "text": "Nose (Hidung): My nose is small. Smell (Mencium): I can smell the dinner.",
