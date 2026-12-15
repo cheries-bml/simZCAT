@@ -529,7 +529,10 @@ function startRun(root, ctx, test, pace, settings = {}) {
                 const parent = e.target.parentElement;
                 const sibling = parent.querySelector(`input[value=${o.key}]`);
                 parent.classList.toggle("opt-marked", e.target.checked);
-                if(sibling) { sibling.disabled = e.target.checked }
+                if (sibling) {
+                  sibling.checked = false;
+                  sibling.disabled = e.target.checked
+                }
       } });
       const input = el("input", {
         type: multi ? "checkbox" : "radio", name: `q${i}`, value: o.key, checked: a.selected.includes(o.key),
