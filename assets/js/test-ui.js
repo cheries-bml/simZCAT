@@ -499,10 +499,10 @@ function startRun(root, ctx, test, pace, settings = {}) {
     mount(qArea,
       el("div", { className: "q-head" },
         el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
-        q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
-        el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
+        q.config?.level ? el("span", { className: "badge", textContent: `Lv ${q.config.level}` }) : null,
+        el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Correction" : "MulChoice" }),
         flagBtn, answerBtn, explainBtn),
-      d.hint ? el("p", { className: "hint-box", textContent: d.hint }) : null,
+      (d.hint && (q.config.show_hint === undefined || q.config.show_hint === true)) ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       listen ? createSoundPlayer(listen) : null,
       image(d.image),
       d.passage && (!listen || r.reveal) ? richText(d.passage, "div", "passage") : null, // a listening question keeps its passage (the transcript) hidden until Show answer

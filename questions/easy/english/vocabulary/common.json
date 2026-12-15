@@ -54,7 +54,7 @@
         "formula": "When it + Verb, I use + Noun",
         "examples": [ "It <b>rains</b> a lot.", "I use an <b>umbrella</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_hint": false, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 3,
@@ -156,11 +156,11 @@
         "question": "The ___ works at the ___ every day."
       },
       "options": {
-        "A": { "text": "doctor / hospital", "correct": false },
-        "B": { "text": "chef / restaurant", "correct": false },
+        "A": { "text": "doctor / hospital", "correct": true },
+        "B": { "text": "chef / restaurant", "correct": true },
         "C": { "text": "teacher / school", "correct": true },
-        "D": { "text": "farmer / field", "correct": false },
-        "E": { "text": "pilot / airport", "correct": false }
+        "D": { "text": "farmer / field", "correct": true },
+        "E": { "text": "pilot / airport", "correct": true }
       },
       "explanation": {
         "text": "Teacher (Guru): The teacher explains the lesson. School (Sekolah): Children go to school to learn.",
