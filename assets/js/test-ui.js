@@ -523,7 +523,14 @@ function startRun(root, ctx, test, pace, settings = {}) {
     const a = (r.answers[i] ??= { selected: [] });
     const rows = opts.map((o) => {
       const tag = el("span", { className: "opt-tag" });
-      const marker = el("input", { type: "checkbox", className: "cb-marker", onChange:"this.parentElement.classList.toggle('opt-marked', this.checked)" });
+      // const marker = el("input", { type: "checkbox", className: "cb-marker", onChange:"this.parentElement.classList.toggle('opt-marked', this.checked)" });
+        const marker = el("input", {
+            type: "checkbox", className: "cb-marker", onChange: (e) => {
+                const parent = e.target.parentElement;
+                const sibling = parent.querySelector(`input[value=${o.key}]`);
+                parent.classList.toggle("opt-marked", e.target.checked);
+                if(sibling) { sibling.disabled = e.target.checked }
+      } });
       const input = el("input", {
         type: multi ? "checkbox" : "radio", name: `q${i}`, value: o.key, checked: a.selected.includes(o.key),
         onchange: (e) => {
