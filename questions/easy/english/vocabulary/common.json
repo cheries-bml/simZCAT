@@ -2,34 +2,32 @@
   "meta": {
     "title": "Common English Vocabulary",
     "description": "A comprehensive test covering common English vocabulary, combining multiple everyday topics.",
-    "info": "This test evaluates basic to intermediate common vocabulary, including nouns, verbs, and adjectives, with Indonesian translations and examples in the explanations.",
+    "info": "This test evaluates basic to intermediate common vocabulary. Some questions may have more than one correct answer.",
     "author": "Qwen3.7",
     "verified": true,
-    "config": {
-      "active": true
-    }
+    "config": { "active": true }
   },
   "questions": [
     {
       "id": 1,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I eat a ___ ___ for breakfast."
+        "hint": "Choose the correct word to complete the sentence.",
+        "question": "Which of the following is a common red fruit that people eat?"
       },
       "options": {
-        "A": { "text": "blue car", "correct": false },
-        "B": { "text": "green dog", "correct": false },
-        "C": { "text": "red apple", "correct": true },
-        "D": { "text": "yellow book", "correct": false },
-        "E": { "text": "black table", "correct": false }
+        "A": { "text": "banana", "correct": false },
+        "B": { "text": "grape", "correct": false },
+        "C": { "text": "apple", "correct": true },
+        "D": { "text": "lemon", "correct": false },
+        "E": { "text": "orange", "correct": false }
       },
       "explanation": {
-        "text": "Red (Merah): The apple is red and sweet. Apple (Apel): I eat a red apple every day.",
+        "text": "Apple (Apel): I eat a red apple every day. Red (Merah): The apple is red and sweet.",
         "topic": "Food + Colors",
-        "concept": "Adjective and Noun Collocation",
+        "concept": "Common Nouns and Adjectives",
         "formula": "Adjective + Noun",
-        "examples": [ "A <b>red apple</b>.", "A <b>blue car</b>." ]
+        "examples": [ "A <b>red apple</b>.", "I eat an <b>apple</b>." ]
       },
       "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
@@ -37,61 +35,61 @@
       "id": 2,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "When it ___, I use an ___."
+        "hint": "Select all that apply.",
+        "question": "What do humans usually drink when they are thirsty? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "snows / hat", "correct": false },
-        "B": { "text": "rains / umbrella", "correct": true },
-        "C": { "text": "shines / coat", "correct": false },
-        "D": { "text": "blows / shoe", "correct": false },
-        "E": { "text": "freezes / glove", "correct": false }
+        "A": { "text": "water", "correct": true },
+        "B": { "text": "bread", "correct": false },
+        "C": { "text": "chair", "correct": false },
+        "D": { "text": "milk", "correct": true },
+        "E": { "text": "shoe", "correct": false }
       },
       "explanation": {
-        "text": "Rain (Hujan): It rains heavily today. Umbrella (Payung): I open my umbrella in the rain.",
-        "topic": "Weather + Objects",
-        "concept": "Verb and Noun Collocation",
-        "formula": "When it + Verb, I use + Noun",
-        "examples": [ "It <b>rains</b> a lot.", "I use an <b>umbrella</b>." ]
+        "text": "Water (Air): I drink water every day. Milk (Susu): Children drink milk to grow strong.",
+        "topic": "Food/Drink",
+        "concept": "Common Beverages",
+        "formula": "Subject + drink + Beverage",
+        "examples": [ "Clean <b>water</b> is important.", "I love cold <b>milk</b>." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_hint": false, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 3,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ likes to ___ at the mail carrier."
+        "hint": "Choose the correct word.",
+        "question": "Which animal is known as a common pet that barks?"
       },
       "options": {
-        "A": { "text": "cat / meow", "correct": false },
-        "B": { "text": "bird / fly", "correct": false },
-        "C": { "text": "fish / swim", "correct": false },
-        "D": { "text": "dog / bark", "correct": true },
-        "E": { "text": "horse / run", "correct": false }
+        "A": { "text": "cat", "correct": false },
+        "B": { "text": "dog", "correct": true },
+        "C": { "text": "fish", "correct": false },
+        "D": { "text": "bird", "correct": false },
+        "E": { "text": "horse", "correct": false }
       },
       "explanation": {
         "text": "Dog (Anjing): The dog is my best friend. Bark (Menggonggong): Dogs bark to communicate.",
         "topic": "Animals + Actions",
-        "concept": "Noun and Verb Collocation",
+        "concept": "Pet Nouns and Verbs",
         "formula": "Noun + Verb",
         "examples": [ "The <b>dog</b> is friendly.", "It will <b>bark</b> loudly." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_hint":true, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 4,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I go to the ___ to ___ a good book."
+        "hint": "Choose the correct word.",
+        "question": "Where do people go to borrow books and study quietly?"
       },
       "options": {
-        "A": { "text": "library / read", "correct": true },
-        "B": { "text": "gym / lift", "correct": false },
-        "C": { "text": "park / run", "correct": false },
-        "D": { "text": "store / buy", "correct": false },
-        "E": { "text": "kitchen / cook", "correct": false }
+        "A": { "text": "gym", "correct": false },
+        "B": { "text": "library", "correct": true },
+        "C": { "text": "park", "correct": false },
+        "D": { "text": "store", "correct": false },
+        "E": { "text": "kitchen", "correct": false }
       },
       "explanation": {
         "text": "Library (Perpustakaan): The library is very quiet. Read (Membaca): I read a book every night.",
@@ -106,15 +104,15 @@
       "id": 5,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "My father likes to ___ his ___ to the office."
+        "hint": "Choose the correct word.",
+        "question": "What do you operate to travel on roads with four wheels?"
       },
       "options": {
-        "A": { "text": "ride / bike", "correct": false },
-        "B": { "text": "fly / plane", "correct": false },
-        "C": { "text": "sail / boat", "correct": false },
-        "D": { "text": "walk / street", "correct": false },
-        "E": { "text": "drive / car", "correct": true }
+        "A": { "text": "car", "correct": true },
+        "B": { "text": "bike", "correct": false },
+        "C": { "text": "plane", "correct": false },
+        "D": { "text": "boat", "correct": false },
+        "E": { "text": "street", "correct": false }
       },
       "explanation": {
         "text": "Drive (Mengemudi): He can drive very well. Car (Mobil): The car is fast and safe.",
@@ -129,15 +127,15 @@
       "id": 6,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I am very ___, so I ___ at everyone."
+        "hint": "Select all that apply.",
+        "question": "What emotion do you feel when something good happens, and what facial expression do you make? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "sad / cry", "correct": false },
-        "B": { "text": "happy / smile", "correct": true },
-        "C": { "text": "angry / shout", "correct": false },
-        "D": { "text": "tired / sleep", "correct": false },
-        "E": { "text": "scared / run", "correct": false }
+        "A": { "text": "sad", "correct": false },
+        "B": { "text": "cry", "correct": false },
+        "C": { "text": "happy", "correct": true },
+        "D": { "text": "smile", "correct": true },
+        "E": { "text": "angry", "correct": false }
       },
       "explanation": {
         "text": "Happy (Senang): I am happy today. Smile (Tersenyum): She smiles when she is happy.",
@@ -152,15 +150,15 @@
       "id": 7,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ works at the ___ every day."
+        "hint": "Choose the correct word.",
+        "question": "Which profession works in an educational institution to help students learn?"
       },
       "options": {
-        "A": { "text": "doctor / hospital", "correct": true },
-        "B": { "text": "chef / restaurant", "correct": true },
-        "C": { "text": "teacher / school", "correct": true },
-        "D": { "text": "farmer / field", "correct": true },
-        "E": { "text": "pilot / airport", "correct": true }
+        "A": { "text": "doctor", "correct": false },
+        "B": { "text": "chef", "correct": false },
+        "C": { "text": "farmer", "correct": false },
+        "D": { "text": "pilot", "correct": false },
+        "E": { "text": "teacher", "correct": true }
       },
       "explanation": {
         "text": "Teacher (Guru): The teacher explains the lesson. School (Sekolah): Children go to school to learn.",
@@ -169,21 +167,21 @@
         "formula": "The + Profession + works at + Place",
         "examples": [ "My <b>teacher</b> is kind.", "The <b>school</b> is big." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_multi": false, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 8,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I go to ___ in my ___ at 10 PM."
+        "hint": "Select all that apply.",
+        "question": "Where do you go to rest, and what piece of furniture do you lie on at night? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "wake / chair", "correct": false },
-        "B": { "text": "eat / table", "correct": false },
-        "C": { "text": "read / desk", "correct": false },
-        "D": { "text": "sleep / bed", "correct": true },
-        "E": { "text": "play / floor", "correct": false }
+        "A": { "text": "chair", "correct": false },
+        "B": { "text": "bed", "correct": true },
+        "C": { "text": "table", "correct": false },
+        "D": { "text": "bedroom", "correct": true },
+        "E": { "text": "floor", "correct": false }
       },
       "explanation": {
         "text": "Sleep (Tidur): I need to sleep early. Bed (Kasur): My bed is very comfortable.",
@@ -198,15 +196,15 @@
       "id": 9,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "Please ___ a glass of ___."
+        "hint": "Choose the correct word.",
+        "question": "What clear liquid is essential for human survival and hydration?"
       },
       "options": {
-        "A": { "text": "drink / water", "correct": true },
-        "B": { "text": "eat / bread", "correct": false },
-        "C": { "text": "pour / juice", "correct": false },
-        "D": { "text": "buy / milk", "correct": false },
-        "E": { "text": "make / tea", "correct": false }
+        "A": { "text": "water", "correct": true },
+        "B": { "text": "bread", "correct": false },
+        "C": { "text": "juice", "correct": false },
+        "D": { "text": "milk", "correct": false },
+        "E": { "text": "tea", "correct": false }
       },
       "explanation": {
         "text": "Drink (Minum): I drink water every day. Water (Air): The water is cold and fresh.",
@@ -221,15 +219,15 @@
       "id": 10,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ is very ___ in the summer."
+        "hint": "Select all that apply.",
+        "question": "What celestial body provides heat and light during the day, and what is the temperature usually like? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "moon / cold", "correct": false },
-        "B": { "text": "wind / fast", "correct": false },
-        "C": { "text": "rain / wet", "correct": false },
-        "D": { "text": "snow / white", "correct": false },
-        "E": { "text": "sun / hot", "correct": true }
+        "A": { "text": "moon", "correct": false },
+        "B": { "text": "wind", "correct": false },
+        "C": { "text": "rain", "correct": false },
+        "D": { "text": "sun", "correct": true },
+        "E": { "text": "hot", "correct": true }
       },
       "explanation": {
         "text": "Sun (Matahari): The sun rises in the east. Hot (Panas): The weather is very hot today.",
@@ -244,15 +242,15 @@
       "id": 11,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ likes to drink ___."
+        "hint": "Select all that apply.",
+        "question": "Which pet loves to drink a specific white liquid, and what is that liquid? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "dog / bone", "correct": false },
-        "B": { "text": "cat / milk", "correct": true },
-        "C": { "text": "bird / seed", "correct": false },
-        "D": { "text": "fish / water", "correct": false },
-        "E": { "text": "mouse / cheese", "correct": false }
+        "A": { "text": "dog", "correct": false },
+        "B": { "text": "cat", "correct": true },
+        "C": { "text": "bird", "correct": false },
+        "D": { "text": "fish", "correct": false },
+        "E": { "text": "milk", "correct": true }
       },
       "explanation": {
         "text": "Cat (Kucing): The cat is sleeping. Milk (Susu): Cats love to drink milk.",
@@ -267,15 +265,15 @@
       "id": 12,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I put a ___ on my ___."
+        "hint": "Select all that apply.",
+        "question": "What do you put on your lower limb, and what is that body part called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "hat / head", "correct": false },
-        "B": { "text": "glove / hand", "correct": false },
-        "C": { "text": "shoe / foot", "correct": true },
-        "D": { "text": "sock / leg", "correct": false },
-        "E": { "text": "ring / finger", "correct": false }
+        "A": { "text": "shoe", "correct": true },
+        "B": { "text": "head", "correct": false },
+        "C": { "text": "hand", "correct": false },
+        "D": { "text": "leg", "correct": false },
+        "E": { "text": "foot", "correct": true }
       },
       "explanation": {
         "text": "Shoe (Sepatu): I need new shoes. Foot (Kaki): My foot hurts after walking.",
@@ -290,15 +288,15 @@
       "id": 13,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ can ___ high in the sky."
+        "hint": "Select all that apply.",
+        "question": "Which animal has wings, and what action does it do in the sky? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "fish / swim", "correct": false },
-        "B": { "text": "dog / run", "correct": false },
-        "C": { "text": "cat / jump", "correct": false },
-        "D": { "text": "bird / fly", "correct": true },
-        "E": { "text": "horse / gallop", "correct": false }
+        "A": { "text": "fish", "correct": false },
+        "B": { "text": "dog", "correct": false },
+        "C": { "text": "bird", "correct": true },
+        "D": { "text": "cat", "correct": false },
+        "E": { "text": "fly", "correct": true }
       },
       "explanation": {
         "text": "Bird (Burung): The bird is singing. Fly (Terbang): Birds fly in the sky.",
@@ -313,15 +311,15 @@
       "id": 14,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ has ___ leaves."
+        "hint": "Select all that apply.",
+        "question": "What tall plant grows in the park, and what color are its leaves usually? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "tree / green", "correct": true },
-        "B": { "text": "flower / red", "correct": false },
-        "C": { "text": "grass / yellow", "correct": false },
-        "D": { "text": "bush / brown", "correct": false },
-        "E": { "text": "weed / dry", "correct": false }
+        "A": { "text": "tree", "correct": true },
+        "B": { "text": "flower", "correct": false },
+        "C": { "text": "grass", "correct": false },
+        "D": { "text": "green", "correct": true },
+        "E": { "text": "brown", "correct": false }
       },
       "explanation": {
         "text": "Tree (Pohon): The tree is very tall. Green (Hijau): The leaves are green in spring.",
@@ -336,15 +334,16 @@
       "id": 15,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ likes to ___ in the ocean."
+        "hint": "Select all that apply.",
+        "question": "Which animal lives in water, and what action does it do using its fins? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "bird / fly", "correct": false },
-        "B": { "text": "dog / bark", "correct": false },
-        "C": { "text": "cat / sleep", "correct": false },
-        "D": { "text": "frog / jump", "correct": false },
-        "E": { "text": "fish / swim", "correct": true }
+        "A": { "text": "bird", "correct": false },
+        "B": { "text": "dog", "correct": false },
+        "C": { "text": "cat", "correct": false },
+        "D": { "text": "frog", "correct": false },
+        "E": { "text": "fish", "correct": true },
+        "F": { "text": "swim", "correct": true }
       },
       "explanation": {
         "text": "Fish (Ikan): The fish is small. Swim (Berenang): Fish swim in the water.",
@@ -359,15 +358,15 @@
       "id": 16,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ fresh ___ for breakfast."
+        "hint": "Choose the correct word.",
+        "question": "What baked food made from flour do people usually eat for breakfast?"
       },
       "options": {
-        "A": { "text": "drink / water", "correct": false },
-        "B": { "text": "eat / bread", "correct": true },
-        "C": { "text": "buy / milk", "correct": false },
-        "D": { "text": "cook / rice", "correct": false },
-        "E": { "text": "make / cake", "correct": false }
+        "A": { "text": "water", "correct": false },
+        "B": { "text": "bread", "correct": true },
+        "C": { "text": "milk", "correct": false },
+        "D": { "text": "rice", "correct": false },
+        "E": { "text": "cake", "correct": false }
       },
       "explanation": {
         "text": "Eat (Makan): I eat breakfast at 7 AM. Bread (Roti): The bread is fresh and warm.",
@@ -382,15 +381,15 @@
       "id": 17,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I use a ___ to ___ my name."
+        "hint": "Select all that apply.",
+        "question": "What tool do you use to put words on paper, and what is the action called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "brush / paint", "correct": false },
-        "B": { "text": "scissor / cut", "correct": false },
-        "C": { "text": "pen / write", "correct": true },
-        "D": { "text": "eraser / clean", "correct": false },
-        "E": { "text": "ruler / measure", "correct": false }
+        "A": { "text": "brush", "correct": false },
+        "B": { "text": "scissor", "correct": false },
+        "C": { "text": "pen", "correct": true },
+        "D": { "text": "eraser", "correct": false },
+        "E": { "text": "write", "correct": true }
       },
       "explanation": {
         "text": "Pen (Pena): I lost my blue pen. Write (Menulis): Please write your name here.",
@@ -405,15 +404,15 @@
       "id": 18,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "Please ___ the ___ for me."
+        "hint": "Select all that apply.",
+        "question": "What action do you perform to enter a room, and what barrier do you move? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "close / window", "correct": false },
-        "B": { "text": "lock / gate", "correct": false },
-        "C": { "text": "clean / floor", "correct": false },
-        "D": { "text": "open / door", "correct": true },
-        "E": { "text": "paint / wall", "correct": false }
+        "A": { "text": "open", "correct": true },
+        "B": { "text": "close", "correct": false },
+        "C": { "text": "lock", "correct": false },
+        "D": { "text": "door", "correct": true },
+        "E": { "text": "wall", "correct": false }
       },
       "explanation": {
         "text": "Open (Membuka): Open the box, please. Door (Pintu): The door is made of wood.",
@@ -428,15 +427,15 @@
       "id": 19,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "It is cold, so I ___ the ___."
+        "hint": "Select all that apply.",
+        "question": "What action do you perform to keep the cold out, and what glass panel do you shut? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "close / window", "correct": true },
-        "B": { "text": "open / door", "correct": false },
-        "C": { "text": "break / glass", "correct": false },
-        "D": { "text": "clean / mirror", "correct": false },
-        "E": { "text": "cover / curtain", "correct": false }
+        "A": { "text": "open", "correct": false },
+        "B": { "text": "break", "correct": false },
+        "C": { "text": "clean", "correct": false },
+        "D": { "text": "close", "correct": true },
+        "E": { "text": "window", "correct": true }
       },
       "explanation": {
         "text": "Close (Menutup): Close the book now. Window (Jendela): Look out the window.",
@@ -451,15 +450,15 @@
       "id": 20,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I check the ___ to know the ___."
+        "hint": "Select all that apply.",
+        "question": "What device do you check to know the current hour, and what concept does it tell you? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "watch / date", "correct": false },
-        "B": { "text": "calendar / day", "correct": false },
-        "C": { "text": "phone / number", "correct": false },
-        "D": { "text": "map / place", "correct": false },
-        "E": { "text": "clock / time", "correct": true }
+        "A": { "text": "watch", "correct": false },
+        "B": { "text": "clock", "correct": true },
+        "C": { "text": "phone", "correct": false },
+        "D": { "text": "time", "correct": true },
+        "E": { "text": "place", "correct": false }
       },
       "explanation": {
         "text": "Clock (Jam dinding): The clock is on the wall. Time (Waktu): What time is it now?",
@@ -474,15 +473,15 @@
       "id": 21,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "My ___ likes to ___ video games."
+        "hint": "Select all that apply.",
+        "question": "Who is your male sibling, and what action do children love to do with video games? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "sister / read", "correct": false },
-        "B": { "text": "brother / play", "correct": true },
-        "C": { "text": "father / work", "correct": false },
-        "D": { "text": "mother / cook", "correct": false },
-        "E": { "text": "baby / sleep", "correct": false }
+        "A": { "text": "sister", "correct": false },
+        "B": { "text": "brother", "correct": true },
+        "C": { "text": "play", "correct": true },
+        "D": { "text": "mother", "correct": false },
+        "E": { "text": "baby", "correct": false }
       },
       "explanation": {
         "text": "Brother (Saudara laki-laki): My brother is older than me. Play (Bermain): Children love to play games.",
@@ -497,15 +496,15 @@
       "id": 22,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "My ___ can ___ very beautifully."
+        "hint": "Select all that apply.",
+        "question": "Who is your female sibling, and what action does she do beautifully with her voice? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "brother / dance", "correct": false },
-        "B": { "text": "friend / talk", "correct": false },
-        "C": { "text": "sister / sing", "correct": true },
-        "D": { "text": "teacher / speak", "correct": false },
-        "E": { "text": "doctor / heal", "correct": false }
+        "A": { "text": "sister", "correct": true },
+        "B": { "text": "dance", "correct": false },
+        "C": { "text": "talk", "correct": false },
+        "D": { "text": "sing", "correct": true },
+        "E": { "text": "heal", "correct": false }
       },
       "explanation": {
         "text": "Sister (Saudara perempuan): My sister is very kind. Sing (Bernyanyi): Birds sing in the morning.",
@@ -520,15 +519,15 @@
       "id": 23,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ the ___ in the garden."
+        "hint": "Select all that apply.",
+        "question": "What action do you use your nose for, and what beautiful plant do you do it to in the garden? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "touch / leaf", "correct": false },
-        "B": { "text": "cut / grass", "correct": false },
-        "C": { "text": "water / plant", "correct": false },
-        "D": { "text": "smell / flower", "correct": true },
-        "E": { "text": "pick / fruit", "correct": false }
+        "A": { "text": "touch", "correct": false },
+        "B": { "text": "smell", "correct": true },
+        "C": { "text": "water", "correct": false },
+        "D": { "text": "pick", "correct": false },
+        "E": { "text": "flower", "correct": true }
       },
       "explanation": {
         "text": "Smell (Mencium bau): I can smell the food cooking. Flower (Bunga): The flower is very beautiful.",
@@ -543,15 +542,15 @@
       "id": 24,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ shines brightly at ___."
+        "hint": "Select all that apply.",
+        "question": "What celestial body shines brightly when it is dark, and during what time of day does this happen? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "moon / night", "correct": true },
-        "B": { "text": "sun / day", "correct": false },
-        "C": { "text": "star / evening", "correct": false },
-        "D": { "text": "cloud / morning", "correct": false },
-        "E": { "text": "rain / afternoon", "correct": false }
+        "A": { "text": "sun", "correct": false },
+        "B": { "text": "star", "correct": false },
+        "C": { "text": "cloud", "correct": false },
+        "D": { "text": "moon", "correct": true },
+        "E": { "text": "night", "correct": true }
       },
       "explanation": {
         "text": "Moon (Bulan): The moon is full tonight. Night (Malam): I sleep at night.",
@@ -566,15 +565,15 @@
       "id": 25,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I can see a ___ in the ___."
+        "hint": "Select all that apply.",
+        "question": "What tiny light do you see above us after sunset, and where is it located? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "bird / tree", "correct": false },
-        "B": { "text": "fish / sea", "correct": false },
-        "C": { "text": "cloud / air", "correct": false },
-        "D": { "text": "plane / airport", "correct": false },
-        "E": { "text": "star / sky", "correct": true }
+        "A": { "text": "bird", "correct": false },
+        "B": { "text": "star", "correct": true },
+        "C": { "text": "cloud", "correct": false },
+        "D": { "text": "plane", "correct": false },
+        "E": { "text": "sky", "correct": true }
       },
       "explanation": {
         "text": "Star (Bintang): The star is twinkling. Sky (Langit): The sky is blue during the day.",
@@ -589,15 +588,15 @@
       "id": 26,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "We like to ___ the ___ on weekends."
+        "hint": "Select all that apply.",
+        "question": "What action do you do to go up a large natural elevation, and what is that elevation called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "swim / river", "correct": false },
-        "B": { "text": "climb / mountain", "correct": true },
-        "C": { "text": "walk / street", "correct": false },
-        "D": { "text": "drive / road", "correct": false },
-        "E": { "text": "sail / ocean", "correct": false }
+        "A": { "text": "climb", "correct": true },
+        "B": { "text": "swim", "correct": false },
+        "C": { "text": "mountain", "correct": true },
+        "D": { "text": "drive", "correct": false },
+        "E": { "text": "sail", "correct": false }
       },
       "explanation": {
         "text": "Climb (Mendaki): We climb the hill. Mountain (Gunung): The mountain is very high.",
@@ -612,15 +611,15 @@
       "id": 27,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ continues to ___ towards the sea."
+        "hint": "Select all that apply.",
+        "question": "What body of water moves continuously towards the sea, and what is the action of moving called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "lake / stay", "correct": false },
-        "B": { "text": "ocean / wave", "correct": false },
-        "C": { "text": "river / flow", "correct": true },
-        "D": { "text": "pond / sit", "correct": false },
-        "E": { "text": "stream / stop", "correct": false }
+        "A": { "text": "lake", "correct": false },
+        "B": { "text": "ocean", "correct": false },
+        "C": { "text": "river", "correct": true },
+        "D": { "text": "pond", "correct": false },
+        "E": { "text": "flow", "correct": true }
       },
       "explanation": {
         "text": "River (Sungai): The river is wide. Flow (Mengalir): Water flows downstream.",
@@ -635,15 +634,15 @@
       "id": 28,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "When it ___, the weather is very ___."
+        "hint": "Select all that apply.",
+        "question": "What white frozen water falls in winter, and what is the temperature usually like? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "rains / hot", "correct": false },
-        "B": { "text": "shines / warm", "correct": false },
-        "C": { "text": "blows / mild", "correct": false },
-        "D": { "text": "snows / cold", "correct": true },
-        "E": { "text": "storms / dry", "correct": false }
+        "A": { "text": "snow", "correct": true },
+        "B": { "text": "rain", "correct": false },
+        "C": { "text": "shine", "correct": false },
+        "D": { "text": "cold", "correct": true },
+        "E": { "text": "storm", "correct": false }
       },
       "explanation": {
         "text": "Snow (Salju): The snow is white and soft. Cold (Dingin): The water is very cold.",
@@ -658,15 +657,15 @@
       "id": 29,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ can ___ the leaves off the trees."
+        "hint": "Select all that apply.",
+        "question": "What moving air can move the leaves off the trees, and what is the action called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "wind / blow", "correct": true },
-        "B": { "text": "rain / wash", "correct": false },
-        "C": { "text": "sun / burn", "correct": false },
-        "D": { "text": "snow / cover", "correct": false },
-        "E": { "text": "cloud / hide", "correct": false }
+        "A": { "text": "rain", "correct": false },
+        "B": { "text": "sun", "correct": false },
+        "C": { "text": "wind", "correct": true },
+        "D": { "text": "blow", "correct": true },
+        "E": { "text": "cloud", "correct": false }
       },
       "explanation": {
         "text": "Wind (Angin): The wind is strong today. Blow (Bertiup): The wind blows the leaves.",
@@ -681,15 +680,15 @@
       "id": 30,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ in the sky is ___ and fluffy."
+        "hint": "Select all that apply.",
+        "question": "What fluffy formation is in the sky, and what color is it usually? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "sun / yellow", "correct": false },
-        "B": { "text": "sky / blue", "correct": false },
-        "C": { "text": "rain / gray", "correct": false },
-        "D": { "text": "bird / black", "correct": false },
-        "E": { "text": "cloud / white", "correct": true }
+        "A": { "text": "sun", "correct": false },
+        "B": { "text": "cloud", "correct": true },
+        "C": { "text": "rain", "correct": false },
+        "D": { "text": "bird", "correct": false },
+        "E": { "text": "white", "correct": true }
       },
       "explanation": {
         "text": "Cloud (Awan): The cloud is blocking the sun. White (Putih): The paper is white.",
@@ -704,15 +703,16 @@
       "id": 31,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "We live in a very ___ ___."
+        "hint": "Select all that apply.",
+        "question": "What adjective describes a large building, and what is the building called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "small / apartment", "correct": false },
-        "B": { "text": "big / house", "correct": true },
-        "C": { "text": "tall / building", "correct": false },
-        "D": { "text": "old / cabin", "correct": false },
-        "E": { "text": "new / tent", "correct": false }
+        "A": { "text": "small", "correct": false },
+        "B": { "text": "apartment", "correct": false },
+        "C": { "text": "building", "correct": false },
+        "D": { "text": "cabin", "correct": false },
+        "E": { "text": "big", "correct": true },
+        "F": { "text": "house", "correct": true }
       },
       "explanation": {
         "text": "Big (Besar): The elephant is big. House (Rumah): My house has three bedrooms.",
@@ -727,15 +727,15 @@
       "id": 32,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "My ___ is very ___, but it is cozy."
+        "hint": "Select all that apply.",
+        "question": "What space inside a building is not very large, and what adjective describes it? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "hall / large", "correct": false },
-        "B": { "text": "garden / wide", "correct": false },
-        "C": { "text": "room / small", "correct": true },
-        "D": { "text": "kitchen / spacious", "correct": false },
-        "E": { "text": "yard / huge", "correct": false }
+        "A": { "text": "room", "correct": true },
+        "B": { "text": "hall", "correct": false },
+        "C": { "text": "garden", "correct": false },
+        "D": { "text": "small", "correct": true },
+        "E": { "text": "huge", "correct": false }
       },
       "explanation": {
         "text": "Room (Kamar): My room is clean. Small (Kecil): The mouse is small.",
@@ -750,15 +750,15 @@
       "id": 33,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I sit on a ___ and eat at the ___."
+        "hint": "Select all that apply.",
+        "question": "What piece of furniture do you sit on, and what do you eat at? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "bed / desk", "correct": false },
-        "B": { "text": "sofa / floor", "correct": false },
-        "C": { "text": "stool / counter", "correct": false },
-        "D": { "text": "chair / table", "correct": true },
-        "E": { "text": "bench / wall", "correct": false }
+        "A": { "text": "bed", "correct": false },
+        "B": { "text": "sofa", "correct": false },
+        "C": { "text": "chair", "correct": true },
+        "D": { "text": "stool", "correct": false },
+        "E": { "text": "table", "correct": true }
       },
       "explanation": {
         "text": "Chair (Kursi): Please sit on the chair. Table (Meja): The book is on the table.",
@@ -773,15 +773,15 @@
       "id": 34,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "My mother likes to ___ in the ___."
+        "hint": "Select all that apply.",
+        "question": "What action does a mother do to prepare meals, and in what room does she do it? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "cook / kitchen", "correct": true },
-        "B": { "text": "sleep / bedroom", "correct": false },
-        "C": { "text": "read / library", "correct": false },
-        "D": { "text": "wash / bathroom", "correct": false },
-        "E": { "text": "work / office", "correct": false }
+        "A": { "text": "cook", "correct": true },
+        "B": { "text": "sleep", "correct": false },
+        "C": { "text": "read", "correct": false },
+        "D": { "text": "kitchen", "correct": true },
+        "E": { "text": "office", "correct": false }
       },
       "explanation": {
         "text": "Cook (Memasak): I cook dinner every night. Kitchen (Dapur): The kitchen smells good.",
@@ -796,15 +796,15 @@
       "id": 35,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I water the ___ in my ___ every day."
+        "hint": "Select all that apply.",
+        "question": "What living organism do you grow, and in what outdoor space do you grow it? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "tree / forest", "correct": false },
-        "B": { "text": "flower / vase", "correct": false },
-        "C": { "text": "grass / park", "correct": false },
-        "D": { "text": "weed / yard", "correct": false },
-        "E": { "text": "plant / garden", "correct": true }
+        "A": { "text": "tree", "correct": false },
+        "B": { "text": "plant", "correct": true },
+        "C": { "text": "grass", "correct": false },
+        "D": { "text": "weed", "correct": false },
+        "E": { "text": "garden", "correct": true }
       },
       "explanation": {
         "text": "Plant (Tanaman): The plant needs water. Garden (Kebun): The garden is full of flowers.",
@@ -819,15 +819,15 @@
       "id": 36,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ down the ___."
+        "hint": "Select all that apply.",
+        "question": "What action do you do on foot along a paved public road, and what is that road called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "drive / road", "correct": false },
-        "B": { "text": "walk / street", "correct": true },
-        "C": { "text": "run / track", "correct": false },
-        "D": { "text": "fly / sky", "correct": false },
-        "E": { "text": "sail / river", "correct": false }
+        "A": { "text": "drive", "correct": false },
+        "B": { "text": "walk", "correct": true },
+        "C": { "text": "run", "correct": false },
+        "D": { "text": "street", "correct": true },
+        "E": { "text": "sky", "correct": false }
       },
       "explanation": {
         "text": "Walk (Berjalan): I walk to school. Street (Jalan): The street is busy.",
@@ -842,15 +842,15 @@
       "id": 37,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I ___ in the ___ to stay healthy."
+        "hint": "Select all that apply.",
+        "question": "What action do you do quickly to exercise, and in what public green area do you do it? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "swim / pool", "correct": false },
-        "B": { "text": "play / field", "correct": false },
-        "C": { "text": "run / park", "correct": true },
-        "D": { "text": "sit / bench", "correct": false },
-        "E": { "text": "read / library", "correct": false }
+        "A": { "text": "swim", "correct": false },
+        "B": { "text": "run", "correct": true },
+        "C": { "text": "play", "correct": false },
+        "D": { "text": "sit", "correct": false },
+        "E": { "text": "park", "correct": true }
       },
       "explanation": {
         "text": "Run (Berlari): I run every morning. Park (Taman): The park has many trees.",
@@ -865,15 +865,15 @@
       "id": 38,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "The ___ works at the ___."
+        "hint": "Select all that apply.",
+        "question": "Which medical professional helps sick people, and where do they work? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "teacher / school", "correct": false },
-        "B": { "text": "chef / restaurant", "correct": false },
-        "C": { "text": "pilot / airport", "correct": false },
-        "D": { "text": "doctor / hospital", "correct": true },
-        "E": { "text": "farmer / farm", "correct": false }
+        "A": { "text": "teacher", "correct": false },
+        "B": { "text": "chef", "correct": false },
+        "C": { "text": "doctor", "correct": true },
+        "D": { "text": "pilot", "correct": false },
+        "E": { "text": "hospital", "correct": true }
       },
       "explanation": {
         "text": "Doctor (Dokter): The doctor helps sick people. Hospital (Rumah Sakit): The hospital is very large.",
@@ -888,15 +888,15 @@
       "id": 39,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I go to the ___ to ___ some food."
+        "hint": "Select all that apply.",
+        "question": "What place do you go to purchase goods, and what action do you perform there? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "store / buy", "correct": true },
-        "B": { "text": "market / sell", "correct": false },
-        "C": { "text": "bank / save", "correct": false },
-        "D": { "text": "post / send", "correct": false },
-        "E": { "text": "library / borrow", "correct": false }
+        "A": { "text": "store", "correct": true },
+        "B": { "text": "market", "correct": false },
+        "C": { "text": "bank", "correct": false },
+        "D": { "text": "post", "correct": false },
+        "E": { "text": "buy", "correct": true }
       },
       "explanation": {
         "text": "Store (Toko): The store is open. Buy (Membeli): I want to buy a new shirt.",
@@ -911,15 +911,16 @@
       "id": 40,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I use ___ to ___ for the items."
+        "hint": "Select all that apply.",
+        "question": "What currency do you use to give to the cashier, and what is the action called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "card / swipe", "correct": false },
-        "B": { "text": "time / wait", "correct": false },
-        "C": { "text": "effort / work", "correct": false },
-        "D": { "text": "energy / run", "correct": false },
-        "E": { "text": "money / pay", "correct": true }
+        "A": { "text": "card", "correct": false },
+        "B": { "text": "time", "correct": false },
+        "C": { "text": "effort", "correct": false },
+        "D": { "text": "energy", "correct": false },
+        "E": { "text": "money", "correct": true },
+        "F": { "text": "pay", "correct": true }
       },
       "explanation": {
         "text": "Money (Uang): I need more money. Pay (Membayar): I will pay the bill.",
@@ -934,15 +935,15 @@
       "id": 41,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ with my ___."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with a person you know well, and what is that person called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "fight / enemy", "correct": false },
-        "B": { "text": "talk / friend", "correct": true },
-        "C": { "text": "work / boss", "correct": false },
-        "D": { "text": "study / teacher", "correct": false },
-        "E": { "text": "play / child", "correct": false }
+        "A": { "text": "fight", "correct": false },
+        "B": { "text": "talk", "correct": true },
+        "C": { "text": "work", "correct": false },
+        "D": { "text": "friend", "correct": true },
+        "E": { "text": "child", "correct": false }
       },
       "explanation": {
         "text": "Talk (Berbicara): We talk every day. Friend (Teman): My friend is very funny.",
@@ -957,15 +958,15 @@
       "id": 42,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ to ___ when I relax."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with your ears to enjoy sounds, and what are those sounds called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "hear / noise", "correct": false },
-        "B": { "text": "watch / video", "correct": false },
-        "C": { "text": "listen / music", "correct": true },
-        "D": { "text": "read / book", "correct": false },
-        "E": { "text": "play / game", "correct": false }
+        "A": { "text": "hear", "correct": false },
+        "B": { "text": "watch", "correct": false },
+        "C": { "text": "listen", "correct": true },
+        "D": { "text": "read", "correct": false },
+        "E": { "text": "music", "correct": true }
       },
       "explanation": {
         "text": "Listen (Mendengarkan): I listen to the radio. Music (Musik): The music is very loud.",
@@ -980,15 +981,15 @@
       "id": 43,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "We like to ___ a ___ at the cinema."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with your eyes to enjoy a story on a screen, and what is that story called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "read / book", "correct": false },
-        "B": { "text": "play / sport", "correct": false },
-        "C": { "text": "eat / dinner", "correct": false },
-        "D": { "text": "watch / movie", "correct": true },
-        "E": { "text": "buy / ticket", "correct": false }
+        "A": { "text": "watch", "correct": true },
+        "B": { "text": "read", "correct": false },
+        "C": { "text": "play", "correct": false },
+        "D": { "text": "eat", "correct": false },
+        "E": { "text": "movie", "correct": true }
       },
       "explanation": {
         "text": "Watch (Menonton): I watch TV every night. Movie (Film): The movie is very interesting.",
@@ -1003,15 +1004,15 @@
       "id": 44,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I want to ___ the ___."
+        "hint": "Select all that apply.",
+        "question": "What action do you do to achieve first place, and what is the activity called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "win / game", "correct": true },
-        "B": { "text": "lose / match", "correct": false },
-        "C": { "text": "play / sport", "correct": false },
-        "D": { "text": "start / race", "correct": false },
-        "E": { "text": "end / turn", "correct": false }
+        "A": { "text": "lose", "correct": false },
+        "B": { "text": "play", "correct": false },
+        "C": { "text": "win", "correct": true },
+        "D": { "text": "start", "correct": false },
+        "E": { "text": "game", "correct": true }
       },
       "explanation": {
         "text": "Win (Menang): We will win the match. Game (Permainan): The game is fun.",
@@ -1026,15 +1027,16 @@
       "id": 45,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I like to ___ the ___ in the park."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with your foot to strike a round object, and what is that object called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "throw / frisbee", "correct": false },
-        "B": { "text": "catch / glove", "correct": false },
-        "C": { "text": "hit / bat", "correct": false },
-        "D": { "text": "drop / stone", "correct": false },
-        "E": { "text": "kick / ball", "correct": true }
+        "A": { "text": "throw", "correct": false },
+        "B": { "text": "catch", "correct": false },
+        "C": { "text": "hit", "correct": false },
+        "D": { "text": "drop", "correct": false },
+        "E": { "text": "kick", "correct": true },
+        "F": { "text": "ball", "correct": true }
       },
       "explanation": {
         "text": "Kick (Menendang): Kick the ball hard. Ball (Bola): The ball is round.",
@@ -1049,15 +1051,15 @@
       "id": 46,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I ___ my ___ before eating."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with soap and water, and what body parts do you clean before eating? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "brush / teeth", "correct": false },
-        "B": { "text": "wash / hands", "correct": true },
-        "C": { "text": "comb / hair", "correct": false },
-        "D": { "text": "wash / face", "correct": false },
-        "E": { "text": "clean / shoes", "correct": false }
+        "A": { "text": "brush", "correct": false },
+        "B": { "text": "wash", "correct": true },
+        "C": { "text": "comb", "correct": false },
+        "D": { "text": "hands", "correct": true },
+        "E": { "text": "shoes", "correct": false }
       },
       "explanation": {
         "text": "Wash (Mencuci): I wash the dishes. Hands (Tangan): My hands are dirty.",
@@ -1072,15 +1074,15 @@
       "id": 47,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I keep my ___ very ___."
+        "hint": "Select all that apply.",
+        "question": "What part of your head do you make free from dirt, and what adjective describes its condition? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "hair / long", "correct": false },
-        "B": { "text": "eyes / open", "correct": false },
-        "C": { "text": "face / clean", "correct": true },
-        "D": { "text": "nose / small", "correct": false },
-        "E": { "text": "mouth / wide", "correct": false }
+        "A": { "text": "face", "correct": true },
+        "B": { "text": "hair", "correct": false },
+        "C": { "text": "eyes", "correct": false },
+        "D": { "text": "nose", "correct": false },
+        "E": { "text": "clean", "correct": true }
       },
       "explanation": {
         "text": "Face (Wajah): She has a beautiful face. Clean (Bersih): The room is very clean.",
@@ -1095,15 +1097,15 @@
       "id": 48,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I ___ my ___ every morning."
+        "hint": "Select all that apply.",
+        "question": "What action do you do with a tool to make strands neat, and what are those strands called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "wash / face", "correct": false },
-        "B": { "text": "cut / nails", "correct": false },
-        "C": { "text": "style / clothes", "correct": false },
-        "D": { "text": "brush / hair", "correct": true },
-        "E": { "text": "dry / towel", "correct": false }
+        "A": { "text": "wash", "correct": false },
+        "B": { "text": "cut", "correct": false },
+        "C": { "text": "brush", "correct": true },
+        "D": { "text": "style", "correct": false },
+        "E": { "text": "hair", "correct": true }
       },
       "explanation": {
         "text": "Brush (Menyisir): I brush my teeth. Hair (Rambut): My hair is black.",
@@ -1118,15 +1120,15 @@
       "id": 49,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I ___ my ___ twice a day."
+        "hint": "Select all that apply.",
+        "question": "What action do you do to clean the white parts in your mouth, and what are those parts called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "brush / teeth", "correct": true },
-        "B": { "text": "wash / hands", "correct": false },
-        "C": { "text": "clean / ears", "correct": false },
-        "D": { "text": "wash / face", "correct": false },
-        "E": { "text": "cut / nails", "correct": false }
+        "A": { "text": "brush", "correct": true },
+        "B": { "text": "wash", "correct": false },
+        "C": { "text": "clean", "correct": false },
+        "D": { "text": "wash", "correct": false },
+        "E": { "text": "teeth", "correct": true }
       },
       "explanation": {
         "text": "Brush (Menyikat): I brush my hair. Teeth (Gigi): My teeth are white.",
@@ -1141,15 +1143,15 @@
       "id": 50,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct words to complete the sentence.",
-        "question": "I use my ___ to ___ the flowers."
+        "hint": "Select all that apply.",
+        "question": "What facial feature do you use to detect odors, and what is the action called? (Select all that apply)"
       },
       "options": {
-        "A": { "text": "eyes / see", "correct": false },
-        "B": { "text": "ears / hear", "correct": false },
-        "C": { "text": "mouth / taste", "correct": false },
-        "D": { "text": "hands / touch", "correct": false },
-        "E": { "text": "nose / smell", "correct": true }
+        "A": { "text": "eyes", "correct": false },
+        "B": { "text": "nose", "correct": true },
+        "C": { "text": "ears", "correct": false },
+        "D": { "text": "smell", "correct": true },
+        "E": { "text": "touch", "correct": false }
       },
       "explanation": {
         "text": "Nose (Hidung): My nose is small. Smell (Mencium): I can smell the dinner.",
