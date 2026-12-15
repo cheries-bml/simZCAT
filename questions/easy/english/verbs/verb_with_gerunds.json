@@ -37,6 +37,7 @@
       "config": {
         "show_answer": true,
         "show_explanation": true,
+        "show_multi": false,
         "level": 1,
         "time_in_seconds": {
           "fast": 15,
