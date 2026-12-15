@@ -498,7 +498,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     explainBtn?.prepend(icon("book", { size: 15 }));
     mount(qArea,
       el("div", { className: "q-head" },
-        el("span", { className: "q-num", textContent: `Question ${i + 1} of ${n}` }),
+        el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
         q.config?.level ? el("span", { className: "badge", textContent: `Level ${q.config.level}` }) : null,
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Error correction" : "Multiple choice" }),
         flagBtn, answerBtn, explainBtn),
