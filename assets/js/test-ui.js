@@ -553,7 +553,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
     paint();
 
     return el("div", {},
-      multi ? el("p", { className: "multi-note", textContent: `Select ${need} answers.` }) : null,
+      // multi ? el("p", { className: "multi-note", textContent: `Select ${need} answers.` }) : null,
+      (multi && (q.config.show_multi === undefined || q.config.show_multi === true)) ? el("p", { className: "multi-note", textContent: `Select ${need} answers.` }) : null,
       el("div", { className: "opts", role: multi ? "group" : "radiogroup" }, ...rows.map((x) => x.label)));
   }
 

@@ -77,7 +77,7 @@
         "formula": "Noun + Verb",
         "examples": [ "The <b>dog</b> is friendly.", "It will <b>bark</b> loudly." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_hint":true, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 4,
@@ -169,7 +169,7 @@
         "formula": "The + Profession + works at + Place",
         "examples": [ "My <b>teacher</b> is kind.", "The <b>school</b> is big." ]
       },
-      "config": { "show_answer": true, "show_explanation": true, "level": 1, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
+      "config": { "show_answer": true, "show_explanation": true, "level": 1, "show_multi": false, "time_in_seconds": { "fast": 15, "normal": 30, "easy": 60 } }
     },
     {
       "id": 8,
