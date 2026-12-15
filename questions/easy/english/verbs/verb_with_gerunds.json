@@ -6,6 +6,9 @@
     "author": "#Checked",
     "verified": true,
     "config": {
+      "show_answer": true,
+      "show_explanation":true,
+      "time_disabler": true,
       "active": true
     }
   },
@@ -35,8 +38,8 @@
         ]
       },
       "config": {
-        "show_answer": true,
-        "show_explanation": true,
+        "show_answer": false,
+        "show_explanation": false,
         "show_multi": false,
         "level": 1,
         "time_in_seconds": {
