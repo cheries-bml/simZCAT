@@ -15,7 +15,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I like eating healthy fruits every day.",
         "question": "I eat a ___ ___ for breakfast."
       },
       "options": {
@@ -39,7 +38,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "The weather is bad today, so I need protection.",
         "question": "When it ___, I use an ___."
       },
       "options": {
@@ -63,7 +61,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "My pet makes a loud sound to alert me.",
         "question": "The ___ likes to ___ at the mail carrier."
       },
       "options": {
@@ -87,7 +84,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I spend my free time learning new stories.",
         "question": "I go to the ___ to ___ a good book."
       },
       "options": {
@@ -111,7 +107,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I travel to work using a four-wheeled vehicle.",
         "question": "My father likes to ___ his ___ to the office."
       },
       "options": {
@@ -135,7 +130,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "When I get a good grade, I feel very positive.",
         "question": "I am very ___, so I ___ at everyone."
       },
       "options": {
@@ -159,7 +153,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This person helps students learn in a building.",
         "question": "The ___ works at the ___ every day."
       },
       "options": {
@@ -183,7 +176,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "At night, I rest in my bedroom.",
         "question": "I go to ___ in my ___ at 10 PM."
       },
       "options": {
@@ -207,7 +199,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "When I am thirsty, I need this clear liquid.",
         "question": "Please ___ a glass of ___."
       },
       "options": {
@@ -231,7 +222,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "In summer, the sky is bright and the temperature is high.",
         "question": "The ___ is very ___ in the summer."
       },
       "options": {
@@ -255,7 +245,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "My pet loves to drink this white liquid.",
         "question": "The ___ likes to drink ___."
       },
       "options": {
@@ -279,7 +268,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I wear this on my lower limb before going out.",
         "question": "I put a ___ on my ___."
       },
       "options": {
@@ -303,7 +291,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This animal has wings and moves through the air.",
         "question": "The ___ can ___ high in the sky."
       },
       "options": {
@@ -327,7 +314,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This plant grows in the park and has leaves.",
         "question": "The ___ has ___ leaves."
       },
       "options": {
@@ -351,7 +337,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This animal lives in water and moves using fins.",
         "question": "The ___ likes to ___ in the ocean."
       },
       "options": {
@@ -375,7 +360,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I consume this baked food in the morning.",
         "question": "I like to ___ fresh ___ for breakfast."
       },
       "options": {
@@ -399,7 +383,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use this tool to put words on paper.",
         "question": "I use a ___ to ___ my name."
       },
       "options": {
@@ -423,7 +406,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I move this barrier to enter the room.",
         "question": "Please ___ the ___ for me."
       },
       "options": {
@@ -447,7 +429,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "It is cold, so I shut this glass panel.",
         "question": "It is cold, so I ___ the ___."
       },
       "options": {
@@ -471,7 +452,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I look at this device to know what hour it is.",
         "question": "I check the ___ to know the ___."
       },
       "options": {
@@ -495,7 +475,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "My male sibling and I have fun together.",
         "question": "My ___ likes to ___ video games."
       },
       "options": {
@@ -519,7 +498,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "My female sibling makes music with her voice.",
         "question": "My ___ can ___ very beautifully."
       },
       "options": {
@@ -543,7 +521,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use my nose to enjoy the scent of this plant.",
         "question": "I like to ___ the ___ in the garden."
       },
       "options": {
@@ -567,7 +544,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This celestial body shines when it is dark outside.",
         "question": "The ___ shines brightly at ___."
       },
       "options": {
@@ -591,7 +567,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "These tiny lights are visible above us after sunset.",
         "question": "I can see a ___ in the ___."
       },
       "options": {
@@ -615,7 +590,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I enjoy hiking up this large natural elevation.",
         "question": "We like to ___ the ___ on weekends."
       },
       "options": {
@@ -639,7 +613,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This body of water moves continuously towards the sea.",
         "question": "The ___ continues to ___ towards the sea."
       },
       "options": {
@@ -663,7 +636,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "In winter, white frozen water falls, and the temperature drops.",
         "question": "When it ___, the weather is very ___."
       },
       "options": {
@@ -687,7 +659,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "Moving air can move the leaves on the trees.",
         "question": "The ___ can ___ the leaves off the trees."
       },
       "options": {
@@ -711,7 +682,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "These fluffy formations in the sky are often this color.",
         "question": "The ___ in the sky is ___ and fluffy."
       },
       "options": {
@@ -735,7 +705,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "My family lives in a large building.",
         "question": "We live in a very ___ ___."
       },
       "options": {
@@ -759,7 +728,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This space inside the building is not very large.",
         "question": "My ___ is very ___, but it is cozy."
       },
       "options": {
@@ -783,7 +751,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I sit on this piece of furniture and put my food on that one.",
         "question": "I sit on a ___ and eat at the ___."
       },
       "options": {
@@ -807,7 +774,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This is the room where we prepare meals.",
         "question": "My mother likes to ___ in the ___."
       },
       "options": {
@@ -831,7 +797,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I grow this living organism in my outdoor space.",
         "question": "I water the ___ in my ___ every day."
       },
       "options": {
@@ -855,7 +820,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I move on foot along this paved public road.",
         "question": "I like to ___ down the ___."
       },
       "options": {
@@ -879,7 +843,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I exercise quickly in this public green area.",
         "question": "I ___ in the ___ to stay healthy."
       },
       "options": {
@@ -903,7 +866,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "This medical professional works in a place for sick people.",
         "question": "The ___ works at the ___."
       },
       "options": {
@@ -927,7 +889,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I go to this place to purchase goods.",
         "question": "I go to the ___ to ___ some food."
       },
       "options": {
@@ -951,7 +912,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use this currency to give to the cashier.",
         "question": "I use ___ to ___ for the items."
       },
       "options": {
@@ -975,7 +935,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I converse with this person I know well.",
         "question": "I like to ___ with my ___."
       },
       "options": {
@@ -999,7 +958,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I enjoy sounds and melodies through my headphones.",
         "question": "I like to ___ to ___ when I relax."
       },
       "options": {
@@ -1023,7 +981,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I look at the screen to enjoy a story.",
         "question": "We like to ___ a ___ at the cinema."
       },
       "options": {
@@ -1047,7 +1004,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I participate in this activity and achieve first place.",
         "question": "I want to ___ the ___."
       },
       "options": {
@@ -1071,7 +1027,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use my foot to strike this round object.",
         "question": "I like to ___ the ___ in the park."
       },
       "options": {
@@ -1095,7 +1050,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I clean this body part with soap and water.",
         "question": "I ___ my ___ before eating."
       },
       "options": {
@@ -1119,7 +1073,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I make this part of my head free from dirt.",
         "question": "I keep my ___ very ___."
       },
       "options": {
@@ -1143,7 +1096,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use a tool to make the strands on my head neat.",
         "question": "I ___ my ___ every morning."
       },
       "options": {
@@ -1167,7 +1119,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I clean these white parts in my mouth to prevent cavities.",
         "question": "I ___ my ___ twice a day."
       },
       "options": {
@@ -1191,7 +1142,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct words to complete the sentence.",
-        "passage": "I use this facial feature to detect odors.",
         "question": "I use my ___ to ___ the flowers."
       },
       "options": {
