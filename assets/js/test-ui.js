@@ -525,7 +525,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
       const tag = el("span", { className: "opt-tag" });
       // const marker = el("input", { type: "checkbox", className: "cb-marker", onChange:"this.parentElement.classList.toggle('opt-marked', this.checked)" });
         const marker = el("input", {
-            type: "checkbox", className: "cb-marker", onChange: (e) => {
+            type: "checkbox", className: "cb-marker", onchange: (e) => {
                 const parent = e.target.parentElement;
                 const sibling = parent.querySelector(`input[value=${o.key}]`);
                 parent.classList.toggle("opt-marked", e.target.checked);
