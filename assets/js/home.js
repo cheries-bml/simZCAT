@@ -66,9 +66,11 @@ export function renderHome({ config, session, roles, go }) {
       el("div", {},
         el("h1", { textContent: `${greeting(new Date().getHours())}, ${first}` }),
         el("p", { textContent: "Ready for some practice? Pick up where you left off or try something new." })),
-      canTest
-        ? el("button", { className: "btn btn-lg btn-hero", type: "button", onclick: () => go("test") }, icon("play", { size: 22 }), "Start test")
-        : null, el("p",{ className: "refresh-info"},"Press 'CTRL+SHIFT+R' to refresh the full page.")),
+      el("div", {className: "hero-right"},
+        canTest
+          ? el("button", { className: "btn btn-lg btn-hero", type: "button", onclick: () => go("test") }, icon("play", { size: 22 }), "Start test")
+          : null, el("p",{ className: "refresh-info"},"Press 'CTRL+SHIFT+R' to refresh the full page."))
+      ),
 
     canTest
       ? el("div", { className: "home-grid" }, panel("star", "Newest questions", newestList), panel("history", "Latest tests taken", latestList))
