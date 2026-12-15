@@ -6,9 +6,6 @@
     "author": "Qwen3.7",
     "verified": true,
     "config": {
-      "show_answer": false,
-      "show_explanation": false,
-      "no_timer": true,
       "active": true
     }
   },
