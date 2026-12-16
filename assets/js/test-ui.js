@@ -530,6 +530,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
                 const sibling = parent.querySelector(`input[value=${o.key}]`);
                 parent.classList.toggle("opt-marked", e.target.checked);
                 if (sibling) {
+                  a.selected = a.selected.filter(item => item !== sibling.value)
                   sibling.checked = false;
                   sibling.disabled = e.target.checked
                 }
