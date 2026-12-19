@@ -141,10 +141,16 @@
           "example ": "All employees are required to pack their items. "
         },
         {
-          "word ": "permit ",
+          "word ": "permitted ",
           "pos ": "verb ",
           "meaning ": "To allow something ",
           "example ": "Remote work will be permitted on Monday. "
+        },
+        {
+          "word ": "equipped",
+          "pos ": "verb",
+          "meaning ": "supplied with the tools, gear, or skills needed for a purpose",
+          "example ": "The new office is equipped with modern meeting rooms and a larger cafeteria."
         },
         {
           "word ": "cooperation ",
