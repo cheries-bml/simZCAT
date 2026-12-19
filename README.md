@@ -1,4 +1,6 @@
-# Northfield Console
+# ZCat by Cheries
+
+**Version 1.1.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -36,16 +38,22 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── markdown.js        Small safe Markdown renderer for the file viewer
 │       ├── catalog.js         Loads the tests listed in the index
 │       ├── test-engine.js     Scoring, timing, answer formatting (no DOM)
-│       └── test-ui.js         Test catalog, intro, runner, results
+│       ├── test-ui.js         Test catalog, intro, runner, results
+│       ├── iread-engine.js    Reads Iread files, vocabulary highlighting (no DOM)
+│       └── iread-ui.js        Iread list and lesson pages
 ├── data/
 │   └── config.json  roles.json  users.json  contact.json
 ├── manifests/
 │   ├── questions-manifest.json   List of question files the app reads
+│   ├── iread-manifest.json       List of interactive reading files
 │   └── files-manifest.json       List of teaching files (path + size)
 ├── questions/                 Question files: questions/<level>/<course>/<topic>/<file>.json
 │   ├── easy/english/grammar/sample_question.json
 │   └── ...                    (easy | intermediate | advanced, then course, then topic)
 ├── qsound/                    Sound files for listening questions: qsound/<level>/<course>/<topic>/<test>/qN.mp3
+│   └── interactive/...        Audio for Iread items (the file's own `soundpath` says where)
+├── iread/                     Interactive reading and dialogues: iread/<course>/[<topic>/]<file>.json
+│   └── english/idata.json
 ├── files/                     Teaching materials: files/<level>/<course>/[<topic>/]<file>
 │   └── easy/english/grammar-basics.md ...   (pdf, images, md, txt, audio, video, anything)
 ├── scripts/build_manifest.py  Optional: scans /questions recursively -> manifests/questions-manifest.json
@@ -83,6 +91,41 @@ questions/advanced/math/algebra/quadratics.json
 - **MyTest** (next to Favorites) lists your saved tests. Open one to take it again with the same questions, or delete it with the bin icon. Saved tests, like Favorites and results, live in this browser's storage for that user.
 - Only files in `questions/<level>/<course>/<topic>/` are used. If a question or file is removed later, a saved test skips the missing questions and says so.
 - Generated tests also appear in Reports, and Retake / Review work for them, even if you never saved them.
+
+## Iread: interactive reading and dialogues
+
+A tool for teaching listening and reading with passages and conversations, plus vocabulary, grammar and sentence patterns. The **Iread** menu sits between **Test** and **Files**. The list works like the Test page: cards, **Filter** (type, level, course, collection), a **search** box (typing clears the filters) and pages (`ireadPerPage` in `data/config.json`).
+
+**Adding content.** Put a JSON file under `iread/<course>/[<topic>/]` (the folders give the course and topic), put its audio where its `soundpath` says, then run `python3 scripts/build_manifest.py` (or let the GitHub workflow do it) to list the file in `manifests/iread-manifest.json`. The script warns about audio files that are missing.
+
+```json
+{
+  "title": "Intermediate Reading Passages", "description": "...", "author": "...",
+  "soundpath": "./qsound/interactive/easy/english/iread/",
+  "config": { "active": true },
+  "items": [
+    { "id": 1, "type": "reading", "title": "...", "level": "Intermediate", "audio": "passage-01.mp3",
+      "passage": "Paragraphs are separated by a blank line.",
+      "vocab":   [ { "word": "borrow", "pos": "verb", "meaning": "...", "example": "..." } ],
+      "grammar": [ { "title": "...", "formula": "Subject + will be + Verb-ed", "explanation": "...", "examples": ["..."] } ],
+      "question": [ { "id": 1, "question": "...", "answer": "..." } ],
+      "notes": ["<ul>", "<li>Teacher notes as HTML</li>", "</ul>"] },
+    { "id": 3, "type": "dialogue", "title": "...", "level": "Intermediate", "audio": "audio/lesson-02.mp3",
+      "speakers": [ { "id": "rina", "name": "Rina", "role": "Student", "color": "Violet" } ],
+      "dialogue": [ { "speaker": "rina", "text": "Excuse me, can I borrow these books?" } ] }
+  ]
+}
+```
+
+The files are written by hand, so they are read leniently: stray spaces around keys and text are ignored; `vocab` or `vocabulary`; `question`, `questions` or `practice`; `answer` or `answerIndex`; `example` or `examples` (text or a list); `grammar` as a list or a single object; `type` `dialogue`, `dialog` or `conversation`. An explanation that is only punctuation is not shown. `audio` is added to `soundpath` (sub-folders are fine) and may also be a full `https://` address. `"active": false` hides the whole file.
+
+**The lesson page** (click a card):
+- **Listen:** the audio player. If there is no audio file, or it is missing or broken, the text is read aloud by the browser's voice (see "Questions with sound"; `speech` in `data/config.json`).
+- **Text with vocabulary:** words from the item's vocabulary are highlighted in the text (also as plurals, -ed and -ing forms). Click one, or a word in the list, to see its meaning, part of speech and examples; the speaker button says the word. A speaker button next to each paragraph or dialogue line reads it aloud.
+- **Hide text:** for listening practice, hide the text and show it again after listening.
+- **Dialogue:** chat bubbles with each speaker's name, role and colour (any of violet, green, orange, blue, red, teal, pink, yellow, gray; case does not matter). **Role-play:** hide a speaker's lines so a student can say them; click a hidden line to show it.
+- **Grammar and sentence patterns** and **Questions** (answers appear when asked for, one at a time or all together).
+- **Teacher notes** (`notes`) are shown only to roles with the `iread.notes` permission.
 
 ## Files (teaching materials)
 
@@ -196,6 +239,12 @@ Demo accounts:
 
 | Username | Password  | Roles             |
 |----------|-----------|-------------------|
+| admin    | admin123  | admin             |
+| editor   | editor123 | editor            |
+| viewer   | viewer123 | viewer            |
+| sam      | sam123    | editor + auditor  |
+| teacher  | teacher123 | teacher          |
+| student  | student123 | student          |
 
 ## Branding, home page and icons
 
@@ -216,7 +265,8 @@ Set per role in `data/roles.json`; a user gets the union of all their roles.
 
 | Permission | Allows |
 |---|---|
-| `overview.view`, `test.view`, `files.view`, `reports.view`, `users.view`, `settings.view`, `about.view` | Opening that page |
+| `overview.view`, `test.view`, `iread.view`, `files.view`, `reports.view`, `users.view`, `settings.view`, `about.view` | Opening that page |
+| `iread.notes` | Teacher notes on the Iread lesson pages |
 | `reports.all` | Reports lists every user's results (without it, only your own) |
 | `passwords.tool` | The Passwords page |
 
@@ -259,3 +309,7 @@ Push to a repo, then Settings → Pages → Deploy from a branch → `main` / ro
 This is static hosting: every JSON file, including question files with their correct answers, is publicly downloadable. The login controls what the interface shows but cannot protect secrets. Do not use it for high-stakes exams or private data.
 
 Passwords are stored as salted SHA-256 hashes. That hides them from casual reading, but SHA-256 is fast, and `users.json` is public, so anyone can try guesses offline. Use long, unique passwords.
+
+## Versions
+
+The version is in `data/config.json` (shown on the About page): **major.minor.patch**. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number. **1.0.0 is final and locked**: it is kept as its own archive (`zcat-v1.0.0-final.zip`) and is not changed. Every later release gets its own number and its own archive, listed in `CHANGELOG.md`.

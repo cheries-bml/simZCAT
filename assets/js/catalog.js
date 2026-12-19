@@ -1,6 +1,7 @@
 // Builds the list of tests: reads manifests/questions-manifest.json, then loads every listed question file (GET only).
 import { loadJSON } from "./auth.js";
 import { isValidTest, facetsFromPath, compareTests, fileInfo, compareFiles } from "./test-engine.js";
+import { normalizeCollection } from "./iread-engine.js";
 
 let cache = null;
 
@@ -33,4 +34,18 @@ export async function loadFiles(config) {
     .map((e) => fileInfo(e, config.filesDir))
     .sort(compareFiles);
   return filesCache;
+}
+
+let ireadCache = null;
+
+/** Every reading / dialogue item in the files listed in manifests/iread-manifest.json, in manifest order. */
+export async function loadIread(config) {
+  if (ireadCache) return ireadCache;
+  const manifest = await loadJSON(config.ireadManifest);
+  const files = Array.isArray(manifest) ? manifest : manifest.files || [];
+  const settled = await Promise.allSettled(files.map(async (path) => ({ path, raw: await loadJSON(path) })));
+  ireadCache = settled
+    .filter((r) => r.status === "fulfilled")
+    .flatMap((r, order) => normalizeCollection(r.value.raw, r.value.path, { base: config.ireadDir || "iread" })?.map((item) => ({ ...item, order })) ?? []);
+  return ireadCache;
 }

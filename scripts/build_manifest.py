@@ -2,6 +2,7 @@
 """Rebuild the manifests the app reads (static hosting cannot list folders):
 
   manifests/questions-manifest.json   every valid question file under ./questions (recursive), newest first
+  manifests/iread-manifest.json       every interactive-reading file under ./iread (recursive)
   manifests/files-manifest.json       every file under ./files (recursive), with its size in bytes
 
 Uses only the Python standard library (3.8+).
@@ -14,8 +15,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QUESTIONS_DIR = ROOT / "questions"
 FILES_DIR = ROOT / "files"
+IREAD_DIR = ROOT / "idata"
 OUT_QUESTIONS = ROOT / "manifests" / "questions-manifest.json"
 OUT_FILES = ROOT / "manifests" / "files-manifest.json"
+OUT_IREAD = ROOT / "manifests" / "iread-manifest.json"
 
 
 def write(path: Path, entries: list, label: str) -> None:
@@ -64,6 +67,37 @@ def build_questions() -> None:
     write(OUT_QUESTIONS, [rel for _, rel in found], "test file(s)")
 
 
+def trim_keys(value):
+    """The app ignores stray spaces around keys and text, so check files the same way."""
+    if isinstance(value, dict):
+        return {str(k).strip(): trim_keys(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [trim_keys(v) for v in value]
+    return value.strip() if isinstance(value, str) else value
+
+
+def build_iread() -> None:
+    files = []
+    if IREAD_DIR.is_dir():
+        for path in sorted(IREAD_DIR.rglob("*.json")):
+            rel = path.relative_to(ROOT).as_posix()
+            try:
+                data = trim_keys(json.loads(path.read_text(encoding="utf-8")))
+            except (OSError, ValueError) as err:
+                print(f"skip (invalid JSON): {rel} - {err}", file=sys.stderr)
+                continue
+            if not (isinstance(data, dict) and isinstance(data.get("items"), list)):
+                print(f"skip (no \"items\" list): {rel}", file=sys.stderr)
+                continue
+            files.append(rel)
+            base = str(data.get("soundpath") or "").strip()
+            for item in data["items"]:  # warn about audio files that are not in the repository
+                audio = str(item.get("audio") or item.get("sound") or "").strip() if isinstance(item, dict) else ""
+                if base and audio and not base.lower().startswith(("http:", "https:")) and not (ROOT / base.lstrip("/") / audio.lstrip("./")).is_file():
+                    print(f"warning: missing audio file {base}{audio} (used in {rel}, item {item.get('id')})", file=sys.stderr)  # pyright: ignore[reportAttributeAccessIssue]
+    write(OUT_IREAD, files, "interactive reading file(s)")
+
+
 def build_files() -> None:
     entries = []
     if FILES_DIR.is_dir():
@@ -77,6 +111,7 @@ def build_files() -> None:
 
 def main() -> int:
     build_questions()
+    build_iread()
     build_files()
     return 0
 

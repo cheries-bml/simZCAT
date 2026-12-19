@@ -661,6 +661,74 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .page-prev svg { transform: scaleX(-1); }
 .page-gap { padding: 0 .25rem; color: var(--muted); }
 
+/* ---------- Iread: interactive reading and dialogues ---------- */
+.type-pill { display: inline-flex; align-items: center; gap: .3rem; padding: .1rem .55rem; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border-radius: 999px; background: var(--bg); color: var(--muted); }
+.type-pill.type-reading { background: var(--accent-soft); color: var(--accent-text); }
+.type-pill.type-dialogue { background: var(--warn-bg); color: var(--warn-ink); }
+.iread-stats { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .8rem; color: var(--muted); }
+.iread-stats span { display: inline-flex; align-items: center; gap: .25rem; }
+.iread-head h1 { margin: .5rem 0 .2rem; }
+.iread-listen { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; }
+.iread-listen .sound-player { flex: 1; min-width: 18rem; margin: 0; }
+.roleplay { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; flex-basis: 100%; }
+.iread-layout { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: 1rem; align-items: start; margin-bottom: 1rem; }
+.iread-layout .panel { margin-bottom: 0; }
+.iread-side { position: sticky; top: 1rem; }
+@media (max-width: 960px) { .iread-layout { grid-template-columns: 1fr; } .iread-side { position: static; } }
+.iread-p { display: flex; align-items: flex-start; gap: .6rem; }
+.iread-p p { flex: 1; margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.75; white-space: pre-line; }
+.line-tts { flex: none; opacity: .75; }
+.line-tts:hover { opacity: 1; }
+.icon-btn-sm { width: 1.9rem; height: 1.9rem; }
+.vocab-word { font: inherit; color: inherit; padding: 0 .1rem; cursor: pointer; background: color-mix(in srgb, var(--warn-line) 20%, transparent); border: 0; border-bottom: 2px solid var(--warn-line); border-radius: 3px; }
+.vocab-word:hover { background: color-mix(in srgb, var(--warn-line) 38%, transparent); }
+.vocab-word.is-selected { color: var(--accent-ink); background: var(--accent); border-bottom-color: var(--accent); }
+.text-hidden { display: grid; justify-items: center; gap: .5rem; padding: 2.5rem 1rem; color: var(--muted); text-align: center; }
+.text-hidden p { margin: 0; }
+.lookup { margin-bottom: .75rem; padding: .75rem .9rem; background: var(--accent-soft); border-radius: var(--radius); }
+.lookup:empty { display: none; }
+.lookup-head { display: flex; align-items: center; gap: .5rem; }
+.lookup-word { font-size: 1.2rem; }
+.lookup-meaning { margin: .3rem 0; }
+.lookup-examples { margin: .3rem 0 0; padding-left: 1.1rem; font-size: .92rem; color: var(--muted); }
+.vocab-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.dialogue { display: grid; gap: .85rem; }
+.line { display: flex; align-items: flex-end; gap: .55rem; max-width: 88%; }
+.line.right { flex-direction: row-reverse; margin-left: auto; }
+.avatar { flex: none; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; font-weight: 700; color: #fff; background: var(--spk, var(--accent)); border-radius: 50%; }
+html[data-mode="dark"] .avatar { color: #0b1220; }
+.bubble { padding: .5rem .85rem; background: color-mix(in srgb, var(--spk, var(--accent)) 14%, var(--surface)); border: 1px solid color-mix(in srgb, var(--spk, var(--accent)) 38%, var(--line)); border-radius: 14px; }
+.line.left .bubble { border-bottom-left-radius: 4px; }
+.line.right .bubble { border-bottom-right-radius: 4px; }
+.who { font-size: .78rem; color: var(--muted); }
+.who strong { color: color-mix(in srgb, var(--spk, var(--accent)) 70%, var(--ink)); }
+.said { margin: .1rem 0 0; line-height: 1.55; }
+.masked .bubble { cursor: pointer; }
+.masked .said { filter: blur(6px); user-select: none; }
+.masked .vocab-word { pointer-events: none; }
+.spk-violet { --spk: #7c3aed; } .spk-green { --spk: #15803d; } .spk-orange { --spk: #c2410c; } .spk-blue { --spk: #2563eb; } .spk-red { --spk: #e11d48; }
+.spk-teal { --spk: #0e7c86; } .spk-pink { --spk: #db2777; } .spk-yellow { --spk: #b7791f; } .spk-gray { --spk: #64748b; } .spk-accent { --spk: var(--accent); }
+html[data-mode="dark"] .spk-violet { --spk: #a78bfa; } html[data-mode="dark"] .spk-green { --spk: #4ade80; } html[data-mode="dark"] .spk-orange { --spk: #fb923c; }
+html[data-mode="dark"] .spk-blue { --spk: #6ea8ff; } html[data-mode="dark"] .spk-red { --spk: #fb7185; } html[data-mode="dark"] .spk-teal { --spk: #2bb8c4; }
+html[data-mode="dark"] .spk-pink { --spk: #f472b6; } html[data-mode="dark"] .spk-yellow { --spk: #fbbf24; } html[data-mode="dark"] .spk-gray { --spk: #94a3b8; }
+.grammar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1rem; }
+.grammar-card { padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.grammar-card h3 { margin: 0 0 .5rem; font-size: 1.05rem; }
+.grammar-card ul { margin: .4rem 0 0; padding-left: 1.2rem; display: grid; gap: .3rem; }
+.grammar-explain { margin: .5rem 0 0; color: var(--muted); }
+.formula { display: inline-block; padding: .25rem .65rem; font-family: ui-monospace, monospace; font-size: .9rem; color: var(--accent-text); background: var(--accent-soft); border-radius: 6px; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.section-head h2 { margin-bottom: .75rem; }
+.section-head .link-btn { margin: 0 0 .75rem; }
+.panel h2 { display: flex; align-items: center; gap: .5rem; }
+.questions { display: grid; gap: 1rem; margin: 0; padding-left: 1.3rem; }
+.questions .q { margin: 0 0 .4rem; font-weight: 600; }
+.answer { margin: .5rem 0 0; padding: .45rem .75rem; background: var(--ok-soft); border-left: 3px solid var(--ok); border-radius: var(--radius); }
+details.notes summary { cursor: pointer; font-weight: 600; }
+.notes-body { margin-top: .75rem; }
+.notes-body ul { margin: 0; padding-left: 1.2rem; display: grid; gap: .3rem; }
+.iread-card .card-tags { padding-right: 0; } /* no star button on these cards, so the two badges can share a row */
+
 /* ------------- My custom style ------------*/
 .modal-fullscreen {
   position: fixed;
