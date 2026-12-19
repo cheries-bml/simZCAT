@@ -114,55 +114,55 @@
       "type ": "reading",
       "level ": "Intermediate ",
       "audio ": "passage-02.mp3 ",
-      "passage ": "Subject: Important Update Regarding Our Office Relocation\n\nDear Team,\n\nI am writing to inform you that our company will be relocating to a new office building next month. The move is scheduled to take place from Friday, October 20 to Sunday, October 22.\n\nDuring this transition, regular office operations will be suspended. All employees are required to pack their personal items and work materials by Thursday, October 19. Moving boxes and labels will be provided by the facilities department.\n\nPlease note that remote work will be permitted on Monday, October 23, while we finalize the setup at the new location. The new office is equipped with modern meeting rooms and a larger cafeteria.\n\nWe appreciate your cooperation during this exciting transition. If you have any questions, please contact the HR department.\n\nBest regards,\nManagement Team ",
+      "passage ": "Subject: Important Update Regarding Our Office Relocation\n\nDear Team,\n\nI am writing <em>to inform</em> you that our company will be relocating to a new office building next month. The move is scheduled <em>to take</em> place from Friday, October 20 to Sunday, October 22.\n\nDuring this transition, regular office operations <em>will be</em> suspended. All employees are required <em>to pack</em> their personal items and work materials by Thursday, October 19. Moving boxes and labels <em>will be</em> provided by the facilities department.\n\nPlease note that remote work <em>will be</em> permitted on Monday, October 23, while we finalize the setup at the new location. The new office is equipped with modern meeting rooms and a larger cafeteria.\n\nWe appreciate your cooperation during this exciting transition. If you have any questions, please contact the HR department.\n\nBest regards,\nManagement Team ",
       "vocab ": [
         {
           "word ": "relocate ",
           "pos ": "verb ",
           "meaning ": "To move to a new place ",
-          "example ": "Our company will relocate next month. "
+          "example ": "Our company will <b>relocate</b> next month. "
         },
         {
           "word ": "transition ",
           "pos ": "noun ",
           "meaning ": "The process of changing from one state to another ",
-          "example ": "During this transition, operations will be suspended. "
+          "example ": "During this <b>transition</b>, operations will be suspended. "
         },
         {
           "word ": "suspend ",
           "pos ": "verb ",
           "meaning ": "To stop something temporarily ",
-          "example ": "Regular office operations will be suspended. "
+          "example ": "Regular office operations will be <b>suspended</b>. "
         },
         {
           "word ": "require ",
           "pos ": "verb ",
           "meaning ": "To need something or make something necessary ",
-          "example ": "All employees are required to pack their items. "
+          "example ": "All employees are <b>required</b> to pack their items. "
         },
         {
           "word ": "permitted ",
           "pos ": "verb ",
           "meaning ": "To allow something ",
-          "example ": "Remote work will be permitted on Monday. "
+          "example ": "Remote work will be <b>permitted</b> on Monday. "
         },
         {
           "word ": "equipped",
           "pos ": "verb",
           "meaning ": "supplied with the tools, gear, or skills needed for a purpose",
-          "example ": "The new office is equipped with modern meeting rooms and a larger cafeteria."
+          "example ": "The new office is <b>equipped</b> with modern meeting rooms and a larger cafeteria."
         },
         {
           "word ": "cooperation ",
           "pos ": "noun ",
           "meaning ": "The process of working together to achieve a goal ",
-          "example ": "We appreciate your cooperation during this move. "
+          "example ": "We appreciate your <b>cooperation</b> during this move. "
         }
       ],
       "grammar ": [
         {
           "title ": "Passive Voice with will ",
-          "formula ": "Subject + will be + Verb-ed ",
+          "formula ": "Subject + will be + V3 ",
           "explanation ": "We use this when the action is more important than who does it, especially for future events. ",
           "examples ": [
             "Regular office operations <em>will be</em> <b>suspended</b>. ",
