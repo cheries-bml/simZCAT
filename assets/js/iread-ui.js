@@ -152,7 +152,7 @@ function showItem(root, ctx, item) {
     return el("div", { className: `line spk-${I.speakerColor(spk.color)} ${side}${hidden ? " masked" : ""}` },
       el("span", { className: "avatar", "aria-hidden": "true", textContent: spk.name.replace(/^(ms|mr|mrs|dr)\.?\s+/i, "").charAt(0).toUpperCase() }),
       el("div", { className: "bubble", ...(hidden ? { role: "button", tabindex: "0", title: "Click to show this line", onclick: show, onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } } } : {}) },
-        el("span", { className: "who" }, el("strong", { textContent: spk.name }), spk.role ? ` · ${spk.role}` : ""),
+        // el("span", { className: "who" }, el("strong", { textContent: spk.name }), spk.role ? ` · ${spk.role}` : ""),
         el("p", { className: "said" }, ...withVocab(line.text))),
       hidden ? null : ttsButton(line.text, `Read ${spk.name}'s line aloud`));
   }
