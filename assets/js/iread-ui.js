@@ -131,7 +131,8 @@ function showItem(root, ctx, item) {
   const chipsSlot = el("div", { className: "vocab-chips" });
 
   const ttsButton = (text, label) => (speechOk
-    ? el("button", { type: "button", className: "icon-btn icon-btn-sm line-tts", title: "Read aloud", "aria-label": label, onclick: () => sounds.toggleSource({ text }) }, icon("volume", { size: 16 }))
+    // ? el("button", { type: "button", className: "icon-btn icon-btn-sm line-tts", title: "Read aloud", "aria-label": label, onclick: () => sounds.toggleSource({ text }) }, icon("volume", { size: 16 }))
+    ? el("button", { type: "button", className: "icon-btn icon-btn-sm line-tts", "aria-label": label, onclick: () => sounds.toggleSource({ text }) }, icon("volume", { size: 16 }))
     : null);
 
   // The text with the vocabulary words as buttons.
@@ -226,11 +227,13 @@ function showItem(root, ctx, item) {
   const allBtn = el("button", { type: "button", className: "link-btn", textContent: "Show all answers", onclick: () => { allShown = !allShown; answerToggles.forEach((set) => set(allShown)); allBtn.textContent = allShown ? "Hide all answers" : "Show all answers"; } });
 
   mount(root,
-    el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: () => showList(root, ctx) }),
+    // el("button", { className: "link-btn", type: "button", textContent: "← Back", onclick: () => showList(root, ctx) }),
     el("div", { className: "iread-head" },
       el("div", { className: "card-tags" },
         el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
-        item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
+          item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null,
+          el("button", { className: "link-btn", type: "button", textContent: "← Back", onclick: () => showList(root, ctx) })
+      ),
       el("h1", { textContent: item.title }),
       el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") })),
     el("section", { className: "panel iread-listen" }, player, hideBtn, roleplay),
