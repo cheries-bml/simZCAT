@@ -17,6 +17,9 @@ const filters = Object.fromEntries(I.IREAD_FACETS.map(({ key }) => [key, new Set
 let query = "";
 let page = 1;
 
+// The top menu is hidden while a test runs, to leave more room.
+const setTesting = (on) => document.body.classList.toggle("testing", on);
+
 const heading = () => [el("h1", { textContent: "Interactive reading" }), el("p", { className: "lede", textContent: "Passages and dialogues to listen to, read and talk about." })];
 const typeIcon = (type) => (type === "dialogue" ? "chat" : "book");
 
@@ -29,6 +32,7 @@ export function renderIread(ctx) {
 // ================= List =================
 async function showList(root, ctx) {
   sounds.stop();
+  setTesting(false);
   mount(root, heading(), el("p", { className: "muted", textContent: "Loading…" }));
   let items;
   try {
@@ -117,6 +121,7 @@ function itemCard(it, onOpen) {
 // ================= Lesson =================
 function showItem(root, ctx, item) {
   sounds.stop();
+  setTesting(true);
   const speechOk = SoundManager.speechSupported();
   const canNotes = can(ctx.session, ctx.roles, "iread.notes") && item.notes.trim() !== "";
   const matcher = I.vocabMatcher(item.vocab);
