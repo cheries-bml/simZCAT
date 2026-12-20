@@ -50,7 +50,8 @@ export function createSoundPlayer(source, { preload = true } = {}) {
     btn.disabled = state === "loading" || (state === "error" && (reason === "unsupported" || reason === "nospeech"));
     const fraction = progress ?? (duration ? currentTime / duration : 0);
     bar.style.width = `${Math.min(100, Math.max(0, fraction * 100))}%`;
-    time.textContent = state === "idle" ? "" : mode === "speech" ? "Read aloud" : duration ? `${fmtTime(currentTime)} / ${fmtTime(duration)}` : "";
+    // time.textContent = state === "idle" ? "" : mode === "speech" ? "Read aloud" : duration ? `${fmtTime(currentTime)} / ${fmtTime(duration)}` : "";
+    time.textContent = state === "idle" ? "" : mode === "" ? "" : duration ? `${fmtTime(currentTime)} / ${fmtTime(duration)}` : "";
     msg.textContent = state === "error" ? MESSAGES[reason] ?? MESSAGES.load : "";
     node.classList.toggle("is-playing", state === "playing");
     node.classList.toggle("is-error", state === "error");
