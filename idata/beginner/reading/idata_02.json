@@ -1,0 +1,662 @@
+{
+  "title": "English Practice Materials 02",
+  "description": "A collection of reading passages and conversations for A1, B1, and C1 levels, designed for reading, pronunciation, and conversation practice.",
+  "author": "Language Learning Team",
+  "soundpath": "./qsound/interactive/mixed/engish/iread/",
+  "config": {
+    "active": true
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "Daily Routine - My Morning",
+      "type": "reading",
+      "level": "A1",
+      "audio": "a1-reading-01.mp3",
+      "passage": "My name is Leo. I live in a small town with my family. Every day, I wake up at 7:00 AM. First, I wash my face and brush my teeth. Then, I eat breakfast in the kitchen. I usually have toast and milk. At 8:00 AM, I walk to school with my best friend, Sam. I like my school because the teachers are nice and I have many friends. After school, we play football in the park. I go home at 5:00 PM and eat dinner with my parents. I am very happy.",
+      "vocab": [
+        {
+          "word": "wake up",
+          "pos": "verb",
+          "meaning": "To stop sleeping",
+          "example": "I wake up at 7:00 AM every day."
+        },
+        {
+          "word": "breakfast",
+          "pos": "noun",
+          "meaning": "The first meal of the day",
+          "example": "I eat toast and milk for breakfast."
+        },
+        {
+          "word": "usually",
+          "pos": "adverb",
+          "meaning": "Most of the time; normally",
+          "example": "I usually walk to school with my friend."
+        },
+        {
+          "word": "because",
+          "pos": "conjunction",
+          "meaning": "For the reason that",
+          "example": "I like my school because the teachers are nice."
+        },
+        {
+          "word": "happy",
+          "pos": "adjective",
+          "meaning": "Feeling or showing pleasure",
+          "example": "I am very happy with my life."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Present Simple for Routines",
+          "formula": "Subject + Verb (base form / -s/-es)",
+          "explanation": "We use the present simple to talk about daily routines, habits, and general truths.",
+          "examples": [
+            "Every day, I <b>wake up</b> at 7:00 AM.",
+            "He <b>eats</b> breakfast in the kitchen.",
+            "We <b>play</b> football in the park."
+          ]
+        }
+      ],
+      "question": [
+        {
+          "id": 1,
+          "question": "What time does Leo wake up?",
+          "answer": "At 7:00 AM"
+        },
+        {
+          "id": 2,
+          "question": "Who does Leo walk to school with?",
+          "answer": "His best friend, Sam"
+        },
+        {
+          "id": 3,
+          "question": "What do they do after school?",
+          "answer": "They play football in the park"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = details.</li>",
+        "<li>Ask: What time does Leo wake up? Who does he play with?</li>",
+        "<li>Drill vocabulary with flashcards before reading.</li>",
+        "<li>Ask students to write 3 sentences about their own morning routine.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "At the Cafe - Ordering Food",
+      "type": "dialogue",
+      "level": "A1",
+      "audio": "a1-dialogue-01.mp3",
+      "speakers": [
+        {
+          "id": "tom",
+          "name": "Tom",
+          "role": "Waiter",
+          "color": "Blue"
+        },
+        {
+          "id": "anna",
+          "name": "Anna",
+          "role": "Customer",
+          "color": "Pink"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "tom",
+          "text": "Good morning! Welcome to Star Cafe. Here is the menu."
+        },
+        {
+          "speaker": "anna",
+          "text": "Thank you. I am very hungry today."
+        },
+        {
+          "speaker": "tom",
+          "text": "Are you ready to order?"
+        },
+        {
+          "speaker": "anna",
+          "text": "Yes, I would like a cup of coffee and a chicken sandwich, please."
+        },
+        {
+          "speaker": "tom",
+          "text": "Sure. Would you like milk and sugar in your coffee?"
+        },
+        {
+          "speaker": "anna",
+          "text": "Just a little milk, please. No sugar."
+        },
+        {
+          "speaker": "tom",
+          "text": "Okay. That will be eight dollars."
+        },
+        {
+          "speaker": "anna",
+          "text": "Here you go. Can I have the bill, please?"
+        },
+        {
+          "speaker": "tom",
+          "text": "Of course. Enjoy your meal!"
+        },
+        {
+          "speaker": "anna",
+          "text": "Thank you. The food is always delicious here."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "menu",
+          "pos": "noun",
+          "meaning": "A list of food and drinks available",
+          "example": [
+            "Here is the <b>menu</b>.",
+            "Can I see the <b>menu</b>, please?"
+          ]
+        },
+        {
+          "word": "order",
+          "pos": "verb",
+          "meaning": "To ask for food or drinks",
+          "example": [
+            "Are you ready to <b>order</b>?",
+            "I want to <b>order</b> a pizza."
+          ]
+        },
+        {
+          "word": "would like",
+          "pos": "phrase",
+          "meaning": "A polite way to say 'want'",
+          "example": [
+            "I <b>would like</b> a cup of coffee.",
+            "She <b>would like</b> some water."
+          ]
+        },
+        {
+          "word": "bill",
+          "pos": "noun",
+          "meaning": "A piece of paper that says how much you must pay",
+          "example": [
+            "Can I have the <b>bill</b>, please?",
+            "The <b>bill</b> is eight dollars."
+          ]
+        },
+        {
+          "word": "delicious",
+          "pos": "adjective",
+          "meaning": "Very good to eat",
+          "example": [
+            "The food is always <b>delicious</b> here.",
+            "This cake is <b>delicious</b>."
+          ]
+        }
+      ],
+      "grammar": {
+        "title": "Polite Requests with 'Would like'",
+        "formula": "Subject + would like + noun / to + verb",
+        "explanation": "We use <b>would like</b> to make polite requests or express desires, especially in restaurants or shops.",
+        "examples": [
+          "I <b>would like</b> a chicken sandwich, please.",
+          "<b>Would</b> you <b>like</b> milk in your coffee?"
+        ]
+      },
+      "practice": [
+        {
+          "question": "What does Anna want to eat and drink?",
+          "answer": "A cup of coffee and a chicken sandwich"
+        },
+        {
+          "question": "Does Anna want sugar in her coffee?",
+          "answer": "No, she doesn't"
+        },
+        {
+          "question": "How much is the food?",
+          "answer": "Eight dollars"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = who says what.</li>",
+        "<li>Ask: Where are they? What does Anna order?</li>",
+        "<li>Do role-play: students read in pairs (Waiter and Customer).</li>",
+        "<li>Drill 'I would like...' with different food items.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Travel Blog - A Trip to Kyoto",
+      "type": "reading",
+      "level": "B1",
+      "audio": "b1-reading-01.mp3",
+      "passage": "Last spring, I traveled to Kyoto, Japan, for a week-long vacation. It was an unforgettable experience. When I arrived at the airport, the weather was perfect and the cherry blossoms were blooming everywhere. On my first day, I visited the famous Kinkaku-ji, also known as the Golden Pavilion. While I was taking photos, a local guide offered to show me around the beautiful gardens. \n\nThe next day, I explored the traditional streets of Gion. Although the area was quite crowded with tourists, I managed to find a quiet tea house where I enjoyed matcha and traditional sweets. I highly recommend visiting Kyoto in the spring. The combination of rich history, stunning nature, and delicious food makes it a perfect destination for anyone who loves traveling.",
+      "vocab": [
+        {
+          "word": "destination",
+          "pos": "noun",
+          "meaning": "The place where someone is going",
+          "example": "Kyoto is a perfect destination for travelers."
+        },
+        {
+          "word": "traditional",
+          "pos": "adjective",
+          "meaning": "Following long-established customs",
+          "example": "I explored the traditional streets of Gion."
+        },
+        {
+          "word": "crowded",
+          "pos": "adjective",
+          "meaning": "Full of people",
+          "example": "The tourist area was quite crowded."
+        },
+        {
+          "word": "recommend",
+          "pos": "verb",
+          "meaning": "To suggest that something is good",
+          "example": "I highly recommend visiting Kyoto in the spring."
+        },
+        {
+          "word": "experience",
+          "pos": "noun",
+          "meaning": "An event or journey that happens to you",
+          "example": "It was an unforgettable experience."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Past Simple vs. Past Continuous",
+          "formula": "Past Simple: Subject + Verb-ed / irregular | Past Continuous: Subject + was/were + Verb-ing",
+          "explanation": "We use the past continuous for actions in progress at a specific time in the past, and the past simple for completed actions or short actions that interrupt the continuous one.",
+          "examples": [
+            "When I <b>arrived</b>, the cherry blossoms <b>were blooming</b>.",
+            "While I <b>was taking</b> photos, a local guide <b>offered</b> to help."
+          ]
+        }
+      ],
+      "question": [
+        {
+          "id": 1,
+          "question": "Why did the author visit Kyoto?",
+          "answer": "For a week-long vacation"
+        },
+        {
+          "id": 2,
+          "question": "What was happening when the author arrived at the airport?",
+          "answer": "The cherry blossoms were blooming"
+        },
+        {
+          "id": 3,
+          "question": "What did the author do in the tea house?",
+          "answer": "Enjoyed matcha and traditional sweets"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = details.</li>",
+        "<li>Ask: What season did the author visit? What did they eat in the tea house?</li>",
+        "<li>Highlight the past continuous and past simple verbs in the text.</li>",
+        "<li>Ask students to describe a past trip using both tenses.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Job Interview - Applying for a Position",
+      "type": "dialogue",
+      "level": "B1",
+      "audio": "b1-dialogue-01.mp3",
+      "speakers": [
+        {
+          "id": "davis",
+          "name": "Mr. Davis",
+          "role": "Interviewer",
+          "color": "Gray"
+        },
+        {
+          "id": "maya",
+          "name": "Maya",
+          "role": "Candidate",
+          "color": "Teal"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "davis",
+          "text": "Good morning, Maya. Thank you for coming in today. Please, have a seat."
+        },
+        {
+          "speaker": "maya",
+          "text": "Good morning, Mr. Davis. Thank you for the opportunity."
+        },
+        {
+          "speaker": "davis",
+          "text": "I have reviewed your resume. Can you tell me about your previous experience in marketing?"
+        },
+        {
+          "speaker": "maya",
+          "text": "Certainly. I have worked as a marketing assistant for three years at a tech startup. I have managed social media campaigns and analyzed customer data."
+        },
+        {
+          "speaker": "davis",
+          "text": "That sounds impressive. What would you say is your greatest strength?"
+        },
+        {
+          "speaker": "maya",
+          "text": "I would say my greatest strength is my ability to adapt quickly. In my last job, I had to learn a new software system in just one week."
+        },
+        {
+          "speaker": "davis",
+          "text": "Excellent. And when would you be available to start if we decide to hire you?"
+        },
+        {
+          "speaker": "maya",
+          "text": "I can start immediately, as I have already given my notice at my current job."
+        },
+        {
+          "speaker": "davis",
+          "text": "Perfect. We will be in touch by the end of the week. Have a great day."
+        },
+        {
+          "speaker": "maya",
+          "text": "Thank you, Mr. Davis. I look forward to hearing from you."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "position",
+          "pos": "noun",
+          "meaning": "A job or role in a company",
+          "example": [
+            "I am applying for the marketing <b>position</b>.",
+            "The <b>position</b> requires three years of experience."
+          ]
+        },
+        {
+          "word": "experience",
+          "pos": "noun",
+          "meaning": "Knowledge or skill from doing something",
+          "example": [
+            "Can you tell me about your previous <b>experience</b>?",
+            "She has a lot of <b>experience</b> in sales."
+          ]
+        },
+        {
+          "word": "strength",
+          "pos": "noun",
+          "meaning": "A good quality or skill you have",
+          "example": [
+            "What is your greatest <b>strength</b>?",
+            "My <b>strength</b> is problem-solving."
+          ]
+        },
+        {
+          "word": "available",
+          "pos": "adjective",
+          "meaning": "Free to do something; able to start",
+          "example": [
+            "When are you <b>available</b> to start?",
+            "I am <b>available</b> for an interview tomorrow."
+          ]
+        },
+        {
+          "word": "hire",
+          "pos": "verb",
+          "meaning": "To give someone a job",
+          "example": [
+            "If we decide to <b>hire</b> you...",
+            "The company plans to <b>hire</b> ten new employees."
+          ]
+        }
+      ],
+      "grammar": {
+        "title": "Present Perfect for Experience",
+        "formula": "Subject + have/has + Past Participle",
+        "explanation": "We use the <b>present perfect</b> to talk about life experiences, past actions that have a result in the present, or actions that started in the past and continue to the present (often with 'for' or 'since').",
+        "examples": [
+          "I <b>have worked</b> as a marketing assistant for three years.",
+          "I <b>have managed</b> social media campaigns."
+        ]
+      },
+      "practice": [
+        {
+          "question": "How long has Maya worked as a marketing assistant?",
+          "answer": "For three years"
+        },
+        {
+          "question": "What does Maya say is her greatest strength?",
+          "answer": "Her ability to adapt quickly"
+        },
+        {
+          "question": "When can Maya start the new job?",
+          "answer": "Immediately"
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = specific details.</li>",
+        "<li>Ask: What job is Maya applying for? What is her strength?</li>",
+        "<li>Do role-play: students practice the interview in pairs.</li>",
+        "<li>Drill Present Perfect: 'I have worked...', 'I have managed...'</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Tech Article - The Impact of AI on Modern Workplaces",
+      "type": "reading",
+      "level": "C1",
+      "audio": "c1-reading-01.mp3",
+      "passage": "The rapid integration of artificial intelligence into modern corporate structures has precipitated a paradigm shift in how businesses operate. Not only has AI streamlined mundane tasks, but it has also fundamentally redefined the skill sets required of the modern workforce. Seldom has a technological advancement so profoundly disrupted traditional employment models.\n\nWhile skeptics argue that automation will render human labor obsolete, proponents maintain that AI serves as a catalyst for innovation rather than a replacement for human ingenuity. To mitigate the potential displacement of workers, organizations must proactively invest in reskilling initiatives. Only by fostering a symbiotic relationship between human intellect and machine efficiency can companies hope to thrive in this unprecedented era of digital transformation. Were it not for these adaptive strategies, many enterprises would undoubtedly face insurmountable challenges in the coming decade.",
+      "vocab": [
+        {
+          "word": "unprecedented",
+          "pos": "adjective",
+          "meaning": "Never done or known before",
+          "example": "We are facing an unprecedented era of digital transformation."
+        },
+        {
+          "word": "integrate",
+          "pos": "verb",
+          "meaning": "To combine one thing with another so that they become a whole",
+          "example": "The rapid integration of AI has changed how businesses operate."
+        },
+        {
+          "word": "obsolete",
+          "pos": "adjective",
+          "meaning": "No longer produced or used; out of date",
+          "example": "Skeptics fear that human labor will become obsolete."
+        },
+        {
+          "word": "paradigm",
+          "pos": "noun",
+          "meaning": "A typical example or pattern of something; a model",
+          "example": "The new technology caused a paradigm shift in the industry."
+        },
+        {
+          "word": "mitigate",
+          "pos": "verb",
+          "meaning": "To make something bad less severe, serious, or painful",
+          "example": "Companies must invest in training to mitigate worker displacement."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Negative Inversion & Advanced Conditionals",
+          "formula": "Negative Adverb + Auxiliary + Subject + Verb | Were it not for + Noun, Subject + would + Verb",
+          "explanation": "Inversion is used for emphasis after negative or limiting adverbs (Seldom, Not only, Rarely). 'Were it not for' is a formal, inverted conditional structure equivalent to 'If it were not for'.",
+          "examples": [
+            "<b>Seldom has</b> a technological advancement so profoundly disrupted traditional models.",
+            "<b>Were it not for</b> these adaptive strategies, many enterprises would face challenges."
+          ]
+        }
+      ],
+      "question": [
+        {
+          "id": 1,
+          "question": "According to the text, how has AI affected the skill sets required of the workforce?",
+          "answer": "It has fundamentally redefined them."
+        },
+        {
+          "id": 2,
+          "question": "What do proponents of AI argue regarding human labor?",
+          "answer": "They argue it serves as a catalyst for innovation rather than a replacement for human ingenuity."
+        },
+        {
+          "id": 3,
+          "question": "What must organizations do to mitigate the displacement of workers?",
+          "answer": "They must proactively invest in reskilling initiatives."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = main argument, 2nd = nuanced details.</li>",
+        "<li>Ask: What is the 'paradigm shift' mentioned? How do proponents view AI?</li>",
+        "<li>Analyze the inverted structures in the text and rewrite them in standard word order.</li>",
+        "<li>Debate: Will AI create more jobs than it destroys? Use C1 vocabulary.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Academic Debate - Climate Change Policies",
+      "type": "dialogue",
+      "level": "C1",
+      "audio": "c1-dialogue-01.mp3",
+      "speakers": [
+        {
+          "id": "aris",
+          "name": "Dr. Aris",
+          "role": "Moderator",
+          "color": "Navy"
+        },
+        {
+          "id": "elena",
+          "name": "Elena",
+          "role": "Environmentalist",
+          "color": "Emerald"
+        },
+        {
+          "id": "mark",
+          "name": "Mark",
+          "role": "Economist",
+          "color": "Crimson"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "aris",
+          "text": "Welcome, everyone. Today we are discussing the most feasible strategies to combat climate change. Elena, let us start with your perspective on carbon pricing."
+        },
+        {
+          "speaker": "elena",
+          "text": "Thank you, Dr. Aris. It is imperative that we implement a stringent carbon tax. Without such a deterrent, corporations will continue to externalize the environmental costs of their operations. It is high time we held them accountable."
+        },
+        {
+          "speaker": "mark",
+          "text": "I must interject, Elena. While I agree that accountability is crucial, a blanket carbon tax could be highly detrimental to emerging markets. It would inevitably stifle economic growth and disproportionately affect low-income households. We need to incentivize green innovation, not penalize basic consumption."
+        },
+        {
+          "speaker": "elena",
+          "text": "But Mark, if we prioritize short-term economic gains over long-term ecological survival, we are merely delaying the inevitable. The implementation of green subsidies is a start, but it lacks the punitive measures necessary to force a rapid transition."
+        },
+        {
+          "speaker": "aris",
+          "text": "Fascinating points from both sides. Is there a middle ground? Perhaps a phased implementation of a carbon tax, coupled with targeted dividends for lower-income demographics, could reconcile these viewpoints?"
+        },
+        {
+          "speaker": "mark",
+          "text": "That is a highly feasible compromise. A phased approach would give industries the necessary lead time to adapt their supply chains without causing sudden market shocks."
+        },
+        {
+          "speaker": "elena",
+          "text": "I suppose I could concede that a phased approach, provided it is legally binding and strictly monitored, might be the most pragmatic path forward. We cannot afford to let the perfect be the enemy of the good."
+        },
+        {
+          "speaker": "aris",
+          "text": "Excellent. It seems we are inching toward a consensus. Thank you both for this rigorous debate."
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "implementation",
+          "pos": "noun",
+          "meaning": "The process of putting a decision or plan into effect",
+          "example": [
+            "The <b>implementation</b> of green subsidies is a start.",
+            "We need to ensure the <b>implementation</b> of the new policy."
+          ]
+        },
+        {
+          "word": "detrimental",
+          "pos": "adjective",
+          "meaning": "Tending to cause harm",
+          "example": [
+            "A blanket tax could be <b>detrimental</b> to emerging markets.",
+            "Smoking has a <b>detrimental</b> effect on health."
+          ]
+        },
+        {
+          "word": "incentivize",
+          "pos": "verb",
+          "meaning": "To encourage or motivate someone to do something",
+          "example": [
+            "We need to <b>incentivize</b> green innovation.",
+            "Tax breaks <b>incentivize</b> companies to invest in research."
+          ]
+        },
+        {
+          "word": "consensus",
+          "pos": "noun",
+          "meaning": "A general agreement",
+          "example": [
+            "It seems we are inching toward a <b>consensus</b>.",
+            "The committee reached a <b>consensus</b> on the budget."
+          ]
+        },
+        {
+          "word": "feasible",
+          "pos": "adjective",
+          "meaning": "Possible to do easily or conveniently",
+          "example": [
+            "That is a highly <b>feasible</b> compromise.",
+            "Is it <b>feasible</b> to finish the project by Friday?"
+          ]
+        }
+      ],
+      "grammar": {
+        "title": "Advanced Discourse Markers & Concession",
+        "formula": "While / Although / Provided that / It is high time + Subject + Past Verb",
+        "explanation": "Advanced discourse markers help structure complex arguments. 'While/Although' introduce concessions. 'Provided that' sets strict conditions. 'It is high time' expresses that something should have been done already and must be done now.",
+        "examples": [
+          "<b>While</b> I agree that accountability is crucial, a blanket tax could be detrimental.",
+          "<b>Provided that</b> it is legally binding, I might concede.",
+          "It is <b>high time</b> we <b>held</b> them accountable."
+        ]
+      },
+      "practice": [
+        {
+          "question": "Why does Elena believe a stringent carbon tax is necessary?",
+          "answer": "To deter corporations from externalizing environmental costs and hold them accountable."
+        },
+        {
+          "question": "What is Mark's primary concern regarding a blanket carbon tax?",
+          "answer": "It could be detrimental to emerging markets, stifle economic growth, and disproportionately affect low-income households."
+        },
+        {
+          "question": "What compromise does Dr. Aris suggest to reconcile their viewpoints?",
+          "answer": "A phased implementation of a carbon tax, coupled with targeted dividends for lower-income demographics."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = overall stance, 2nd = specific arguments and concessions.</li>",
+        "<li>Ask: What is Elena's main argument? How does Mark counter it?</li>",
+        "<li>Assign roles and have students read the debate with appropriate intonation and emphasis.</li>",
+        "<li>Focus on pronunciation of advanced vocabulary (e.g., 'detrimental', 'incentivize', 'consensus').</li>",
+        "</ul>"
+      ]
+    }
+  ]
+}
