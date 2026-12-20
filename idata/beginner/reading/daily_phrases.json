@@ -1,0 +1,548 @@
+{
+  "title": "Functional Phrases Practice Materials",
+  "description": "A collection of reading passages and conversations focusing on functional phrases like 'There has to be', 'I must be', 'As far as I know', and 'I'm sick of'. Designed for B1, B2, and C1 levels.",
+  "author": "Language Learning Team",
+  "soundpath": "./qsound/interactive/functional_phrases/",
+  "config": {
+    "active": true
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "The Frustrating Commute",
+      "type": "reading",
+      "level": "B1",
+      "audio": "b1-reading-phrase-01.mp3",
+      "passage": "Every morning, I take the 7:30 train to work, and honestly, I'm sick of the constant delays. As far as I know, the railway company promised to fix the signaling issues last month, but absolutely nothing has changed. There has to be a better way to manage the morning rush hour. I must be at the office by 9:00 AM sharp, so I have no choice but to endure it. Yesterday, the train was so crowded that I could barely breathe. I really need to find an alternative route or start driving to work.",
+      "vocab": [
+        {
+          "word": "sick of",
+          "pos": "phrase",
+          "meaning": "Bored or frustrated with something that has been happening for too long",
+          "example": "I'm sick of the constant delays on the train."
+        },
+        {
+          "word": "as far as I know",
+          "pos": "phrase",
+          "meaning": "To the best of my knowledge; based on what I have been told",
+          "example": "As far as I know, the meeting is still scheduled for Friday."
+        },
+        {
+          "word": "endure",
+          "pos": "verb",
+          "meaning": "To suffer something painful or difficult patiently",
+          "example": "I have to endure the crowded train every morning."
+        },
+        {
+          "word": "alternative",
+          "pos": "noun",
+          "meaning": "Another possibility or choice",
+          "example": "We need to find an alternative route to work."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Expressing Frustration and Obligation",
+          "formula": "I'm sick of + V-ing / Noun | I must be + at/on + place/time",
+          "explanation": "We use 'I'm sick of' to express strong frustration with a repeated situation. We use 'must be' to express strong personal obligation or necessity.",
+          "examples": [
+            "I'm <b>sick of</b> waiting for the bus.",
+            "I <b>must be</b> at the office by 9:00 AM."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Why is the narrator frustrated with the train?",
+          "answer": "Because of the constant delays and overcrowding."
+        },
+        {
+          "question": "What did the railway company promise to do?",
+          "answer": "They promised to fix the signaling issues last month."
+        },
+        {
+          "question": "What time must the narrator be at the office?",
+          "answer": "By 9:00 AM sharp."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = details.</li>",
+        "<li>Ask: How does the narrator feel about the commute? What is their obligation?</li>",
+        "<li>Highlight the target phrases in the text and discuss their emotional tone.</li>",
+        "<li>Ask students to describe a daily routine they are 'sick of'.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Roommate Disagreement",
+      "type": "dialogue",
+      "level": "B1",
+      "audio": "b1-dialogue-phrase-01.mp3",
+      "speakers": [
+        {
+          "id": "leo",
+          "name": "Leo",
+          "role": "Frustrated Roommate",
+          "color": "Orange"
+        },
+        {
+          "id": "sam",
+          "name": "Sam",
+          "role": "Defensive Roommate",
+          "color": "Green"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "leo",
+          "text": "Sam, I'm sick of washing all the dishes! You never help out in the kitchen."
+        },
+        {
+          "speaker": "sam",
+          "text": "To be honest, Leo, I've been really busy with my university exams lately."
+        },
+        {
+          "speaker": "leo",
+          "text": "I understand that, but there has to be a fair way to split the household chores."
+        },
+        {
+          "speaker": "sam",
+          "text": "You're right. I must be more responsible. Let's make a schedule so we both know our duties."
+        },
+        {
+          "speaker": "leo",
+          "text": "That sounds good. As far as I know, the landlord won't evict us if we just keep the place clean."
+        },
+        {
+          "speaker": "sam",
+          "text": "Exactly. I'll start washing the dishes right now."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "split",
+          "pos": "verb",
+          "meaning": "To divide something into parts",
+          "example": "We need to split the household chores fairly."
+        },
+        {
+          "word": "responsible",
+          "pos": "adjective",
+          "meaning": "Having the duty to deal with something",
+          "example": "I must be more responsible with my tasks."
+        },
+        {
+          "word": "schedule",
+          "pos": "noun",
+          "meaning": "A plan of activities or events",
+          "example": "Let's make a schedule for cleaning the apartment."
+        },
+        {
+          "word": "evict",
+          "pos": "verb",
+          "meaning": "To legally force someone to leave a property",
+          "example": "The landlord might evict us if we don't pay rent."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Modals of Obligation and Deduction",
+          "formula": "There has to be + Noun | I must be + Adjective",
+          "explanation": "'There has to be' expresses a strong belief that something is necessary or true. 'I must be' expresses a strong personal obligation or a logical deduction about oneself.",
+          "examples": [
+            "<b>There has to be</b> a fair way to split the chores.",
+            "I <b>must be</b> more responsible."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Why is Leo frustrated with Sam?",
+          "answer": "Because Sam never helps wash the dishes."
+        },
+        {
+          "question": "What is Sam's excuse for not helping?",
+          "answer": "He has been busy with his university exams."
+        },
+        {
+          "question": "How do they decide to solve the problem?",
+          "answer": "They decide to make a schedule for the chores."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = who says what.</li>",
+        "<li>Ask: What is the main conflict? How do they resolve it?</li>",
+        "<li>Do role-play: students read in pairs, focusing on expressing frustration and agreement.</li>",
+        "<li>Drill the phrase 'There has to be...' with different nouns.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Mystery of the Missing Painting",
+      "type": "reading",
+      "level": "B2",
+      "audio": "b2-reading-phrase-01.mp3",
+      "passage": "The art gallery was completely empty when the detective arrived. As far as I know, the security cameras were working perfectly last night, and the alarms were active. Yet, the famous painting was gone without a trace. 'There has to be a logical explanation,' the detective muttered to himself. He examined the locked door and realized the night guard had a master key. 'I must be looking at an inside job,' he concluded. The thief didn't break in; they were let in. The detective immediately ordered the arrest of the night guard.",
+      "vocab": [
+        {
+          "word": "without a trace",
+          "pos": "phrase",
+          "meaning": "Completely disappeared; leaving no evidence",
+          "example": "The painting vanished without a trace."
+        },
+        {
+          "word": "logical",
+          "pos": "adjective",
+          "meaning": "Based on clear, sound reasoning",
+          "example": "There has to be a logical explanation for the missing money."
+        },
+        {
+          "word": "master key",
+          "pos": "noun",
+          "meaning": "A key that opens all locks in a building",
+          "example": "The night guard used a master key to enter the room."
+        },
+        {
+          "word": "inside job",
+          "pos": "noun",
+          "meaning": "A crime committed by someone who works in the place being robbed",
+          "example": "The detective suspected it was an inside job."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Modals of Deduction (Past and Present)",
+          "formula": "I must be + V-ing / Noun | As far as I know, + Clause",
+          "explanation": "We use 'must be' to express a strong logical deduction about a present situation. 'As far as I know' is used to state something based on current, but potentially limited, knowledge.",
+          "examples": [
+            "I <b>must be</b> looking at an inside job.",
+            "<b>As far as I know</b>, the cameras were working."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "What was the state of the security cameras last night?",
+          "answer": "As far as the detective knew, they were working perfectly."
+        },
+        {
+          "question": "What clue led the detective to suspect an inside job?",
+          "answer": "The locked door and the fact that the night guard had a master key."
+        },
+        {
+          "question": "What does the phrase 'without a trace' mean in this context?",
+          "answer": "It means the painting disappeared completely, leaving no evidence behind."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = details.</li>",
+        "<li>Ask: How did the painting disappear? Who does the detective suspect?</li>",
+        "<li>Discuss the use of 'must be' for deduction. How is it different from 'might be'?</li>",
+        "<li>Have students write a short mystery paragraph using the target phrases.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Planning a Surprise Party",
+      "type": "dialogue",
+      "level": "B2",
+      "audio": "b2-dialogue-phrase-01.mp3",
+      "speakers": [
+        {
+          "id": "mia",
+          "name": "Mia",
+          "role": "Stressed Organizer",
+          "color": "Purple"
+        },
+        {
+          "id": "jake",
+          "name": "Jake",
+          "role": "Practical Friend",
+          "color": "Brown"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "mia",
+          "text": "We need to finalize the guest list today. As far as I know, Sarah doesn't want a massive party."
+        },
+        {
+          "speaker": "jake",
+          "text": "Honestly, I'm sick of trying to guess what she wants. It's supposed to be a surprise!"
+        },
+        {
+          "speaker": "mia",
+          "text": "I know, but I must be careful not to make her uncomfortable. Let's just keep it small and intimate."
+        },
+        {
+          "speaker": "jake",
+          "text": "Good idea. There has to be a balance between a fun surprise and respecting her personal boundaries."
+        },
+        {
+          "speaker": "mia",
+          "text": "Exactly. I'll text the close friends now. Thanks for being reasonable about this."
+        },
+        {
+          "speaker": "jake",
+          "text": "Anytime. Let's just make sure we actually surprise her and don't spoil it ourselves."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "finalize",
+          "pos": "verb",
+          "meaning": "To complete the last part of a plan or document",
+          "example": "We need to finalize the guest list today."
+        },
+        {
+          "word": "massive",
+          "pos": "adjective",
+          "meaning": "Exceptionally large in size or scale",
+          "example": "She doesn't want a massive party."
+        },
+        {
+          "word": "intimate",
+          "pos": "adjective",
+          "meaning": "Close, familiar, and usually small in scale",
+          "example": "Let's keep the party small and intimate."
+        },
+        {
+          "word": "boundaries",
+          "pos": "noun",
+          "meaning": "Limits or rules that define acceptable behavior",
+          "example": "We must respect her personal boundaries."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Expressing Necessity and Limitations",
+          "formula": "I must be + Adjective | There has to be + Noun Phrase",
+          "explanation": "These phrases are used to express strong personal necessity ('I must be careful') and the absolute necessity of a situation or condition ('There has to be a balance').",
+          "examples": [
+            "I <b>must be</b> careful not to make her uncomfortable.",
+            "<b>There has to be</b> a balance between fun and boundaries."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Why is Mia hesitant about inviting many people?",
+          "answer": "Because Sarah doesn't want a massive party and Mia doesn't want to make her uncomfortable."
+        },
+        {
+          "question": "Why is Jake frustrated?",
+          "answer": "He is sick of trying to guess what Sarah wants for a surprise party."
+        },
+        {
+          "question": "What compromise do they agree on?",
+          "answer": "They agree to keep the party small and intimate to respect Sarah's boundaries."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = gist, 2nd = specific details.</li>",
+        "<li>Ask: What is the dilemma with the guest list? How do they solve it?</li>",
+        "<li>Focus on pronunciation and intonation when expressing frustration ('I'm sick of...').</li>",
+        "<li>Discuss the concept of 'personal boundaries' in the context of social events.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Burden of Modern Leadership",
+      "type": "reading",
+      "level": "C1",
+      "audio": "c1-reading-phrase-01.mp3",
+      "passage": "Leading a tech startup in today's economy is undeniably exhausting. As far as I know, no founder ever sleeps well during the crucial first year of operations. However, there has to be a sustainable way to balance relentless innovation with personal mental health. Sometimes, standing in the boardroom, I feel like I must be the only executive struggling with imposter syndrome. Frankly, I'm sick of the prevailing hustle culture that glorifies burnout as a badge of honor. True leadership requires resilience and strategic patience, not self-destruction.",
+      "vocab": [
+        {
+          "word": "undeniably",
+          "pos": "adverb",
+          "meaning": "In a way that is impossible to deny; unquestionably",
+          "example": "Leading a startup is undeniably exhausting."
+        },
+        {
+          "word": "relentless",
+          "pos": "adjective",
+          "meaning": "Oppressively constant; never stopping or weakening",
+          "example": "The relentless pressure of innovation is hard to manage."
+        },
+        {
+          "word": "imposter syndrome",
+          "pos": "noun",
+          "meaning": "The persistent inability to believe that one's success is deserved",
+          "example": "Many executives struggle with imposter syndrome."
+        },
+        {
+          "word": "prevailing",
+          "pos": "adjective",
+          "meaning": "Current or widespread at a particular time",
+          "example": "I'm sick of the prevailing hustle culture."
+        },
+        {
+          "word": "resilience",
+          "pos": "noun",
+          "meaning": "The capacity to recover quickly from difficulties",
+          "example": "True leadership requires resilience, not burnout."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Advanced Idiomatic Expressions for Deduction and Frustration",
+          "formula": "As far as I know, + Clause | I'm sick of + Noun / V-ing",
+          "explanation": "At the C1 level, these phrases are used to express nuanced epistemic modality (limiting one's claim to knowledge) and deep, systemic frustration rather than just momentary annoyance.",
+          "examples": [
+            "<b>As far as I know</b>, no founder sleeps well in the first year.",
+            "I'm <b>sick of</b> the prevailing hustle culture."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "According to the author, what is a common experience for startup founders in their first year?",
+          "answer": "They rarely sleep well due to the exhaustion of the crucial first year of operations."
+        },
+        {
+          "question": "What does the author criticize about modern 'hustle culture'?",
+          "answer": "The author criticizes it for glorifying burnout as a badge of honor and promoting self-destruction over resilience."
+        },
+        {
+          "question": "How does the author use the phrase 'I must be' in the context of the boardroom?",
+          "answer": "It is used as a modal of deduction to express a strong, albeit subjective, belief that they are the only executive experiencing imposter syndrome."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = main argument, 2nd = nuanced details.</li>",
+        "<li>Ask: What is the author's stance on hustle culture? How do they view leadership?</li>",
+        "<li>Analyze the vocabulary: Discuss the difference between 'resilience' and 'endurance'.</li>",
+        "<li>Debate: Does modern corporate culture encourage self-destruction? Use C1 vocabulary.</li>",
+        "</ul>"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Corporate Restructuring",
+      "type": "dialogue",
+      "level": "C1",
+      "audio": "c1-dialogue-phrase-01.mp3",
+      "speakers": [
+        {
+          "id": "victoria",
+          "name": "Victoria",
+          "role": "CEO",
+          "color": "Navy"
+        },
+        {
+          "id": "marcus",
+          "name": "Marcus",
+          "role": "HR Director",
+          "color": "Slate"
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "victoria",
+          "text": "The board is pushing for immediate layoffs to cut costs. I'm sick of this short-term, reactive thinking."
+        },
+        {
+          "speaker": "marcus",
+          "text": "As far as I know, the shareholders are demanding a strict fifteen percent reduction in overheads."
+        },
+        {
+          "speaker": "victoria",
+          "text": "Well, there has to be an alternative to firing people. What about implementing a temporary four-day workweek?"
+        },
+        {
+          "speaker": "marcus",
+          "text": "I can present the proposal, but I must be prepared for their immediate rejection. They are highly risk-averse."
+        },
+        {
+          "speaker": "victoria",
+          "text": "Then we make them understand the long-term risk of losing top talent. We can't afford to lose our best engineers."
+        },
+        {
+          "speaker": "marcus",
+          "text": "Understood. I'll draft the financial impact report for the four-day week and present it tomorrow."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "layoffs",
+          "pos": "noun",
+          "meaning": "The discharge of employees, typically for reasons of economy",
+          "example": "The board is pushing for immediate layoffs."
+        },
+        {
+          "word": "reactive",
+          "pos": "adjective",
+          "meaning": "Acting in response to a situation rather than creating or controlling it",
+          "example": "I'm sick of this reactive approach to management."
+        },
+        {
+          "word": "overheads",
+          "pos": "noun",
+          "meaning": "The regular expenses required to run a business",
+          "example": "We need a fifteen percent reduction in overheads."
+        },
+        {
+          "word": "risk-averse",
+          "pos": "adjective",
+          "meaning": "Unwilling to take risks; cautious",
+          "example": "The shareholders are highly risk-averse."
+        },
+        {
+          "word": "draft",
+          "pos": "verb",
+          "meaning": "To prepare a preliminary version of a document",
+          "example": "I'll draft the financial impact report."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Diplomatic Pushback and Strategic Necessity",
+          "formula": "I'm sick of + Noun Phrase | There has to be + Noun Phrase",
+          "explanation": "In advanced business discourse, these phrases are used to express strong professional disagreement and to assert the absolute necessity of finding strategic alternatives.",
+          "examples": [
+            "I'm <b>sick of</b> this short-term, reactive thinking.",
+            "<b>There has to be</b> an alternative to firing people."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Why is Victoria frustrated with the board's decision?",
+          "answer": "She is frustrated because she views their push for immediate layoffs as short-term and reactive thinking."
+        },
+        {
+          "question": "What alternative does Victoria propose to reduce overheads?",
+          "answer": "She proposes implementing a temporary four-day workweek instead of laying off employees."
+        },
+        {
+          "question": "Why is Marcus hesitant about presenting the proposal?",
+          "answer": "He is hesitant because the shareholders are highly risk-averse, and he must be prepared for their immediate rejection."
+        }
+      ],
+      "notes": [
+        "<ul>",
+        "<li>Play audio twice. 1st = overall stance, 2nd = specific arguments and concessions.</li>",
+        "<li>Ask: What is the board demanding? How does Victoria counter this?</li>",
+        "<li>Focus on the professional tone: How do we express frustration ('I'm sick of') in a corporate setting without being unprofessional?</li>",
+        "<li>Role-play: Have students negotiate a different cost-cutting measure using the target phrases.</li>",
+        "</ul>"
+      ]
+    }
+  ]
+}
