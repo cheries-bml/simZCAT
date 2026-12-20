@@ -32,7 +32,7 @@
     "rate": 1
   },
   "testsPerPage": 12,
-  "ireadPerPage": 8,
+  "ireadPerPage": 12,
   "defaultPage": "dashboard.html",
   "loginPage": "index.html",
   "questionsDir": "questions",
