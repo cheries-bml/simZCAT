@@ -677,7 +677,7 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .iread-side { position: sticky; top: 1rem; }
 @media (max-width: 960px) { .iread-layout { grid-template-columns: 1fr; } .iread-side { position: static; } }
 .iread-p { display: flex; align-items: flex-start; gap: .6rem; }
-.iread-p p { flex: 1; margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.75; white-space: pre-line; }
+.iread-p p { flex: 1; margin: 0 0 .7rem; font-size: 1.5rem; line-height: 1.2; white-space: pre-line; }
 .line-tts { flex: none; opacity: .75; }
 .line-tts:hover { opacity: 1; }
 .icon-btn-sm { width: 1.9rem; height: 1.9rem; }
