@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.1.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.2.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -39,6 +39,8 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── catalog.js         Loads the tests listed in the index
 │       ├── test-engine.js     Scoring, timing, answer formatting (no DOM)
 │       ├── test-ui.js         Test catalog, intro, runner, results
+│       ├── participants.js    The host's list of participants (localStorage)
+│       ├── participants-ui.js The Participants dialog and the leaderboard
 │       ├── iread-engine.js    Reads Iread files, vocabulary highlighting (no DOM)
 │       └── iread-ui.js        Iread list and lesson pages
 ├── data/
@@ -73,6 +75,20 @@ questions/advanced/math/algebra/quadratics.json
 - Level 1 (`easy`, `intermediate`, `advanced`), level 2 (the course, e.g. `english`, `math`) and level 3 (the topic, e.g. `grammar`, `reading`, `algebra`) become the filters on the Test page. Use lowercase folder names; hyphens and underscores display as spaces. Other level, course and topic names work too.
 - The app reads the list of files from `manifests/questions-manifest.json`. Browsers cannot list folders on GitHub Pages, so rebuild the manifest after adding files: run `python3 scripts/build_manifest.py` (it scans `questions/` and `files/` recursively and rebuilds both manifests), or let the GitHub Action do it on every push that touches `questions/`. You can also edit the manifest by hand.
 - Files without `meta` and a `questions` array are ignored, and `meta.config.active: false` hides a test.
+
+## Participants (enter other people's answers)
+
+For a teacher or host who runs a test with a group: people who are not logged in answer on paper, aloud or on their own devices, and the host enters their answers and shows a leaderboard. Only users whose role has the special feature **`enable_participants`** can use it (admin and teacher in the demo data).
+
+1. In the dialog that opens when you click a test, tick **Participants**, then **Start test**.
+2. A **Participants** button (people icon) appears on every question, between **Flag for review** and **Show answer**. It opens a dialog with three tabs:
+   - **Set answer:** the answer of every participant to the question on screen. For multiple choice, press the option letters (the options are listed once above; press again to take an answer back; a question with several correct answers takes several letters). For error correction, mark the wrong parts and type the fixes, or press **No error**. A tick shows who has answered.
+   - **Add new:** add a participant with an **icon** (20 to choose from), a **name** (required, unique, up to 30 characters) and a **description** (optional, up to 80). The same tab lists the participants, with **Remove** and **Remove all**.
+   - **Leaderboard:** rank (medals for the top three), **correct**, **wrong** and **unanswered** counts, the **score**, and the **question numbers** that were wrong or not answered. Participants with the same number of correct answers share a rank. Every question of the test counts; a question without an answer is not correct.
+3. The test timer stands still while the dialog is open.
+4. **Submit** shows the leaderboard on the results page, and each question in the review lists what every participant answered (with ✓ or ✗). They are saved with the attempt, so **Reports > Review** shows them later.
+
+The list of participants is saved in this browser, separately for each user, and is there for the next test; remove people you no longer need. Their answers are not kept between tests. Answers are checked with the same rules as the host's own answers (all or nothing per question).
 
 ## Search and pages on the Test page
 
@@ -279,6 +295,7 @@ Set per role in `data/roles.json`; a user gets the union of all their roles.
 | `timer_disabler` | **Pause / Resume** and **Disable timer / Enable timer** buttons |
 | `configure_test` | In the test dialog: **random question order**, **start question** and **end question** |
 | `show_waiting` | In the test dialog: **Waiting time** (seconds). After you click Next, a waiting dialog with an animation shows before the next question; the test timer stands still meanwhile. 0 = off |
+| `enable_participants` | In the test dialog: a **Participants** checkbox. See "Participants". Only a role can give this; a test's `meta.config` cannot. |
 
 A test's own `meta.config` can override these features (next section). Question-level `show_answer` / `show_explanation` flags only decide what the review after the test shows. Answers and explanations viewed during a test, and pausing or disabling the timer, are recorded and shown in Reports; they do not change the score.
 

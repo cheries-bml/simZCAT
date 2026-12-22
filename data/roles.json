@@ -1,10 +1,10 @@
 {
   "roles": {
-    "admin": {"label": "Administrator", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "reports.all", "users.view", "passwords.tool", "settings.view", "about.view", "iread.notes"], "special": ["show_answer", "show_explanation", "timer_disabler", "configure_test", "show_waiting"]},
+    "admin": {"label": "Administrator", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "reports.all", "users.view", "passwords.tool", "settings.view", "about.view", "iread.notes"], "special": ["show_answer", "show_explanation", "timer_disabler", "configure_test", "show_waiting", "enable_participants"]},
     "editor": {"label": "Editor", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "about.view", "iread.notes"], "special": ["show_answer", "timer_disabler"]},
     "viewer": {"label": "Viewer", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "about.view"], "special": []},
     "auditor": {"label": "Auditor", "permissions": ["overview.view", "iread.view", "files.view", "users.view", "about.view"], "special": ["show_explanation"]},
-    "teacher": {"label": "Teacher", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "reports.all", "users.view", "about.view", "iread.notes"], "special": ["show_answer", "show_explanation", "timer_disabler", "configure_test", "show_waiting"]},
+    "teacher": {"label": "Teacher", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "reports.all", "users.view", "about.view", "iread.notes"], "special": ["show_answer", "show_explanation", "timer_disabler", "configure_test", "show_waiting", "enable_participants"]},
     "student": {"label": "Student", "permissions": ["overview.view", "test.view", "iread.view", "files.view", "reports.view", "about.view"], "special": []}
   }
 }

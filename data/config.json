@@ -3,7 +3,7 @@
   "designer": "Cheries",
   "tagline": "Practice, learn and track your progress.",
   "description": "ZCat is a computer-assisted learning app for practising tests, reading teaching materials and following your progress. It runs entirely in the browser and is hosted as a static site.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "released": "2026",
   "features": [
     "Timed tests with fast, normal and easy pacing",

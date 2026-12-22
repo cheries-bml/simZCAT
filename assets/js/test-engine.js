@@ -474,3 +474,53 @@ export function pageWindow(page, count, around = 1) {
   }
   return out;
 }
+
+// ----- participants: other people taking the test, whose answers the host enters -----
+export const PARTICIPANT_ICONS = ["🐱", "🐶", "🦊", "🐼", "🐸", "🦁", "🐵", "🐧", "🐢", "🦄", "🐙", "🦉", "🐰", "🐯", "🐨", "🐳", "🦋", "🐝", "🌟", "🚀"];
+export const MAX_PARTICIPANTS = 60;
+
+/** A participant as read from storage: { id, icon, name, description }, or null when it is not usable. */
+export function normalizeParticipant(p) {
+  if (!p || typeof p !== "object") return null;
+  const clean = (v, max) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+  const id = clean(p.id, 40), name = clean(p.name, 30);
+  if (!id || !name) return null;
+  const icon = clean(p.icon, 8);
+  return { id, icon: icon && [...icon].length <= 4 ? icon : PARTICIPANT_ICONS[0], name, description: clean(p.description, 80) };
+}
+
+// Changing a participant's answer to one question (the answer has the same shape as the host's own answers).
+/** Multiple choice: pick or un-pick an option. One correct answer = one choice at a time; several = a set. */
+export function toggleOption(q, a, key) {
+  const multi = correctKeys(q).length > 1, cur = a?.selected ?? [];
+  if (multi) return { selected: cur.includes(key) ? cur.filter((k) => k !== key) : [...cur, key] };
+  return { selected: cur.includes(key) ? [] : [key] };
+}
+
+/** Error correction: choose "No error" (clears the marked parts). */
+export const toggleNoError = (a) => ({ noError: !a?.noError, fixes: a?.noError ? { ...(a.fixes || {}) } : {} });
+
+/** Error correction: mark a part (its box starts with the original text) or unmark it. */
+export function toggleSegment(q, a, id) {
+  const fixes = { ...(a?.fixes || {}) };
+  if (id in fixes) delete fixes[id]; else fixes[id] = segText(q, id);
+  return { noError: false, fixes };
+}
+
+/** Error correction: the text typed for a marked part. */
+export const setFix = (a, id, text) => ({ noError: false, fixes: { ...(a?.fixes || {}), [id]: text } });
+
+/**
+ * Results of every participant, best first. answers = { participantId: { questionIndex: answer } }.
+ * Rank follows the number of correct answers; participants with the same number share a rank.
+ */
+export function leaderboard(test, participants, answers) {
+  const rows = participants.map((p) => {
+    const sum = summarize(test, answers?.[p.id] ?? {});
+    const numbers = (status) => sum.statuses.flatMap((s, i) => (s === status ? [i + 1] : []));
+    return { participant: p, correct: sum.correct, incorrect: sum.incorrect, unanswered: sum.unanswered, total: sum.total, percent: sum.percent, wrong: numbers("incorrect"), missed: numbers("unanswered") };
+  });
+  rows.sort((a, b) => b.correct - a.correct || a.participant.name.localeCompare(b.participant.name));
+  rows.forEach((row, i) => { row.rank = i > 0 && rows[i - 1].correct === row.correct ? rows[i - 1].rank : i + 1; });
+  return rows;
+}

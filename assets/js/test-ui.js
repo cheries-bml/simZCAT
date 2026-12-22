@@ -7,6 +7,8 @@ import { sounds } from "./sound.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { renderToolbar, openFilterWindow } from "./filters.js";
 import { renderPagination } from "./pagination.js";
+import { openParticipants, leaderboardNode, participantAnswersNode } from "./participants-ui.js";
+import { listParticipants } from "./participants.js";
 import { getFavorites, toggleFavorite } from "./favorites.js";
 import { openGenTest } from "./gentest.js";
 import { listMyTests, saveMyTest, deleteMyTest } from "./mytests.js";
@@ -220,19 +222,19 @@ async function openIntro(root, ctx, test) {
   // The test's own meta.config decides first; only keys it does not set are left to the user's roles.
   const canConfigure = E.allowed(test, special, "configure_test");
   const canWait = E.allowed(test, special, "show_waiting");
-  const opts = { pace: "normal", randomize: false, start: 1, end: test.questions.length, wait: ctx.config.waitingTime?.default ?? 0 };
+  const canParticipants = special.has("enable_participants"); // role only: the test cannot grant it
+  const opts = { pace: "normal", participants: false, randomize: false, start: 1, end: test.questions.length, wait: ctx.config.waitingTime?.default ?? 0 };
   const ok = await openModal({
-    // title: test.meta.title, wide: true, dismissValue: false,
     title: test.meta.title, wide: "xl", dismissValue: false,
-    body: introBody(ctx, test, opts, canConfigure, canWait),
+    body: introBody(ctx, test, opts, canConfigure, canWait, canParticipants),
     actions: [{ label: "Cancel", value: false }, { label: "Start test", value: true, primary: true }],
   });
   if (!ok) return;
   const questions = canConfigure ? E.selectRange(test.questions, opts) : test.questions;
-  startRun(root, ctx, { ...test, questions, source: test }, opts.pace, { wait: canWait ? opts.wait : 0 });
+  startRun(root, ctx, { ...test, questions, source: test }, opts.pace, { wait: canWait ? opts.wait : 0, participants: canParticipants && opts.participants });
 }
 
-function introBody(ctx, test, opts, canConfigure, canWait) {
+function introBody(ctx, test, opts, canConfigure, canWait, canParticipants) {
   const total = test.questions.length;
   const defaults = ctx.config.defaultTimeInSeconds;
   const timeEls = {};
@@ -317,6 +319,15 @@ function introBody(ctx, test, opts, canConfigure, canWait) {
         el("span", { className: "muted", textContent: "0 = off" })));
   }
 
+  let participantsBox = null;
+  if (canParticipants) { // special feature: enable_participants
+    participantsBox = el("fieldset", { className: "config" }, el("legend", { textContent: "Participants" }),
+      el("label", { className: "check-row" },
+        el("input", { type: "checkbox", "aria-label": "Participants", onchange: (e) => { opts.participants = e.target.checked; } }),
+        icon("people", { size: 16 }), "Participants"),
+      el("p", { className: "muted", textContent: "Adds a Participants button to the test: add people, enter their answers and see a leaderboard." }));
+  }
+
   showTimes();
   return el("div", {},
     test.meta.description ? el("p", { textContent: test.meta.description }) : null,
@@ -326,6 +337,7 @@ function introBody(ctx, test, opts, canConfigure, canWait) {
       test.meta.author ? el("li", { textContent: `By ${test.meta.author}` }) : null),
     options,
     waitBox,
+    participantsBox,
     paces);
 }
 
@@ -338,6 +350,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
   const limitMs = E.timeLimit(test, pace, ctx.config.defaultTimeInSeconds) * 1000;
   // special feature show_waiting: a pause (with an animation) after Next, set in the start dialog
   const waitMax = ctx.config.waitingTime?.max ?? 30;
+  const canParticipants = special.has("enable_participants") && !!settings.participants; // chosen in the start dialog
+  const pt = canParticipants ? {} : null; // participants' answers: { participantId: { questionIndex: answer } }
   const waitSeconds = E.allowed(test, special, "show_waiting") ? Math.min(Math.max(Math.floor(settings.wait) || 0, 0), waitMax) : 0;
   const r = (run = {
     answers: {}, flagged: new Set(), index: 0, finished: false,
@@ -432,6 +446,16 @@ function startRun(root, ctx, test, pace, settings = {}) {
     if (!r.finished) go(target);
   }
 
+  // The Participants dialog: the test timer stands still while answers are entered.
+  async function openParticipantsDialog() {
+    account();
+    r.waiting = true;
+    await openParticipants({ user: ctx.session.username, test, index: r.index, answers: pt });
+    r.last = Date.now();
+    r.waiting = false;
+    qArea.querySelector(".js-participants")?.focus();
+  }
+
   function go(i) {
     r.index = i;
     r.reveal = false; // a peek only lasts while you stay on the question
@@ -473,6 +497,10 @@ function startRun(root, ctx, test, pace, settings = {}) {
       },
     });
     flagBtn.prepend(icon("flag", { size: 15 }));
+    const participantsBtn = canParticipants
+      ? el("button", { type: "button", className: "chip-btn js-participants", textContent: "Participants", onclick: openParticipantsDialog })
+      : null;
+    participantsBtn?.prepend(icon("people", { size: 15 }));
     const answerBtn = E.allowed(test, special, "show_answer")
       ? el("button", {
           type: "button", className: "chip-btn js-reveal", textContent: r.reveal ? "Hide" : "Show",
@@ -501,7 +529,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
         el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
         q.config?.level ? el("span", { className: "badge", textContent: `Lv ${q.config.level}` }) : null,
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Correction" : "MulChoice" }),
-        flagBtn, answerBtn, explainBtn),
+        flagBtn, participantsBtn, answerBtn, explainBtn),
       (d.hint && (q.config.show_hint === undefined || q.config.show_hint === true)) ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       listen ? createSoundPlayer(listen) : null,
       image(d.image),
@@ -671,18 +699,22 @@ function startRun(root, ctx, test, pace, settings = {}) {
     account();
     r.spent = r.activeMs; // time actually worked (pauses excluded)
     const sum = E.summarize(test, r.answers);
+    const participants = pt
+      ? listParticipants(ctx.session.username).map((p) => ({ ...p, answers: Object.fromEntries(Object.entries(pt[p.id] ?? {}).filter(([i, a]) => E.isAnswered(test.questions[i], a))) }))
+      : [];
     addAttempt({
       ts: Date.now(), username: ctx.session.username, name: ctx.session.name,
       testPath: test.path, testTitle: test.meta.title, pace,
       percent: sum.percent, correct: sum.correct, incorrect: sum.incorrect, unanswered: sum.unanswered, total: sum.total,
       seconds: Math.round(r.spent / 1000), timedOut, peeks: r.peeks.size, explained: r.explained.size,
       paused: r.usedPause, timerOff: r.usedTimerOff,
+      ...(participants.length ? { participants } : {}),
       gen: test.gen, // lets Reports reopen a generated test even if it was never saved
       qids: test.questions.map((q) => q.id), // lets Reports check the test is unchanged before a review
       answers: Object.fromEntries(Object.entries(r.answers).filter(([i, a]) => E.isAnswered(test.questions[i], a))),
     });
     window.scrollTo({ top: 0 });
-    showResults(root, ctx, test, { title: "Results", answers: r.answers, sum, spentMs: r.spent, peeks: r.peeks.size, explained: r.explained.size }, timedOut);
+    showResults(root, ctx, test, { title: "Results", answers: r.answers, participants, sum, spentMs: r.spent, peeks: r.peeks.size, explained: r.explained.size }, timedOut);
   }
 
   r.timer = setInterval(tick, 1000);
@@ -727,6 +759,8 @@ function explanationNode(ex) {
 // d: { title, answers, sum, spentMs, peeks, explained }
 function resultsNodes(test, d, actions) {
   const { sum } = d;
+  const parts = d.participants ?? [];
+  const partAnswers = Object.fromEntries(parts.map((p) => [p.id, p.answers]));
   let active = null; // Correct / Incorrect / Unanswered tiles filter the review list below
   const ring = el("div", { className: "ring", role: "img", "aria-label": `${sum.percent} percent` }, el("span", { textContent: `${sum.percent}%` }));
   ring.style.setProperty("--p", sum.percent);
@@ -748,7 +782,7 @@ function resultsNodes(test, d, actions) {
     countEl.textContent = active ? `${idx.length} of ${sum.total} questions` : `${sum.total} questions`;
     showAll.hidden = !active;
     mount(listSlot, idx.length
-      ? idx.map((i) => reviewItem(test, test.questions[i], i, d.answers[i], sum.statuses[i]))
+      ? idx.map((i) => reviewItem(test, test.questions[i], i, d.answers[i], sum.statuses[i], parts, partAnswers))
       : el("p", { className: "panel muted", textContent: "No questions in this group." }));
   }
 
@@ -762,6 +796,9 @@ function resultsNodes(test, d, actions) {
     sum.topics.length
       ? el("section", { className: "panel" }, el("h2", { textContent: "Topics to review" }),
           el("ul", { className: "chips" }, ...sum.topics.map((t) => el("li", { textContent: t }))))
+      : null,
+    parts.length
+      ? el("section", { className: "panel" }, el("h2", {}, icon("trophy", { size: 20 }), "Participants"), leaderboardNode(test, parts, partAnswers))
       : null,
     el("div", { className: "review-head" }, el("h2", { textContent: "Review" }), countEl, showAll),
     listSlot,
@@ -784,7 +821,7 @@ export function showReview(root, test, attempt, { onBack, onRetake }) {
   const answers = attempt.answers || {};
   mount(root, resultsNodes(test, {
     title: "Review", answers, sum: E.summarize(test, answers),
-    spentMs: (attempt.seconds || 0) * 1000, peeks: attempt.peeks || 0, explained: attempt.explained || 0,
+    spentMs: (attempt.seconds || 0) * 1000, peeks: attempt.peeks || 0, explained: attempt.explained || 0, participants: attempt.participants,
   }, [
     el("button", { className: "btn btn-ghost", type: "button", textContent: "Back", onclick: onBack }),
     el("button", { className: "btn", type: "button", textContent: "Retake", onclick: onRetake }),
@@ -792,7 +829,7 @@ export function showReview(root, test, attempt, { onBack, onRetake }) {
   window.scrollTo({ top: 0 });
 }
 
-function reviewItem(test, q, i, a, status) {
+function reviewItem(test, q, i, a, status, parts = [], partAnswers = {}) {
   const f = E.flags(test, q);
   const row = (label, text) => el("p", { className: "review-row" }, el("strong", { textContent: `${label} ` }), text);
   return el("details", { className: `review ${status}`, open: status !== "correct" },
@@ -802,6 +839,7 @@ function reviewItem(test, q, i, a, status) {
     el("div", { className: "review-body" },
       E.listenSource(test, q) ? createSoundPlayer(E.listenSource(test, q), { preload: false }) : null,
       row("Your answer:", E.userAnswerText(q, a)),
+      parts.length ? el("div", { className: "review-row" }, el("strong", { textContent: "Participants:" }), participantAnswersNode(q, i, parts, partAnswers)) : null,
       f.showAnswer ? row("Correct answer:", E.correctAnswerText(q)) : null,
       f.showExplanation && E.hasExplanation(q) ? explanationNode(q.explanation) : null));
 }
