@@ -1,7 +1,7 @@
 {
   "files": [
-    "beginner/reading/idata_01.json",
-    "beginner/reading/idata_02.json",
-    "beginner/reading/daily_phrases.json"
+    "idata/beginner/reading/idata_01.json",
+    "idata/beginner/reading/idata_02.json",
+    "idata/beginner/reading/daily_phrases.json"
   ]
 }
