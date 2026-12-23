@@ -16,6 +16,9 @@ const filters = Object.fromEntries(I.IREAD_FACETS.map(({ key }) => [key, new Set
 let query = "";
 let page = 1;
 
+// The top menu is hidden while a test runs, to leave more room.
+const setTesting = (on) => document.body.classList.toggle("testing", on);
+
 const heading = () => [el("h1", { textContent: "Interactive reading" }), el("p", { className: "lede", textContent: "Passages and dialogues to listen to, read and talk about." })];
 
 export function renderIread(ctx) {
@@ -26,6 +29,7 @@ export function renderIread(ctx) {
 
 // ================= List =================
 async function showList(root, ctx) {
+  setTesting(false);
   sounds.stop();
   mount(root, heading(), el("p", { className: "muted", textContent: "Loading…" }));
   let items;

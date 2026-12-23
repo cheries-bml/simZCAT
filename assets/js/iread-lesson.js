@@ -10,9 +10,13 @@ import { sounds, SoundManager } from "./sound.js";
 import * as E from "./test-engine.js";
 import * as I from "./iread-engine.js";
 
+// The top menu is hidden while a test runs, to leave more room.
+const setTesting = (on) => document.body.classList.toggle("testing", on);
+
 export const typeIcon = (type) => (type === "dialogue" ? "chat" : "book");
 
 export function renderLesson(root, ctx, item, { onBack }) {
+  setTesting(true);
   sounds.stop();
   const speechOk = SoundManager.speechSupported();
   const idLang = ctx.config.speech?.langId || "id-ID"; // the voice for the Indonesian text
