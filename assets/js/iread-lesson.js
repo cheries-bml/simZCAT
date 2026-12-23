@@ -213,17 +213,15 @@ export function renderLesson(root, ctx, item, { onBack }) {
 
   mount(root,
     el("div", { className: "iread-head" },
-      el("div", { className: "" },
-        el("div", { className: "leftSide" },
-          el("h1", { textContent: item.title }),
-            el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") })
-        ),
-        el("div", { className: "rightSide" },
-          el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: onBack }),
-          el("div", { className: "card-tags" },
-            el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
-            item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
-        )
+      el("div", { className: "leftSide" },
+        el("h1", { textContent: item.title }),
+          el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") })
+      ),
+      el("div", { className: "rightSide" },
+        el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: onBack }),
+        el("div", { className: "card-tags" },
+          el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
+          item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
       )
     ),
     player ? el("section", { className: "panel iread-listen" }, player) : null,
