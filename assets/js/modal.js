@@ -8,7 +8,7 @@ let counter = 0;
  * or `dismissValue` when closed with Esc, the × button or a backdrop click.
  * actions: [{ label, value, primary, danger }]
  */
-export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "" }) {
+export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "", onOpen = null }) {
   return new Promise((resolve) => {
     const titleId = `modal-title-${++counter}`;
     let result = dismissValue;
@@ -38,6 +38,7 @@ export function openModal({ title, body, actions = [{ label: "OK", value: true, 
     dlg.addEventListener("close", () => { dlg.remove(); resolve(result); });
     document.body.append(dlg);
     dlg.showModal();
+    onOpen?.(dlg); // lets the caller change the dialog itself (for example its size)
     if (autoCloseMs) setTimeout(() => { if (dlg.open) close(dismissValue); }, autoCloseMs);
   });
 }

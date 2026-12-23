@@ -4,6 +4,7 @@ import { el, mount, richText } from "./util.js";
 import { icon } from "./icons.js";
 import { can } from "./auth.js";
 import { createTabs } from "./tabs.js";
+import { openViewer } from "./viewer.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { sounds, SoundManager } from "./sound.js";
 import * as E from "./test-engine.js";
@@ -40,7 +41,8 @@ export function renderLesson(root, ctx, item, { onBack }) {
   }
 
   // ----- the text, in English or Indonesian -----
-  function textPanel(lang) {
+  // viewer: the copy shown in the full screen window (no Fs button, no link to the Vocabulary tab). Returns { nodes, dispose }.
+  function textPanel(lang, { viewer = false } = {}) {
     const english = lang === "en";
     const lines = english ? item.lines : item.linesId;
     const passage = english ? item.passage : item.passageId;
@@ -89,10 +91,12 @@ export function renderLesson(root, ctx, item, { onBack }) {
           el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice))));
       }
     }
-    textViews.push({ draw });
+    const view = { draw };
+    textViews.push(view);
+    let hook = null;
 
     if (english) {
-      englishSlot = slot;
+      if (!viewer) englishSlot = slot;
       const drawLookup = () => {
         const v = item.vocab[selected];
         mount(lookup, v ? [
@@ -103,18 +107,38 @@ export function renderLesson(root, ctx, item, { onBack }) {
           v.meaning ? el("p", { className: "lookup-meaning", textContent: v.meaning }) : null,
           v.examples.length ? el("ul", { className: "lookup-examples" }, ...v.examples.map((x) => richText(x, "li"))) : null,
           el("div", { className: "lookup-foot" },
-            el("button", { type: "button", className: "link-btn", textContent: "Open in Vocabulary", onclick: () => tabs.select("vocab", { focus: true }) }),
+            viewer ? null : el("button", { type: "button", className: "link-btn", textContent: "Open in Vocabulary", onclick: () => tabs.select("vocab", { focus: true }) }),
             el("button", { type: "button", className: "link-btn", textContent: "Close", onclick: () => select(-1) })),
         ] : null);
       };
-      selectionHooks.push(() => {
+      hook = () => {
         slot.querySelectorAll(".vocab-word").forEach((b) => b.classList.toggle("is-selected", Number(b.dataset.vocab) === selected));
         drawLookup();
-      });
+      };
+      selectionHooks.push(hook);
       drawLookup();
     }
     draw();
-    return [el("div", { className: "text-tools" }, hideBtn, ...(roleBtns.length ? [el("span", { className: "muted", textContent: "Role-play: hide the lines of" }), ...roleBtns] : [])), lookup, slot];
+
+    const fsBtn = viewer ? null : el("button", {
+      type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
+      onclick: () => showFullScreen(lang, fsBtn),
+    }, icon("fullscreen", { size: 16 }), "Fs");
+    const tools = el("div", { className: "text-tools" }, hideBtn, ...(roleBtns.length ? [el("span", { className: "muted", textContent: "Role-play: hide the lines of" }), ...roleBtns] : []), fsBtn);
+    const dispose = () => { // the viewer closed: stop updating its copy
+      textViews.splice(textViews.indexOf(view), 1);
+      if (hook) selectionHooks.splice(selectionHooks.indexOf(hook), 1);
+    };
+    return { nodes: [tools, lookup, slot], dispose };
+  }
+
+  /** The Fs button: the same text in a window with text size and window size controls. */
+  async function showFullScreen(lang, trigger) {
+    await openViewer({
+      title: `${noun} (${lang === "en" ? "eng" : "id"}) · ${item.title}`,
+      render: () => { const panel = textPanel(lang, { viewer: true }); return { content: panel.nodes, dispose: panel.dispose }; },
+    });
+    trigger?.focus();
   }
 
   // ----- vocabulary -----
@@ -174,12 +198,12 @@ export function renderLesson(root, ctx, item, { onBack }) {
     label: "Lesson sections",
     className: "iread-tabs",
     tabs: [
-      hasEnglish ? { id: "en", label: `${noun} (eng)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en") } : null,
-      item.hasId ? { id: "id", label: `${noun} (id)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("id") } : null,
-      item.vocab.length ? { id: "vocab", label: "Vocab", icon: "file", persist: true, render: vocabPanel } : null,
-      item.grammar.length ? { id: "grammar", label: "Grammar", icon: "test", persist: true, render: grammarPanel } : null,
-      item.questions.length ? { id: "questions", label: "Query", icon: "chat", persist: true, render: questionsPanel } : null,
-      canNotes ? { id: "notes", label: "Notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
+      hasEnglish ? { id: "en", label: `${noun} (eng)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en").nodes } : null,
+      item.hasId ? { id: "id", label: `${noun} (id)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("id").nodes } : null,
+      item.vocab.length ? { id: "vocab", label: "Vocabulary", icon: "file", persist: true, render: vocabPanel } : null,
+      item.grammar.length ? { id: "grammar", label: "Grammar and sentence patterns", icon: "test", persist: true, render: grammarPanel } : null,
+      item.questions.length ? { id: "questions", label: "Questions", icon: "chat", persist: true, render: questionsPanel } : null,
+      canNotes ? { id: "notes", label: "Teacher notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
     ],
   });
 

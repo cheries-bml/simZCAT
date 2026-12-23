@@ -2,6 +2,12 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.4.0 - Full screen viewer
+
+- New **Fs** button on the Passage (eng), Passage (id), Dialogue (eng) and Dialogue (id) tabs of the Iread lesson page. It opens the text in a window with **A−** / **A+** text size (80% to 300%, keys + - 0) and a **window size** (small, medium, large, extra large, full screen). The choices are remembered in the browser.
+- The window shares its state with the tab (chosen vocabulary word, hidden text, role-play) and reads the Indonesian text with the Indonesian voice.
+- New reusable component `assets/js/viewer.js`; `openModal` got an `onOpen(dialog)` hook.
+
 ## 1.3.0 - Iread tabs and Indonesian text
 
 - The Iread lesson page now uses tabs: **Passage (eng)**, **Passage (id)**, **Vocabulary**, **Grammar and sentence patterns**, **Questions** and **Teacher notes** for readings, and **Dialogue (eng)**, **Dialogue (id)**, and the same other tabs for dialogues. A tab is left out when the item has nothing for it.

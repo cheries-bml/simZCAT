@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.3.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.4.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -44,7 +44,8 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── iread-engine.js    Reads Iread files, vocabulary highlighting (no DOM)
 │       ├── iread-ui.js        Iread list page
 │       ├── iread-lesson.js    Iread lesson page (tabs)
-│       └── tabs.js            Reusable tabs component
+│       ├── tabs.js            Reusable tabs component
+│       └── viewer.js          Reusable full screen viewer (text size, window size)
 ├── data/
 │   └── config.json  roles.json  users.json  contact.json
 ├── manifests/
@@ -146,11 +147,20 @@ The files are written by hand, so they are read leniently: stray spaces around k
 - **Grammar and sentence patterns** and **Questions** (answers appear when asked for, one at a time or all together).
 - **Teacher notes** (`notes`): only for roles with the `iread.notes` permission.
 
-What you did on a tab (a revealed answer, a chosen word, hidden text) is still there when you come back to it. If there is no audio file, or it is missing or broken, the English text is read aloud by the browser's voice (see "Questions with sound").
+The text tabs have an **Fs** button (full screen) that opens the same text in a window with text size and window size controls (see "Full screen viewer"). What you did on a tab (a revealed answer, a chosen word, hidden text) is still there when you come back to it. If there is no audio file, or it is missing or broken, the English text is read aloud by the browser's voice (see "Questions with sound").
 
 ## Reusable tabs (`assets/js/tabs.js`)
 
 `createTabs({ label, selected, className, onSelect, tabs: [{ id, label, icon, render, persist }] })` returns `{ node, select(id, { focus }), refresh(), selected, ids }`. It follows the WAI-ARIA tabs pattern (roles, `aria-selected`, `aria-controls`, one tab in the tab order, arrow keys, Home and End). `render()` returns a node, a list of nodes or `null`; `persist: true` builds the content once and keeps it, otherwise it is built again each time the tab opens. Falsy entries in `tabs` are skipped. The Iread lesson page and the Participants dialog both use it.
+
+## Full screen viewer (the Fs button)
+
+On the **Passage (eng)**, **Passage (id)**, **Dialogue (eng)** and **Dialogue (id)** tabs, **Fs** opens the text in a window made for reading aloud in a classroom or on a projector. The window shows the same text as the tab, with highlighted vocabulary (click a word for its meaning), speaker buttons, **Hide text** and, for dialogues, **Role-play**. These share their state with the tab, so a word chosen or a speaker hidden in the window is still so when it closes.
+- **Text size:** **A−** and **A+** change it in steps (80%, 90%, 100%, 115%, 130%, 150%, 175%, 200%, 250%, 300%); the percentage button goes back to 100%. The keys `+`, `-` and `0` do the same. In a dialogue the names, bubbles and avatars grow with the text.
+- **Window size:** **Small**, **Medium**, **Large**, **Extra large** and **Full screen** (the whole browser window). The controls stay at the top while the text scrolls.
+- Both choices are remembered in this browser. **Esc** or **Close** closes the window and returns to the Fs button.
+
+It is a reusable component: `openViewer({ title, render })` in `assets/js/viewer.js`, where `render()` returns `{ content, dispose }`; the content scales through the CSS variable `--ts` (see `.viewer` in `assets/css/styles.css`).
 
 ## Files (teaching materials)
 
