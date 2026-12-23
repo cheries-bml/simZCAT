@@ -861,7 +861,7 @@ details.notes summary { cursor: pointer; font-weight: 600; }
     justify-content: space-between;
 }
 
-.iread-head.rightSide {
+.iread-head div.rightSide {
     display: flex;
     flex-direction: column;
     align-items: end;
