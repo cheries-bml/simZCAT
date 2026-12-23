@@ -202,12 +202,12 @@ export function renderLesson(root, ctx, item, { onBack }) {
     label: "Lesson sections",
     className: "iread-tabs",
     tabs: [
-      hasEnglish ? { id: "en", label: `${noun} (eng)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en").nodes } : null,
+      hasEnglish ? { id: "en", label: `${noun} (en)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en").nodes } : null,
       item.hasId ? { id: "id", label: `${noun} (id)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("id").nodes } : null,
-      item.vocab.length ? { id: "vocab", label: "Vocabulary", icon: "file", persist: true, render: vocabPanel } : null,
-      item.grammar.length ? { id: "grammar", label: "Grammar and sentence patterns", icon: "test", persist: true, render: grammarPanel } : null,
-      item.questions.length ? { id: "questions", label: "Questions", icon: "chat", persist: true, render: questionsPanel } : null,
-      canNotes ? { id: "notes", label: "Teacher notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
+      item.vocab.length ? { id: "vocab", label: "Vocab", icon: "file", persist: true, render: vocabPanel } : null,
+      item.grammar.length ? { id: "grammar", label: "Grammar", icon: "test", persist: true, render: grammarPanel } : null,
+      item.questions.length ? { id: "questions", label: "Query", icon: "chat", persist: true, render: questionsPanel } : null,
+      canNotes ? { id: "notes", label: "Notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
     ],
   });
 
