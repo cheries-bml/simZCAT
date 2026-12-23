@@ -37,7 +37,7 @@
   "loginPage": "index.html",
   "questionsDir": "questions",
   "questionsManifest": "manifests/questions-manifest.json",
-  "ireadDir": "iread",
+  "ireadDir": "idata",
   "ireadManifest": "manifests/iread-manifest.json",
   "filesDir": "files",
   "filesManifest": "manifests/files-manifest.json",
