@@ -312,13 +312,13 @@
           "id": "davis",
           "name": "Mr. Davis",
           "role": "Interviewer",
-          "color": "Gray"
+          "color": "RosyBrown"
         },
         {
           "id": "maya",
           "name": "Maya",
           "role": "Candidate",
-          "color": "Teal"
+          "color": "Coral"
         }
       ],
       "dialogue": [
@@ -529,19 +529,19 @@
           "id": "aris",
           "name": "Dr. Aris",
           "role": "Moderator",
-          "color": "Navy"
+          "color": "Moccasin"
         },
         {
           "id": "elena",
           "name": "Elena",
           "role": "Environmentalist",
-          "color": "Emerald"
+          "color": "SkyBlue"
         },
         {
           "id": "mark",
           "name": "Mark",
           "role": "Economist",
-          "color": "Crimson"
+          "color": "Tan"
         }
       ],
       "dialogue": [

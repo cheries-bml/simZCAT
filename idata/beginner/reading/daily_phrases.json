@@ -289,13 +289,13 @@
           "id": "mia",
           "name": "Mia",
           "role": "Stressed Organizer",
-          "color": "Purple"
+          "color": "Plump"
         },
         {
           "id": "jake",
           "name": "Jake",
           "role": "Practical Friend",
-          "color": "Brown"
+          "color": "CadetBlue"
         }
       ],
       "dialogue": [
@@ -497,13 +497,13 @@
           "id": "victoria",
           "name": "Victoria",
           "role": "CEO",
-          "color": "Navy"
+          "color": "LightPink"
         },
         {
           "id": "marcus",
           "name": "Marcus",
           "role": "HR Director",
-          "color": "Slate"
+          "color": "PaleTurquoise"
         }
       ],
       "dialogue": [
