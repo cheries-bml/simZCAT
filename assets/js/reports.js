@@ -1,7 +1,7 @@
 import { el, mount } from "./util.js";
 import { can } from "./auth.js";
 import { listAttempts, clearAttempts } from "./results.js";
-import { confirmModal, openModal } from "./modal.js";
+import { confirmModal } from "./modal.js";
 import { openReview } from "./review.js";
 import { fmtTime } from "./test-engine.js";
 
@@ -58,15 +58,7 @@ export function renderReports({ config, session, roles, onRetake }) {
           el("button", {
             className: "btn btn-ghost btn-sm", type: "button", textContent: "Review", disabled: !a.answers || !a.qids,
             onclick: () => openReview({ root, config, attempt: a, onBack: showList, onRetake: () => onRetake(a) }),
-          }),
-          el("button", {
-            className: "btn btn-ghost btn-sm", type: "button", textContent: "Delete", disabled: !a.answers || !a.qids,
-              onclick: () => {
-                openModal({ title:"Delete result", body: el("p", { textContent: `Delete result ${a.testTitle}` }), role: "alertdialog" });
-              }
-          })
-        ))
-      ));
+          })))));
 
       mount(resultsSlot, rows.length
         ? [

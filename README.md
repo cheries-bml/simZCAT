@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.2.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.3.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -42,7 +42,9 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── participants.js    The host's list of participants (localStorage)
 │       ├── participants-ui.js The Participants dialog and the leaderboard
 │       ├── iread-engine.js    Reads Iread files, vocabulary highlighting (no DOM)
-│       └── iread-ui.js        Iread list and lesson pages
+│       ├── iread-ui.js        Iread list page
+│       ├── iread-lesson.js    Iread lesson page (tabs)
+│       └── tabs.js            Reusable tabs component
 ├── data/
 │   └── config.json  roles.json  users.json  contact.json
 ├── manifests/
@@ -122,26 +124,33 @@ A tool for teaching listening and reading with passages and conversations, plus 
   "items": [
     { "id": 1, "type": "reading", "title": "...", "level": "Intermediate", "audio": "passage-01.mp3",
       "passage": "Paragraphs are separated by a blank line.",
+      "passage_id": "The same text in Bahasa Indonesia (optional).",
       "vocab":   [ { "word": "borrow", "pos": "verb", "meaning": "...", "example": "..." } ],
       "grammar": [ { "title": "...", "formula": "Subject + will be + Verb-ed", "explanation": "...", "examples": ["..."] } ],
       "question": [ { "id": 1, "question": "...", "answer": "..." } ],
       "notes": ["<ul>", "<li>Teacher notes as HTML</li>", "</ul>"] },
     { "id": 3, "type": "dialogue", "title": "...", "level": "Intermediate", "audio": "audio/lesson-02.mp3",
       "speakers": [ { "id": "rina", "name": "Rina", "role": "Student", "color": "Violet" } ],
-      "dialogue": [ { "speaker": "rina", "text": "Excuse me, can I borrow these books?" } ] }
+      "dialogue": [ { "speaker": "rina", "text": "Excuse me, can I borrow these books?" } ],
+      "dialogue_id": [ { "speaker": "rina", "text": "Permisi, boleh saya meminjam buku-buku ini?" } ] }
   ]
 }
 ```
 
-The files are written by hand, so they are read leniently: stray spaces around keys and text are ignored; `vocab` or `vocabulary`; `question`, `questions` or `practice`; `answer` or `answerIndex`; `example` or `examples` (text or a list); `grammar` as a list or a single object; `type` `dialogue`, `dialog` or `conversation`. An explanation that is only punctuation is not shown. `audio` is added to `soundpath` (sub-folders are fine) and may also be a full `https://` address. `"active": false` hides the whole file.
+The files are written by hand, so they are read leniently: stray spaces around keys and text are ignored; `vocab` or `vocabulary`; `question`, `questions` or `practice`; `answer` or `answerIndex`; `example` or `examples` (text or a list); `grammar` as a list or a single object; `type` `dialogue`, `dialog` or `conversation`. An explanation that is only punctuation is not shown. `audio` is added to `soundpath` (sub-folders are fine) and may also be a full `https://` address. `"active": false` hides the whole file. **`passage_id`** (readings) and **`dialogue_id`** (dialogues) hold the same text in Bahasa Indonesia, in the same form as `passage` and `dialogue`; a `dialogue_id` line without a `speaker` takes the speaker of the English line with the same number, and a plain string is accepted as a line. They are optional, and searching also looks in them.
 
-**The lesson page** (click a card):
-- **Listen:** the audio player. If there is no audio file, or it is missing or broken, the text is read aloud by the browser's voice (see "Questions with sound"; `speech` in `data/config.json`).
-- **Text with vocabulary:** words from the item's vocabulary are highlighted in the text (also as plurals, -ed and -ing forms). Click one, or a word in the list, to see its meaning, part of speech and examples; the speaker button says the word. A speaker button next to each paragraph or dialogue line reads it aloud.
-- **Hide text:** for listening practice, hide the text and show it again after listening.
-- **Dialogue:** chat bubbles with each speaker's name, role and colour (any of violet, green, orange, blue, red, teal, pink, yellow, gray; case does not matter). **Role-play:** hide a speaker's lines so a student can say them; click a hidden line to show it.
+**The lesson page** (click a card) has the audio player at the top and the rest on **tabs** (arrow keys, Home and End move between them; a tab is left out when the item has nothing for it):
+- **Passage (eng)** / **Dialogue (eng)**: the text. Words from the item's vocabulary are highlighted (also as plurals, -ed and -ing forms); click one to see its meaning, part of speech and examples in a bar above the text (**Open in Vocabulary** jumps to the Vocabulary tab). A speaker button next to each paragraph or line reads it aloud. **Hide text** hides the text for listening practice. For dialogues: chat bubbles with each speaker's name, role and colour (any of violet, green, orange, blue, red, teal, pink, yellow, gray; case does not matter), and **Role-play**: hide a speaker's lines so a student can say them; click a hidden line to show it.
+- **Passage (id)** / **Dialogue (id)**: the Indonesian text (`passage_id` / `dialogue_id`), with the same speakers and colours. Its speaker buttons use an Indonesian voice (`speech.langId` in `data/config.json`, default `id-ID`; the browser needs such a voice installed). Hide text and role-play are shared with the English tab.
+- **Vocabulary**: a card for every word (meaning, part of speech, examples, a button that says the word, **Show in the text**).
 - **Grammar and sentence patterns** and **Questions** (answers appear when asked for, one at a time or all together).
-- **Teacher notes** (`notes`) are shown only to roles with the `iread.notes` permission.
+- **Teacher notes** (`notes`): only for roles with the `iread.notes` permission.
+
+What you did on a tab (a revealed answer, a chosen word, hidden text) is still there when you come back to it. If there is no audio file, or it is missing or broken, the English text is read aloud by the browser's voice (see "Questions with sound").
+
+## Reusable tabs (`assets/js/tabs.js`)
+
+`createTabs({ label, selected, className, onSelect, tabs: [{ id, label, icon, render, persist }] })` returns `{ node, select(id, { focus }), refresh(), selected, ids }`. It follows the WAI-ARIA tabs pattern (roles, `aria-selected`, `aria-controls`, one tab in the tab order, arrow keys, Home and End). `render()` returns a node, a list of nodes or `null`; `persist: true` builds the content once and keeps it, otherwise it is built again each time the tab opens. Falsy entries in `tabs` are skipped. The Iread lesson page and the Participants dialog both use it.
 
 ## Files (teaching materials)
 

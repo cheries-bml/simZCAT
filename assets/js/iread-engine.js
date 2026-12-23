@@ -26,10 +26,14 @@ const hasWords = (s) => typeof s === "string" && /[\p{L}\p{N}]/u.test(s); // "."
 function normalizeItem(it, index, data, path, where) {
   const lines = asArray(it.dialogue).filter((l) => l && typeof l === "object")
     .map((l) => ({ speaker: String(l.speaker ?? ""), text: String(l.text ?? "") })).filter((l) => l.text);
-  const type = /^(dialog|convers)/i.test(String(it.type ?? "")) || (lines.length && !it.passage) ? "dialogue" : "reading";
+  // The Indonesian version of the dialogue: the same list of { speaker, text }; a line without a speaker takes the speaker of the English line.
+  const linesId = asArray(firstOf(it, "dialogue_id", "dialogueId")).map((l, i) => (typeof l === "string" ? { speaker: lines[i]?.speaker ?? "", text: l } : l))
+    .filter((l) => l && typeof l === "object")
+    .map((l, i) => ({ speaker: String(l.speaker ?? lines[i]?.speaker ?? ""), text: String(l.text ?? "") })).filter((l) => l.text);
+  const type = /^(dialog|convers)/i.test(String(it.type ?? "")) || ((lines.length || linesId.length) && !it.passage) ? "dialogue" : "reading";
   const speakers = asArray(it.speakers).filter((s) => s && typeof s === "object")
     .map((s) => ({ id: String(s.id ?? s.name ?? ""), name: String(s.name ?? s.id ?? ""), role: String(s.role ?? ""), color: String(s.color ?? "").toLowerCase() }));
-  for (const l of lines) if (l.speaker && !speakers.some((s) => s.id === l.speaker)) speakers.push({ id: l.speaker, name: l.speaker, role: "", color: "" });
+  for (const l of [...lines, ...linesId]) if (l.speaker && !speakers.some((s) => s.id === l.speaker)) speakers.push({ id: l.speaker, name: l.speaker, role: "", color: "" });
 
   const audioRaw = firstOf(it, "audio", "sound");
   const audioPath = audioRaw
@@ -37,6 +41,8 @@ function normalizeItem(it, index, data, path, where) {
     : null;
 
   const passage = typeof it.passage === "string" ? it.passage : asArray(it.passage).join("\n\n");
+  const passageIdRaw = firstOf(it, "passage_id", "passageId");
+  const passageId = typeof passageIdRaw === "string" ? passageIdRaw : asArray(passageIdRaw).join("\n\n");
   const vocab = asArray(firstOf(it, "vocab", "vocabulary", "words")).filter((v) => v && v.word)
     .map((v) => ({ word: String(v.word), pos: String(v.pos ?? ""), meaning: String(v.meaning ?? ""), examples: asArray(v.examples ?? v.example).map(String) }));
   const grammar = asArray(it.grammar).filter((g) => g && typeof g === "object")
@@ -53,9 +59,9 @@ function normalizeItem(it, index, data, path, where) {
   return {
     uid: `${path}#${id}`, id, index, path, type, title, level, course: where.course, topic: where.topic,
     collection, description: String(data.description ?? ""), author: String(data.author ?? ""),
-    audioPath, passage, lines, speakers, vocab, grammar, questions, notes, ttsText,
+    audioPath, passage, lines, passageId, linesId, hasId: type === "dialogue" ? linesId.length > 0 : passageId.trim() !== "", speakers, vocab, grammar, questions, notes, ttsText,
     search: [title, collection, data.description, data.author, TYPE_LABELS[type], level, where.course, where.topic,
-      ...vocab.flatMap((v) => [v.word, v.meaning]), ...grammar.map((g) => g.title), passage, ...lines.map((l) => l.text)].join(" ").toLowerCase(),
+      ...vocab.flatMap((v) => [v.word, v.meaning]), ...grammar.map((g) => g.title), passage, ...lines.map((l) => l.text), passageId, ...linesId.map((l) => l.text)].join(" ").toLowerCase(),
   };
 }
 

@@ -2,6 +2,14 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.3.0 - Iread tabs and Indonesian text
+
+- The Iread lesson page now uses tabs: **Passage (eng)**, **Passage (id)**, **Vocabulary**, **Grammar and sentence patterns**, **Questions** and **Teacher notes** for readings, and **Dialogue (eng)**, **Dialogue (id)**, and the same other tabs for dialogues. A tab is left out when the item has nothing for it.
+- New optional data keys: `passage_id` (readings) and `dialogue_id` (dialogues) with the text in Bahasa Indonesia. Search also looks in them; cards show "EN + ID". The Indonesian text is read aloud with an Indonesian voice (`speech.langId`, default `id-ID`).
+- Vocabulary is now a tab of word cards; choosing a word in the text shows a lookup bar with a link to its card, and "Show in the text" goes back. Hide text and role-play are shared by the two language tabs.
+- New reusable tabs component (`assets/js/tabs.js`); the Participants dialog now uses it too. The lesson page moved to `iread-lesson.js`.
+- The sample file `iread/english/idata.json` has Indonesian versions of its three items.
+
 ## 1.2.0 - Participants
 
 - New special feature `enable_participants` (admin and teacher in the demo data). A **Participants** checkbox appears in the dialog that opens when a test is chosen.

@@ -14,6 +14,7 @@
       "level": "B1",
       "audio": "b1-reading-phrase-01.mp3",
       "passage": "Every morning, I take the 7:30 train to work, and honestly, I'm sick of the constant delays. As far as I know, the railway company promised to fix the signaling issues last month, but absolutely nothing has changed. There has to be a better way to manage the morning rush hour. I must be at the office by 9:00 AM sharp, so I have no choice but to endure it. Yesterday, the train was so crowded that I could barely breathe. I really need to find an alternative route or start driving to work.",
+      "passage_id": "Setiap pagi, saya naik kereta pukul 7.30 untuk berangkat kerja. Sejujurnya, saya sudah benar-benar muak dengan keterlambatan yang terus-menerus terjadi. Setahu saya, pihak perusahaan kereta api sudah berjanji untuk memperbaiki masalah persinyalan sejak bulan lalu, tetapi sampai sekarang belum ada perubahan sama sekali.\n\nSeharusnya ada cara yang lebih baik untuk mengatasi kepadatan penumpang pada jam sibuk pagi hari. Saya harus sudah berada di kantor tepat pukul 9 pagi, jadi mau tidak mau saya harus tetap menghadapi situasi ini. Kemarin, keretanya begitu penuh sesak sampai-sampai saya hampir tidak bisa bernapas.\n\nSaya benar-benar perlu mencari rute alternatif atau mulai menggunakan mobil sendiri untuk berangkat kerja.",
       "vocab": [
         {
           "word": "sick of",
@@ -121,6 +122,32 @@
           "text": "Exactly. I'll start washing the dishes right now."
         }
       ],
+      "dialogue_id": [
+         {
+           "speaker": "leo",
+           "text": "Sam, aku sudah muak harus mencuci semua piring sendirian! Kamu tidak pernah membantu di dapur."
+         },
+         {
+           "speaker": "sam",
+           "text": "Sejujurnya, Leo, akhir-akhir ini aku benar-benar sibuk dengan ujian kuliah."
+         },
+         {
+           "speaker": "leo",
+           "text": "Aku mengerti, tapi pasti ada cara yang adil untuk membagi tugas-tugas rumah tangga."
+         },
+         {
+           "speaker": "sam",
+           "text": "Kamu benar. Aku harus lebih bertanggung jawab. Bagaimana kalau kita membuat jadwal supaya kita berdua tahu tugas masing-masing?"
+         },
+         {
+           "speaker": "leo",
+           "text": "Kedengarannya bagus. Setahu aku, pemilik kontrakan tidak akan mengusir kita selama kita menjaga kebersihan tempat ini."
+         },
+         {
+           "speaker": "sam",
+           "text": "Betul sekali. Aku akan mulai mencuci piring sekarang juga."
+         }
+       ],
       "vocab": [
         {
           "word": "split",
@@ -189,6 +216,7 @@
       "level": "B2",
       "audio": "b2-reading-phrase-01.mp3",
       "passage": "The art gallery was completely empty when the detective arrived. As far as I know, the security cameras were working perfectly last night, and the alarms were active. Yet, the famous painting was gone without a trace. 'There has to be a logical explanation,' the detective muttered to himself. He examined the locked door and realized the night guard had a master key. 'I must be looking at an inside job,' he concluded. The thief didn't break in; they were let in. The detective immediately ordered the arrest of the night guard.",
+      "passage_id": "Galeri seni itu benar-benar kosong ketika detektif tiba di sana. Setahu saya, kamera pengawas berfungsi dengan sempurna tadi malam, dan sistem alarm juga dalam keadaan aktif. Namun, lukisan terkenal itu telah hilang tanpa meninggalkan jejak sedikit pun.\n\nPasti ada penjelasan yang masuk akal, gumam detektif itu kepada dirinya sendiri.\n\nIa memeriksa pintu yang terkunci dan menyadari bahwa penjaga malam memiliki kunci master yang dapat membuka semua pintu. Sepertinya saya sedang menyelidiki kasus pencurian yang melibatkan orang dalam,simpulnya.\n\nPencurinya tidak membobol masuk; seseorang justru membiarkannya masuk. Detektif itu segera memerintahkan penangkapan penjaga malam tersebut.",
       "vocab": [
         {
           "word": "without a trace",
@@ -296,6 +324,32 @@
           "text": "Anytime. Let's just make sure we actually surprise her and don't spoil it ourselves."
         }
       ],
+      "dialogue_id": [
+        {
+          "speaker": "mia",
+          "text": "Kita harus menyelesaikan daftar tamu hari ini. Setahu saya, Sarah tidak ingin mengadakan pesta yang terlalu besar."
+        },
+        {
+          "speaker": "jake",
+          "text": "Sejujurnya, aku sudah muak mencoba menebak-nebak apa yang dia inginkan. Padahal, ini seharusnya menjadi kejutan!"
+        },
+        {
+          "speaker": "mia",
+          "text": "Aku tahu, tapi aku harus berhati-hati agar tidak membuatnya merasa tidak nyaman. Sebaiknya kita buat pestanya kecil dan lebih intim saja."
+        },
+        {
+          "speaker": "jake",
+          "text": "Ide bagus. Harus ada keseimbangan antara memberikan kejutan yang menyenangkan dan tetap menghargai batasan pribadinya."
+        },
+        {
+          "speaker": "mia",
+          "text": "Tepat sekali. Aku akan mengirim pesan kepada teman-teman dekatnya sekarang. Terima kasih sudah bisa memahami situasi ini dengan bijak."
+        },
+        {
+          "speaker": "jake",
+          "text": "Sama-sama. Yang penting, kita benar-benar berhasil mengejutkannya dan jangan sampai malah membocorkan rencana ini sendiri."
+        }
+      ],
       "vocab": [
         {
           "word": "finalize",
@@ -364,6 +418,7 @@
       "level": "C1",
       "audio": "c1-reading-phrase-01.mp3",
       "passage": "Leading a tech startup in today's economy is undeniably exhausting. As far as I know, no founder ever sleeps well during the crucial first year of operations. However, there has to be a sustainable way to balance relentless innovation with personal mental health. Sometimes, standing in the boardroom, I feel like I must be the only executive struggling with imposter syndrome. Frankly, I'm sick of the prevailing hustle culture that glorifies burnout as a badge of honor. True leadership requires resilience and strategic patience, not self-destruction.",
+      "passage_id": "Memimpin sebuah perusahaan rintisan (startup) teknologi di tengah kondisi ekonomi saat ini memang sangat melelahkan. Setahu saya, hampir tidak ada pendiri startup yang bisa tidur nyenyak selama tahun pertama yang sangat menentukan dalam menjalankan bisnisnya. Namun, pasti ada cara yang berkelanjutan untuk menyeimbangkan inovasi tanpa henti dengan menjaga kesehatan mental diri sendiri.\n\nTerkadang, saat berdiri di ruang rapat bersama jajaran direksi, saya merasa seolah-olah hanya saya satu-satunya eksekutif yang mengalami imposter syndrome (perasaan tidak pantas atas pencapaian sendiri dan takut dianggap tidak kompeten). Sejujurnya, saya sudah muak dengan budaya kerja hustle culture yang menganggap kelelahan ekstrem akibat pekerjaan sebagai sesuatu yang membanggakan.\n\nKepemimpinan sejati membutuhkan ketangguhan mental dan kesabaran dalam menyusun strategi, bukan mengorbankan diri sendiri hingga hancur.",
       "vocab": [
         {
           "word": "undeniably",
@@ -475,6 +530,32 @@
         {
           "speaker": "marcus",
           "text": "Understood. I'll draft the financial impact report for the four-day week and present it tomorrow."
+        }
+      ],
+      "dialogue_id": [
+        {
+          "speaker": "victoria",
+          "text": "Dewan direksi mendesak agar segera dilakukan PHK untuk memangkas biaya. Aku sudah muak dengan pola pikir jangka pendek yang hanya bereaksi terhadap masalah seperti ini."
+        },
+        {
+          "speaker": "marcus",
+          "text": "Setahu saya, para pemegang saham menuntut pengurangan biaya operasional sebesar lima belas persen secara ketat."
+        },
+        {
+          "speaker": "victoria",
+          "text": "Kalau begitu, pasti ada alternatif lain selain memecat karyawan. Bagaimana kalau kita menerapkan sistem kerja empat hari seminggu untuk sementara waktu?"
+        },
+        {
+          "speaker": "marcus",
+          "text": "Saya bisa mengajukan usulan itu, tetapi saya harus siap jika mereka langsung menolaknya. Mereka sangat menghindari risiko."
+        },
+        {
+          "speaker": "victoria",
+          "text": "Kalau begitu, kita harus membuat mereka memahami risiko jangka panjang jika kita kehilangan talenta-talenta terbaik. Kita tidak boleh sampai kehilangan para insinyur terbaik kita."
+        },
+        {
+          "speaker": "marcus",
+          "text": "Baik, saya mengerti. Saya akan menyusun laporan mengenai dampak finansial dari penerapan sistem kerja empat hari seminggu dan mempresentasikannya besok."
         }
       ],
       "vocab": [
