@@ -436,7 +436,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     if (!waitSeconds) { go(target); return; }
     account();
     r.waiting = true;
-    await openWaitModal(waitSeconds);
+    await openWaitModal(waitSeconds, ctx);
     r.last = Date.now();
     r.waiting = false;
     if (!r.finished) go(target);
@@ -719,7 +719,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   drawPalette();
 }
 
-function openWaitModal(seconds) {
+function openWaitModal(seconds, ctx) {
   const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
   const waitMessage = ctx.config.waitMessage[randidx]
   const left = el("strong", { textContent: String(seconds) });
