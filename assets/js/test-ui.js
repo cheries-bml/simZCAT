@@ -366,7 +366,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   });
   window.onbeforeunload = (e) => { e.preventDefault(); e.returnValue = ""; };
 
-  const timerEl = el("span", { className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
+  const timerEl = el("button", { type: "button", className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
   const progress = el("span", { className: "muted" });
   const qArea = el("section", { className: "q-card" });
   const palette = el("div", { className: "palette" });
@@ -377,9 +377,9 @@ function startRun(root, ctx, test, pace, settings = {}) {
   const pauseBtn = canControlTimer
     ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Pause", onclick: () => setPaused(!r.paused) })
     : null;
-  const timerBtn = canControlTimer
-    ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Disable", onclick: () => setTimerOn(!r.timerOn) })
-    : null;
+  // const timerBtn = canControlTimer
+  //   ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Disable", onclick: () => setTimerOn(!r.timerOn) })
+  //   : null;
 
   pauseBtn?.prepend(icon("pause", { size: 15 }));
   const cancelBtn = el("button", {
@@ -391,7 +391,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
   }, icon("close", { size: 15 }), "Cancel");
   mount(root,
     el("div", { className: "runner-bar" },
-      el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, timerBtn, cancelBtn,
+      // el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, timerBtn, cancelBtn,
+      el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, cancelBtn,
       ...themeControls(),
       el("button", { className: "btn", type: "button", textContent: "Submit", onclick: () => submit() })),
     runner);
@@ -434,7 +435,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     account();
     r.timerOn = v;
     if (!v) r.usedTimerOff = true;
-    timerBtn.textContent = v ? "Disable" : "Enable";
+    // timerBtn.textContent = v ? "Disable" : "Enable";
     drawTimer();
   }
 
