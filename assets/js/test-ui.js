@@ -20,6 +20,12 @@ let run = null; // the test currently in progress (or just finished)
 
 // The top menu is hidden while a test runs, to leave more room.
 const setTesting = (on) => document.body.classList.toggle("testing", on);
+const showHideRunnerBar = el("button", {
+    type: "button", className: "chip-btn", textContent: "⚙️",
+    onclick: () => {
+        document.querySelector("div.runner-bar").classList.toggle("hide")
+    }
+});
 
 function stop() {
   if (run) clearInterval(run.timer);
@@ -520,18 +526,12 @@ function startRun(root, ctx, test, pace, settings = {}) {
       : null;
 
     explainBtn?.prepend(icon("book", { size: 15 }));
-      const showHideRunnerBar = el("button", {
-          type: "button", className: "chip-btn", textContent: "⚙️",
-          onclick: () => {
-              document.querySelector("div.runner-bar").classList.toggle("hide")
-          }
-      });
     mount(qArea,
       el("div", { className: "q-head" },
         el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
         q.config?.level ? el("span", { className: "badge", textContent: `Lv ${q.config.level}` }) : null,
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Correction" : "MulChoice" }),
-        flagBtn, participantsBtn, answerBtn, explainBtn),
+        flagBtn, participantsBtn, answerBtn, explainBtn, showHideRunnerBar),
       (d.hint && (q.config.show_hint === undefined || q.config.show_hint === true)) ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       listen ? createSoundPlayer(listen) : null,
       image(d.image),
