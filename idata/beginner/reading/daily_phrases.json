@@ -83,18 +83,8 @@
       "level": "B1",
       "audio": "b1-dialogue-phrase-01.mp3",
       "speakers": [
-        {
-          "id": "leo",
-          "name": "Leo",
-          "role": "Frustrated Roommate",
-          "color": "Orange"
-        },
-        {
-          "id": "sam",
-          "name": "Sam",
-          "role": "Defensive Roommate",
-          "color": "Green"
-        }
+        { "id": "leo", "name": "Leo", "role": "Frustrated Roommate", "color": "Orange" },
+        { "id": "sam", "name": "Sam", "role": "Defensive Roommate", "color": "Green" }
       ],
       "dialogue": [
         {
@@ -285,18 +275,8 @@
       "level": "B2",
       "audio": "b2-dialogue-phrase-01.mp3",
       "speakers": [
-        {
-          "id": "mia",
-          "name": "Mia",
-          "role": "Stressed Organizer",
-          "color": "Plump"
-        },
-        {
-          "id": "jake",
-          "name": "Jake",
-          "role": "Practical Friend",
-          "color": "CadetBlue"
-        }
+        { "id": "mia", "name": "Mia", "role": "Pink", "color": "Plump" },
+        { "id": "jake", "name": "Jake", "role": "Practical Friend", "color": "Blue" }
       ],
       "dialogue": [
         {
@@ -493,18 +473,8 @@
       "level": "C1",
       "audio": "c1-dialogue-phrase-01.mp3",
       "speakers": [
-        {
-          "id": "victoria",
-          "name": "Victoria",
-          "role": "CEO",
-          "color": "LightPink"
-        },
-        {
-          "id": "marcus",
-          "name": "Marcus",
-          "role": "HR Director",
-          "color": "PaleTurquoise"
-        }
+        { "id": "victoria", "name": "Victoria", "role": "CEO", "color": "Orange" },
+        { "id": "marcus", "name": "Marcus", "role": "HR Director", "color": "Purple" }
       ],
       "dialogue": [
         {
