@@ -367,7 +367,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   window.onbeforeunload = (e) => { e.preventDefault(); e.returnValue = ""; };
 
   // const timerEl = el("span", { className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
-  const timerEl = el("button", { type: "button", className: "btn btn-ghost btn-sm", onclick: () => setTimerOn(!r.timerOn) });
+  const timerEl = el("button", { type: "button", className: "btn btn-ghost btn-sm timer", onclick: () => setTimerOn(!r.timerOn) });
   const progress = el("span", { className: "muted" });
   const qArea = el("section", { className: "q-card" });
   const palette = el("div", { className: "palette" });
