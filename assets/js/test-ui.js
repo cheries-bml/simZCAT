@@ -366,7 +366,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
   });
   window.onbeforeunload = (e) => { e.preventDefault(); e.returnValue = ""; };
 
-  const timerEl = el("button", { type: "button", className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
+  // const timerEl = el("span", { className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
+  const timerEl = el("button", { type: "button", className: "btn btn-ghost btn-sm", onclick: () => setTimerOn(!r.timerOn) });
   const progress = el("span", { className: "muted" });
   const qArea = el("section", { className: "q-card" });
   const palette = el("div", { className: "palette" });
@@ -374,14 +375,14 @@ function startRun(root, ctx, test, pace, settings = {}) {
     el("p", { className: "muted legend", textContent: "Filled = answered · dot = flagged" }));
   const runner = el("div", { className: "runner" }, qArea, side);
   const canControlTimer = E.allowed(test, special, "timer_disabler"); // the test's meta.config overrides roles
-  const pauseBtn = canControlTimer
-    ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Pause", onclick: () => setPaused(!r.paused) })
-    : null;
+  // const pauseBtn = canControlTimer
+  //   ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Pause", onclick: () => setPaused(!r.paused) })
+  //   : null;
   // const timerBtn = canControlTimer
   //   ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Disable", onclick: () => setTimerOn(!r.timerOn) })
   //   : null;
 
-  pauseBtn?.prepend(icon("pause", { size: 15 }));
+  // pauseBtn?.prepend(icon("pause", { size: 15 }));
   const cancelBtn = el("button", {
     className: "btn btn-ghost btn-sm", type: "button",
     onclick: async () => {
@@ -392,7 +393,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   mount(root,
     el("div", { className: "runner-bar" },
       // el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, timerBtn, cancelBtn,
-      el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), pauseBtn, cancelBtn,
+      el("strong", { textContent: test.meta.title }), progress, el("span", { className: "timer-wrap" }, icon("clock", { size: 20 }), timerEl), cancelBtn,
       ...themeControls(),
       el("button", { className: "btn", type: "button", textContent: "Submit", onclick: () => submit() })),
     runner);
@@ -420,16 +421,16 @@ function startRun(root, ctx, test, pace, settings = {}) {
     if (r.timerOn && !r.paused && !r.waiting && r.remainingMs <= 0) finish(true);
   }
 
-  function setPaused(v) {
-    account();
-    r.paused = v;
-    if (v) { r.usedPause = true; sounds.pause(); }
-    mount(pauseBtn, icon(v ? "play" : "pause", { size: 15 }), v ? "Resume" : "Pause");
-    runner.classList.toggle("paused", v);
-    qArea.inert = v;
-    side.inert = v;
-    drawTimer();
-  }
+  // function setPaused(v) {
+  //   account();
+  //   r.paused = v;
+  //   if (v) { r.usedPause = true; sounds.pause(); }
+  //   mount(pauseBtn, icon(v ? "play" : "pause", { size: 15 }), v ? "Resume" : "Pause");
+  //   runner.classList.toggle("paused", v);
+  //   qArea.inert = v;
+  //   side.inert = v;
+  //   drawTimer();
+  // }
 
   function setTimerOn(v) {
     account();
