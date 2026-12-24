@@ -19,7 +19,7 @@ let page = 1;
 // The top menu is hidden while a test runs, to leave more room.
 const setTesting = (on) => document.body.classList.toggle("testing", on);
 
-const heading = () => [el("h1", { textContent: "Interactive reading" }), el("p", { className: "lede", textContent: "Passages and dialogues to listen to, read and talk about." })];
+const heading = () => [el("h1", { textContent: "Interactive reading and dialogues" }), el("p", { className: "lede", textContent: "Passages and dialogues to listen to, read and talk about." })];
 
 export function renderIread(ctx) {
   const root = el("div", { className: "iread-root" });
