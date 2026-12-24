@@ -1,0 +1,1033 @@
+{
+  "meta": {
+    "title": "Advanced English Word Forms and Parts of Speech Test",
+    "description": "A challenging B2-C1 level test focusing on tricky English word forms, irregular suffixes, participial adjectives, and easily confused parts of speech.",
+    "info": "This test evaluates advanced vocabulary knowledge, including uncountable nouns, irregular noun suffixes, and adverb/adjective distinctions. Some questions may have more than one correct answer.",
+    "author": "Qwen3.7",
+    "config": {
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form(s) to complete the sentence.",
+        "question": "The airline lost all my ______ during the connecting flight."
+      },
+      "options": {
+        "A": { "text": "luggages", "correct": false },
+        "B": { "text": "luggage", "correct": true },
+        "C": { "text": "luggings", "correct": false },
+        "D": { "text": "luggage's", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'luggage' (bagasi). In English, 'luggage' is an uncountable noun and cannot be pluralized with an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "All my + Uncountable Noun",
+        "examples": [
+          "I have too much <b>luggage</b>.",
+          "Where is your <b>luggage</b>?"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select all that apply.",
+        "question": "The new policy is ______ accepted across the entire industry."
+      },
+      "options": {
+        "A": { "text": "wide", "correct": false },
+        "B": { "text": "widely", "correct": true },
+        "C": { "text": "extensively", "correct": true },
+        "D": { "text": "width", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct words are 'widely' (secara luas) and 'extensively' (secara ekstensif). Both are adverbs meaning 'to a large degree'. 'Wide' (lebar) refers to physical measurement.",
+        "topic": "Adverbs",
+        "concept": "Adverbs of Degree",
+        "formula": "is + Adverb + Adjective",
+        "examples": [
+          "The product is <b>widely</b> used.",
+          "The topic was <b>extensively</b> covered."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "After running the marathon, the athletes were completely ______."
+      },
+      "options": {
+        "A": { "text": "exhausting", "correct": false },
+        "B": { "text": "exhaust", "correct": false },
+        "C": { "text": "exhausted", "correct": true },
+        "D": { "text": "exhaustion", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'exhausted' (lelah). Adjectives ending in '-ed' describe the person experiencing the feeling, while '-ing' describes the thing causing it.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Subject (Person) + be + Adjective (-ed)",
+        "examples": [
+          "I am <b>exhausted</b> after work.",
+          "The runners felt <b>exhausted</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The ______ of the material was tested under extreme pressure."
+      },
+      "options": {
+        "A": { "text": "strongness", "correct": false },
+        "B": { "text": "strength", "correct": true },
+        "C": { "text": "strongth", "correct": false },
+        "D": { "text": "strengthen", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'strength' (kekuatan). The noun form of the adjective 'strong' is 'strength', not 'strongness'.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Adjective (strong) + -th = Noun (strength)",
+        "examples": [
+          "He has great physical <b>strength</b>.",
+          "The <b>strength</b> of the bridge was verified."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select all that apply.",
+        "question": "Could you provide me with some ______ about the upcoming conference?"
+      },
+      "options": {
+        "A": { "text": "information", "correct": true },
+        "B": { "text": "details", "correct": true },
+        "C": { "text": "informations", "correct": false },
+        "D": { "text": "informances", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct words are 'information' (informasi) and 'details' (rincian). 'Information' is an uncountable noun and never takes an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Some + Uncountable/Plural Noun",
+        "examples": [
+          "I need more <b>information</b>.",
+          "Please send me the <b>details</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The detective listened ______ to the suspect's alibi."
+      },
+      "options": {
+        "A": { "text": "close", "correct": false },
+        "B": { "text": "closely", "correct": true },
+        "C": { "text": "closer", "correct": false },
+        "D": { "text": "closest", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'closely' (dengan saksama). As an adverb, 'closely' means carefully or attentively. 'Close' (dekat) refers to physical distance.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "Verb + Adverb (closely)",
+        "examples": [
+          "Watch the video <b>closely</b>.",
+          "They are <b>closely</b> related."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The results of the clinical trial were highly ______ to the medical community."
+      },
+      "options": {
+        "A": { "text": "interested", "correct": false },
+        "B": { "text": "interesting", "correct": true },
+        "C": { "text": "interest", "correct": false },
+        "D": { "text": "interests", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'interesting' (menarik). Adjectives ending in '-ing' describe the thing causing the feeling, while '-ed' describes the person experiencing it.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Thing + be + Adjective (-ing)",
+        "examples": [
+          "The lecture was <b>interesting</b>.",
+          "This is an <b>interesting</b> concept."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "His extensive ______ of ancient history impressed the professors."
+      },
+      "options": {
+        "A": { "text": "knowledges", "correct": false },
+        "B": { "text": "knowledge", "correct": true },
+        "C": { "text": "knowingness", "correct": false },
+        "D": { "text": "know", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'knowledge' (pengetahuan). It is an uncountable noun with an irregular form and never takes an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns with Irregular Forms",
+        "formula": "Adjective + Uncountable Noun",
+        "examples": [
+          "She has deep <b>knowledge</b> of the subject.",
+          "<b>Knowledge</b> is power."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The university is conducting extensive ______ on renewable energy."
+      },
+      "options": {
+        "A": { "text": "researches", "correct": false },
+        "B": { "text": "research", "correct": true },
+        "C": { "text": "researchs", "correct": false },
+        "D": { "text": "researching", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'research' (penelitian). In English, 'research' is an uncountable noun and cannot be pluralized.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Conducting + Uncountable Noun",
+        "examples": [
+          "They are doing <b>research</b> on cancer.",
+          "The <b>research</b> took five years."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The new candidate is ______ recommended by our former CEO."
+      },
+      "options": {
+        "A": { "text": "high", "correct": false },
+        "B": { "text": "highly", "correct": true },
+        "C": { "text": "higher", "correct": false },
+        "D": { "text": "highest", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'highly' (sangat). 'Highly' is an adverb of degree meaning 'very much'. 'High' (tinggi) refers to physical height.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "is + Adverb (highly) + Adjective/Participle",
+        "examples": [
+          "He is <b>highly</b> skilled.",
+          "It is a <b>highly</b> confidential matter."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "Please measure the ______ of the table before ordering the tablecloth."
+      },
+      "options": {
+        "A": { "text": "wide", "correct": false },
+        "B": { "text": "width", "correct": true },
+        "C": { "text": "widen", "correct": false },
+        "D": { "text": "wideness", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'width' (lebar). The noun form of the adjective 'wide' is 'width', not 'wideness'.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Adjective (wide) + -th = Noun (width)",
+        "examples": [
+          "The room is 10 meters in <b>width</b>.",
+          "Measure the <b>width</b> of the screen."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "I was ______ by the sudden change in the company's management structure."
+      },
+      "options": {
+        "A": { "text": "surprising", "correct": false },
+        "B": { "text": "surprise", "correct": false },
+        "C": { "text": "surprised", "correct": true },
+        "D": { "text": "surprisingly", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'surprised' (terkejut). Adjectives ending in '-ed' describe the person experiencing the feeling.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Subject (Person) + be + Adjective (-ed)",
+        "examples": [
+          "I was <b>surprised</b> by the news.",
+          "She looked <b>surprised</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select all that apply.",
+        "question": "We need to buy some new ______ for the living room."
+      },
+      "options": {
+        "A": { "text": "furniture", "correct": true },
+        "B": { "text": "furnishings", "correct": true },
+        "C": { "text": "furnitures", "correct": false },
+        "D": { "text": "furnishments", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct words are 'furniture' (perabotan) and 'furnishings' (perlengkapan). 'Furniture' is strictly uncountable and never takes an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Some + Uncountable/Plural Noun",
+        "examples": [
+          "We need new <b>furniture</b>.",
+          "The apartment has modern <b>furnishings</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The project is ______ complete; we just need to finalize the report."
+      },
+      "options": {
+        "A": { "text": "near", "correct": false },
+        "B": { "text": "nearly", "correct": true },
+        "C": { "text": "nearing", "correct": false },
+        "D": { "text": "nearingly", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'nearly' (hampir). 'Nearly' is an adverb meaning 'almost'. 'Near' (dekat) refers to physical proximity.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "is + Adverb (nearly) + Adjective",
+        "examples": [
+          "It is <b>nearly</b> midnight.",
+          "The work is <b>nearly</b> finished."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "She spent her ______ traveling across Europe and Asia."
+      },
+      "options": {
+        "A": { "text": "youngness", "correct": false },
+        "B": { "text": "youth", "correct": true },
+        "C": { "text": "young", "correct": false },
+        "D": { "text": "youthfulness", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'youth' (masa muda). It is the irregular noun form of the adjective 'young'.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Adjective (young) -> Noun (youth)",
+        "examples": [
+          "He was athletic in his <b>youth</b>.",
+          "The program supports local <b>youth</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The constant noise from the construction site is incredibly ______."
+      },
+      "options": {
+        "A": { "text": "annoyed", "correct": false },
+        "B": { "text": "annoying", "correct": true },
+        "C": { "text": "annoy", "correct": false },
+        "D": { "text": "annoyance", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'annoying' (menjengkelkan). Adjectives ending in '-ing' describe the thing causing the feeling.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Thing + be + Adjective (-ing)",
+        "examples": [
+          "The fly is <b>annoying</b>.",
+          "It was an <b>annoying</b> delay."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The teacher assigned a lot of ______ for the weekend."
+      },
+      "options": {
+        "A": { "text": "homeworks", "correct": false },
+        "B": { "text": "homework", "correct": true },
+        "C": { "text": "homeworks'", "correct": false },
+        "D": { "text": "homewor", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'homework' (pekerjaan rumah). It is an uncountable noun and cannot be pluralized.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "A lot of + Uncountable Noun",
+        "examples": [
+          "I have too much <b>homework</b>.",
+          "Did you finish your <b>homework</b>?"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "Have you read any good books ______?"
+      },
+      "options": {
+        "A": { "text": "late", "correct": false },
+        "B": { "text": "lately", "correct": true },
+        "C": { "text": "later", "correct": false },
+        "D": { "text": "latest", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'lately' (belakangan ini). 'Lately' is an adverb meaning 'recently'. 'Late' (terlambat) refers to time.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "Present Perfect + Adverb (lately)",
+        "examples": [
+          "I haven't seen him <b>lately</b>.",
+          "Are you working <b>lately</b>?"
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "It is important to always tell the ______, even when it is difficult."
+      },
+      "options": {
+        "A": { "text": "true", "correct": false },
+        "B": { "text": "truth", "correct": true },
+        "C": { "text": "trueness", "correct": false },
+        "D": { "text": "truthful", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'truth' (kebenaran). It is the irregular noun form of the adjective 'true'.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Adjective (true) -> Noun (truth)",
+        "examples": [
+          "Tell me the <b>truth</b>.",
+          "The <b>truth</b> will come out."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The passengers were ______ when the flight was delayed for three hours."
+      },
+      "options": {
+        "A": { "text": "frustrating", "correct": false },
+        "B": { "text": "frustrated", "correct": true },
+        "C": { "text": "frustrate", "correct": false },
+        "D": { "text": "frustration", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'frustrated' (frustasi/kecewa). Adjectives ending in '-ed' describe the person experiencing the feeling.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Subject (Person) + be + Adjective (-ed)",
+        "examples": [
+          "I am <b>frustrated</b> with this software.",
+          "The students felt <b>frustrated</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select all that apply.",
+        "question": "The ______ about the merger was announced yesterday."
+      },
+      "options": {
+        "A": { "text": "news", "correct": true },
+        "B": { "text": "information", "correct": true },
+        "C": { "text": "new", "correct": false },
+        "D": { "text": "newses", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct words are 'news' (berita) and 'information' (informasi). Both are uncountable nouns. 'News' ends in 's' but is singular in meaning.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "The + Uncountable Noun + was",
+        "examples": [
+          "The <b>news</b> is good.",
+          "The <b>information</b> is accurate."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "He was ______ affected by the tragic events in the novel."
+      },
+      "options": {
+        "A": { "text": "deep", "correct": false },
+        "B": { "text": "deeply", "correct": true },
+        "C": { "text": "deepen", "correct": false },
+        "D": { "text": "depth", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'deeply' (secara mendalam). 'Deeply' is used for emotional or abstract intensity. 'Deep' (dalam) is for physical depth.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "was + Adverb (deeply) + Adjective/Participle",
+        "examples": [
+          "I am <b>deeply</b> sorry.",
+          "She was <b>deeply</b> moved."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "She has many fond memories of her ______ in the countryside."
+      },
+      "options": {
+        "A": { "text": "childness", "correct": false },
+        "B": { "text": "childhood", "correct": true },
+        "C": { "text": "children", "correct": false },
+        "D": { "text": "childly", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'childhood' (masa kecil). It is the irregular noun form of 'child', using the suffix '-hood' to denote a state or period.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Noun (child) + -hood = Noun (childhood)",
+        "examples": [
+          "He had a happy <b>childhood</b>.",
+          "<b>Childhood</b> memories are precious."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The documentary provided a ______ insight into the lives of deep-sea creatures."
+      },
+      "options": {
+        "A": { "text": "fascinated", "correct": false },
+        "B": { "text": "fascinating", "correct": true },
+        "C": { "text": "fascinate", "correct": false },
+        "D": { "text": "fascination", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'fascinating' (sangat menarik). Adjectives ending in '-ing' describe the thing causing the feeling.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "a + Adjective (-ing) + Noun",
+        "examples": [
+          "It was a <b>fascinating</b> story.",
+          "She has a <b>fascinating</b> job."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select all that apply.",
+        "question": "The patient is making excellent ______ in her recovery."
+      },
+      "options": {
+        "A": { "text": "progress", "correct": true },
+        "B": { "text": "strides", "correct": true },
+        "C": { "text": "progresses", "correct": false },
+        "D": { "text": "progressing", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct words are 'progress' (kemajuan) and 'strides' (langkah maju). 'Progress' is strictly uncountable and never takes an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Making + Uncountable/Plural Noun",
+        "examples": [
+          "We are making <b>progress</b>.",
+          "She is making great <b>strides</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The test was ______ difficult, but most students managed to pass."
+      },
+      "options": {
+        "A": { "text": "fair", "correct": false },
+        "B": { "text": "fairly", "correct": true },
+        "C": { "text": "fairness", "correct": false },
+        "D": { "text": "fairest", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'fairly' (cukup). 'Fairly' is an adverb of degree meaning 'moderately'. 'Fair' (adil) is an adjective.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "was + Adverb (fairly) + Adjective",
+        "examples": [
+          "It is <b>fairly</b> easy.",
+          "The weather is <b>fairly</b> good."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The ______ of the movie was over three hours, which made it feel tedious."
+      },
+      "options": {
+        "A": { "text": "long", "correct": false },
+        "B": { "text": "length", "correct": true },
+        "C": { "text": "longness", "correct": false },
+        "D": { "text": "lengthen", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'length' (panjang/durasi). It is the irregular noun form of the adjective 'long'.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Adjective (long) + -th = Noun (length)",
+        "examples": [
+          "The <b>length</b> of the river is 500 miles.",
+          "At <b>length</b>, he explained the situation."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "I am ______ to hear that you have been promoted."
+      },
+      "options": {
+        "A": { "text": "delighting", "correct": false },
+        "B": { "text": "delighted", "correct": true },
+        "C": { "text": "delight", "correct": false },
+        "D": { "text": "delightful", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'delighted' (sangat senang). Adjectives ending in '-ed' describe the person experiencing the feeling.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Subject (Person) + be + Adjective (-ed)",
+        "examples": [
+          "I am <b>delighted</b> to meet you.",
+          "She was <b>delighted</b> with the gift."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "There is no scientific ______ to support that claim."
+      },
+      "options": {
+        "A": { "text": "evidences", "correct": false },
+        "B": { "text": "evidence", "correct": true },
+        "C": { "text": "evident", "correct": false },
+        "D": { "text": "evidently", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'evidence' (bukti). It is an uncountable noun and cannot be pluralized with an 's'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "No + Uncountable Noun",
+        "examples": [
+          "There is no <b>evidence</b> of fraud.",
+          "We need more <b>evidence</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "He needs the money ______ to pay for his medical bills."
+      },
+      "options": {
+        "A": { "text": "bad", "correct": false },
+        "B": { "text": "badly", "correct": true },
+        "C": { "text": "badder", "correct": false },
+        "D": { "text": "baddest", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'badly' (sangat). In this context, 'badly' is an adverb of degree meaning 'very much' or 'urgently'. 'Bad' (buruk) is an adjective.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "Verb + Adverb (badly)",
+        "examples": [
+          "I want it <b>badly</b>.",
+          "The team played <b>badly</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    }
+  ]
+}
