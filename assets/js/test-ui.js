@@ -366,7 +366,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
   });
   window.onbeforeunload = (e) => { e.preventDefault(); e.returnValue = ""; };
 
-  const timerEl = el("span", { className: "timer", role: "timer" });
+  const timerEl = el("span", { className: "timer", role: "timer", onclick: () => setTimerOn(!r.timerOn) });
   const progress = el("span", { className: "muted" });
   const qArea = el("section", { className: "q-card" });
   const palette = el("div", { className: "palette" });
@@ -378,7 +378,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Pause", onclick: () => setPaused(!r.paused) })
     : null;
   const timerBtn = canControlTimer
-    ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Disable timer", onclick: () => setTimerOn(!r.timerOn) })
+    ? el("button", { type: "button", className: "btn btn-ghost btn-sm", textContent: "Disable", onclick: () => setTimerOn(!r.timerOn) })
     : null;
 
   pauseBtn?.prepend(icon("pause", { size: 15 }));
@@ -434,7 +434,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     account();
     r.timerOn = v;
     if (!v) r.usedTimerOff = true;
-    timerBtn.textContent = v ? "Disable timer" : "Enable timer";
+    timerBtn.textContent = v ? "Disable" : "Enable";
     drawTimer();
   }
 
