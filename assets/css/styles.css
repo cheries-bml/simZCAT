@@ -217,7 +217,7 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
   padding: .6rem 1rem; margin-bottom: 1rem;
 }
 .runner-bar strong { flex: 1; min-width: 8rem; }
-.runner-bar .hide { display: none; }
+.runner-bar.hide { display: none; }
 .timer { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.15rem; }
 .timer.low { color: var(--danger); }
 .runner { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; gap: 1rem; align-items: start; }
