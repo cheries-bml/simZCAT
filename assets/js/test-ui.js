@@ -520,6 +520,12 @@ function startRun(root, ctx, test, pace, settings = {}) {
       : null;
 
     explainBtn?.prepend(icon("book", { size: 15 }));
+      const showHideRunnerBar = el("button", {
+          type: "button", className: "chip-btn", textContent: "⚙️",
+          onclick: () => {
+              document.querySelector("div.runner-bar").classList.toggle("hide")
+          }
+      });
     mount(qArea,
       el("div", { className: "q-head" },
         el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
