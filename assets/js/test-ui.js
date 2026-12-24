@@ -17,7 +17,6 @@ import * as E from "./test-engine.js";
 import { themeControls } from "./theme.js";
 
 let run = null; // the test currently in progress (or just finished)
-let waitMessage = null;
 
 // The top menu is hidden while a test runs, to leave more room.
 const setTesting = (on) => document.body.classList.toggle("testing", on);
@@ -215,10 +214,6 @@ function myCard(entry, last, onOpen, onDelete) {
 
 // ================= Intro (modal) =================
 async function openIntro(root, ctx, test) {
-  if (waitMessage === null) {
-      const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
-      waitMessage = ctx.config.waitMessage[randidx];
-  }
   const special = new Set(specialsOf(ctx.session, ctx.roles));
   // The test's own meta.config decides first; only keys it does not set are left to the user's roles.
   const canConfigure = E.allowed(test, special, "configure_test");
@@ -725,6 +720,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
 }
 
 function openWaitModal(seconds) {
+  const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
+  const waitMessage = ctx.config.waitMessage[randidx]
   const left = el("strong", { textContent: String(seconds) });
   const bar = el("span", { className: "wait-bar" });
   bar.style.setProperty("--dur", `${seconds}s`);
