@@ -91,18 +91,8 @@
       "level": "A1",
       "audio": "a1-dialogue-01.mp3",
       "speakers": [
-        {
-          "id": "tom",
-          "name": "Tom",
-          "role": "Waiter",
-          "color": "Blue"
-        },
-        {
-          "id": "anna",
-          "name": "Anna",
-          "role": "Customer",
-          "color": "Pink"
-        }
+        { "id": "tom", "name": "Tom", "role": "Waiter", "color": "Blue" },
+        { "id": "anna", "name": "Anna", "role": "Customer", "color": "Pink" }
       ],
       "dialogue": [
         {
@@ -308,18 +298,8 @@
       "level": "B1",
       "audio": "b1-dialogue-01.mp3",
       "speakers": [
-        {
-          "id": "davis",
-          "name": "Mr. Davis",
-          "role": "Interviewer",
-          "color": "LightCoral"
-        },
-        {
-          "id": "maya",
-          "name": "Maya",
-          "role": "Candidate",
-          "color": "PaleGreen"
-        }
+        { "id": "davis", "name": "Mr. Davis", "role": "Interviewer", "color": "Blue" },
+        { "id": "maya", "name": "Maya", "role": "Candidate", "color": "Pink" }
       ],
       "dialogue": [
         {
@@ -525,24 +505,9 @@
       "level": "C1",
       "audio": "c1-dialogue-01.mp3",
       "speakers": [
-        {
-          "id": "aris",
-          "name": "Dr. Aris",
-          "role": "Moderator",
-          "color": "PaleTurquoise"
-        },
-        {
-          "id": "elena",
-          "name": "Elena",
-          "role": "Environmentalist",
-          "color": "LightBlue"
-        },
-        {
-          "id": "mark",
-          "name": "Mark",
-          "role": "Economist",
-          "color": "MistyRose"
-        }
+        { "id": "aris", "name": "Dr. Aris", "role": "Moderator", "color": "Blue" },
+        { "id": "elena", "name": "Elena", "role": "Environmentalist", "color": "Orange" },
+        { "id": "mark", "name": "Mark", "role": "Economist", "color": "Violet" }
       ],
       "dialogue": [
         {
