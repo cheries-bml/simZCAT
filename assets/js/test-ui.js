@@ -407,7 +407,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
 
   function drawTimer() {
     const left = Math.max(0, Math.ceil(r.remainingMs / 1000));
-    const ttime = limitMs / 1000;
+    const ttime = limitMs / 1000 / 60;
     timerEl.textContent = r.paused ? `Paused${r.timerOn ? ` · ${E.fmtTime(left)}` : ""}` : r.timerOn ? `${ttime} | ${E.fmtTime(left)}` : "Timer off";
     timerEl.classList.toggle("low", r.timerOn && !r.paused && left <= 60);
   }
