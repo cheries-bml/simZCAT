@@ -10,6 +10,346 @@
   },
   "questions": [
     {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "Despite his initial ______, he soon adapted to the new routine and found it quite engaging."
+      },
+      "options": {
+        "A": { "text": "boredom", "correct": true },
+        "B": { "text": "boredness", "correct": false },
+        "C": { "text": "borement", "correct": false },
+        "D": { "text": "boringness", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'boredom' (noun). The suffix '-dom' is used to form abstract nouns from adjectives (bored -> boredom). 'Boredness' is not a standard English word.",
+        "topic": "Word Formation",
+        "concept": "Tricky Noun Suffixes",
+        "formula": "Adjective + -dom = Abstract Noun",
+        "examples": [
+          "He felt a deep sense of <b>boredom</b>.",
+          "The <b>boredom</b> of the lecture was palpable."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The documentary about the deep ocean was absolutely ______, holding the audience's attention for two hours."
+      },
+      "options": {
+        "A": { "text": "fascinated", "correct": false },
+        "B": { "text": "fascinate", "correct": false },
+        "C": { "text": "fascinating", "correct": true },
+        "D": { "text": "fascinately", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'fascinating' (participial adjective). Adjectives ending in '-ing' describe the thing or person causing the feeling, while '-ed' describes the person experiencing it.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Thing + be + Adjective (-ing)",
+        "examples": [
+          "The book is <b>fascinating</b>.",
+          "The movie was truly <b>fascinating</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "She has been working ______ on her novel for the past six months, often staying up until midnight."
+      },
+      "options": {
+        "A": { "text": "hard", "correct": true },
+        "B": { "text": "hardly", "correct": false },
+        "C": { "text": "hardy", "correct": false },
+        "D": { "text": "hardily", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'hard' (adverb). As an adverb, 'hard' means 'with a lot of effort'. 'Hardly' is also an adverb, but it means 'scarcely' or 'almost not', which changes the meaning entirely.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "Verb + Adverb (hard)",
+        "examples": [
+          "He works <b>hard</b> every day.",
+          "She studied <b>hard</b> for the exam."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The career counselor gave me some valuable ______ regarding my future professional path."
+      },
+      "options": {
+        "A": { "text": "advices", "correct": false },
+        "B": { "text": "advice", "correct": true },
+        "C": { "text": "advisories", "correct": false },
+        "D": { "text": "advisement", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'advice' (uncountable noun). In English, 'advice' cannot be pluralized with an 's'. To make it countable, we use 'a piece of advice'.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Some/Any + Uncountable Noun",
+        "examples": [
+          "Can you give me some <b>advice</b>?",
+          "That is a good piece of <b>advice</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The sudden ______ of the startup company caught all the employees and investors completely off guard."
+      },
+      "options": {
+        "A": { "text": "failing", "correct": false },
+        "B": { "text": "failness", "correct": false },
+        "C": { "text": "failure", "correct": true },
+        "D": { "text": "failedness", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'failure' (noun). The noun form of the verb 'fail' is 'failure', not 'failness' or 'failedness', which are common learner inventions.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Verb (fail) + -ure = Noun (failure)",
+        "examples": [
+          "The project was a complete <b>failure</b>.",
+          "He feared <b>failure</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "I was completely ______ by the complexity of the mathematical equation and had to ask the professor for help."
+      },
+      "options": {
+        "A": { "text": "confuse", "correct": false },
+        "B": { "text": "confusing", "correct": false },
+        "C": { "text": "confusely", "correct": false },
+        "D": { "text": "confused", "correct": true }
+      },
+      "explanation": {
+        "text": "The correct word is 'confused' (participial adjective). Adjectives ending in '-ed' describe the person experiencing the feeling, whereas '-ing' describes the thing causing it.",
+        "topic": "Adjectives",
+        "concept": "Participial Adjectives (-ing vs. -ed)",
+        "formula": "Person + be + Adjective (-ed)",
+        "examples": [
+          "I am <b>confused</b> by this rule.",
+          "She felt <b>confused</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "I haven't seen him ______; I wonder if he moved to another city."
+      },
+      "options": {
+        "A": { "text": "later", "correct": false },
+        "B": { "text": "latest", "correct": false },
+        "C": { "text": "lately", "correct": true },
+        "D": { "text": "late", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'lately' (adverb). 'Lately' means 'recently'. 'Late' is an adverb/adjective meaning 'after the expected time', which does not fit the context of 'recently'.",
+        "topic": "Adverbs",
+        "concept": "Adverbs that change meaning with -ly",
+        "formula": "Present Perfect + Adverb (lately)",
+        "examples": [
+          "Have you seen any good movies <b>lately</b>?",
+          "He has been acting strangely <b>lately</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The police found no ______ to link the suspect to the crime scene, so they had to release him."
+      },
+      "options": {
+        "A": { "text": "evident", "correct": false },
+        "B": { "text": "evidences", "correct": false },
+        "C": { "text": "evidence", "correct": true },
+        "D": { "text": "evidencing", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'evidence' (uncountable noun). 'Evidence' cannot be pluralized with an 's'. It refers to facts or information indicating whether a belief is true.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "No / Any + Uncountable Noun",
+        "examples": [
+          "There is no <b>evidence</b> of a struggle.",
+          "We need more <b>evidence</b>."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The ______ of the seedling was remarkably fast under the controlled greenhouse conditions."
+      },
+      "options": {
+        "A": { "text": "growing", "correct": false },
+        "B": { "text": "growness", "correct": false },
+        "C": { "text": "growth", "correct": true },
+        "D": { "text": "growment", "correct": false }
+      },
+      "explanation": {
+        "text": "The correct word is 'growth' (noun). The noun form of the verb 'grow' is 'growth'. Suffixes like '-ness' or '-ment' are incorrectly applied here by learners.",
+        "topic": "Word Formation",
+        "concept": "Irregular Noun Suffixes",
+        "formula": "Verb (grow) + -th = Noun (growth)",
+        "examples": [
+          "Economic <b>growth</b> is steady.",
+          "The <b>growth</b> of the plant was visible."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct word form to complete the sentence.",
+        "question": "The research laboratory was recently upgraded with the latest scientific ______."
+      },
+      "options": {
+        "A": { "text": "equipages", "correct": false },
+        "B": { "text": "equipments", "correct": false },
+        "C": { "text": "equip", "correct": false },
+        "D": { "text": "equipment", "correct": true }
+      },
+      "explanation": {
+        "text": "The correct word is 'equipment' (uncountable noun). Like 'furniture' or 'luggage', 'equipment' is uncountable and never takes an 's' to become plural.",
+        "topic": "Nouns",
+        "concept": "Uncountable Nouns",
+        "formula": "Adjective + Uncountable Noun",
+        "examples": [
+          "We need new sports <b>equipment</b>.",
+          "The camping <b>equipment</b> is heavy."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
       "id": 11,
       "type": "multiple_choice",
       "data": {
