@@ -216,7 +216,8 @@ function myCard(entry, last, onOpen, onDelete) {
 // ================= Intro (modal) =================
 async function openIntro(root, ctx, test) {
   if (waitMessage === null) {
-      waitMessage = ctx.config.waitMessage;
+      const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
+      waitMessage = ctx.config.waitMessage[randidx];
   }
   const special = new Set(specialsOf(ctx.session, ctx.roles));
   // The test's own meta.config decides first; only keys it does not set are left to the user's roles.

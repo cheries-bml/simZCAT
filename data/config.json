@@ -32,6 +32,11 @@
     "rate": 1,
     "langId": "id-ID"
   },
+  "waitMessage": [
+    "Enjoying the stream? Tap ❤️ & Follow!",
+    "New here? Hit Follow so we don't lose each other! 😎",
+    "Apa gunanya kamu sarjana, apa guna kamu scrolling.. scrolling, kalu kamu ngak tap-tap dan follow, yang paling penting itu tap-tap dan follow sodara-sodara!!!"
+  ],
   "testsPerPage": 12,
   "ireadPerPage": 12,
   "defaultPage": "dashboard.html",
