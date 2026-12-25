@@ -737,11 +737,12 @@ function openWaitModal(seconds, ctx) {
   let remaining = seconds;
   const timer = setInterval(() => { remaining -= 1; left.textContent = String(Math.max(remaining, 0)); }, 1000);
   const body = el("div", { className: "wait" },
+    el("img", { className: "wait-gif-image", src: "./assets/img/gif/cute-bunny-share.gif" }),
     el("div", { className: "wait-spinner", "aria-hidden": "true" }),
     el("p", { className: "wait-message"}, waitMessage),
     el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
     el("div", { className: "wait-track" }, bar));
-  return openModal({ title: "Please wait", body, persistent: true, autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
+  return openModal({ title: "Please wait", body, persistent: true, wide: "xl", autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
 }
 
 function image(img) {

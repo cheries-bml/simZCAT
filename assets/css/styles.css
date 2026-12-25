@@ -922,9 +922,15 @@ input.cb-marker {
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
 .wait-message {
   display: inline-block;
-  font-weight: 800;
-  line-height: 1.25;
+  font-weight: 900;
+  line-height: 1.3;
   letter-spacing: 0.16em;
+
+.wait-gif-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
 
   /* 5-stop holographic spectrum */
   background-image: linear-gradient(
