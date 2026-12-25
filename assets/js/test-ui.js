@@ -742,7 +742,7 @@ function openWaitModal(seconds, ctx) {
     el("p", { className: "wait-message"}, waitMessage),
     el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
     el("div", { className: "wait-track" }, bar));
-  return openModal({ title: "Please wait", body, persistent: true, autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
+  return openModal({ title: "Please wait", body, persistent: true, wide: "xl", autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
 }
 
 function image(img) {
