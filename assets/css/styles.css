@@ -626,7 +626,7 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .sound-btn:hover:not(:disabled) { filter: brightness(1.08); }
 .sound-btn:disabled { opacity: .6; cursor: not-allowed; }
 .sound-meter { display: flex; align-items: center; gap: .75rem; flex: 1; min-width: 11rem; }
-.sound-track { flex: 1; height: .45rem; overflow: hidden; border-radius: 999px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
+.sound-track { flex: 1; height: .45rem; overflow: hidden; border-radius: 999px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); margin-right: 1rem; }
 .sound-bar { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--accent); transition: width .2s linear; }
 .sound-time { min-width: 5.4rem; font-size: .85rem; font-variant-numeric: tabular-nums; text-align: right; color: var(--muted); }
 .sound-msg { flex-basis: 100%; font-size: .85rem; color: var(--danger); }

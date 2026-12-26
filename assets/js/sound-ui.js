@@ -35,13 +35,14 @@ export function createSoundPlayer(source, { preload = true } = {}) {
   }
 
   const bar = el("span", { className: "sound-bar" });
-  const time = el("span", { className: "sound-time" });
+  // const time = el("span", { className: "sound-time" });
   const msg = el("span", { className: "sound-msg", role: "status" });
   const btn = el("button", { type: "button", className: "sound-btn", onclick: () => sounds.toggleSource(src) });
   const eq = el("span", { className: "sound-eq", "aria-hidden": "true" }, el("i"), el("i"), el("i"));
   const node = el("div", { className: "sound-player" },
     btn,
-    el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), time, eq),
+    // el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), time, eq),
+    el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), eq),
     msg);
 
   function paint({ state, reason = "", mode = "file", currentTime = 0, duration = 0, progress }) {
