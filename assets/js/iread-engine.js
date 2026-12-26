@@ -15,11 +15,11 @@ export const IREAD_FACETS = [
 // ----- reading the data files -----
 // The files are written by hand, so they are read leniently: stray spaces around keys and text are ignored,
 // a few alternative key names are accepted, and a single object may stand where a list is expected.
-const trimDeep = (v) =>
+export const trimDeep = (v) =>
   Array.isArray(v) ? v.map(trimDeep)
     : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k.trim(), trimDeep(x)]))
       : typeof v === "string" ? v.trim() : v;
-const asArray = (v) => (Array.isArray(v) ? v : v == null || v === "" ? [] : [v]);
+export const asArray = (v) => (Array.isArray(v) ? v : v == null || v === "" ? [] : [v]);
 const firstOf = (o, ...keys) => keys.map((k) => o[k]).find((v) => v != null && v !== "");
 const hasWords = (s) => typeof s === "string" && /[\p{L}\p{N}]/u.test(s); // "." alone is not an explanation
 

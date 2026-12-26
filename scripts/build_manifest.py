@@ -3,6 +3,7 @@
 
   manifests/questions-manifest.json   every valid question file under ./questions (recursive), newest first
   manifests/iread-manifest.json       every interactive-reading file under ./iread (recursive)
+  manifests/litype-manifest.json      every listen-and-typing file under ./litype (recursive)
   manifests/files-manifest.json       every file under ./files (recursive), with its size in bytes
 
 Uses only the Python standard library (3.8+).
@@ -16,9 +17,11 @@ ROOT = Path(__file__).resolve().parent.parent
 QUESTIONS_DIR = ROOT / "questions"
 FILES_DIR = ROOT / "files"
 IREAD_DIR = ROOT / "idata"
+LITYPE_DIR = ROOT / "litype"
 OUT_QUESTIONS = ROOT / "manifests" / "questions-manifest.json"
 OUT_FILES = ROOT / "manifests" / "files-manifest.json"
 OUT_IREAD = ROOT / "manifests" / "iread-manifest.json"
+OUT_LITYPE = ROOT / "manifests" / "litype-manifest.json"
 
 
 def write(path: Path, entries: list, label: str) -> None:
@@ -98,6 +101,30 @@ def build_iread() -> None:
     write(OUT_IREAD, files, "interactive reading file(s)")
 
 
+def build_litype() -> None:
+    files = []
+    if LITYPE_DIR.is_dir():
+        for path in sorted(LITYPE_DIR.rglob("*.json")):
+            rel = path.relative_to(ROOT).as_posix()
+            try:
+                data = trim_keys(json.loads(path.read_text(encoding="utf-8")))
+            except (OSError, ValueError) as err:
+                print(f"skip (invalid JSON): {rel} - {err}", file=sys.stderr)
+                continue
+            if not (isinstance(data, dict) and isinstance(data.get("sections"), list)):
+                print(f"skip (no \"sections\" list): {rel}", file=sys.stderr)
+                continue
+            files.append(rel)
+            meta = data.get("meta") if isinstance(data.get("meta"), dict) else {}
+            base = str(meta.get("soundpath") or "").strip() # pyright: ignore[reportOptionalMemberAccess]
+            for section in data["sections"]:
+                for item in (section.get("items") or []) if isinstance(section, dict) else []:
+                    sound = str(item.get("sound") or "").strip() if isinstance(item, dict) else ""
+                    if base and sound and not base.lower().startswith(("http:", "https:")) and not (ROOT / base.lstrip("/") / sound.lstrip("./")).is_file():
+                        print(f"warning: missing sound file {base}{sound} (used in {rel}, item {item.get('id')}); the sentence is read aloud instead", file=sys.stderr)
+    write(OUT_LITYPE, files, "listen-and-typing file(s)")
+
+
 def build_files() -> None:
     entries = []
     if FILES_DIR.is_dir():
@@ -112,6 +139,7 @@ def build_files() -> None:
 def main() -> int:
     build_questions()
     build_iread()
+    build_litype()
     build_files()
     return 0
 

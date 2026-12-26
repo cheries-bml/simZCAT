@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "topic": "Daily Conversations",
+    "description": "Everyday English dialogues and common phrases.",
+    "info": "Some info here...",
+    "author": "Author",
+    "verified": false,
+    "soundpath": "./qsound/dictation/daily_conversations/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "At the Coffee Shop",
+      "items": [
+        {
+          "id": 1,
+          "text": "Hi, can I get a large iced latte with oat milk, please?",
+          "sound": "audio/coffee-shop/01.mp3",
+          "translation": "Halo, boleh saya pesan satu iced latte ukuran besar dengan susu oat?",
+          "corrects": [
+            "Hi, can I get a large iced latte with oat milk, please?"
+          ]
+        },
+        {
+          "id": 2,
+          "text": "I am going to ask a question about the topic later.",
+          "sound": null,
+          "translation": "Apakah Anda ingin menikmatinya di sini atau dibawa pulang?",
+          "corrects": [
+            "I am going to ask a question about the topic later.",
+            "I'm gonna ask a question about the topic later.",
+            "I am going to ask a question 'bout the topic later.",
+            "I'm gonna ask a question 'bout the topic later."
+          ]
+        }
+      ]
+    }
+  ]
+}

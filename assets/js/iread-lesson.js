@@ -212,6 +212,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
   });
 
   mount(root,
+    el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: onBack }),
     el("div", { className: "iread-head" },
       el("div", { className: "leftSide" },
         el("h1", { textContent: item.title }),

@@ -2,6 +2,15 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.5.0 - Litype (listen and typing)
+
+- New **Litype** menu between Iread and Files: **Listen and Typing**, a dictation practice. Data files live in `litype/<level>/` (`meta.topic`, `sections`, `items` with `text`, `sound`, `translation`, `corrects`); `manifests/litype-manifest.json` is built by `scripts/build_manifest.py`, which also warns about missing sound files.
+- Topic list with level filter, search and pages (`litypePerPage`); a topic page with its sections and progress.
+- Practice: the sentence is played from its sound file, or read aloud by the browser when there is none. Enter checks the answer; wrong words are highlighted and gaps show missing words; a correct answer shows "You are correct" with a Next button (Enter or click). Show answer, Skip and Translation.
+- Options (remembered): case sensitive, ignore extra spaces, ignore special characters, play automatically. Keys: Ctrl (tap) plays / replays, Enter checks / next, Esc clears.
+- New data in `data/config.json`: `litypeDir`, `litypeManifest`, `litypePerPage`; new permission `litype.view`. Samples: `litype/easy/dictation_01.json` (with a sound file for its first sentence) and two small topics at other levels.
+- The top menu is a little more compact so that six items fit on one row on a 1280 px wide window.
+
 ## 1.4.0 - Full screen viewer
 
 - New **Fs** button on the Passage (eng), Passage (id), Dialogue (eng) and Dialogue (id) tabs of the Iread lesson page. It opens the text in a window with **A−** / **A+** text size (80% to 300%, keys + - 0) and a **window size** (small, medium, large, extra large, full screen). The choices are remembered in the browser.

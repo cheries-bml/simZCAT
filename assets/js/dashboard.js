@@ -10,6 +10,7 @@ import { renderTests, canLeave } from "./test-ui.js";
 import { renderReports } from "./reports.js";
 import { renderFiles } from "./files-ui.js";
 import { renderIread } from "./iread-ui.js";
+import { renderLitype } from "./litype-ui.js";
 import { renderAbout } from "./about.js";
 import { renderPasswordTool } from "./password-tool.js";
 
@@ -19,6 +20,7 @@ const SECTIONS = [
   { id: "overview",  label: "Home",      permission: "overview.view",  render: () => renderHome({ config: data.config, session, roles: data.roles, go: show }) },
   { id: "test",      label: "Test",      icon: "test",     permission: "test.view",      render: (opts) => renderTests({ config: data.config, session, roles: data.roles }, opts) },
   { id: "iread",     label: "Iread",     icon: "book",     permission: "iread.view",     render: () => renderIread({ config: data.config, session, roles: data.roles }) },
+  { id: "litype",    label: "Litype",    icon: "keyboard", permission: "litype.view",    render: () => renderLitype({ config: data.config, session, roles: data.roles }) },
   { id: "files",     label: "Files",     icon: "files",    permission: "files.view",     render: () => renderFiles({ config: data.config }) },
   { id: "reports",   label: "Reports",   icon: "chart",    permission: "reports.view",   render: () => renderReports({ config: data.config, session, roles: data.roles, onRetake: (a) => show("test", { path: a.testPath, gen: a.gen }) }) },
   { id: "users",     label: "Users",     icon: "users",    permission: "users.view",     render: renderUsers },

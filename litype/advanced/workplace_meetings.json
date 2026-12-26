@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "topic": "Workplace Meetings",
+    "description": "Sentences you hear in meetings at work.",
+    "info": "Some sentences accept more than one spelling, for example can not and cannot.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/workplace_meetings/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Running a meeting",
+      "items": [
+        {
+          "id": 1,
+          "text": "Let's get started, as we only have thirty minutes today.",
+          "sound": null,
+          "translation": "Mari kita mulai, karena hari ini kita hanya punya tiga puluh menit.",
+          "corrects": [
+            "Let's get started, as we only have thirty minutes today.",
+            "Let us get started, as we only have thirty minutes today.",
+            "Let's get started, as we only have 30 minutes today."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "I cannot make it on Friday, so could we move the deadline to Monday?",
+          "sound": null,
+          "translation": "Saya tidak bisa hadir hari Jumat, jadi bisakah kita memindahkan tenggat ke hari Senin?",
+          "corrects": [
+            "I cannot make it on Friday, so could we move the deadline to Monday?",
+            "I can not make it on Friday, so could we move the deadline to Monday?",
+            "I can't make it on Friday, so could we move the deadline to Monday?"
+          ]
+        },
+        {
+          "id": 3,
+          "text": "Could you send everyone the notes after the meeting, please?",
+          "sound": null,
+          "translation": "Bisakah Anda mengirimkan catatan kepada semua orang setelah rapat, tolong?",
+          "corrects": [
+            "Could you send everyone the notes after the meeting, please?"
+          ]
+        }
+      ]
+    }
+  ]
+}

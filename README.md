@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.4.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.5.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -44,6 +44,10 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── iread-engine.js    Reads Iread files, vocabulary highlighting (no DOM)
 │       ├── iread-ui.js        Iread list page
 │       ├── iread-lesson.js    Iread lesson page (tabs)
+│       ├── litype-engine.js   Reads Litype files, compares answers, finds wrong words (no DOM)
+│       ├── litype-ui.js       Litype topic list and sections
+│       ├── litype-practice.js Litype typing practice
+│       ├── litype-store.js    Litype options and progress (localStorage)
 │       ├── tabs.js            Reusable tabs component
 │       └── viewer.js          Reusable full screen viewer (text size, window size)
 ├── data/
@@ -51,6 +55,7 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 ├── manifests/
 │   ├── questions-manifest.json   List of question files the app reads
 │   ├── iread-manifest.json       List of interactive reading files
+│   ├── litype-manifest.json      List of listen-and-typing files
 │   └── files-manifest.json       List of teaching files (path + size)
 ├── questions/                 Question files: questions/<level>/<course>/<topic>/<file>.json
 │   ├── easy/english/grammar/sample_question.json
@@ -59,6 +64,8 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │   └── interactive/...        Audio for Iread items (the file's own `soundpath` says where)
 ├── iread/                     Interactive reading and dialogues: iread/<course>/[<topic>/]<file>.json
 │   └── english/idata.json
+├── litype/                    Listen and typing topics: litype/<level>/<file>.json
+│   └── easy/dictation_01.json
 ├── files/                     Teaching materials: files/<level>/<course>/[<topic>/]<file>
 │   └── easy/english/grammar-basics.md ...   (pdf, images, md, txt, audio, video, anything)
 ├── scripts/build_manifest.py  Optional: scans /questions recursively -> manifests/questions-manifest.json
@@ -152,6 +159,44 @@ The text tabs have an **Fs** button (full screen) that opens the same text in a 
 ## Reusable tabs (`assets/js/tabs.js`)
 
 `createTabs({ label, selected, className, onSelect, tabs: [{ id, label, icon, render, persist }] })` returns `{ node, select(id, { focus }), refresh(), selected, ids }`. It follows the WAI-ARIA tabs pattern (roles, `aria-selected`, `aria-controls`, one tab in the tab order, arrow keys, Home and End). `render()` returns a node, a list of nodes or `null`; `persist: true` builds the content once and keeps it, otherwise it is built again each time the tab opens. Falsy entries in `tabs` are skipped. The Iread lesson page and the Participants dialog both use it.
+
+## Litype: listen and typing
+
+The **Litype** menu (between **Iread** and **Files**) opens **Listen and Typing**, a dictation practice like dailydictation.com: the user hears a sentence, types it, and presses Enter to check it.
+
+**Adding content.** Put a JSON file in `litype/<level>/` (the folder is the level: `easy`, `intermediate`, `advanced` ...), then run `python3 scripts/build_manifest.py` (or let the GitHub workflow do it) to list it in `manifests/litype-manifest.json`. The script warns about sound files that are missing.
+
+```json
+{
+  "meta": { "topic": "Daily Conversations", "description": "...", "info": "...", "author": "...", "verified": false,
+            "soundpath": "./qsound/dictation/daily_conversations/", "config": { "active": true } },
+  "sections": [
+    { "id": 1, "title": "At the Coffee Shop",
+      "items": [
+        { "id": 1, "text": "Hi, can I get a large iced latte with oat milk, please?", "sound": "audio/coffee-shop/01.mp3",
+          "translation": "Halo, boleh saya pesan ...", "corrects": ["Hi, can I get a large iced latte with oat milk, please?"] },
+        { "id": 2, "text": "I am going to ask a question about the topic later.", "sound": null,
+          "corrects": ["I am going to ask ...", "I'm gonna ask a question about the topic later."] }
+      ] }
+  ]
+}
+```
+- **`meta.topic`** is the name of the topic on its card. **`verified: true`** shows a "Verified" label. `config.active: false` hides the file.
+- **`sound`** is added to `meta.soundpath`. With `null`, or a missing or broken file, the browser reads **`text`** aloud (see "Questions with sound"; `speech` in `data/config.json`).
+- **`corrects`** lists every sentence that is accepted (the `text` is always accepted too), for example `I am going to` and `I'm gonna`. **`translation`** is shown on request and after the answer.
+- Stray spaces in keys and text are ignored. A file with `items` and no `sections` becomes one section.
+
+**The pages.** The list shows every topic as a card, with **Filter** (by level), a **search** box (topic, description, sections, sentences, translations; typing clears the filters) and pages (`litypePerPage` in `data/config.json`). A topic shows its sections with how many sentences were typed correctly; **Start** / **Continue** opens the practice.
+
+**The practice.** Listen (the player, or the keyboard), type in the box, press **Enter**.
+- **Wrong:** the words that are wrong are highlighted in red and a dashed gap shows where a word is missing; the summary counts them ("1 word wrong · 1 word missing"). Fix the text and press Enter again.
+- **Correct:** **You are correct** with a tick, the sentence and its translation, and a **Next** button (press **Enter** or click it). The last sentence says **Finish** and shows a summary.
+- **Show answer** reveals the sentence (it does not count as typed correctly); **Skip** goes on; **Translation** shows the translation any time.
+- **Options** (check boxes, remembered in the browser; changing one re-checks the answer on screen): **Case sensitive** (off: capitals do not matter); **Ignore extra spaces** (spaces at the ends and repeated spaces); **Ignore special characters** (every character that is not a letter, a digit or a space, such as `, . ? ! " ' -`); **Play automatically**. Typographic quotes and dashes (’ “ ” –) always count as plain ones.
+- **Keys:** **Ctrl**, pressed and released on its own, plays or replays the sentence (Ctrl+C and so on do not); **Enter** checks, then goes to the next sentence; **Esc** clears the box.
+- Sentences typed correctly are remembered for each user (`app.litype.progress` in localStorage).
+
+Permission: `litype.view` (all demo roles).
 
 ## Full screen viewer (the Fs button)
 

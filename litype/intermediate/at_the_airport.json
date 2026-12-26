@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "topic": "At the Airport",
+    "description": "Phrases for checking in, security and boarding.",
+    "info": "These sentences have no recording: the browser reads them aloud.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/at_the_airport/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Check-in",
+      "items": [
+        {
+          "id": 1,
+          "text": "Good morning, I would like to check in for the flight to Singapore.",
+          "sound": null,
+          "translation": "Selamat pagi, saya ingin check-in untuk penerbangan ke Singapura.",
+          "corrects": [
+            "Good morning, I would like to check in for the flight to Singapore."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "Would you like a window seat or an aisle seat?",
+          "sound": null,
+          "translation": "Anda ingin kursi dekat jendela atau dekat lorong?",
+          "corrects": [
+            "Would you like a window seat or an aisle seat?"
+          ]
+        },
+        {
+          "id": 3,
+          "text": "You can drop your suitcase here, and it will be weighed.",
+          "sound": null,
+          "translation": "Anda bisa menaruh koper Anda di sini, dan koper akan ditimbang.",
+          "corrects": [
+            "You can drop your suitcase here, and it will be weighed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Security and boarding",
+      "items": [
+        {
+          "id": 1,
+          "text": "Please put your laptop and your liquids in a separate tray.",
+          "sound": null,
+          "translation": "Silakan taruh laptop dan cairan Anda di baki terpisah.",
+          "corrects": [
+            "Please put your laptop and your liquids in a separate tray."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "Boarding starts at ten fifteen at gate twelve.",
+          "sound": null,
+          "translation": "Boarding dimulai pukul sepuluh lewat lima belas di gerbang dua belas.",
+          "corrects": [
+            "Boarding starts at ten fifteen at gate twelve.",
+            "Boarding starts at 10:15 at gate 12.",
+            "Boarding starts at ten fifteen at gate 12."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "Your seat number is on the back of your boarding pass.",
+          "sound": null,
+          "translation": "Nomor kursi Anda ada di bagian belakang boarding pass Anda.",
+          "corrects": [
+            "Your seat number is on the back of your boarding pass."
+          ]
+        }
+      ]
+    }
+  ]
+}

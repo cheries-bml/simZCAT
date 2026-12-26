@@ -2,6 +2,7 @@
 import { loadJSON } from "./auth.js";
 import { isValidTest, facetsFromPath, compareTests, fileInfo, compareFiles } from "./test-engine.js";
 import { normalizeCollection } from "./iread-engine.js";
+import { normalizeCollection as normalizeLitype } from "./litype-engine.js";
 
 let cache = null;
 
@@ -48,4 +49,20 @@ export async function loadIread(config) {
     .filter((r) => r.status === "fulfilled")
     .flatMap((r, order) => normalizeCollection(r.value.raw, r.value.path, { base: config.ireadDir || "iread" })?.map((item) => ({ ...item, order })) ?? []);
   return ireadCache;
+}
+
+let litypeCache = null;
+
+/** Every listen-and-typing topic in the files listed in manifests/litype-manifest.json, in manifest order. */
+export async function loadLitype(config) {
+  if (litypeCache) return litypeCache;
+  const manifest = await loadJSON(config.litypeManifest);
+  const files = Array.isArray(manifest) ? manifest : manifest.files || [];
+  const settled = await Promise.allSettled(files.map(async (path) => ({ path, raw: await loadJSON(path) })));
+  litypeCache = settled
+    .filter((r) => r.status === "fulfilled")
+    .map((r, order) => ({ topic: normalizeLitype(r.value.raw, r.value.path, { base: config.litypeDir || "litype" }), order }))
+    .filter((x) => x.topic)
+    .map((x) => ({ ...x.topic, order: x.order }));
+  return litypeCache;
 }
