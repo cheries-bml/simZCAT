@@ -1,8 +1,8 @@
 {
   "meta": {
-    "topic": "Wise Words & Advice",
-    "description": "Sentences containing wise words for daily, professional, and reflective contexts.",
-    "info": "Some sentences accept more than one spelling, for example can not and cannot, or contractions like I'll and I will.",
+    "topic": "Wise Words & Proverbs",
+    "description": "Sentences containing common English wise words, proverbs, and idioms used in everyday, professional, and reflective contexts.",
+    "info": "Some sentences accept more than one spelling, for example can not and cannot, or contractions like wasn't and was not.",
     "author": "Sample",
     "verified": true,
     "soundpath": "./qsound/dictation/wise_words/",
@@ -13,727 +13,719 @@
   "sections": [
     {
       "id": 1,
-      "title": "General Wisdom & Advice (B1)",
+      "title": "General Wisdom & Proverbs (B1)",
       "items": [
         {
           "id": 1,
-          "text": "I'll always remember the wise words my grandfather shared.",
+          "text": "Actions speak louder than words.",
           "sound": null,
-          "translation": "Saya akan selalu mengingat kata-kata bijak yang dibagikan kakek saya.",
+          "translation": "Tindakan lebih bermakna daripada kata-kata.",
           "corrects": [
-            "I'll always remember the wise words my grandfather shared.",
-            "I will always remember the wise words my grandfather shared."
+            "Actions speak louder than words."
           ]
         },
         {
           "id": 2,
-          "text": "It's helpful to remember wise words during hard times.",
+          "text": "A journey of a thousand miles begins with a single step.",
           "sound": null,
-          "translation": "Sangat membantu untuk mengingat kata-kata bijak di masa-masa sulit.",
+          "translation": "Perjalanan seribu mil dimulai dengan satu langkah.",
           "corrects": [
-            "It's helpful to remember wise words during hard times.",
-            "It is helpful to remember wise words during hard times."
+            "A journey of a thousand miles begins with a single step."
           ]
         },
         {
           "id": 3,
-          "text": "I'm known for sharing wise words in every meeting.",
+          "text": "Rome wasn't built in a day.",
           "sound": null,
-          "translation": "Saya dikenal karena berbagi kata-kata bijak di setiap rapat.",
+          "translation": "Roma tidak dibangun dalam sehari.",
           "corrects": [
-            "I'm known for sharing wise words in every meeting.",
-            "I am known for sharing wise words in every meeting."
+            "Rome wasn't built in a day.",
+            "Rome was not built in a day."
           ]
         },
         {
           "id": 4,
-          "text": "I've written down her wise words in my journal.",
+          "text": "Better late than never.",
           "sound": null,
-          "translation": "Saya telah menuliskan kata-kata bijaknya di jurnal saya.",
+          "translation": "Lebih baik terlambat daripada tidak sama sekali.",
           "corrects": [
-            "I've written down her wise words in my journal.",
-            "I have written down her wise words in my journal."
+            "Better late than never."
           ]
         },
         {
           "id": 5,
-          "text": "Don't forget the wise words you gave me yesterday.",
+          "text": "Don't count your chickens before they hatch.",
           "sound": null,
-          "translation": "Jangan lupakan kata-kata bijak yang Anda berikan kepada saya kemarin.",
+          "translation": "Jangan menghitung anak ayam sebelum menetas.",
           "corrects": [
-            "Don't forget the wise words you gave me yesterday.",
-            "Do not forget the wise words you gave me yesterday."
+            "Don't count your chickens before they hatch.",
+            "Do not count your chickens before they hatch."
           ]
         },
         {
           "id": 6,
-          "text": "Let's discuss the wise words mentioned in the article.",
+          "text": "Every cloud has a silver lining.",
           "sound": null,
-          "translation": "Mari kita diskusikan kata-kata bijak yang disebutkan dalam artikel tersebut.",
+          "translation": "Ada hikmah di balik setiap musibah.",
           "corrects": [
-            "Let's discuss the wise words mentioned in the article.",
-            "Let us discuss the wise words mentioned in the article."
+            "Every cloud has a silver lining."
           ]
         },
         {
           "id": 7,
-          "text": "I can't believe how much those wise words helped me.",
+          "text": "Practice makes perfect.",
           "sound": null,
-          "translation": "Saya tidak percaya betapa banyak kata-kata bijak itu membantu saya.",
+          "translation": "Latihan membuat sempurna.",
           "corrects": [
-            "I can't believe how much those wise words helped me.",
-            "I cannot believe how much those wise words helped me.",
-            "I can not believe how much those wise words helped me."
+            "Practice makes perfect."
           ]
         },
         {
           "id": 8,
-          "text": "She's always ready to offer wise words to her friends.",
+          "text": "The early bird catches the worm.",
           "sound": null,
-          "translation": "Dia selalu siap menawarkan kata-kata bijak kepada teman-temannya.",
+          "translation": "Siapa cepat dia dapat.",
           "corrects": [
-            "She's always ready to offer wise words to her friends.",
-            "She is always ready to offer wise words to her friends."
+            "The early bird catches the worm."
           ]
         },
         {
           "id": 9,
-          "text": "We're lucky to have a teacher who shares such wise words.",
+          "text": "Two heads are better than one.",
           "sound": null,
-          "translation": "Kita beruntung memiliki guru yang berbagi kata-kata bijak seperti itu.",
+          "translation": "Dua kepala lebih baik daripada satu.",
           "corrects": [
-            "We're lucky to have a teacher who shares such wise words.",
-            "We are lucky to have a teacher who shares such wise words."
+            "Two heads are better than one."
           ]
         },
         {
           "id": 10,
-          "text": "He's the kind of person who always speaks wise words.",
+          "text": "When in Rome, do as the Romans do.",
           "sound": null,
-          "translation": "Dia adalah tipe orang yang selalu mengucapkan kata-kata bijak.",
+          "translation": "Di mana bumi dipijak, di situ langit dijunjung.",
           "corrects": [
-            "He's the kind of person who always speaks wise words.",
-            "He is the kind of person who always speaks wise words."
+            "When in Rome, do as the Romans do."
           ]
         },
         {
           "id": 11,
-          "text": "I'll try to apply these wise words to my daily life.",
+          "text": "Don't put all your eggs in one basket.",
           "sound": null,
-          "translation": "Saya akan mencoba menerapkan kata-kata bijak ini dalam kehidupan sehari-hari saya.",
+          "translation": "Jangan menaruh semua telur dalam satu keranjang.",
           "corrects": [
-            "I'll try to apply these wise words to my daily life.",
-            "I will try to apply these wise words to my daily life."
+            "Don't put all your eggs in one basket.",
+            "Do not put all your eggs in one basket."
           ]
         },
         {
           "id": 12,
-          "text": "It's amazing how a few wise words can change your day.",
+          "text": "A picture is worth a thousand words.",
           "sound": null,
-          "translation": "Sangat menakjubkan bagaimana beberapa kata-kata bijak dapat mengubah hari Anda.",
+          "translation": "Satu gambar bermakna seribu kata.",
           "corrects": [
-            "It's amazing how a few wise words can change your day.",
-            "It is amazing how a few wise words can change your day."
+            "A picture is worth a thousand words."
           ]
         },
         {
           "id": 13,
-          "text": "I'm grateful for the wise words you shared with me.",
+          "text": "Honesty is the best policy.",
           "sound": null,
-          "translation": "Saya berterima kasih atas kata-kata bijak yang Anda bagikan kepada saya.",
+          "translation": "Kejujuran adalah kebijakan terbaik.",
           "corrects": [
-            "I'm grateful for the wise words you shared with me.",
-            "I am grateful for the wise words you shared with me."
+            "Honesty is the best policy."
           ]
         },
         {
           "id": 14,
-          "text": "They've collected wise words from various historical figures.",
+          "text": "Look before you leap.",
           "sound": null,
-          "translation": "Mereka telah mengumpulkan kata-kata bijak dari berbagai tokoh sejarah.",
+          "translation": "Berpikir dua kali sebelum bertindak.",
           "corrects": [
-            "They've collected wise words from various historical figures.",
-            "They have collected wise words from various historical figures."
+            "Look before you leap."
           ]
         },
         {
           "id": 15,
-          "text": "You'll understand the value of these wise words as you grow older.",
+          "text": "The pen is mightier than the sword.",
           "sound": null,
-          "translation": "Anda akan memahami nilai dari kata-kata bijak ini seiring bertambahnya usia Anda.",
+          "translation": "Pena lebih tajam daripada pedang.",
           "corrects": [
-            "You'll understand the value of these wise words as you grow older.",
-            "You will understand the value of these wise words as you grow older."
+            "The pen is mightier than the sword."
           ]
         },
         {
           "id": 16,
-          "text": "I'd love to hear more wise words from your experience.",
+          "text": "Where there's a will, there's a way.",
           "sound": null,
-          "translation": "Saya ingin mendengar lebih banyak kata-kata bijak dari pengalaman Anda.",
+          "translation": "Di mana ada kemauan, di situ ada jalan.",
           "corrects": [
-            "I'd love to hear more wise words from your experience.",
-            "I would love to hear more wise words from your experience."
+            "Where there's a will, there's a way.",
+            "Where there is a will, there is a way."
           ]
         },
         {
           "id": 17,
-          "text": "We've all heard wise words, but applying them is the real challenge.",
+          "text": "You can't judge a book by its cover.",
           "sound": null,
-          "translation": "Kita semua pernah mendengar kata-kata bijak, tetapi menerapkannya adalah tantangan sebenarnya.",
+          "translation": "Jangan menilai buku dari sampulnya.",
           "corrects": [
-            "We've all heard wise words, but applying them is the real challenge.",
-            "We have all heard wise words, but applying them is the real challenge."
+            "You can't judge a book by its cover.",
+            "You cannot judge a book by its cover.",
+            "You can not judge a book by its cover."
           ]
         },
         {
           "id": 18,
-          "text": "That's exactly the kind of wise words I needed to hear today.",
+          "text": "A friend in need is a friend indeed.",
           "sound": null,
-          "translation": "Itulah tepatnya jenis kata-kata bijak yang perlu saya dengar hari ini.",
+          "translation": "Teman dalam kesulitan adalah teman sejati.",
           "corrects": [
-            "That's exactly the kind of wise words I needed to hear today.",
-            "That is exactly the kind of wise words I needed to hear today."
+            "A friend in need is a friend indeed."
           ]
         },
         {
           "id": 19,
-          "text": "I'll never forget the wise words my mother told me.",
+          "text": "Good things come to those who wait.",
           "sound": null,
-          "translation": "Saya tidak akan pernah melupakan kata-kata bijak yang dikatakan ibu saya kepada saya.",
+          "translation": "Hal-hal baik datang kepada mereka yang menunggu.",
           "corrects": [
-            "I'll never forget the wise words my mother told me.",
-            "I will never forget the wise words my mother told me."
+            "Good things come to those who wait."
           ]
         },
         {
           "id": 20,
-          "text": "It's important to reflect on wise words before making a decision.",
+          "text": "Haste makes waste.",
           "sound": null,
-          "translation": "Penting untuk merenungkan kata-kata bijak sebelum membuat keputusan.",
+          "translation": "Terburu-buru membuat pemborosan.",
           "corrects": [
-            "It's important to reflect on wise words before making a decision.",
-            "It is important to reflect on wise words before making a decision."
+            "Haste makes waste."
           ]
         },
         {
           "id": 21,
-          "text": "She's written a book full of wise words for young adults.",
+          "text": "It's never too late to learn.",
           "sound": null,
-          "translation": "Dia telah menulis buku yang penuh dengan kata-kata bijak untuk orang dewasa muda.",
+          "translation": "Tidak pernah ada kata terlambat untuk belajar.",
           "corrects": [
-            "She's written a book full of wise words for young adults.",
-            "She has written a book full of wise words for young adults."
+            "It's never too late to learn.",
+            "It is never too late to learn."
           ]
         },
         {
           "id": 22,
-          "text": "I'm sure you'll find these wise words very inspiring.",
+          "text": "Knowledge is power.",
           "sound": null,
-          "translation": "Saya yakin Anda akan menemukan kata-kata bijak ini sangat menginspirasi.",
+          "translation": "Pengetahuan adalah kekuatan.",
           "corrects": [
-            "I'm sure you'll find these wise words very inspiring.",
-            "I am sure you will find these wise words very inspiring."
+            "Knowledge is power."
           ]
         },
         {
           "id": 23,
-          "text": "Let's take a moment to appreciate these wise words.",
+          "text": "A penny saved is a penny earned.",
           "sound": null,
-          "translation": "Mari kita luangkan waktu sejenak untuk menghargai kata-kata bijak ini.",
+          "translation": "Hemat pangkal kaya.",
           "corrects": [
-            "Let's take a moment to appreciate these wise words.",
-            "Let us take a moment to appreciate these wise words."
+            "A penny saved is a penny earned."
           ]
         },
         {
           "id": 24,
-          "text": "I've learned that wise words are more valuable than money.",
+          "text": "All that glitters is not gold.",
           "sound": null,
-          "translation": "Saya telah belajar bahwa kata-kata bijak lebih berharga daripada uang.",
+          "translation": "Tidak semua yang berkilau adalah emas.",
           "corrects": [
-            "I've learned that wise words are more valuable than money.",
-            "I have learned that wise words are more valuable than money."
+            "All that glitters is not gold."
           ]
         },
         {
           "id": 25,
-          "text": "You're going to appreciate these wise words in the future.",
+          "text": "Better safe than sorry.",
           "sound": null,
-          "translation": "Anda akan menghargai kata-kata bijak ini di masa depan.",
+          "translation": "Lebih baik aman daripada menyesal.",
           "corrects": [
-            "You're going to appreciate these wise words in the future.",
-            "You are going to appreciate these wise words in the future."
+            "Better safe than sorry."
           ]
         }
       ]
     },
     {
       "id": 2,
-      "title": "Professional & Workplace Wisdom (B1/B2)",
+      "title": "Professional & Workplace Wise Sayings (B1/B2)",
       "items": [
         {
           "id": 26,
-          "text": "The CEO's wise words about company culture really resonated with me.",
+          "text": "Remember that actions speak louder than words in this industry.",
           "sound": null,
-          "translation": "Kata-kata bijak CEO tentang budaya perusahaan benar-benar beresonansi dengan saya.",
+          "translation": "Ingatlah bahwa tindakan lebih bermakna daripada kata-kata di industri ini.",
           "corrects": [
-            "The CEO's wise words about company culture really resonated with me."
+            "Remember that actions speak louder than words in this industry."
           ]
         },
         {
           "id": 27,
-          "text": "I'll take your wise words to heart and improve my workflow.",
+          "text": "Teamwork makes the dream work, so let's collaborate on this.",
           "sound": null,
-          "translation": "Saya akan menjadikan kata-kata bijak Anda sebagai pegangan dan meningkatkan alur kerja saya.",
+          "translation": "Kerja sama tim mewujudkan impian, jadi mari kita berkolaborasi dalam hal ini.",
           "corrects": [
-            "I'll take your wise words to heart and improve my workflow.",
-            "I will take your wise words to heart and improve my workflow."
+            "Teamwork makes the dream work, so let's collaborate on this.",
+            "Teamwork makes the dream work, so let us collaborate on this."
           ]
         },
         {
           "id": 28,
-          "text": "During the orientation, they gave us some wise words about teamwork.",
+          "text": "We need to work smarter, not harder, to meet this deadline.",
           "sound": null,
-          "translation": "Selama orientasi, mereka memberikan kami beberapa kata-kata bijak tentang kerja sama tim.",
+          "translation": "Kita perlu bekerja lebih cerdas, bukan lebih keras, untuk memenuhi tenggat waktu ini.",
           "corrects": [
-            "During the orientation, they gave us some wise words about teamwork."
+            "We need to work smarter, not harder, to meet this deadline."
           ]
         },
         {
           "id": 29,
-          "text": "Her wise words helped me navigate the complex project successfully.",
+          "text": "A chain is only as strong as its weakest link.",
           "sound": null,
-          "translation": "Kata-kata bijaknya membantu saya menavigasi proyek yang kompleks dengan sukses.",
+          "translation": "Rantai hanya sekuat mata rantai yang paling lemah.",
           "corrects": [
-            "Her wise words helped me navigate the complex project successfully."
+            "A chain is only as strong as its weakest link."
           ]
         },
         {
           "id": 30,
-          "text": "We should document these wise words for future employees to read.",
+          "text": "Let's not reinvent the wheel; we can use the existing template.",
           "sound": null,
-          "translation": "Kita harus mendokumentasikan kata-kata bijak ini agar dibaca oleh karyawan masa depan.",
+          "translation": "Mari kita tidak menciptakan kembali roda; kita bisa menggunakan templat yang ada.",
           "corrects": [
-            "We should document these wise words for future employees to read."
+            "Let's not reinvent the wheel; we can use the existing template.",
+            "Let us not reinvent the wheel; we can use the existing template."
           ]
         },
         {
           "id": 31,
-          "text": "The mentor's wise words made a significant impact on my career path.",
+          "text": "Measure twice, cut once when planning the budget.",
           "sound": null,
-          "translation": "Kata-kata bijak dari mentor tersebut memberikan dampak yang signifikan pada jalur karier saya.",
+          "translation": "Ukur dua kali, potong sekali saat merencanakan anggaran.",
           "corrects": [
-            "The mentor's wise words made a significant impact on my career path."
+            "Measure twice, cut once when planning the budget."
           ]
         },
         {
           "id": 32,
-          "text": "I appreciate the wise words you shared in yesterday's meeting.",
+          "text": "The proof of the pudding is in the eating, so let's test the product.",
           "sound": null,
-          "translation": "Saya menghargai kata-kata bijak yang Anda bagikan dalam rapat kemarin.",
+          "translation": "Buktinya ada pada hasilnya, jadi mari kita uji produknya.",
           "corrects": [
-            "I appreciate the wise words you shared in yesterday's meeting."
+            "The proof of the pudding is in the eating, so let's test the product.",
+            "The proof of the pudding is in the eating, so let us test the product."
           ]
         },
         {
           "id": 33,
-          "text": "Leadership is often about knowing when to speak wise words.",
+          "text": "Necessity is the mother of invention, which is why we adapted.",
           "sound": null,
-          "translation": "Kepemimpinan sering kali tentang mengetahui kapan harus mengucapkan kata-kata bijak.",
+          "translation": "Kebutuhan adalah ibu dari penemuan, itulah sebabnya kita beradaptasi.",
           "corrects": [
-            "Leadership is often about knowing when to speak wise words."
+            "Necessity is the mother of invention, which is why we adapted."
           ]
         },
         {
           "id": 34,
-          "text": "He gave me some wise words about handling difficult client complaints.",
+          "text": "We must strike while the iron is hot and launch the campaign now.",
           "sound": null,
-          "translation": "Dia memberikan saya beberapa kata-kata bijak tentang menangani keluhan klien yang sulit.",
+          "translation": "Kita harus memanfaatkan kesempatan selagi ada dan meluncurkan kampanye sekarang.",
           "corrects": [
-            "He gave me some wise words about handling difficult client complaints."
+            "We must strike while the iron is hot and launch the campaign now."
           ]
         },
         {
           "id": 35,
-          "text": "Those wise words will guide our team through this challenging transition.",
+          "text": "Sometimes you have to spend money to make money.",
           "sound": null,
-          "translation": "Kata-kata bijak tersebut akan memandu tim kita melalui transisi yang menantang ini.",
+          "translation": "Terkadang Anda harus mengeluarkan uang untuk menghasilkan uang.",
           "corrects": [
-            "Those wise words will guide our team through this challenging transition."
+            "Sometimes you have to spend money to make money."
           ]
         },
         {
           "id": 36,
-          "text": "I always keep a note of wise words from industry experts.",
+          "text": "A smooth sea never made a skilled sailor, so embrace this challenge.",
           "sound": null,
-          "translation": "Saya selalu menyimpan catatan kata-kata bijak dari para ahli industri.",
+          "translation": "Laut yang tenang tidak pernah menjadikan pelaut yang terampil, jadi rangkullah tantangan ini.",
           "corrects": [
-            "I always keep a note of wise words from industry experts."
+            "A smooth sea never made a skilled sailor, so embrace this challenge."
           ]
         },
         {
           "id": 37,
-          "text": "The manager's wise words prevented a major misunderstanding in the department.",
+          "text": "Fortune favors the bold, so let's pitch the innovative idea.",
           "sound": null,
-          "translation": "Kata-kata bijak manajer tersebut mencegah kesalahpahaman besar di departemen.",
+          "translation": "Keberuntungan memihak yang berani, jadi mari kita ajukan ide inovatif ini.",
           "corrects": [
-            "The manager's wise words prevented a major misunderstanding in the department."
+            "Fortune favors the bold, so let's pitch the innovative idea.",
+            "Fortune favors the bold, so let us pitch the innovative idea."
           ]
         },
         {
           "id": 38,
-          "text": "It's rare to find such practical wise words in a corporate environment.",
+          "text": "Keep your eyes on the prize and don't get distracted by minor issues.",
           "sound": null,
-          "translation": "Sangat jarang menemukan kata-kata bijak yang praktis seperti itu di lingkungan perusahaan.",
+          "translation": "Tetap fokus pada tujuan dan jangan teralihkan oleh masalah kecil.",
           "corrects": [
-            "It's rare to find such practical wise words in a corporate environment.",
-            "It is rare to find such practical wise words in a corporate environment."
+            "Keep your eyes on the prize and don't get distracted by minor issues.",
+            "Keep your eyes on the prize and do not get distracted by minor issues."
           ]
         },
         {
           "id": 39,
-          "text": "She offered wise words on how to maintain a healthy work-life balance.",
+          "text": "Rome wasn't built in a day, so be patient with the onboarding process.",
           "sound": null,
-          "translation": "Dia menawarkan kata-kata bijak tentang cara menjaga keseimbangan kehidupan kerja yang sehat.",
+          "translation": "Roma tidak dibangun dalam sehari, jadi bersabarlah dengan proses orientasi ini.",
           "corrects": [
-            "She offered wise words on how to maintain a healthy work-life balance."
+            "Rome wasn't built in a day, so be patient with the onboarding process.",
+            "Rome was not built in a day, so be patient with the onboarding process."
           ]
         },
         {
           "id": 40,
-          "text": "Let's reflect on the wise words from our last quarterly review.",
+          "text": "The early bird catches the worm, so let's submit the proposal early.",
           "sound": null,
-          "translation": "Mari kita renungkan kata-kata bijak dari tinjauan kuartalan terakhir kita.",
+          "translation": "Siapa cepat dia dapat, jadi mari kita kirimkan proposalnya lebih awal.",
           "corrects": [
-            "Let's reflect on the wise words from our last quarterly review.",
-            "Let us reflect on the wise words from our last quarterly review."
+            "The early bird catches the worm, so let's submit the proposal early.",
+            "The early bird catches the worm, so let us submit the proposal early."
           ]
         },
         {
           "id": 41,
-          "text": "His wise words about negotiation saved the deal at the last minute.",
+          "text": "Two heads are better than one, so let's brainstorm this together.",
           "sound": null,
-          "translation": "Kata-kata bijaknya tentang negosiasi menyelamatkan kesepakatan pada menit terakhir.",
+          "translation": "Dua kepala lebih baik daripada satu, jadi mari kita berdiskusi bersama.",
           "corrects": [
-            "His wise words about negotiation saved the deal at the last minute."
+            "Two heads are better than one, so let's brainstorm this together.",
+            "Two heads are better than one, so let us brainstorm this together."
           ]
         },
         {
           "id": 42,
-          "text": "I found her wise words to be incredibly insightful and highly practical.",
+          "text": "Better safe than sorry when it comes to data security protocols.",
           "sound": null,
-          "translation": "Saya menemukan kata-kata bijaknya sangat berwawasan dan sangat praktis.",
+          "translation": "Lebih baik aman daripada menyesal ketika berbicara tentang protokol keamanan data.",
           "corrects": [
-            "I found her wise words to be incredibly insightful and highly practical."
+            "Better safe than sorry when it comes to data security protocols."
           ]
         },
         {
           "id": 43,
-          "text": "The workshop was filled with wise words from experienced professionals.",
+          "text": "Don't count your chickens before they hatch regarding the new client deal.",
           "sound": null,
-          "translation": "Lokakarya tersebut dipenuhi dengan kata-kata bijak dari para profesional berpengalaman.",
+          "translation": "Jangan menghitung anak ayam sebelum menetas terkait kesepakatan klien baru ini.",
           "corrects": [
-            "The workshop was filled with wise words from experienced professionals."
+            "Don't count your chickens before they hatch regarding the new client deal.",
+            "Do not count your chickens before they hatch regarding the new client deal."
           ]
         },
         {
           "id": 44,
-          "text": "We can apply these wise words to our current marketing strategy immediately.",
+          "text": "Every cloud has a silver lining, even in this current market downturn.",
           "sound": null,
-          "translation": "Kita dapat menerapkan kata-kata bijak ini ke strategi pemasaran kita saat ini segera.",
+          "translation": "Ada hikmah di balik setiap musibah, bahkan dalam penurunan pasar saat ini.",
           "corrects": [
-            "We can apply these wise words to our current marketing strategy immediately."
+            "Every cloud has a silver lining, even in this current market downturn."
           ]
         },
         {
           "id": 45,
-          "text": "I'll share these wise words with the rest of the department tomorrow.",
+          "text": "Where there's a will, there's a way to overcome this technical hurdle.",
           "sound": null,
-          "translation": "Saya akan membagikan kata-kata bijak ini dengan sisa departemen besok.",
+          "translation": "Di mana ada kemauan, di situ ada jalan untuk mengatasi hambatan teknis ini.",
           "corrects": [
-            "I'll share these wise words with the rest of the department tomorrow.",
-            "I will share these wise words with the rest of the department tomorrow."
+            "Where there's a will, there's a way to overcome this technical hurdle.",
+            "Where there is a will, there is a way to overcome this technical hurdle."
           ]
         },
         {
           "id": 46,
-          "text": "Her wise words reminded us that quality is more important than speed.",
+          "text": "Practice makes perfect, so let's rehearse the presentation one more time.",
           "sound": null,
-          "translation": "Kata-kata bijaknya mengingatkan kita bahwa kualitas lebih penting daripada kecepatan.",
+          "translation": "Latihan membuat sempurna, jadi mari kita latih presentasinya satu kali lagi.",
           "corrects": [
-            "Her wise words reminded us that quality is more important than speed."
+            "Practice makes perfect, so let's rehearse the presentation one more time.",
+            "Practice makes perfect, so let us rehearse the presentation one more time."
           ]
         },
         {
           "id": 47,
-          "text": "The consultant provided some wise words regarding our financial planning.",
+          "text": "Look before you leap before signing that binding contract.",
           "sound": null,
-          "translation": "Konsultan tersebut memberikan beberapa kata-kata bijak mengenai perencanaan keuangan kita.",
+          "translation": "Berpikir dua kali sebelum bertindak sebelum menandatangani kontrak yang mengikat tersebut.",
           "corrects": [
-            "The consultant provided some wise words regarding our financial planning."
+            "Look before you leap before signing that binding contract."
           ]
         },
         {
           "id": 48,
-          "text": "I took those wise words as a challenge to improve myself professionally.",
+          "text": "Time is money, so let's stay focused on the meeting agenda.",
           "sound": null,
-          "translation": "Saya menganggap kata-kata bijak tersebut sebagai tantangan untuk meningkatkan diri saya secara profesional.",
+          "translation": "Waktu adalah uang, jadi mari kita tetap fokus pada agenda rapat.",
           "corrects": [
-            "I took those wise words as a challenge to improve myself professionally."
+            "Time is money, so let's stay focused on the meeting agenda.",
+            "Time is money, so let us stay focused on the meeting agenda."
           ]
         },
         {
           "id": 49,
-          "text": "Wise words from a seasoned colleague are always worth listening to carefully.",
+          "text": "The customer is always right, so we must address their feedback promptly.",
           "sound": null,
-          "translation": "Kata-kata bijak dari rekan kerja yang berpengalaman selalu layak didengarkan dengan saksama.",
+          "translation": "Pelanggan selalu benar, jadi kita harus menanggapi umpan balik mereka dengan segera.",
           "corrects": [
-            "Wise words from a seasoned colleague are always worth listening to carefully."
+            "The customer is always right, so we must address their feedback promptly."
           ]
         },
         {
           "id": 50,
-          "text": "Let's end the meeting by remembering the wise words of our founder.",
+          "text": "Fail forward and learn from your mistakes to improve our strategy.",
           "sound": null,
-          "translation": "Mari kita akhiri rapat dengan mengingat kata-kata bijak dari pendiri kita.",
+          "translation": "Gagal untuk maju dan belajar dari kesalahan Anda untuk meningkatkan strategi kita.",
           "corrects": [
-            "Let's end the meeting by remembering the wise words of our founder.",
-            "Let us end the meeting by remembering the wise words of our founder."
+            "Fail forward and learn from your mistakes to improve our strategy."
           ]
         }
       ]
     },
     {
       "id": 3,
-      "title": "Life Lessons & Reflections (B2)",
+      "title": "Life Lessons & Philosophical Proverbs (B2)",
       "items": [
         {
           "id": 51,
-          "text": "The philosopher's wise words resonate with me even in today's world.",
+          "text": "A journey of a thousand miles begins with a single step.",
           "sound": null,
-          "translation": "Kata-kata bijak filsuf tersebut beresonansi dengan saya bahkan di dunia saat ini.",
+          "translation": "Perjalanan seribu mil dimulai dengan satu langkah.",
           "corrects": [
-            "The philosopher's wise words resonate with me even in today's world."
+            "A journey of a thousand miles begins with a single step."
           ]
         },
         {
           "id": 52,
-          "text": "I often ponder the wise words written in ancient historical texts.",
+          "text": "This too shall pass, so stay strong during difficult times.",
           "sound": null,
-          "translation": "Saya sering merenungkan kata-kata bijak yang tertulis dalam teks-teks sejarah kuno.",
+          "translation": "Ini juga akan berlalu, jadi tetaplah kuat di masa-masa sulit.",
           "corrects": [
-            "I often ponder the wise words written in ancient historical texts."
+            "This too shall pass, so stay strong during difficult times."
           ]
         },
         {
           "id": 53,
-          "text": "Her wise words about forgiveness changed my entire outlook on life.",
+          "text": "What doesn't kill you makes you stronger.",
           "sound": null,
-          "translation": "Kata-kata bijaknya tentang pengampunan mengubah seluruh pandangan saya tentang kehidupan.",
+          "translation": "Apa yang tidak membunuhmu membuatmu lebih kuat.",
           "corrects": [
-            "Her wise words about forgiveness changed my entire outlook on life."
+            "What doesn't kill you makes you stronger.",
+            "What does not kill you makes you stronger."
           ]
         },
         {
           "id": 54,
-          "text": "It's a privilege to receive wise words from someone with so much experience.",
+          "text": "The grass is always greener on the other side, but appreciate what you have.",
           "sound": null,
-          "translation": "Merupakan sebuah hak istimewa untuk menerima kata-kata bijak dari seseorang dengan begitu banyak pengalaman.",
+          "translation": "Rumput tetangga selalu terlihat lebih hijau, tetapi hargailah apa yang Anda miliki.",
           "corrects": [
-            "It's a privilege to receive wise words from someone with so much experience.",
-            "It is a privilege to receive wise words from someone with so much experience."
+            "The grass is always greener on the other side, but appreciate what you have."
           ]
         },
         {
           "id": 55,
-          "text": "The novel is filled with wise words about the complexities of the human condition.",
+          "text": "You can't have your cake and eat it too, so you must make a choice.",
           "sound": null,
-          "translation": "Novel tersebut dipenuhi dengan kata-kata bijak tentang kompleksitas kondisi manusia.",
+          "translation": "Anda tidak bisa memiliki kue dan memakannya sekaligus, jadi Anda harus membuat pilihan.",
           "corrects": [
-            "The novel is filled with wise words about the complexities of the human condition."
+            "You can't have your cake and eat it too, so you must make a choice.",
+            "You cannot have your cake and eat it too, so you must make a choice.",
+            "You can not have your cake and eat it too, so you must make a choice."
           ]
         },
         {
           "id": 56,
-          "text": "I try to embody the wise words I read in my favorite classic books.",
+          "text": "Don't cry over spilled milk; we can fix this mistake.",
           "sound": null,
-          "translation": "Saya mencoba mewujudkan kata-kata bijak yang saya baca dalam buku-buku klasik favorit saya.",
+          "translation": "Jangan menangisi susu yang tumpah; kita bisa memperbaiki kesalahan ini.",
           "corrects": [
-            "I try to embody the wise words I read in my favorite classic books."
+            "Don't cry over spilled milk; we can fix this mistake.",
+            "Do not cry over spilled milk; we can fix this mistake."
           ]
         },
         {
           "id": 57,
-          "text": "His wise words served as a beacon of hope during my darkest times.",
+          "text": "The best things in life are free, like spending time with family.",
           "sound": null,
-          "translation": "Kata-kata bijaknya berfungsi sebagai mercusuar harapan selama masa-masa tergelap saya.",
+          "translation": "Hal-hal terbaik dalam hidup itu gratis, seperti menghabiskan waktu bersama keluarga.",
           "corrects": [
-            "His wise words served as a beacon of hope during my darkest times."
+            "The best things in life are free, like spending time with family."
           ]
         },
         {
           "id": 58,
-          "text": "We must learn to distinguish between empty promises and genuine wise words.",
+          "text": "All good things must come to an end eventually.",
           "sound": null,
-          "translation": "Kita harus belajar membedakan antara janji kosong dan kata-kata bijak yang tulus.",
+          "translation": "Semua hal baik pada akhirnya harus berakhir.",
           "corrects": [
-            "We must learn to distinguish between empty promises and genuine wise words."
+            "All good things must come to an end eventually."
           ]
         },
         {
           "id": 59,
-          "text": "The documentary featured wise words from survivors of the historical conflict.",
+          "text": "A rolling stone gathers no moss, so find some stability.",
           "sound": null,
-          "translation": "Film dokumenter tersebut menampilkan kata-kata bijak dari para penyintas konflik sejarah.",
+          "translation": "Batu yang bergulir tidak ditumbuhi lumut, jadi temukanlah sedikit kestabilan.",
           "corrects": [
-            "The documentary featured wise words from survivors of the historical conflict."
+            "A rolling stone gathers no moss, so find some stability."
           ]
         },
         {
           "id": 60,
-          "text": "I keep a collection of wise words to inspire my daily meditation practice.",
+          "text": "Still waters run deep, so don't underestimate the quiet ones.",
           "sound": null,
-          "translation": "Saya menyimpan koleksi kata-kata bijak untuk menginspirasi praktik meditasi harian saya.",
+          "translation": "Air yang tenang menghanyutkan, jadi jangan remehkan orang-orang yang pendiam.",
           "corrects": [
-            "I keep a collection of wise words to inspire my daily meditation practice."
+            "Still waters run deep, so don't underestimate the quiet ones.",
+            "Still waters run deep, so do not underestimate the quiet ones."
           ]
         },
         {
           "id": 61,
-          "text": "Her wise words about patience taught me to slow down and appreciate the moment.",
+          "text": "The apple doesn't fall far from the tree.",
           "sound": null,
-          "translation": "Kata-kata bijaknya tentang kesabaran mengajari saya untuk melambat dan menghargai momen ini.",
+          "translation": "Buah jatuh tidak jauh dari pohonnya.",
           "corrects": [
-            "Her wise words about patience taught me to slow down and appreciate the moment."
+            "The apple doesn't fall far from the tree.",
+            "The apple does not fall far from the tree."
           ]
         },
         {
           "id": 62,
-          "text": "The poet's wise words perfectly capture the essence of fleeting time.",
+          "text": "Beauty is only skin deep, character is what truly matters.",
           "sound": null,
-          "translation": "Kata-kata bijak penyair tersebut dengan sempurna menangkap esensi dari waktu yang fana.",
+          "translation": "Kecantikan hanya sedalam kulit, karakterlah yang benar-benar penting.",
           "corrects": [
-            "The poet's wise words perfectly capture the essence of fleeting time."
+            "Beauty is only skin deep, character is what truly matters."
           ]
         },
         {
           "id": 63,
-          "text": "I was deeply moved by the wise words spoken at the graduation ceremony.",
+          "text": "Charity begins at home, so help your local community first.",
           "sound": null,
-          "translation": "Saya sangat tersentuh oleh kata-kata bijak yang diucapkan pada upacara kelulusan tersebut.",
+          "translation": "Kedermawanan dimulai dari rumah, jadi bantu komunitas lokal Anda terlebih dahulu.",
           "corrects": [
-            "I was deeply moved by the wise words spoken at the graduation ceremony."
+            "Charity begins at home, so help your local community first."
           ]
         },
         {
           "id": 64,
-          "text": "True wisdom is knowing when to offer wise words and when to remain silent.",
+          "text": "Out of sight, out of mind, so keep your work visible to the team.",
           "sound": null,
-          "translation": "Kebijaksanaan sejati adalah mengetahui kapan harus menawarkan kata-kata bijak dan kapan harus tetap diam.",
+          "translation": "Jauh di mata, jauh di hati, jadi buatlah pekerjaan Anda tetap terlihat oleh tim.",
           "corrects": [
-            "True wisdom is knowing when to offer wise words and when to remain silent."
+            "Out of sight, out of mind, so keep your work visible to the team."
           ]
         },
         {
           "id": 65,
-          "text": "The elder's wise words have been passed down through multiple generations.",
+          "text": "Absence makes the heart grow fonder.",
           "sound": null,
-          "translation": "Kata-kata bijak tetua tersebut telah diwariskan melalui beberapa generasi.",
+          "translation": "Jauh di mata, dekat di hati.",
           "corrects": [
-            "The elder's wise words have been passed down through multiple generations."
+            "Absence makes the heart grow fonder."
           ]
         },
         {
           "id": 66,
-          "text": "I find great comfort in the wise words of various historical figures.",
+          "text": "Better to have loved and lost than never to have loved at all.",
           "sound": null,
-          "translation": "Saya menemukan kenyamanan besar dalam kata-kata bijak dari berbagai tokoh sejarah.",
+          "translation": "Lebih baik pernah mencintai dan kehilangan daripada tidak pernah mencintai sama sekali.",
           "corrects": [
-            "I find great comfort in the wise words of various historical figures."
+            "Better to have loved and lost than never to have loved at all."
           ]
         },
         {
           "id": 67,
-          "text": "Her wise words about resilience helped me overcome my biggest personal fear.",
+          "text": "A watched pot never boils, so stop checking the oven constantly.",
           "sound": null,
-          "translation": "Kata-kata bijaknya tentang ketangguhan membantu saya mengatasi ketakutan pribadi terbesar saya.",
+          "translation": "Panci yang diawasi tidak akan pernah mendidih, jadi berhentilah memeriksa oven terus-menerus.",
           "corrects": [
-            "Her wise words about resilience helped me overcome my biggest personal fear."
+            "A watched pot never boils, so stop checking the oven constantly."
           ]
         },
         {
           "id": 68,
-          "text": "We should teach our children to value wise words over material wealth.",
+          "text": "When the going gets tough, the tough get going.",
           "sound": null,
-          "translation": "Kita harus mengajar anak-anak kita untuk menghargai kata-kata bijak di atas kekayaan materi.",
+          "translation": "Ketika keadaan menjadi sulit, orang-orang tangguh akan terus maju.",
           "corrects": [
-            "We should teach our children to value wise words over material wealth."
+            "When the going gets tough, the tough get going."
           ]
         },
         {
           "id": 69,
-          "text": "The speech was memorable because of the genuine wise words it contained.",
+          "text": "You reap what you sow, so put in the effort now.",
           "sound": null,
-          "translation": "Pidato tersebut berkesan karena kata-kata bijak tulus yang dikandungnya.",
+          "translation": "Anda menuai apa yang Anda tanam, jadi berikan usaha Anda sekarang.",
           "corrects": [
-            "The speech was memorable because of the genuine wise words it contained."
+            "You reap what you sow, so put in the effort now."
           ]
         },
         {
           "id": 70,
-          "text": "I often return to those wise words when I face a difficult moral dilemma.",
+          "text": "The road to hell is paved with good intentions.",
           "sound": null,
-          "translation": "Saya sering kembali ke kata-kata bijak tersebut ketika saya menghadapi dilema moral yang sulit.",
+          "translation": "Jalan menuju neraka dipenuhi dengan niat baik.",
           "corrects": [
-            "I often return to those wise words when I face a difficult moral dilemma."
+            "The road to hell is paved with good intentions."
           ]
         },
         {
           "id": 71,
-          "text": "His wise words about gratitude completely transformed my daily routine.",
+          "text": "Silence is golden, especially during a negotiation.",
           "sound": null,
-          "translation": "Kata-kata bijaknya tentang rasa syukur sepenuhnya mengubah rutinitas harian saya.",
+          "translation": "Diam itu emas, terutama selama negosiasi.",
           "corrects": [
-            "His wise words about gratitude completely transformed my daily routine."
+            "Silence is golden, especially during a negotiation."
           ]
         },
         {
           "id": 72,
-          "text": "The artist's wise words reveal a deep understanding of human nature and society.",
+          "text": "Laughter is the best medicine for a stressful day.",
           "sound": null,
-          "translation": "Kata-kata bijak seniman tersebut mengungkapkan pemahaman yang mendalam tentang sifat manusia dan masyarakat.",
+          "translation": "Tawa adalah obat terbaik untuk hari yang penuh stres.",
           "corrects": [
-            "The artist's wise words reveal a deep understanding of human nature and society."
+            "Laughter is the best medicine for a stressful day."
           ]
         },
         {
           "id": 73,
-          "text": "I'll always cherish the wise words you shared with me on my graduation day.",
+          "text": "Rome wasn't built in a day, and neither is a meaningful life.",
           "sound": null,
-          "translation": "Saya akan selalu menghargai kata-kata bijak yang Anda bagikan kepada saya pada hari kelulusan saya.",
+          "translation": "Roma tidak dibangun dalam sehari, begitu juga dengan kehidupan yang bermakna.",
           "corrects": [
-            "I'll always cherish the wise words you shared with me on my graduation day.",
-            "I will always cherish the wise words you shared with me on my graduation day."
+            "Rome wasn't built in a day, and neither is a meaningful life.",
+            "Rome was not built in a day, and neither is a meaningful life."
           ]
         },
         {
           "id": 74,
-          "text": "It's fascinating how a few simple wise words can shift an entire perspective.",
+          "text": "Actions speak louder than words, so show me your true dedication.",
           "sound": null,
-          "translation": "Sangat menarik bagaimana beberapa kata-kata bijak yang sederhana dapat menggeser seluruh perspektif.",
+          "translation": "Tindakan lebih bermakna daripada kata-kata, jadi tunjukkan dedikasi sejatimu.",
           "corrects": [
-            "It's fascinating how a few simple wise words can shift an entire perspective.",
-            "It is fascinating how a few simple wise words can shift an entire perspective."
+            "Actions speak louder than words, so show me your true dedication."
           ]
         },
         {
           "id": 75,
-          "text": "Let us carry these wise words forward as we embark on this new journey.",
+          "text": "A friend in need is a friend indeed, and I will always support you.",
           "sound": null,
-          "translation": "Mari kita bawa kata-kata bijak ini ke depan saat kita memulai perjalanan baru ini.",
+          "translation": "Teman dalam kesulitan adalah teman sejati, dan aku akan selalu mendukungmu.",
           "corrects": [
-            "Let us carry these wise words forward as we embark on this new journey."
+            "A friend in need is a friend indeed, and I will always support you."
           ]
         }
       ]
