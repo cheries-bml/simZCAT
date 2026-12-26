@@ -1,0 +1,742 @@
+{
+  "meta": {
+    "topic": "Wise Words & Advice",
+    "description": "Sentences containing wise words for daily, professional, and reflective contexts.",
+    "info": "Some sentences accept more than one spelling, for example can not and cannot, or contractions like I'll and I will.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/wise_words/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "General Wisdom & Advice (B1)",
+      "items": [
+        {
+          "id": 1,
+          "text": "I'll always remember the wise words my grandfather shared.",
+          "sound": null,
+          "translation": "Saya akan selalu mengingat kata-kata bijak yang dibagikan kakek saya.",
+          "corrects": [
+            "I'll always remember the wise words my grandfather shared.",
+            "I will always remember the wise words my grandfather shared."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "It's helpful to remember wise words during hard times.",
+          "sound": null,
+          "translation": "Sangat membantu untuk mengingat kata-kata bijak di masa-masa sulit.",
+          "corrects": [
+            "It's helpful to remember wise words during hard times.",
+            "It is helpful to remember wise words during hard times."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "I'm known for sharing wise words in every meeting.",
+          "sound": null,
+          "translation": "Saya dikenal karena berbagi kata-kata bijak di setiap rapat.",
+          "corrects": [
+            "I'm known for sharing wise words in every meeting.",
+            "I am known for sharing wise words in every meeting."
+          ]
+        },
+        {
+          "id": 4,
+          "text": "I've written down her wise words in my journal.",
+          "sound": null,
+          "translation": "Saya telah menuliskan kata-kata bijaknya di jurnal saya.",
+          "corrects": [
+            "I've written down her wise words in my journal.",
+            "I have written down her wise words in my journal."
+          ]
+        },
+        {
+          "id": 5,
+          "text": "Don't forget the wise words you gave me yesterday.",
+          "sound": null,
+          "translation": "Jangan lupakan kata-kata bijak yang Anda berikan kepada saya kemarin.",
+          "corrects": [
+            "Don't forget the wise words you gave me yesterday.",
+            "Do not forget the wise words you gave me yesterday."
+          ]
+        },
+        {
+          "id": 6,
+          "text": "Let's discuss the wise words mentioned in the article.",
+          "sound": null,
+          "translation": "Mari kita diskusikan kata-kata bijak yang disebutkan dalam artikel tersebut.",
+          "corrects": [
+            "Let's discuss the wise words mentioned in the article.",
+            "Let us discuss the wise words mentioned in the article."
+          ]
+        },
+        {
+          "id": 7,
+          "text": "I can't believe how much those wise words helped me.",
+          "sound": null,
+          "translation": "Saya tidak percaya betapa banyak kata-kata bijak itu membantu saya.",
+          "corrects": [
+            "I can't believe how much those wise words helped me.",
+            "I cannot believe how much those wise words helped me.",
+            "I can not believe how much those wise words helped me."
+          ]
+        },
+        {
+          "id": 8,
+          "text": "She's always ready to offer wise words to her friends.",
+          "sound": null,
+          "translation": "Dia selalu siap menawarkan kata-kata bijak kepada teman-temannya.",
+          "corrects": [
+            "She's always ready to offer wise words to her friends.",
+            "She is always ready to offer wise words to her friends."
+          ]
+        },
+        {
+          "id": 9,
+          "text": "We're lucky to have a teacher who shares such wise words.",
+          "sound": null,
+          "translation": "Kita beruntung memiliki guru yang berbagi kata-kata bijak seperti itu.",
+          "corrects": [
+            "We're lucky to have a teacher who shares such wise words.",
+            "We are lucky to have a teacher who shares such wise words."
+          ]
+        },
+        {
+          "id": 10,
+          "text": "He's the kind of person who always speaks wise words.",
+          "sound": null,
+          "translation": "Dia adalah tipe orang yang selalu mengucapkan kata-kata bijak.",
+          "corrects": [
+            "He's the kind of person who always speaks wise words.",
+            "He is the kind of person who always speaks wise words."
+          ]
+        },
+        {
+          "id": 11,
+          "text": "I'll try to apply these wise words to my daily life.",
+          "sound": null,
+          "translation": "Saya akan mencoba menerapkan kata-kata bijak ini dalam kehidupan sehari-hari saya.",
+          "corrects": [
+            "I'll try to apply these wise words to my daily life.",
+            "I will try to apply these wise words to my daily life."
+          ]
+        },
+        {
+          "id": 12,
+          "text": "It's amazing how a few wise words can change your day.",
+          "sound": null,
+          "translation": "Sangat menakjubkan bagaimana beberapa kata-kata bijak dapat mengubah hari Anda.",
+          "corrects": [
+            "It's amazing how a few wise words can change your day.",
+            "It is amazing how a few wise words can change your day."
+          ]
+        },
+        {
+          "id": 13,
+          "text": "I'm grateful for the wise words you shared with me.",
+          "sound": null,
+          "translation": "Saya berterima kasih atas kata-kata bijak yang Anda bagikan kepada saya.",
+          "corrects": [
+            "I'm grateful for the wise words you shared with me.",
+            "I am grateful for the wise words you shared with me."
+          ]
+        },
+        {
+          "id": 14,
+          "text": "They've collected wise words from various historical figures.",
+          "sound": null,
+          "translation": "Mereka telah mengumpulkan kata-kata bijak dari berbagai tokoh sejarah.",
+          "corrects": [
+            "They've collected wise words from various historical figures.",
+            "They have collected wise words from various historical figures."
+          ]
+        },
+        {
+          "id": 15,
+          "text": "You'll understand the value of these wise words as you grow older.",
+          "sound": null,
+          "translation": "Anda akan memahami nilai dari kata-kata bijak ini seiring bertambahnya usia Anda.",
+          "corrects": [
+            "You'll understand the value of these wise words as you grow older.",
+            "You will understand the value of these wise words as you grow older."
+          ]
+        },
+        {
+          "id": 16,
+          "text": "I'd love to hear more wise words from your experience.",
+          "sound": null,
+          "translation": "Saya ingin mendengar lebih banyak kata-kata bijak dari pengalaman Anda.",
+          "corrects": [
+            "I'd love to hear more wise words from your experience.",
+            "I would love to hear more wise words from your experience."
+          ]
+        },
+        {
+          "id": 17,
+          "text": "We've all heard wise words, but applying them is the real challenge.",
+          "sound": null,
+          "translation": "Kita semua pernah mendengar kata-kata bijak, tetapi menerapkannya adalah tantangan sebenarnya.",
+          "corrects": [
+            "We've all heard wise words, but applying them is the real challenge.",
+            "We have all heard wise words, but applying them is the real challenge."
+          ]
+        },
+        {
+          "id": 18,
+          "text": "That's exactly the kind of wise words I needed to hear today.",
+          "sound": null,
+          "translation": "Itulah tepatnya jenis kata-kata bijak yang perlu saya dengar hari ini.",
+          "corrects": [
+            "That's exactly the kind of wise words I needed to hear today.",
+            "That is exactly the kind of wise words I needed to hear today."
+          ]
+        },
+        {
+          "id": 19,
+          "text": "I'll never forget the wise words my mother told me.",
+          "sound": null,
+          "translation": "Saya tidak akan pernah melupakan kata-kata bijak yang dikatakan ibu saya kepada saya.",
+          "corrects": [
+            "I'll never forget the wise words my mother told me.",
+            "I will never forget the wise words my mother told me."
+          ]
+        },
+        {
+          "id": 20,
+          "text": "It's important to reflect on wise words before making a decision.",
+          "sound": null,
+          "translation": "Penting untuk merenungkan kata-kata bijak sebelum membuat keputusan.",
+          "corrects": [
+            "It's important to reflect on wise words before making a decision.",
+            "It is important to reflect on wise words before making a decision."
+          ]
+        },
+        {
+          "id": 21,
+          "text": "She's written a book full of wise words for young adults.",
+          "sound": null,
+          "translation": "Dia telah menulis buku yang penuh dengan kata-kata bijak untuk orang dewasa muda.",
+          "corrects": [
+            "She's written a book full of wise words for young adults.",
+            "She has written a book full of wise words for young adults."
+          ]
+        },
+        {
+          "id": 22,
+          "text": "I'm sure you'll find these wise words very inspiring.",
+          "sound": null,
+          "translation": "Saya yakin Anda akan menemukan kata-kata bijak ini sangat menginspirasi.",
+          "corrects": [
+            "I'm sure you'll find these wise words very inspiring.",
+            "I am sure you will find these wise words very inspiring."
+          ]
+        },
+        {
+          "id": 23,
+          "text": "Let's take a moment to appreciate these wise words.",
+          "sound": null,
+          "translation": "Mari kita luangkan waktu sejenak untuk menghargai kata-kata bijak ini.",
+          "corrects": [
+            "Let's take a moment to appreciate these wise words.",
+            "Let us take a moment to appreciate these wise words."
+          ]
+        },
+        {
+          "id": 24,
+          "text": "I've learned that wise words are more valuable than money.",
+          "sound": null,
+          "translation": "Saya telah belajar bahwa kata-kata bijak lebih berharga daripada uang.",
+          "corrects": [
+            "I've learned that wise words are more valuable than money.",
+            "I have learned that wise words are more valuable than money."
+          ]
+        },
+        {
+          "id": 25,
+          "text": "You're going to appreciate these wise words in the future.",
+          "sound": null,
+          "translation": "Anda akan menghargai kata-kata bijak ini di masa depan.",
+          "corrects": [
+            "You're going to appreciate these wise words in the future.",
+            "You are going to appreciate these wise words in the future."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Professional & Workplace Wisdom (B1/B2)",
+      "items": [
+        {
+          "id": 26,
+          "text": "The CEO's wise words about company culture really resonated with me.",
+          "sound": null,
+          "translation": "Kata-kata bijak CEO tentang budaya perusahaan benar-benar beresonansi dengan saya.",
+          "corrects": [
+            "The CEO's wise words about company culture really resonated with me."
+          ]
+        },
+        {
+          "id": 27,
+          "text": "I'll take your wise words to heart and improve my workflow.",
+          "sound": null,
+          "translation": "Saya akan menjadikan kata-kata bijak Anda sebagai pegangan dan meningkatkan alur kerja saya.",
+          "corrects": [
+            "I'll take your wise words to heart and improve my workflow.",
+            "I will take your wise words to heart and improve my workflow."
+          ]
+        },
+        {
+          "id": 28,
+          "text": "During the orientation, they gave us some wise words about teamwork.",
+          "sound": null,
+          "translation": "Selama orientasi, mereka memberikan kami beberapa kata-kata bijak tentang kerja sama tim.",
+          "corrects": [
+            "During the orientation, they gave us some wise words about teamwork."
+          ]
+        },
+        {
+          "id": 29,
+          "text": "Her wise words helped me navigate the complex project successfully.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya membantu saya menavigasi proyek yang kompleks dengan sukses.",
+          "corrects": [
+            "Her wise words helped me navigate the complex project successfully."
+          ]
+        },
+        {
+          "id": 30,
+          "text": "We should document these wise words for future employees to read.",
+          "sound": null,
+          "translation": "Kita harus mendokumentasikan kata-kata bijak ini agar dibaca oleh karyawan masa depan.",
+          "corrects": [
+            "We should document these wise words for future employees to read."
+          ]
+        },
+        {
+          "id": 31,
+          "text": "The mentor's wise words made a significant impact on my career path.",
+          "sound": null,
+          "translation": "Kata-kata bijak dari mentor tersebut memberikan dampak yang signifikan pada jalur karier saya.",
+          "corrects": [
+            "The mentor's wise words made a significant impact on my career path."
+          ]
+        },
+        {
+          "id": 32,
+          "text": "I appreciate the wise words you shared in yesterday's meeting.",
+          "sound": null,
+          "translation": "Saya menghargai kata-kata bijak yang Anda bagikan dalam rapat kemarin.",
+          "corrects": [
+            "I appreciate the wise words you shared in yesterday's meeting."
+          ]
+        },
+        {
+          "id": 33,
+          "text": "Leadership is often about knowing when to speak wise words.",
+          "sound": null,
+          "translation": "Kepemimpinan sering kali tentang mengetahui kapan harus mengucapkan kata-kata bijak.",
+          "corrects": [
+            "Leadership is often about knowing when to speak wise words."
+          ]
+        },
+        {
+          "id": 34,
+          "text": "He gave me some wise words about handling difficult client complaints.",
+          "sound": null,
+          "translation": "Dia memberikan saya beberapa kata-kata bijak tentang menangani keluhan klien yang sulit.",
+          "corrects": [
+            "He gave me some wise words about handling difficult client complaints."
+          ]
+        },
+        {
+          "id": 35,
+          "text": "Those wise words will guide our team through this challenging transition.",
+          "sound": null,
+          "translation": "Kata-kata bijak tersebut akan memandu tim kita melalui transisi yang menantang ini.",
+          "corrects": [
+            "Those wise words will guide our team through this challenging transition."
+          ]
+        },
+        {
+          "id": 36,
+          "text": "I always keep a note of wise words from industry experts.",
+          "sound": null,
+          "translation": "Saya selalu menyimpan catatan kata-kata bijak dari para ahli industri.",
+          "corrects": [
+            "I always keep a note of wise words from industry experts."
+          ]
+        },
+        {
+          "id": 37,
+          "text": "The manager's wise words prevented a major misunderstanding in the department.",
+          "sound": null,
+          "translation": "Kata-kata bijak manajer tersebut mencegah kesalahpahaman besar di departemen.",
+          "corrects": [
+            "The manager's wise words prevented a major misunderstanding in the department."
+          ]
+        },
+        {
+          "id": 38,
+          "text": "It's rare to find such practical wise words in a corporate environment.",
+          "sound": null,
+          "translation": "Sangat jarang menemukan kata-kata bijak yang praktis seperti itu di lingkungan perusahaan.",
+          "corrects": [
+            "It's rare to find such practical wise words in a corporate environment.",
+            "It is rare to find such practical wise words in a corporate environment."
+          ]
+        },
+        {
+          "id": 39,
+          "text": "She offered wise words on how to maintain a healthy work-life balance.",
+          "sound": null,
+          "translation": "Dia menawarkan kata-kata bijak tentang cara menjaga keseimbangan kehidupan kerja yang sehat.",
+          "corrects": [
+            "She offered wise words on how to maintain a healthy work-life balance."
+          ]
+        },
+        {
+          "id": 40,
+          "text": "Let's reflect on the wise words from our last quarterly review.",
+          "sound": null,
+          "translation": "Mari kita renungkan kata-kata bijak dari tinjauan kuartalan terakhir kita.",
+          "corrects": [
+            "Let's reflect on the wise words from our last quarterly review.",
+            "Let us reflect on the wise words from our last quarterly review."
+          ]
+        },
+        {
+          "id": 41,
+          "text": "His wise words about negotiation saved the deal at the last minute.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya tentang negosiasi menyelamatkan kesepakatan pada menit terakhir.",
+          "corrects": [
+            "His wise words about negotiation saved the deal at the last minute."
+          ]
+        },
+        {
+          "id": 42,
+          "text": "I found her wise words to be incredibly insightful and highly practical.",
+          "sound": null,
+          "translation": "Saya menemukan kata-kata bijaknya sangat berwawasan dan sangat praktis.",
+          "corrects": [
+            "I found her wise words to be incredibly insightful and highly practical."
+          ]
+        },
+        {
+          "id": 43,
+          "text": "The workshop was filled with wise words from experienced professionals.",
+          "sound": null,
+          "translation": "Lokakarya tersebut dipenuhi dengan kata-kata bijak dari para profesional berpengalaman.",
+          "corrects": [
+            "The workshop was filled with wise words from experienced professionals."
+          ]
+        },
+        {
+          "id": 44,
+          "text": "We can apply these wise words to our current marketing strategy immediately.",
+          "sound": null,
+          "translation": "Kita dapat menerapkan kata-kata bijak ini ke strategi pemasaran kita saat ini segera.",
+          "corrects": [
+            "We can apply these wise words to our current marketing strategy immediately."
+          ]
+        },
+        {
+          "id": 45,
+          "text": "I'll share these wise words with the rest of the department tomorrow.",
+          "sound": null,
+          "translation": "Saya akan membagikan kata-kata bijak ini dengan sisa departemen besok.",
+          "corrects": [
+            "I'll share these wise words with the rest of the department tomorrow.",
+            "I will share these wise words with the rest of the department tomorrow."
+          ]
+        },
+        {
+          "id": 46,
+          "text": "Her wise words reminded us that quality is more important than speed.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya mengingatkan kita bahwa kualitas lebih penting daripada kecepatan.",
+          "corrects": [
+            "Her wise words reminded us that quality is more important than speed."
+          ]
+        },
+        {
+          "id": 47,
+          "text": "The consultant provided some wise words regarding our financial planning.",
+          "sound": null,
+          "translation": "Konsultan tersebut memberikan beberapa kata-kata bijak mengenai perencanaan keuangan kita.",
+          "corrects": [
+            "The consultant provided some wise words regarding our financial planning."
+          ]
+        },
+        {
+          "id": 48,
+          "text": "I took those wise words as a challenge to improve myself professionally.",
+          "sound": null,
+          "translation": "Saya menganggap kata-kata bijak tersebut sebagai tantangan untuk meningkatkan diri saya secara profesional.",
+          "corrects": [
+            "I took those wise words as a challenge to improve myself professionally."
+          ]
+        },
+        {
+          "id": 49,
+          "text": "Wise words from a seasoned colleague are always worth listening to carefully.",
+          "sound": null,
+          "translation": "Kata-kata bijak dari rekan kerja yang berpengalaman selalu layak didengarkan dengan saksama.",
+          "corrects": [
+            "Wise words from a seasoned colleague are always worth listening to carefully."
+          ]
+        },
+        {
+          "id": 50,
+          "text": "Let's end the meeting by remembering the wise words of our founder.",
+          "sound": null,
+          "translation": "Mari kita akhiri rapat dengan mengingat kata-kata bijak dari pendiri kita.",
+          "corrects": [
+            "Let's end the meeting by remembering the wise words of our founder.",
+            "Let us end the meeting by remembering the wise words of our founder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Life Lessons & Reflections (B2)",
+      "items": [
+        {
+          "id": 51,
+          "text": "The philosopher's wise words resonate with me even in today's world.",
+          "sound": null,
+          "translation": "Kata-kata bijak filsuf tersebut beresonansi dengan saya bahkan di dunia saat ini.",
+          "corrects": [
+            "The philosopher's wise words resonate with me even in today's world."
+          ]
+        },
+        {
+          "id": 52,
+          "text": "I often ponder the wise words written in ancient historical texts.",
+          "sound": null,
+          "translation": "Saya sering merenungkan kata-kata bijak yang tertulis dalam teks-teks sejarah kuno.",
+          "corrects": [
+            "I often ponder the wise words written in ancient historical texts."
+          ]
+        },
+        {
+          "id": 53,
+          "text": "Her wise words about forgiveness changed my entire outlook on life.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya tentang pengampunan mengubah seluruh pandangan saya tentang kehidupan.",
+          "corrects": [
+            "Her wise words about forgiveness changed my entire outlook on life."
+          ]
+        },
+        {
+          "id": 54,
+          "text": "It's a privilege to receive wise words from someone with so much experience.",
+          "sound": null,
+          "translation": "Merupakan sebuah hak istimewa untuk menerima kata-kata bijak dari seseorang dengan begitu banyak pengalaman.",
+          "corrects": [
+            "It's a privilege to receive wise words from someone with so much experience.",
+            "It is a privilege to receive wise words from someone with so much experience."
+          ]
+        },
+        {
+          "id": 55,
+          "text": "The novel is filled with wise words about the complexities of the human condition.",
+          "sound": null,
+          "translation": "Novel tersebut dipenuhi dengan kata-kata bijak tentang kompleksitas kondisi manusia.",
+          "corrects": [
+            "The novel is filled with wise words about the complexities of the human condition."
+          ]
+        },
+        {
+          "id": 56,
+          "text": "I try to embody the wise words I read in my favorite classic books.",
+          "sound": null,
+          "translation": "Saya mencoba mewujudkan kata-kata bijak yang saya baca dalam buku-buku klasik favorit saya.",
+          "corrects": [
+            "I try to embody the wise words I read in my favorite classic books."
+          ]
+        },
+        {
+          "id": 57,
+          "text": "His wise words served as a beacon of hope during my darkest times.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya berfungsi sebagai mercusuar harapan selama masa-masa tergelap saya.",
+          "corrects": [
+            "His wise words served as a beacon of hope during my darkest times."
+          ]
+        },
+        {
+          "id": 58,
+          "text": "We must learn to distinguish between empty promises and genuine wise words.",
+          "sound": null,
+          "translation": "Kita harus belajar membedakan antara janji kosong dan kata-kata bijak yang tulus.",
+          "corrects": [
+            "We must learn to distinguish between empty promises and genuine wise words."
+          ]
+        },
+        {
+          "id": 59,
+          "text": "The documentary featured wise words from survivors of the historical conflict.",
+          "sound": null,
+          "translation": "Film dokumenter tersebut menampilkan kata-kata bijak dari para penyintas konflik sejarah.",
+          "corrects": [
+            "The documentary featured wise words from survivors of the historical conflict."
+          ]
+        },
+        {
+          "id": 60,
+          "text": "I keep a collection of wise words to inspire my daily meditation practice.",
+          "sound": null,
+          "translation": "Saya menyimpan koleksi kata-kata bijak untuk menginspirasi praktik meditasi harian saya.",
+          "corrects": [
+            "I keep a collection of wise words to inspire my daily meditation practice."
+          ]
+        },
+        {
+          "id": 61,
+          "text": "Her wise words about patience taught me to slow down and appreciate the moment.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya tentang kesabaran mengajari saya untuk melambat dan menghargai momen ini.",
+          "corrects": [
+            "Her wise words about patience taught me to slow down and appreciate the moment."
+          ]
+        },
+        {
+          "id": 62,
+          "text": "The poet's wise words perfectly capture the essence of fleeting time.",
+          "sound": null,
+          "translation": "Kata-kata bijak penyair tersebut dengan sempurna menangkap esensi dari waktu yang fana.",
+          "corrects": [
+            "The poet's wise words perfectly capture the essence of fleeting time."
+          ]
+        },
+        {
+          "id": 63,
+          "text": "I was deeply moved by the wise words spoken at the graduation ceremony.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh kata-kata bijak yang diucapkan pada upacara kelulusan tersebut.",
+          "corrects": [
+            "I was deeply moved by the wise words spoken at the graduation ceremony."
+          ]
+        },
+        {
+          "id": 64,
+          "text": "True wisdom is knowing when to offer wise words and when to remain silent.",
+          "sound": null,
+          "translation": "Kebijaksanaan sejati adalah mengetahui kapan harus menawarkan kata-kata bijak dan kapan harus tetap diam.",
+          "corrects": [
+            "True wisdom is knowing when to offer wise words and when to remain silent."
+          ]
+        },
+        {
+          "id": 65,
+          "text": "The elder's wise words have been passed down through multiple generations.",
+          "sound": null,
+          "translation": "Kata-kata bijak tetua tersebut telah diwariskan melalui beberapa generasi.",
+          "corrects": [
+            "The elder's wise words have been passed down through multiple generations."
+          ]
+        },
+        {
+          "id": 66,
+          "text": "I find great comfort in the wise words of various historical figures.",
+          "sound": null,
+          "translation": "Saya menemukan kenyamanan besar dalam kata-kata bijak dari berbagai tokoh sejarah.",
+          "corrects": [
+            "I find great comfort in the wise words of various historical figures."
+          ]
+        },
+        {
+          "id": 67,
+          "text": "Her wise words about resilience helped me overcome my biggest personal fear.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya tentang ketangguhan membantu saya mengatasi ketakutan pribadi terbesar saya.",
+          "corrects": [
+            "Her wise words about resilience helped me overcome my biggest personal fear."
+          ]
+        },
+        {
+          "id": 68,
+          "text": "We should teach our children to value wise words over material wealth.",
+          "sound": null,
+          "translation": "Kita harus mengajar anak-anak kita untuk menghargai kata-kata bijak di atas kekayaan materi.",
+          "corrects": [
+            "We should teach our children to value wise words over material wealth."
+          ]
+        },
+        {
+          "id": 69,
+          "text": "The speech was memorable because of the genuine wise words it contained.",
+          "sound": null,
+          "translation": "Pidato tersebut berkesan karena kata-kata bijak tulus yang dikandungnya.",
+          "corrects": [
+            "The speech was memorable because of the genuine wise words it contained."
+          ]
+        },
+        {
+          "id": 70,
+          "text": "I often return to those wise words when I face a difficult moral dilemma.",
+          "sound": null,
+          "translation": "Saya sering kembali ke kata-kata bijak tersebut ketika saya menghadapi dilema moral yang sulit.",
+          "corrects": [
+            "I often return to those wise words when I face a difficult moral dilemma."
+          ]
+        },
+        {
+          "id": 71,
+          "text": "His wise words about gratitude completely transformed my daily routine.",
+          "sound": null,
+          "translation": "Kata-kata bijaknya tentang rasa syukur sepenuhnya mengubah rutinitas harian saya.",
+          "corrects": [
+            "His wise words about gratitude completely transformed my daily routine."
+          ]
+        },
+        {
+          "id": 72,
+          "text": "The artist's wise words reveal a deep understanding of human nature and society.",
+          "sound": null,
+          "translation": "Kata-kata bijak seniman tersebut mengungkapkan pemahaman yang mendalam tentang sifat manusia dan masyarakat.",
+          "corrects": [
+            "The artist's wise words reveal a deep understanding of human nature and society."
+          ]
+        },
+        {
+          "id": 73,
+          "text": "I'll always cherish the wise words you shared with me on my graduation day.",
+          "sound": null,
+          "translation": "Saya akan selalu menghargai kata-kata bijak yang Anda bagikan kepada saya pada hari kelulusan saya.",
+          "corrects": [
+            "I'll always cherish the wise words you shared with me on my graduation day.",
+            "I will always cherish the wise words you shared with me on my graduation day."
+          ]
+        },
+        {
+          "id": 74,
+          "text": "It's fascinating how a few simple wise words can shift an entire perspective.",
+          "sound": null,
+          "translation": "Sangat menarik bagaimana beberapa kata-kata bijak yang sederhana dapat menggeser seluruh perspektif.",
+          "corrects": [
+            "It's fascinating how a few simple wise words can shift an entire perspective.",
+            "It is fascinating how a few simple wise words can shift an entire perspective."
+          ]
+        },
+        {
+          "id": 75,
+          "text": "Let us carry these wise words forward as we embark on this new journey.",
+          "sound": null,
+          "translation": "Mari kita bawa kata-kata bijak ini ke depan saat kita memulai perjalanan baru ini.",
+          "corrects": [
+            "Let us carry these wise words forward as we embark on this new journey."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -849,7 +849,7 @@ details.notes summary { cursor: pointer; font-weight: 600; }
 .lt-input { width: 100%; min-height: 5.5rem; padding: .85rem 1rem; font: inherit; font-size: 1.2rem; line-height: 1.5; color: var(--ink); resize: vertical; background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius); }
 .lt-input:focus { outline: none; border-color: var(--accent); }
 .lt-input:read-only { background: var(--bg); }
-.lt-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.lt-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
 .lt-translation { margin: 0; padding: .5rem .8rem; font-style: italic; color: var(--muted); background: var(--bg); border-radius: var(--radius); }
 .lt-feedback { padding: 1rem 1.1rem; border-left: 4px solid; border-radius: var(--radius); }
 .lt-feedback.wrong { color: var(--ink); background: var(--bad-bg); border-color: var(--bad-ink); }

@@ -40,7 +40,7 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     if (items[index + 1]?.sound) sounds.preload(items[index + 1].sound);
 
     input = el("textarea", {
-      className: "lt-input", rows: 3, placeholder: "Type what you hear…", "aria-label": "Type what you hear",
+      className: "lt-input", rows: 2, placeholder: "Type what you hear…", "aria-label": "Type what you hear",
       autocomplete: "off", spellcheck: false, lang: "en",
     });
     input.setAttribute("autocapitalize", "off");
