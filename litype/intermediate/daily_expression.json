@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "topic": "Daily Conversations",
+    "description": "Common English sentences used in everyday daily life with various acceptable spellings and contractions.",
+    "info": "Some sentences accept more than one spelling or contraction, for example I'm and I am, or cannot and can not.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/daily_conversations/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Daily Expressions & Opinions",
+      "items": [
+        {
+          "id": 1,
+          "text": "There has to be a better way to do this.",
+          "sound": null,
+          "translation": "Pasti ada cara yang lebih baik untuk melakukan ini.",
+          "corrects": [
+            "There has to be a better way to do this."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "I wouldn't be surprised if it rains later today.",
+          "sound": null,
+          "translation": "Aku tidak akan terkejut jika hujan nanti hari ini.",
+          "corrects": [
+            "I wouldn't be surprised if it rains later today.",
+            "I would not be surprised if it rains later today."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "It looks like we're going to be late for the movie.",
+          "sound": null,
+          "translation": "Sepertinya kita akan terlambat untuk menonton film.",
+          "corrects": [
+            "It looks like we're going to be late for the movie.",
+            "It looks like we are going to be late for the movie."
+          ]
+        },
+        {
+          "id": 4,
+          "text": "I'm used to waking up early for work.",
+          "sound": null,
+          "translation": "Aku sudah terbiasa bangun pagi untuk bekerja.",
+          "corrects": [
+            "I'm used to waking up early for work.",
+            "I am used to waking up early for work."
+          ]
+        },
+        {
+          "id": 5,
+          "text": "I'd rather stay home and watch a movie tonight.",
+          "sound": null,
+          "translation": "Aku lebih memilih tinggal di rumah dan menonton film malam ini.",
+          "corrects": [
+            "I'd rather stay home and watch a movie tonight.",
+            "I would rather stay home and watch a movie tonight."
+          ]
+        },
+        {
+          "id": 6,
+          "text": "You'd better bring an umbrella just in case.",
+          "sound": null,
+          "translation": "Kamu sebaiknya membawa payung untuk berjaga-jaga.",
+          "corrects": [
+            "You'd better bring an umbrella just in case.",
+            "You had better bring an umbrella just in case."
+          ]
+        },
+        {
+          "id": 7,
+          "text": "It's about time we cleaned up the house.",
+          "sound": null,
+          "translation": "Sudah saatnya kita membersihkan rumah.",
+          "corrects": [
+            "It's about time we cleaned up the house.",
+            "It is about time we cleaned up the house."
+          ]
+        },
+        {
+          "id": 8,
+          "text": "I can't help but feel a little nervous about the presentation.",
+          "sound": null,
+          "translation": "Aku tidak bisa menahan perasaan sedikit gugup tentang presentasi ini.",
+          "corrects": [
+            "I can't help but feel a little nervous about the presentation.",
+            "I cannot help but feel a little nervous about the presentation.",
+            "I can not help but feel a little nervous about the presentation."
+          ]
+        },
+        {
+          "id": 9,
+          "text": "There's no point in arguing about this anymore.",
+          "sound": null,
+          "translation": "Tidak ada gunanya berdebat tentang hal ini lagi.",
+          "corrects": [
+            "There's no point in arguing about this anymore.",
+            "There is no point in arguing about this anymore."
+          ]
+        },
+        {
+          "id": 10,
+          "text": "I'm looking forward to the weekend.",
+          "sound": null,
+          "translation": "Aku tidak sabar menunggu akhir pekan.",
+          "corrects": [
+            "I'm looking forward to the weekend.",
+            "I am looking forward to the weekend."
+          ]
+        },
+        {
+          "id": 11,
+          "text": "Make sure you lock the door before you leave.",
+          "sound": null,
+          "translation": "Pastikan kamu mengunci pintu sebelum pergi.",
+          "corrects": [
+            "Make sure you lock the door before you leave."
+          ]
+        },
+        {
+          "id": 12,
+          "text": "As far as I know, the store is closed on Sundays.",
+          "sound": null,
+          "translation": "Sejauh yang aku tahu, toko itu tutup pada hari Minggu.",
+          "corrects": [
+            "As far as I know, the store is closed on Sundays."
+          ]
+        },
+        {
+          "id": 13,
+          "text": "In case you didn't know, the meeting has been rescheduled.",
+          "sound": null,
+          "translation": "Kalau kamu belum tahu, rapat telah dijadwalkan ulang.",
+          "corrects": [
+            "In case you didn't know, the meeting has been rescheduled.",
+            "In case you did not know, the meeting has been rescheduled."
+          ]
+        },
+        {
+          "id": 14,
+          "text": "It's worth mentioning that the deadline is tomorrow.",
+          "sound": null,
+          "translation": "Perlu disebutkan bahwa tenggat waktunya adalah besok.",
+          "corrects": [
+            "It's worth mentioning that the deadline is tomorrow.",
+            "It is worth mentioning that the deadline is tomorrow."
+          ]
+        },
+        {
+          "id": 15,
+          "text": "I'd appreciate it if you could help me with this.",
+          "sound": null,
+          "translation": "Aku akan sangat menghargai jika kamu bisa membantuku dengan ini.",
+          "corrects": [
+            "I'd appreciate it if you could help me with this.",
+            "I would appreciate it if you could help me with this."
+          ]
+        },
+        {
+          "id": 16,
+          "text": "Would you mind passing me the salt, please?",
+          "sound": null,
+          "translation": "Apakah kamu keberatan mengoper garam padaku, tolong?",
+          "corrects": [
+            "Would you mind passing me the salt, please?"
+          ]
+        },
+        {
+          "id": 17,
+          "text": "I'm running a bit late, so start without me.",
+          "sound": null,
+          "translation": "Aku agak terlambat, jadi mulailah tanpa aku.",
+          "corrects": [
+            "I'm running a bit late, so start without me.",
+            "I am running a bit late, so start without me."
+          ]
+        },
+        {
+          "id": 18,
+          "text": "It completely slipped my mind to call him back.",
+          "sound": null,
+          "translation": "Aku benar-benar lupa untuk meneleponnya kembali.",
+          "corrects": [
+            "It completely slipped my mind to call him back."
+          ]
+        },
+        {
+          "id": 19,
+          "text": "Let's call it a day and continue tomorrow.",
+          "sound": null,
+          "translation": "Mari kita akhiri hari ini dan lanjutkan besok.",
+          "corrects": [
+            "Let's call it a day and continue tomorrow.",
+            "Let us call it a day and continue tomorrow."
+          ]
+        },
+        {
+          "id": 20,
+          "text": "Keep me posted on any updates regarding the project.",
+          "sound": null,
+          "translation": "Kabari aku tentang pembaruan apa pun mengenai proyek ini.",
+          "corrects": [
+            "Keep me posted on any updates regarding the project."
+          ]
+        },
+        {
+          "id": 21,
+          "text": "I'll get back to you with an answer by tomorrow.",
+          "sound": null,
+          "translation": "Aku akan menghubungimu kembali dengan jawaban besok.",
+          "corrects": [
+            "I'll get back to you with an answer by tomorrow.",
+            "I will get back to you with an answer by tomorrow."
+          ]
+        },
+        {
+          "id": 22,
+          "text": "That makes perfect sense to me.",
+          "sound": null,
+          "translation": "Itu sangat masuk akal bagiku.",
+          "corrects": [
+            "That makes perfect sense to me."
+          ]
+        },
+        {
+          "id": 23,
+          "text": "I'm on my way, I should be there in ten minutes.",
+          "sound": null,
+          "translation": "Aku sedang dalam perjalanan, aku seharusnya tiba dalam sepuluh menit.",
+          "corrects": [
+            "I'm on my way, I should be there in ten minutes.",
+            "I am on my way, I should be there in 10 minutes.",
+            "I am on my way, I should be there in ten minutes."
+          ]
+        },
+        {
+          "id": 24,
+          "text": "It's entirely up to you where we eat tonight.",
+          "sound": null,
+          "translation": "Sepenuhnya terserah kamu di mana kita makan malam ini.",
+          "corrects": [
+            "It's entirely up to you where we eat tonight.",
+            "It is entirely up to you where we eat tonight."
+          ]
+        },
+        {
+          "id": 25,
+          "text": "Never mind, I found the keys I was looking for.",
+          "sound": null,
+          "translation": "Sudahlah, aku menemukan kunci yang aku cari.",
+          "corrects": [
+            "Never mind, I found the keys I was looking for."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Social Interactions & Responses",
+      "items": [
+        {
+          "id": 26,
+          "text": "Take your time, there is no rush at all.",
+          "sound": null,
+          "translation": "Santai saja, tidak ada yang terburu-buru.",
+          "corrects": [
+            "Take your time, there is no rush at all."
+          ]
+        },
+        {
+          "id": 27,
+          "text": "I couldn't agree more with your suggestion.",
+          "sound": null,
+          "translation": "Aku sangat setuju dengan saranmu.",
+          "corrects": [
+            "I couldn't agree more with your suggestion.",
+            "I could not agree more with your suggestion."
+          ]
+        },
+        {
+          "id": 28,
+          "text": "You're kidding, I can't believe he actually said that.",
+          "sound": null,
+          "translation": "Kamu bercanda, aku tidak percaya dia benar-benar mengatakan itu.",
+          "corrects": [
+            "You're kidding, I can't believe he actually said that.",
+            "You are kidding, I cannot believe he actually said that.",
+            "You are kidding, I can not believe he actually said that."
+          ]
+        },
+        {
+          "id": 29,
+          "text": "What's the catch with this amazing offer?",
+          "sound": null,
+          "translation": "Apa ada udang di balik batu dengan penawaran luar biasa ini?",
+          "corrects": [
+            "What's the catch with this amazing offer?",
+            "What is the catch with this amazing offer?"
+          ]
+        },
+        {
+          "id": 30,
+          "text": "I'm completely broke until my next paycheck.",
+          "sound": null,
+          "translation": "Aku benar-benar bokek sampai gajiku berikutnya.",
+          "corrects": [
+            "I'm completely broke until my next paycheck.",
+            "I am completely broke until my next paycheck."
+          ]
+        },
+        {
+          "id": 31,
+          "text": "It's really not a big deal, don't worry about it.",
+          "sound": null,
+          "translation": "Ini benar-benar bukan masalah besar, jangan khawatirkan itu.",
+          "corrects": [
+            "It's really not a big deal, don't worry about it.",
+            "It is really not a big deal, do not worry about it."
+          ]
+        },
+        {
+          "id": 32,
+          "text": "I'll figure it out eventually, don't stress.",
+          "sound": null,
+          "translation": "Aku akan mencari tahu caranya, jangan stres.",
+          "corrects": [
+            "I'll figure it out eventually, don't stress.",
+            "I will figure it out eventually, do not stress."
+          ]
+        },
+        {
+          "id": 33,
+          "text": "Just in case, I brought an extra charger.",
+          "sound": null,
+          "translation": "Untuk berjaga-jaga, aku membawa pengisi daya ekstra.",
+          "corrects": [
+            "Just in case, I brought an extra charger."
+          ]
+        },
+        {
+          "id": 34,
+          "text": "For the time being, we will work from home.",
+          "sound": null,
+          "translation": "Untuk saat ini, kita akan bekerja dari rumah.",
+          "corrects": [
+            "For the time being, we will work from home."
+          ]
+        },
+        {
+          "id": 35,
+          "text": "So far so good, everything is going according to plan.",
+          "sound": null,
+          "translation": "Sejauh ini semuanya baik, semuanya berjalan sesuai rencana.",
+          "corrects": [
+            "So far so good, everything is going according to plan."
+          ]
+        },
+        {
+          "id": 36,
+          "text": "I'm absolutely exhausted after that long workout.",
+          "sound": null,
+          "translation": "Aku benar-benar kelelahan setelah latihan panjang itu.",
+          "corrects": [
+            "I'm absolutely exhausted after that long workout.",
+            "I am absolutely exhausted after that long workout."
+          ]
+        },
+        {
+          "id": 37,
+          "text": "Let's grab a bite to eat before the show starts.",
+          "sound": null,
+          "translation": "Mari kita makan sesuatu sebelum pertunjukan dimulai.",
+          "corrects": [
+            "Let's grab a bite to eat before the show starts.",
+            "Let us grab a bite to eat before the show starts."
+          ]
+        },
+        {
+          "id": 38,
+          "text": "I'll keep that in mind for next time.",
+          "sound": null,
+          "translation": "Aku akan mengingatnya untuk lain kali.",
+          "corrects": [
+            "I'll keep that in mind for next time.",
+            "I will keep that in mind for next time."
+          ]
+        },
+        {
+          "id": 39,
+          "text": "Don't worry about it, it's a piece of cake.",
+          "sound": null,
+          "translation": "Jangan khawatir, itu sangat mudah.",
+          "corrects": [
+            "Don't worry about it, it's a piece of cake.",
+            "Do not worry about it, it is a piece of cake."
+          ]
+        },
+        {
+          "id": 40,
+          "text": "I'm starving, let's order some pizza.",
+          "sound": null,
+          "translation": "Aku kelaparan, ayo kita pesan pizza.",
+          "corrects": [
+            "I'm starving, let's order some pizza.",
+            "I am starving, let us order some pizza."
+          ]
+        },
+        {
+          "id": 41,
+          "text": "That's a very good point, I hadn't thought of that.",
+          "sound": null,
+          "translation": "Itu poin yang sangat bagus, aku belum memikirkannya.",
+          "corrects": [
+            "That's a very good point, I hadn't thought of that.",
+            "That is a very good point, I had not thought of that."
+          ]
+        },
+        {
+          "id": 42,
+          "text": "I have absolutely no idea how to fix this.",
+          "sound": null,
+          "translation": "Aku sama sekali tidak tahu cara memperbaiki ini.",
+          "corrects": [
+            "I have absolutely no idea how to fix this."
+          ]
+        },
+        {
+          "id": 43,
+          "text": "It's getting late, we should probably head home.",
+          "sound": null,
+          "translation": "Sudah mulai malam, kita sebaiknya pulang.",
+          "corrects": [
+            "It's getting late, we should probably head home.",
+            "It is getting late, we should probably head home."
+          ]
+        },
+        {
+          "id": 44,
+          "text": "I'll be right back, I just need to grab my coat.",
+          "sound": null,
+          "translation": "Aku akan segera kembali, aku hanya perlu mengambil mantelku.",
+          "corrects": [
+            "I'll be right back, I just need to grab my coat.",
+            "I will be right back, I just need to grab my coat."
+          ]
+        },
+        {
+          "id": 45,
+          "text": "Let's stick to the original plan to avoid confusion.",
+          "sound": null,
+          "translation": "Mari kita berpegang pada rencana awal untuk menghindari kebingungan.",
+          "corrects": [
+            "Let's stick to the original plan to avoid confusion.",
+            "Let us stick to the original plan to avoid confusion."
+          ]
+        },
+        {
+          "id": 46,
+          "text": "I'm all ears, tell me everything that happened.",
+          "sound": null,
+          "translation": "Aku siap mendengarkan, ceritakan semua yang terjadi.",
+          "corrects": [
+            "I'm all ears, tell me everything that happened.",
+            "I am all ears, tell me everything that happened."
+          ]
+        },
+        {
+          "id": 47,
+          "text": "You nailed that presentation, great job!",
+          "sound": null,
+          "translation": "Kamu berhasil melakukan presentasi itu, kerja bagus!",
+          "corrects": [
+            "You nailed that presentation, great job!"
+          ]
+        },
+        {
+          "id": 48,
+          "text": "I'll handle the reservations, you just relax.",
+          "sound": null,
+          "translation": "Aku akan mengurus reservasinya, kamu santai saja.",
+          "corrects": [
+            "I'll handle the reservations, you just relax.",
+            "I will handle the reservations, you just relax."
+          ]
+        },
+        {
+          "id": 49,
+          "text": "It's on me today, I'll pay for dinner.",
+          "sound": null,
+          "translation": "Aku yang traktir hari ini, aku akan membayar makan malam.",
+          "corrects": [
+            "It's on me today, I'll pay for dinner.",
+            "It is on me today, I will pay for dinner."
+          ]
+        },
+        {
+          "id": 50,
+          "text": "There has to be a logical explanation for this.",
+          "sound": null,
+          "translation": "Pasti ada penjelasan logis untuk hal ini.",
+          "corrects": [
+            "There has to be a logical explanation for this."
+          ]
+        }
+      ]
+    }
+  ]
+}
