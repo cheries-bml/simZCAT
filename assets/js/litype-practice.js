@@ -88,7 +88,8 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
       r.correct = true;
       r.firstTry = r.attempts <= 1 && !r.revealed;
       markDone(user, topic.path, section.key, it.key);
-      input.readOnly = true;
+      // input.readOnly = true;
+      input.readOnly = input.readOnly ? false : true;
       showEnd("correct");
     } else {
       state = "wrong";
@@ -143,7 +144,7 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     state = "revealed";
     results[index].revealed = true;
     // input.readOnly = true;
-    // input.readOnly = input.readOnly ? false : true;
+    input.readOnly = input.readOnly ? false : true;
     showEnd("reveal");
     paintBar();
   }
