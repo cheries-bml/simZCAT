@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "topic": "Advanced Vocabulary in Context",
+    "description": "Sentences demonstrating the use of advanced English vocabulary in various contexts.",
+    "info": "Some sentences accept more than one spelling or contraction, for example can not and cannot, or it's and it is.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/adv_vocab/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Academic & Intellectual Discourse",
+      "items": [
+        {
+          "id": 1,
+          "text": "They've become ubiquitous in modern society.",
+          "sound": null,
+          "translation": "Mereka telah menjadi ada di mana-mana di masyarakat modern.",
+          "corrects": [
+            "They've become ubiquitous in modern society.",
+            "They have become ubiquitous in modern society."
+          ]
+        },
+        {
+          "id": 2,
+          "text": "It's ubiquitous to see people using laptops in cafes.",
+          "sound": null,
+          "translation": "Sudah menjadi hal yang biasa di mana-mana melihat orang menggunakan laptop di kafe.",
+          "corrects": [
+            "It's ubiquitous to see people using laptops in cafes.",
+            "It is ubiquitous to see people using laptops in cafes."
+          ]
+        },
+        {
+          "id": 3,
+          "text": "The ubiquitous nature of the internet has changed education.",
+          "sound": null,
+          "translation": "Sifat internet yang ada di mana-mana telah mengubah pendidikan.",
+          "corrects": [
+            "The ubiquitous nature of the internet has changed education."
+          ]
+        },
+        {
+          "id": 4,
+          "text": "We can't ignore the ubiquitous influence of social media.",
+          "sound": null,
+          "translation": "Kita tidak bisa mengabaikan pengaruh media sosial yang ada di mana-mana.",
+          "corrects": [
+            "We can't ignore the ubiquitous influence of social media.",
+            "We cannot ignore the ubiquitous influence of social media.",
+            "We can not ignore the ubiquitous influence of social media."
+          ]
+        },
+        {
+          "id": 5,
+          "text": "Plastic waste is ubiquitous in our oceans today.",
+          "sound": null,
+          "translation": "Limbah plastik ada di mana-mana di lautan kita saat ini.",
+          "corrects": [
+            "Plastic waste is ubiquitous in our oceans today."
+          ]
+        },
+        {
+          "id": 6,
+          "text": "Fame is often ephemeral and fades quickly.",
+          "sound": null,
+          "translation": "Ketenaran sering kali bersifat sementara dan memudar dengan cepat.",
+          "corrects": [
+            "Fame is often ephemeral and fades quickly."
+          ]
+        },
+        {
+          "id": 7,
+          "text": "It's ephemeral, so we must enjoy it while it lasts.",
+          "sound": null,
+          "translation": "Itu bersifat sementara, jadi kita harus menikmatinya selagi masih ada.",
+          "corrects": [
+            "It's ephemeral, so we must enjoy it while it lasts.",
+            "It is ephemeral, so we must enjoy it while it lasts."
+          ]
+        },
+        {
+          "id": 8,
+          "text": "The beauty of the cherry blossoms is ephemeral.",
+          "sound": null,
+          "translation": "Keindahan bunga sakura itu bersifat sementara.",
+          "corrects": [
+            "The beauty of the cherry blossoms is ephemeral."
+          ]
+        },
+        {
+          "id": 9,
+          "text": "They didn't realize that happiness can be ephemeral.",
+          "sound": null,
+          "translation": "Mereka tidak menyadari bahwa kebahagiaan bisa bersifat sementara.",
+          "corrects": [
+            "They didn't realize that happiness can be ephemeral.",
+            "They did not realize that happiness can be ephemeral."
+          ]
+        },
+        {
+          "id": 10,
+          "text": "Don't worry about ephemeral trends; focus on lasting value.",
+          "sound": null,
+          "translation": "Jangan khawatirkan tren yang sementara; fokuslah pada nilai yang bertahan lama.",
+          "corrects": [
+            "Don't worry about ephemeral trends; focus on lasting value.",
+            "Do not worry about ephemeral trends; focus on lasting value."
+          ]
+        },
+        {
+          "id": 11,
+          "text": "We need a pragmatic approach to solve this crisis.",
+          "sound": null,
+          "translation": "Kita membutuhkan pendekatan yang praktis untuk menyelesaikan krisis ini.",
+          "corrects": [
+            "We need a pragmatic approach to solve this crisis."
+          ]
+        },
+        {
+          "id": 12,
+          "text": "She's pragmatic enough to know when to compromise.",
+          "sound": null,
+          "translation": "Dia cukup praktis untuk tahu kapan harus berkompromi.",
+          "corrects": [
+            "She's pragmatic enough to know when to compromise.",
+            "She is pragmatic enough to know when to compromise."
+          ]
+        },
+        {
+          "id": 13,
+          "text": "It's not pragmatic to spend all our budget at once.",
+          "sound": null,
+          "translation": "Tidak praktis jika menghabiskan semua anggaran kita sekaligus.",
+          "corrects": [
+            "It's not pragmatic to spend all our budget at once.",
+            "It is not pragmatic to spend all our budget at once."
+          ]
+        },
+        {
+          "id": 14,
+          "text": "They can't afford to be anything less than pragmatic right now.",
+          "sound": null,
+          "translation": "Mereka tidak bisa bersikap kurang dari praktis saat ini.",
+          "corrects": [
+            "They can't afford to be anything less than pragmatic right now.",
+            "They cannot afford to be anything less than pragmatic right now.",
+            "They can not afford to be anything less than pragmatic right now."
+          ]
+        },
+        {
+          "id": 15,
+          "text": "His pragmatic view helped the team stay grounded.",
+          "sound": null,
+          "translation": "Pandangannya yang praktis membantu tim tetap berpijak di bumi.",
+          "corrects": [
+            "His pragmatic view helped the team stay grounded."
+          ]
+        },
+        {
+          "id": 16,
+          "text": "She is meticulous about keeping her records organized.",
+          "sound": null,
+          "translation": "Dia sangat teliti dalam menjaga catatannya tetap terorganisir.",
+          "corrects": [
+            "She is meticulous about keeping her records organized."
+          ]
+        },
+        {
+          "id": 17,
+          "text": "It's meticulous work, but the results are worth it.",
+          "sound": null,
+          "translation": "Itu adalah pekerjaan yang teliti, tetapi hasilnya sepadan.",
+          "corrects": [
+            "It's meticulous work, but the results are worth it.",
+            "It is meticulous work, but the results are worth it."
+          ]
+        },
+        {
+          "id": 18,
+          "text": "They didn't appreciate his meticulous attention to detail.",
+          "sound": null,
+          "translation": "Mereka tidak menghargai perhatiannya yang cermat terhadap detail.",
+          "corrects": [
+            "They didn't appreciate his meticulous attention to detail.",
+            "They did not appreciate his meticulous attention to detail."
+          ]
+        },
+        {
+          "id": 19,
+          "text": "We can't afford any errors, so be meticulous.",
+          "sound": null,
+          "translation": "Kita tidak bisa menoleransi kesalahan apa pun, jadi bersikaplah teliti.",
+          "corrects": [
+            "We can't afford any errors, so be meticulous.",
+            "We cannot afford any errors, so be meticulous.",
+            "We can not afford any errors, so be meticulous."
+          ]
+        },
+        {
+          "id": 20,
+          "text": "His meticulous planning ensured the event's success.",
+          "sound": null,
+          "translation": "Perencanaannya yang cermat memastikan kesuksesan acara tersebut.",
+          "corrects": [
+            "His meticulous planning ensured the event's success."
+          ]
+        },
+        {
+          "id": 21,
+          "text": "She gave an eloquent speech at the graduation ceremony.",
+          "sound": null,
+          "translation": "Dia memberikan pidato yang fasih dan bertenaga pada upacara kelulusan.",
+          "corrects": [
+            "She gave an eloquent speech at the graduation ceremony."
+          ]
+        },
+        {
+          "id": 22,
+          "text": "It's rare to find such an eloquent speaker today.",
+          "sound": null,
+          "translation": "Sangat langka menemukan pembicara yang fasih seperti itu saat ini.",
+          "corrects": [
+            "It's rare to find such an eloquent speaker today.",
+            "It is rare to find such an eloquent speaker today."
+          ]
+        },
+        {
+          "id": 23,
+          "text": "They were moved by his eloquent defense of the policy.",
+          "sound": null,
+          "translation": "Mereka tersentuh oleh pembelaannya yang fasih terhadap kebijakan tersebut.",
+          "corrects": [
+            "They were moved by his eloquent defense of the policy."
+          ]
+        },
+        {
+          "id": 24,
+          "text": "He's eloquent, but his actions don't match his words.",
+          "sound": null,
+          "translation": "Dia fasih berbicara, tetapi tindakannya tidak sesuai dengan kata-katanya.",
+          "corrects": [
+            "He's eloquent, but his actions don't match his words.",
+            "He is eloquent, but his actions do not match his words.",
+            "He's eloquent, but his actions don't match his words."
+          ]
+        },
+        {
+          "id": 25,
+          "text": "We can't deny that her writing is incredibly eloquent.",
+          "sound": null,
+          "translation": "Kita tidak bisa menyangkal bahwa tulisannya sangat fasih dan puitis.",
+          "corrects": [
+            "We can't deny that her writing is incredibly eloquent.",
+            "We cannot deny that her writing is incredibly eloquent.",
+            "We can not deny that her writing is incredibly eloquent."
+          ]
+        },
+        {
+          "id": 26,
+          "text": "Children are often more resilient than adults think.",
+          "sound": null,
+          "translation": "Anak-anak sering kali lebih tangguh daripada yang dipikirkan orang dewasa.",
+          "corrects": [
+            "Children are often more resilient than adults think."
+          ]
+        },
+        {
+          "id": 27,
+          "text": "It's resilient, so it will bounce back from this failure.",
+          "sound": null,
+          "translation": "Itu tangguh, jadi itu akan pulih dari kegagalan ini.",
+          "corrects": [
+            "It's resilient, so it will bounce back from this failure.",
+            "It is resilient, so it will bounce back from this failure."
+          ]
+        },
+        {
+          "id": 28,
+          "text": "They didn't know how resilient the community truly was.",
+          "sound": null,
+          "translation": "Mereka tidak tahu seberapa tangguh komunitas itu sebenarnya.",
+          "corrects": [
+            "They didn't know how resilient the community truly was.",
+            "They did not know how resilient the community truly was."
+          ]
+        },
+        {
+          "id": 29,
+          "text": "We can't underestimate the resilient nature of the human spirit.",
+          "sound": null,
+          "translation": "Kita tidak bisa meremehkan sifat tangguh dari semangat manusia.",
+          "corrects": [
+            "We can't underestimate the resilient nature of the human spirit.",
+            "We cannot underestimate the resilient nature of the human spirit.",
+            "We can not underestimate the resilient nature of the human spirit."
+          ]
+        },
+        {
+          "id": 30,
+          "text": "She's resilient and will overcome this difficult period.",
+          "sound": null,
+          "translation": "Dia tangguh dan akan melewati masa sulit ini.",
+          "corrects": [
+            "She's resilient and will overcome this difficult period.",
+            "She is resilient and will overcome this difficult period."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Professional & Workplace Dynamics",
+      "items": [
+        {
+          "id": 31,
+          "text": "The contract's terms are too ambiguous to enforce.",
+          "sound": null,
+          "translation": "Ketentuan kontrak tersebut terlalu ambigu untuk ditegakkan.",
+          "corrects": [
+            "The contract's terms are too ambiguous to enforce."
+          ]
+        },
+        {
+          "id": 32,
+          "text": "It's ambiguous, so we need legal clarification.",
+          "sound": null,
+          "translation": "Itu ambigu, jadi kita membutuhkan klarifikasi hukum.",
+          "corrects": [
+            "It's ambiguous, so we need legal clarification.",
+            "It is ambiguous, so we need legal clarification."
+          ]
+        },
+        {
+          "id": 33,
+          "text": "They didn't realize the instructions were ambiguous.",
+          "sound": null,
+          "translation": "Mereka tidak menyadari bahwa instruksinya ambigu.",
+          "corrects": [
+            "They didn't realize the instructions were ambiguous.",
+            "They did not realize the instructions were ambiguous."
+          ]
+        },
+        {
+          "id": 34,
+          "text": "We can't proceed with such an ambiguous strategy.",
+          "sound": null,
+          "translation": "Kita tidak bisa melanjutkan dengan strategi yang begitu ambigu.",
+          "corrects": [
+            "We can't proceed with such an ambiguous strategy.",
+            "We cannot proceed with such an ambiguous strategy.",
+            "We can not proceed with such an ambiguous strategy."
+          ]
+        },
+        {
+          "id": 35,
+          "text": "His response was deliberately ambiguous to avoid commitment.",
+          "sound": null,
+          "translation": "Responsnya sengaja dibuat ambigu untuk menghindari komitmen.",
+          "corrects": [
+            "His response was deliberately ambiguous to avoid commitment."
+          ]
+        },
+        {
+          "id": 36,
+          "text": "The professor's insights had a profound impact on me.",
+          "sound": null,
+          "translation": "Wawasan profesor tersebut memiliki dampak yang mendalam pada saya.",
+          "corrects": [
+            "The professor's insights had a profound impact on me."
+          ]
+        },
+        {
+          "id": 37,
+          "text": "It's a profound realization that changes everything.",
+          "sound": null,
+          "translation": "Itu adalah realisasi mendalam yang mengubah segalanya.",
+          "corrects": [
+            "It's a profound realization that changes everything.",
+            "It is a profound realization that changes everything."
+          ]
+        },
+        {
+          "id": 38,
+          "text": "They didn't grasp the profound implications of the data.",
+          "sound": null,
+          "translation": "Mereka tidak memahami implikasi mendalam dari data tersebut.",
+          "corrects": [
+            "They didn't grasp the profound implications of the data.",
+            "They did not grasp the profound implications of the data."
+          ]
+        },
+        {
+          "id": 39,
+          "text": "We can't ignore the profound shift in market trends.",
+          "sound": null,
+          "translation": "Kita tidak bisa mengabaikan pergeseran mendalam dalam tren pasar.",
+          "corrects": [
+            "We can't ignore the profound shift in market trends.",
+            "We cannot ignore the profound shift in market trends.",
+            "We can not ignore the profound shift in market trends."
+          ]
+        },
+        {
+          "id": 40,
+          "text": "She has a profound understanding of human psychology.",
+          "sound": null,
+          "translation": "Dia memiliki pemahaman yang mendalam tentang psikologi manusia.",
+          "corrects": [
+            "She has a profound understanding of human psychology."
+          ]
+        },
+        {
+          "id": 41,
+          "text": "I appreciate your candid feedback on my presentation.",
+          "sound": null,
+          "translation": "Saya menghargai umpan balik Anda yang terus terang tentang presentasi saya.",
+          "corrects": [
+            "I appreciate your candid feedback on my presentation."
+          ]
+        },
+        {
+          "id": 42,
+          "text": "It's candid of you to admit your mistake so openly.",
+          "sound": null,
+          "translation": "Sungguh terus terang dari Anda untuk mengakui kesalahan Anda secara terbuka.",
+          "corrects": [
+            "It's candid of you to admit your mistake so openly.",
+            "It is candid of you to admit your mistake so openly."
+          ]
+        },
+        {
+          "id": 43,
+          "text": "They didn't expect such a candid response from the CEO.",
+          "sound": null,
+          "translation": "Mereka tidak mengharapkan respons yang begitu jujur dari CEO.",
+          "corrects": [
+            "They didn't expect such a candid response from the CEO.",
+            "They did not expect such a candid response from the CEO."
+          ]
+        },
+        {
+          "id": 44,
+          "text": "We can't be candid in this meeting because of the clients.",
+          "sound": null,
+          "translation": "Kita tidak bisa terus terang dalam rapat ini karena ada klien.",
+          "corrects": [
+            "We can't be candid in this meeting because of the clients.",
+            "We cannot be candid in this meeting because of the clients.",
+            "We can not be candid in this meeting because of the clients."
+          ]
+        },
+        {
+          "id": 45,
+          "text": "Let's have a candid discussion about the budget cuts.",
+          "sound": null,
+          "translation": "Mari kita lakukan diskusi yang terus terang tentang pemotongan anggaran.",
+          "corrects": [
+            "Let's have a candid discussion about the budget cuts.",
+            "Let us have a candid discussion about the budget cuts."
+          ]
+        },
+        {
+          "id": 46,
+          "text": "She's a tenacious negotiator who never gives up.",
+          "sound": null,
+          "translation": "Dia adalah negosiator yang gigih dan tidak pernah menyerah.",
+          "corrects": [
+            "She's a tenacious negotiator who never gives up.",
+            "She is a tenacious negotiator who never gives up."
+          ]
+        },
+        {
+          "id": 47,
+          "text": "It's tenacious of him to keep pushing for the deal.",
+          "sound": null,
+          "translation": "Sungguh gigih dari dirinya untuk terus mendorong kesepakatan tersebut.",
+          "corrects": [
+            "It's tenacious of him to keep pushing for the deal.",
+            "It is tenacious of him to keep pushing for the deal."
+          ]
+        },
+        {
+          "id": 48,
+          "text": "They didn't know how tenacious the rival company was.",
+          "sound": null,
+          "translation": "Mereka tidak tahu seberapa gigih perusahaan pesaing tersebut.",
+          "corrects": [
+            "They didn't know how tenacious the rival company was.",
+            "They did not know how tenacious the rival company was."
+          ]
+        },
+        {
+          "id": 49,
+          "text": "We can't win without a tenacious work ethic.",
+          "sound": null,
+          "translation": "Kita tidak bisa menang tanpa etos kerja yang gigih.",
+          "corrects": [
+            "We can't win without a tenacious work ethic.",
+            "We cannot win without a tenacious work ethic.",
+            "We can not win without a tenacious work ethic."
+          ]
+        },
+        {
+          "id": 50,
+          "text": "His tenacious spirit helped him recover from the illness.",
+          "sound": null,
+          "translation": "Semangatnya yang gigih membantunya pulih dari penyakit tersebut.",
+          "corrects": [
+            "His tenacious spirit helped him recover from the illness."
+          ]
+        },
+        {
+          "id": 51,
+          "text": "The building's aesthetic appeal attracts many tourists.",
+          "sound": null,
+          "translation": "Daya tarik estetika bangunan tersebut menarik banyak wisatawan.",
+          "corrects": [
+            "The building's aesthetic appeal attracts many tourists."
+          ]
+        },
+        {
+          "id": 52,
+          "text": "It's an aesthetic choice, not a practical one.",
+          "sound": null,
+          "translation": "Itu adalah pilihan estetika, bukan pilihan yang praktis.",
+          "corrects": [
+            "It's an aesthetic choice, not a practical one.",
+            "It is an aesthetic choice, not a practical one."
+          ]
+        },
+        {
+          "id": 53,
+          "text": "They didn't consider the aesthetic impact of the new logo.",
+          "sound": null,
+          "translation": "Mereka tidak mempertimbangkan dampak estetika dari logo baru tersebut.",
+          "corrects": [
+            "They didn't consider the aesthetic impact of the new logo.",
+            "They did not consider the aesthetic impact of the new logo."
+          ]
+        },
+        {
+          "id": 54,
+          "text": "We can't sacrifice function for mere aesthetic reasons.",
+          "sound": null,
+          "translation": "Kita tidak bisa mengorbankan fungsi hanya demi alasan estetika.",
+          "corrects": [
+            "We can't sacrifice function for mere aesthetic reasons.",
+            "We cannot sacrifice function for mere aesthetic reasons.",
+            "We can not sacrifice function for mere aesthetic reasons."
+          ]
+        },
+        {
+          "id": 55,
+          "text": "This new software will alleviate the workload significantly.",
+          "sound": null,
+          "translation": "Perangkat lunak baru ini akan meringankan beban kerja secara signifikan.",
+          "corrects": [
+            "This new software will alleviate the workload significantly."
+          ]
+        },
+        {
+          "id": 56,
+          "text": "It's designed to alleviate pain in chronic patients.",
+          "sound": null,
+          "translation": "Itu dirancang untuk meringankan rasa sakit pada pasien kronis.",
+          "corrects": [
+            "It's designed to alleviate pain in chronic patients.",
+            "It is designed to alleviate pain in chronic patients."
+          ]
+        },
+        {
+          "id": 57,
+          "text": "They didn't know how to alleviate the tension in the room.",
+          "sound": null,
+          "translation": "Mereka tidak tahu bagaimana cara meringankan ketegangan di ruangan itu.",
+          "corrects": [
+            "They didn't know how to alleviate the tension in the room.",
+            "They did not know how to alleviate the tension in the room."
+          ]
+        },
+        {
+          "id": 58,
+          "text": "We can't alleviate the problem without more funding.",
+          "sound": null,
+          "translation": "Kita tidak bisa meringankan masalah tersebut tanpa pendanaan lebih.",
+          "corrects": [
+            "We can't alleviate the problem without more funding.",
+            "We cannot alleviate the problem without more funding.",
+            "We can not alleviate the problem without more funding."
+          ]
+        },
+        {
+          "id": 59,
+          "text": "The benevolent donor gave millions to the charity.",
+          "sound": null,
+          "translation": "Donatur yang dermawan tersebut memberikan jutaan kepada amal.",
+          "corrects": [
+            "The benevolent donor gave millions to the charity."
+          ]
+        },
+        {
+          "id": 60,
+          "text": "It's a benevolent gesture that everyone appreciates.",
+          "sound": null,
+          "translation": "Itu adalah gerakan yang baik hati yang dihargai semua orang.",
+          "corrects": [
+            "It's a benevolent gesture that everyone appreciates.",
+            "It is a benevolent gesture that everyone appreciates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Social & Cultural Observations",
+      "items": [
+        {
+          "id": 61,
+          "text": "They didn't expect such a benevolent act from a stranger.",
+          "sound": null,
+          "translation": "Mereka tidak mengharapkan tindakan yang begitu baik hati dari orang asing.",
+          "corrects": [
+            "They didn't expect such a benevolent act from a stranger.",
+            "They did not expect such a benevolent act from a stranger."
+          ]
+        },
+        {
+          "id": 62,
+          "text": "We can't thank the benevolent foundation enough.",
+          "sound": null,
+          "translation": "Kita tidak bisa cukup berterima kasih kepada yayasan yang dermawan tersebut.",
+          "corrects": [
+            "We can't thank the benevolent foundation enough.",
+            "We cannot thank the benevolent foundation enough.",
+            "We can not thank the benevolent foundation enough."
+          ]
+        },
+        {
+          "id": 63,
+          "text": "The cacophony of the city streets was overwhelming.",
+          "sound": null,
+          "translation": "Kebisingan jalanan kota itu sangat memusingkan.",
+          "corrects": [
+            "The cacophony of the city streets was overwhelming."
+          ]
+        },
+        {
+          "id": 64,
+          "text": "It's a cacophony of sounds that I can't stand.",
+          "sound": null,
+          "translation": "Itu adalah kebisingan suara yang tidak bisa saya tahan.",
+          "corrects": [
+            "It's a cacophony of sounds that I can't stand.",
+            "It is a cacophony of sounds that I cannot stand.",
+            "It is a cacophony of sounds that I can not stand."
+          ]
+        },
+        {
+          "id": 65,
+          "text": "They didn't hear the warning over the cacophony.",
+          "sound": null,
+          "translation": "Mereka tidak mendengar peringatan itu di tengah kebisingan.",
+          "corrects": [
+            "They didn't hear the warning over the cacophony.",
+            "They did not hear the warning over the cacophony."
+          ]
+        },
+        {
+          "id": 66,
+          "text": "We can't concentrate with this constant cacophony.",
+          "sound": null,
+          "translation": "Kita tidak bisa berkonsentrasi dengan kebisingan yang terus-menerus ini.",
+          "corrects": [
+            "We can't concentrate with this constant cacophony.",
+            "We cannot concentrate with this constant cacophony.",
+            "We can not concentrate with this constant cacophony."
+          ]
+        },
+        {
+          "id": 67,
+          "text": "She's a diligent student who always completes her homework.",
+          "sound": null,
+          "translation": "Dia adalah siswa yang rajin yang selalu menyelesaikan pekerjaan rumahnya.",
+          "corrects": [
+            "She's a diligent student who always completes her homework.",
+            "She is a diligent student who always completes her homework."
+          ]
+        },
+        {
+          "id": 68,
+          "text": "It's diligent of you to check every single fact.",
+          "sound": null,
+          "translation": "Sungguh tekun dari Anda untuk memeriksa setiap fakta.",
+          "corrects": [
+            "It's diligent of you to check every single fact.",
+            "It is diligent of you to check every single fact."
+          ]
+        },
+        {
+          "id": 69,
+          "text": "They didn't realize how diligent the research team was.",
+          "sound": null,
+          "translation": "Mereka tidak menyadari betapa tekunnya tim peneliti tersebut.",
+          "corrects": [
+            "They didn't realize how diligent the research team was.",
+            "They did not realize how diligent the research team was."
+          ]
+        },
+        {
+          "id": 70,
+          "text": "We can't afford to be anything less than diligent.",
+          "sound": null,
+          "translation": "Kita tidak bisa bersikap kurang dari tekun.",
+          "corrects": [
+            "We can't afford to be anything less than diligent.",
+            "We cannot afford to be anything less than diligent.",
+            "We can not afford to be anything less than diligent."
+          ]
+        },
+        {
+          "id": 71,
+          "text": "The origins of the ancient artifact remain an enigma.",
+          "sound": null,
+          "translation": "Asal-usul artefak kuno tersebut tetap menjadi sebuah misteri.",
+          "corrects": [
+            "The origins of the ancient artifact remain an enigma."
+          ]
+        },
+        {
+          "id": 72,
+          "text": "It's an enigma that scientists are still trying to solve.",
+          "sound": null,
+          "translation": "Itu adalah teka-teki yang masih coba dipecahkan oleh para ilmuwan.",
+          "corrects": [
+            "It's an enigma that scientists are still trying to solve.",
+            "It is an enigma that scientists are still trying to solve."
+          ]
+        },
+        {
+          "id": 73,
+          "text": "They didn't understand why he was such an enigma.",
+          "sound": null,
+          "translation": "Mereka tidak mengerti mengapa dia begitu misterius.",
+          "corrects": [
+            "They didn't understand why he was such an enigma.",
+            "They did not understand why he was such an enigma."
+          ]
+        },
+        {
+          "id": 74,
+          "text": "We can't figure out the enigma of his sudden disappearance.",
+          "sound": null,
+          "translation": "Kita tidak bisa memecahkan misteri dari menghilangnya dia secara tiba-tiba.",
+          "corrects": [
+            "We can't figure out the enigma of his sudden disappearance.",
+            "We cannot figure out the enigma of his sudden disappearance.",
+            "We can not figure out the enigma of his sudden disappearance."
+          ]
+        },
+        {
+          "id": 75,
+          "text": "The judge dismissed the frivolous lawsuit immediately.",
+          "sound": null,
+          "translation": "Hakim tersebut langsung menolak gugatan yang tidak serius itu.",
+          "corrects": [
+            "The judge dismissed the frivolous lawsuit immediately."
+          ]
+        },
+        {
+          "id": 76,
+          "text": "It's frivolous to spend money on such unnecessary things.",
+          "sound": null,
+          "translation": "Sungguh tidak serius jika menghabiskan uang untuk hal-hal yang tidak perlu.",
+          "corrects": [
+            "It's frivolous to spend money on such unnecessary things.",
+            "It is frivolous to spend money on such unnecessary things."
+          ]
+        },
+        {
+          "id": 77,
+          "text": "They didn't realize their complaints were frivolous.",
+          "sound": null,
+          "translation": "Mereka tidak menyadari bahwa keluhan mereka sepele.",
+          "corrects": [
+            "They didn't realize their complaints were frivolous.",
+            "They did not realize their complaints were frivolous."
+          ]
+        },
+        {
+          "id": 78,
+          "text": "We can't waste time on frivolous arguments.",
+          "sound": null,
+          "translation": "Kita tidak bisa membuang waktu untuk perdebatan yang tidak penting.",
+          "corrects": [
+            "We can't waste time on frivolous arguments.",
+            "We cannot waste time on frivolous arguments.",
+            "We can not waste time on frivolous arguments."
+          ]
+        },
+        {
+          "id": 79,
+          "text": "She's gregarious and loves attending social events.",
+          "sound": null,
+          "translation": "Dia suka bergaul dan senang menghadiri acara sosial.",
+          "corrects": [
+            "She's gregarious and loves attending social events.",
+            "She is gregarious and loves attending social events."
+          ]
+        },
+        {
+          "id": 80,
+          "text": "It's gregarious of him to invite everyone to the party.",
+          "sound": null,
+          "translation": "Sungguh suka bergaul dari dirinya dengan mengundang semua orang ke pesta.",
+          "corrects": [
+            "It's gregarious of him to invite everyone to the party.",
+            "It is gregarious of him to invite everyone to the party."
+          ]
+        },
+        {
+          "id": 81,
+          "text": "They didn't know he was so gregarious outside of work.",
+          "sound": null,
+          "translation": "Mereka tidak tahu bahwa dia sangat suka bergaul di luar pekerjaan.",
+          "corrects": [
+            "They didn't know he was so gregarious outside of work.",
+            "They did not know he was so gregarious outside of work."
+          ]
+        },
+        {
+          "id": 82,
+          "text": "We can't force a gregarious personality on an introvert.",
+          "sound": null,
+          "translation": "Kita tidak bisa memaksakan kepribadian yang suka bergaul pada seorang introvert.",
+          "corrects": [
+            "We can't force a gregarious personality on an introvert.",
+            "We cannot force a gregarious personality on an introvert.",
+            "We can not force a gregarious personality on an introvert."
+          ]
+        },
+        {
+          "id": 83,
+          "text": "Let's discuss a hypothetical scenario for the training.",
+          "sound": null,
+          "translation": "Mari kita diskusikan skenario hipotetis untuk pelatihan tersebut.",
+          "corrects": [
+            "Let's discuss a hypothetical scenario for the training.",
+            "Let us discuss a hypothetical scenario for the training."
+          ]
+        },
+        {
+          "id": 84,
+          "text": "It's purely hypothetical, so don't take it too seriously.",
+          "sound": null,
+          "translation": "Itu murni hipotetis, jadi jangan terlalu menanggapinya dengan serius.",
+          "corrects": [
+            "It's purely hypothetical, so don't take it too seriously.",
+            "It is purely hypothetical, so do not take it too seriously."
+          ]
+        },
+        {
+          "id": 85,
+          "text": "They didn't realize the question was hypothetical.",
+          "sound": null,
+          "translation": "Mereka tidak menyadari bahwa pertanyaan itu berdasarkan asumsi.",
+          "corrects": [
+            "They didn't realize the question was hypothetical.",
+            "They did not realize the question was hypothetical."
+          ]
+        },
+        {
+          "id": 86,
+          "text": "We can't base our strategy on hypothetical outcomes.",
+          "sound": null,
+          "translation": "Kita tidak bisa mendasarkan strategi kita pada hasil yang hipotetis.",
+          "corrects": [
+            "We can't base our strategy on hypothetical outcomes.",
+            "We cannot base our strategy on hypothetical outcomes.",
+            "We can not base our strategy on hypothetical outcomes."
+          ]
+        },
+        {
+          "id": 87,
+          "text": "This café is the quintessential Parisian experience.",
+          "sound": null,
+          "translation": "Kafe ini adalah pengalaman Paris yang paling khas.",
+          "corrects": [
+            "This café is the quintessential Parisian experience."
+          ]
+        },
+        {
+          "id": 88,
+          "text": "It's the quintessential example of modern architecture.",
+          "sound": null,
+          "translation": "Itu adalah contoh paling sempurna dari arsitektur modern.",
+          "corrects": [
+            "It's the quintessential example of modern architecture.",
+            "It is the quintessential example of modern architecture."
+          ]
+        },
+        {
+          "id": 89,
+          "text": "They didn't expect such a quintessential British comedy.",
+          "sound": null,
+          "translation": "Mereka tidak mengharapkan komedi Inggris yang begitu khas.",
+          "corrects": [
+            "They didn't expect such a quintessential British comedy.",
+            "They did not expect such a quintessential British comedy."
+          ]
+        },
+        {
+          "id": 90,
+          "text": "We can't miss the quintessential dish when visiting this region.",
+          "sound": null,
+          "translation": "Kita tidak boleh melewatkan hidangan yang paling khas saat mengunjungi wilayah ini.",
+          "corrects": [
+            "We can't miss the quintessential dish when visiting this region.",
+            "We cannot miss the quintessential dish when visiting this region.",
+            "We can not miss the quintessential dish when visiting this region."
+          ]
+        }
+      ]
+    }
+  ]
+}
