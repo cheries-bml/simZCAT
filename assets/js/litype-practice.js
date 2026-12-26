@@ -143,7 +143,7 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     state = "revealed";
     results[index].revealed = true;
     // input.readOnly = true;
-    input.readOnly = input.readOnly ? false : true;
+    // input.readOnly = input.readOnly ? false : true;
     showEnd("reveal");
     paintBar();
   }
