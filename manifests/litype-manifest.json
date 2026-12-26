@@ -5,6 +5,7 @@
     "litype/intermediate/at_the_airport.json",
     "litype/intermediate/wise_words.json",
     "litype/intermediate/adv_vocab.json",
+    "litype/intermediate/gov_sarcasm.json",
     "litype/intermediate/daily_expression.json"
   ]
 }

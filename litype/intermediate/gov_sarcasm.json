@@ -1,0 +1,1101 @@
+{
+  "meta": {
+    "topic": "Sarcasm and Protest on Current Issues",
+    "description": "Sarcastic and protest sentences regarding current government policies, officials, representatives, oligarchs, police, and military.",
+    "info": "Some sentences accept more than one spelling or contraction, for example can not and cannot, or it's and it is.",
+    "author": "Sample",
+    "verified": true,
+    "soundpath": "./qsound/dictation/sarcasm_protest/",
+    "config": {
+      "active": true
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Government Policies & Administration",
+      "items": [
+        {
+          "id": 1,
+          "text": "Oh, what a brilliant idea to raise fuel prices right before the holidays.",
+          "sound": null,
+          "translation": "Oh, ide yang sangat brilian menaikkan harga BBM tepat sebelum hari libur.",
+          "corrects": ["Oh, what a brilliant idea to raise fuel prices right before the holidays."]
+        },
+        {
+          "id": 2,
+          "text": "I guess the free meal program is only free for the chosen contractors.",
+          "sound": null,
+          "translation": "Kurasa program makan gratis hanya gratis bagi kontraktor yang dipilih.",
+          "corrects": ["I guess the free meal program is only free for the chosen contractors."]
+        },
+        {
+          "id": 3,
+          "text": "It's truly comforting to know our leaders understand the struggles of the poor.",
+          "sound": null,
+          "translation": "Sungguh menenangkan mengetahui para pemimpin kita memahami perjuangan rakyat miskin.",
+          "corrects": ["It's truly comforting to know our leaders understand the struggles of the poor.", "It is truly comforting to know our leaders understand the struggles of the poor."]
+        },
+        {
+          "id": 4,
+          "text": "Thank you for the new tax regulation, my wallet was getting too heavy anyway.",
+          "sound": null,
+          "translation": "Terima kasih untuk regulasi pajak baru, dompetku memang sudah terlalu berat.",
+          "corrects": ["Thank you for the new tax regulation, my wallet was getting too heavy anyway."]
+        },
+        {
+          "id": 5,
+          "text": "I'm sure importing rice was the only way to save our local farmers.",
+          "sound": null,
+          "translation": "Saya yakin mengimpor beras adalah satu-satunya cara untuk menyelamatkan petani lokal kita.",
+          "corrects": ["I'm sure importing rice was the only way to save our local farmers.", "I am sure importing rice was the only way to save our local farmers."]
+        },
+        {
+          "id": 6,
+          "text": "The government's digital transformation is going great, if you enjoy broken websites.",
+          "sound": null,
+          "translation": "Transformasi digital pemerintah berjalan lancar, jika Anda suka situs web yang rusak.",
+          "corrects": ["The government's digital transformation is going great, if you enjoy broken websites."]
+        },
+        {
+          "id": 7,
+          "text": "It's amazing how they always find the budget for toll roads but not for schools.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka selalu menemukan anggaran untuk jalan tol tetapi bukan untuk sekolah.",
+          "corrects": ["It's amazing how they always find the budget for toll roads but not for schools.", "It is amazing how they always find the budget for toll roads but not for schools."]
+        },
+        {
+          "id": 8,
+          "text": "I appreciate the transparent communication, it's so easy to understand their double speak.",
+          "sound": null,
+          "translation": "Saya menghargai komunikasi yang transparan, sangat mudah memahami kata-kata ganda mereka.",
+          "corrects": ["I appreciate the transparent communication, it's so easy to understand their double speak.", "I appreciate the transparent communication, it is so easy to understand their double speak."]
+        },
+        {
+          "id": 9,
+          "text": "They've really outdone themselves with this new job-killing regulation.",
+          "sound": null,
+          "translation": "Mereka benar-benar melampaui diri mereka sendiri dengan regulasi pembunuh lapangan kerja baru ini.",
+          "corrects": ["They've really outdone themselves with this new job-killing regulation.", "They have really outdone themselves with this new job-killing regulation."]
+        },
+        {
+          "id": 10,
+          "text": "It's a stroke of genius to cut the education budget to fund a new capital city.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius untuk memotong anggaran pendidikan demi mendanai ibu kota baru.",
+          "corrects": ["It's a stroke of genius to cut the education budget to fund a new capital city.", "It is a stroke of genius to cut the education budget to fund a new capital city."]
+        },
+        {
+          "id": 11,
+          "text": "I'm just thrilled that my subsidy was removed to target the right people.",
+          "sound": null,
+          "translation": "Saya sangat senang subsidi saya dicabut untuk menargetkan orang yang tepat.",
+          "corrects": ["I'm just thrilled that my subsidy was removed to target the right people.", "I am just thrilled that my subsidy was removed to target the right people."]
+        },
+        {
+          "id": 12,
+          "text": "The economic growth is definitely trickling down to the bottom of the pyramid.",
+          "sound": null,
+          "translation": "Pertumbuhan ekonomi pasti menetes ke bawah piramida.",
+          "corrects": ["The economic growth is definitely trickling down to the bottom of the pyramid."]
+        },
+        {
+          "id": 13,
+          "text": "It's so reassuring when officials say they are monitoring the situation and doing nothing.",
+          "sound": null,
+          "translation": "Sangat menenangkan ketika pejabat mengatakan mereka memantau situasi dan tidak melakukan apa-apa.",
+          "corrects": ["It's so reassuring when officials say they are monitoring the situation and doing nothing.", "It is so reassuring when officials say they are monitoring the situation and doing nothing."]
+        },
+        {
+          "id": 14,
+          "text": "I love how they blame the global economy for every single local policy failure.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka menyalahkan ekonomi global untuk setiap kegagalan kebijakan lokal.",
+          "corrects": ["I love how they blame the global economy for every single local policy failure."]
+        },
+        {
+          "id": 15,
+          "text": "The new labor law is definitely a win-win situation, mostly for the employers.",
+          "sound": null,
+          "translation": "Undang-undang ketenagakerjaan baru ini pasti situasi menang-menang, sebagian besar untuk pengusaha.",
+          "corrects": ["The new labor law is definitely a win-win situation, mostly for the employers."]
+        },
+        {
+          "id": 16,
+          "text": "It's wonderful how they handle the food crisis by just denying it exists.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka menangani krisis pangan hanya dengan menyangkal keberadaannya.",
+          "corrects": ["It's wonderful how they handle the food crisis by just denying it exists.", "It is wonderful how they handle the food crisis by just denying it exists."]
+        },
+        {
+          "id": 17,
+          "text": "I'm deeply moved by their sudden concern for the environment after signing mining permits.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh kepedulian tiba-tiba mereka terhadap lingkungan setelah menandatangani izin tambang.",
+          "corrects": ["I'm deeply moved by their sudden concern for the environment after signing mining permits.", "I am deeply moved by their sudden concern for the environment after signing mining permits."]
+        },
+        {
+          "id": 18,
+          "text": "The infrastructure development is world-class, especially the roads that flood every rainy season.",
+          "sound": null,
+          "translation": "Pembangunan infrastrukturnya berkelas dunia, terutama jalan-jalan yang banjir setiap musim hujan.",
+          "corrects": ["The infrastructure development is world-class, especially the roads that flood every rainy season."]
+        },
+        {
+          "id": 19,
+          "text": "It's a brilliant strategy to solve the traffic by just building more elevated toll roads.",
+          "sound": null,
+          "translation": "Itu adalah strategi brilian untuk mengatasi kemacetan hanya dengan membangun lebih banyak jalan tol layang.",
+          "corrects": ["It's a brilliant strategy to solve the traffic by just building more elevated toll roads.", "It is a brilliant strategy to solve the traffic by just building more elevated toll roads."]
+        },
+        {
+          "id": 20,
+          "text": "I'm so proud of our diplomatic stance, it's perfectly consistent with our national interests.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan sikap diplomasi kita, sangat konsisten dengan kepentingan nasional.",
+          "corrects": ["I'm so proud of our diplomatic stance, it's perfectly consistent with our national interests.", "I am so proud of our diplomatic stance, it is perfectly consistent with our national interests."]
+        },
+        {
+          "id": 21,
+          "text": "The social safety net is working flawlessly, assuming you don't actually fall into poverty.",
+          "sound": null,
+          "translation": "Jaring pengaman sosial bekerja dengan sempurna, dengan asumsi Anda tidak benar-benar jatuh miskin.",
+          "corrects": ["The social safety net is working flawlessly, assuming you don't actually fall into poverty.", "The social safety net is working flawlessly, assuming you do not actually fall into poverty."]
+        },
+        {
+          "id": 22,
+          "text": "It's truly inspiring how they prioritize foreign debt repayment over public healthcare.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana mereka memprioritaskan pembayaran utang luar negeri atas kesehatan masyarakat.",
+          "corrects": ["It's truly inspiring how they prioritize foreign debt repayment over public healthcare.", "It is truly inspiring how they prioritize foreign debt repayment over public healthcare."]
+        },
+        {
+          "id": 23,
+          "text": "I appreciate the swift response to the natural disaster, it only took them three weeks.",
+          "sound": null,
+          "translation": "Saya menghargai respons cepat terhadap bencana alam, hanya butuh tiga minggu bagi mereka.",
+          "corrects": ["I appreciate the swift response to the natural disaster, it only took them three weeks."]
+        },
+        {
+          "id": 24,
+          "text": "The anti-corruption campaign is going exceptionally well, if you only look at the statistics.",
+          "sound": null,
+          "translation": "Kampanye anti-korupsi berjalan sangat baik, jika Anda hanya melihat statistiknya.",
+          "corrects": ["The anti-corruption campaign is going exceptionally well, if you only look at the statistics."]
+        },
+        {
+          "id": 25,
+          "text": "It's a marvel of modern governance to announce a policy and then immediately revise it.",
+          "sound": null,
+          "translation": "Itu adalah keajaiban tata kelola modern untuk mengumumkan kebijakan dan segera merevisinya.",
+          "corrects": ["It's a marvel of modern governance to announce a policy and then immediately revise it.", "It is a marvel of modern governance to announce a policy and then immediately revise it."]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The House of Representatives (DPR)",
+      "items": [
+        {
+          "id": 26,
+          "text": "It's truly inspiring how they sleep so peacefully during critical plenary sessions.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana mereka tidur dengan sangat nyenyak selama sidang paripurna kritis.",
+          "corrects": ["It's truly inspiring how they sleep so peacefully during critical plenary sessions.", "It is truly inspiring how they sleep so peacefully during critical plenary sessions."]
+        },
+        {
+          "id": 27,
+          "text": "Thank goodness they revised the election law just in time for their own benefit.",
+          "sound": null,
+          "translation": "Syukurlah mereka merevisi undang-undang pemilihan tepat waktu untuk keuntungan mereka sendiri.",
+          "corrects": ["Thank goodness they revised the election law just in time for their own benefit."]
+        },
+        {
+          "id": 28,
+          "text": "I'm so grateful for their hard work in approving the budget for their luxury facilities.",
+          "sound": null,
+          "translation": "Saya sangat bersyukur atas kerja keras mereka menyetujui anggaran untuk fasilitas mewah mereka.",
+          "corrects": ["I'm so grateful for their hard work in approving the budget for their luxury facilities.", "I am so grateful for their hard work in approving the budget for their luxury facilities."]
+        },
+        {
+          "id": 29,
+          "text": "It's amazing how quickly they can pass a controversial law when no one is watching.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan seberapa cepat mereka bisa mengesahkan undang-undang kontroversial saat tidak ada yang menonton.",
+          "corrects": ["It's amazing how quickly they can pass a controversial law when no one is watching.", "It is amazing how quickly they can pass a controversial law when no one is watching."]
+        },
+        {
+          "id": 30,
+          "text": "The DPR's oversight function is working perfectly, especially when they oversee nothing at all.",
+          "sound": null,
+          "translation": "Fungsi pengawasan DPR bekerja dengan sempurna, terutama saat mereka tidak mengawasi apa pun.",
+          "corrects": ["The DPR's oversight function is working perfectly, especially when they oversee nothing at all."]
+        },
+        {
+          "id": 31,
+          "text": "I love attending their hearings, it's a great place to catch up on my sleep.",
+          "sound": null,
+          "translation": "Saya suka menghadiri dengar pendapat mereka, itu tempat yang bagus untuk mengejar tidur saya.",
+          "corrects": ["I love attending their hearings, it's a great place to catch up on my sleep.", "I love attending their hearings, it is a great place to catch up on my sleep."]
+        },
+        {
+          "id": 32,
+          "text": "It's a brilliant use of state budget to send them on endless comparative studies abroad.",
+          "sound": null,
+          "translation": "Itu adalah penggunaan anggaran negara yang brilian untuk mengirim mereka dalam studi banding tanpa akhir di luar negeri.",
+          "corrects": ["It's a brilliant use of state budget to send them on endless comparative studies abroad.", "It is a brilliant use of state budget to send them on endless comparative studies abroad."]
+        },
+        {
+          "id": 33,
+          "text": "They've really mastered the art of ignoring their constituents' aspirations.",
+          "sound": null,
+          "translation": "Mereka benar-benar menguasai seni mengabaikan aspirasi konstituen mereka.",
+          "corrects": ["They've really mastered the art of ignoring their constituents' aspirations.", "They have really mastered the art of ignoring their constituents' aspirations."]
+        },
+        {
+          "id": 34,
+          "text": "I'm deeply touched by their unanimous decision to grant themselves extra allowances.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh keputusan bulat mereka untuk memberikan tunjangan ekstra bagi diri mereka sendiri.",
+          "corrects": ["I'm deeply touched by their unanimous decision to grant themselves extra allowances.", "I am deeply touched by their unanimous decision to grant themselves extra allowances."]
+        },
+        {
+          "id": 35,
+          "text": "The ethical council is doing a fantastic job, assuming the goal is to protect their friends.",
+          "sound": null,
+          "translation": "Dewan etik melakukan pekerjaan yang fantastis, dengan asumsi tujuannya adalah melindungi teman-teman mereka.",
+          "corrects": ["The ethical council is doing a fantastic job, assuming the goal is to protect their friends."]
+        },
+        {
+          "id": 36,
+          "text": "It's wonderful how they debate for months just to pass a law that benefits a few oligarchs.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka berdebat berbulan-bulan hanya untuk mengesahkan UU yang menguntungkan segelintir oligarki.",
+          "corrects": ["It's wonderful how they debate for months just to pass a law that benefits a few oligarchs.", "It is wonderful how they debate for months just to pass a law that benefits a few oligarchs."]
+        },
+        {
+          "id": 37,
+          "text": "I appreciate their transparency in hiding the actual voting records from the public.",
+          "sound": null,
+          "translation": "Saya menghargai transparansi mereka dalam menyembunyikan catatan voting sebenarnya dari publik.",
+          "corrects": ["I appreciate their transparency in hiding the actual voting records from the public."]
+        },
+        {
+          "id": 38,
+          "text": "It's truly a democratic miracle when the opposition suddenly agrees with the government.",
+          "sound": null,
+          "translation": "Sungguh keajaiban demokrasi ketika oposisi tiba-tiba setuju dengan pemerintah.",
+          "corrects": ["It's truly a democratic miracle when the opposition suddenly agrees with the government.", "It is truly a democratic miracle when the opposition suddenly agrees with the government."]
+        },
+        {
+          "id": 39,
+          "text": "The legislative drafting process is so meticulous, it only took them five minutes to copy-paste.",
+          "sound": null,
+          "translation": "Proses penyusunan legislatif sangat teliti, hanya butuh lima menit bagi mereka untuk copy-paste.",
+          "corrects": ["The legislative drafting process is so meticulous, it only took them five minutes to copy-paste."]
+        },
+        {
+          "id": 40,
+          "text": "I'm just thrilled that they prioritize their political party's interests over the nation's.",
+          "sound": null,
+          "translation": "Saya sangat senang mereka memprioritaskan kepentingan partai politik mereka di atas bangsa.",
+          "corrects": ["I'm just thrilled that they prioritize their political party's interests over the nation's.", "I am just thrilled that they prioritize their political party's interests over the nation's."]
+        },
+        {
+          "id": 41,
+          "text": "It's amazing how they can claim to represent the people while never visiting their districts.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa mengklaim mewakili rakyat tanpa pernah mengunjungi daerah pemilihan mereka.",
+          "corrects": ["It's amazing how they can claim to represent the people while never visiting their districts.", "It is amazing how they can claim to represent the people while never visiting their districts."]
+        },
+        {
+          "id": 42,
+          "text": "The public hearings are highly effective, especially when they only invite yes-men.",
+          "sound": null,
+          "translation": "Dengar pendapat publik sangat efektif, terutama ketika mereka hanya mengundang orang-orang yang setuju.",
+          "corrects": ["The public hearings are highly effective, especially when they only invite yes-men."]
+        },
+        {
+          "id": 43,
+          "text": "I'm so proud of their moral leadership, it's a shining example for the youth.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan kepemimpinan moral mereka, itu contoh yang bersinar bagi pemuda.",
+          "corrects": ["I'm so proud of their moral leadership, it's a shining example for the youth.", "I am so proud of their moral leadership, it is a shining example for the youth."]
+        },
+        {
+          "id": 44,
+          "text": "It's a stroke of genius to legalize their own re-election loopholes in the middle of the term.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius untuk melegalkan celah pemilihan ulang mereka sendiri di tengah masa jabatan.",
+          "corrects": ["It's a stroke of genius to legalize their own re-election loopholes in the middle of the term.", "It is a stroke of genius to legalize their own re-election loopholes in the middle of the term."]
+        },
+        {
+          "id": 45,
+          "text": "The DPR's commitment to public service is evident in their massive pension plans.",
+          "sound": null,
+          "translation": "Komitmen DPR terhadap pelayanan publik terlihat dari rencana pensiun besar mereka.",
+          "corrects": ["The DPR's commitment to public service is evident in their massive pension plans."]
+        },
+        {
+          "id": 46,
+          "text": "I love how they use the word aspiration to mean whatever their donors want.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka menggunakan kata aspirasi untuk_meanakan apa pun yang diinginkan donor mereka.",
+          "corrects": ["I love how they use the word aspiration to mean whatever their donors want."]
+        },
+        {
+          "id": 47,
+          "text": "It's truly comforting to know they are studying the problem instead of actually solving it.",
+          "sound": null,
+          "translation": "Sungguh menenangkan mengetahui mereka sedang mempelajari masalah alih-alih benar-benar menyelesaikannya.",
+          "corrects": ["It's truly comforting to know they are studying the problem instead of actually solving it.", "It is truly comforting to know they are studying the problem instead of actually solving it."]
+        },
+        {
+          "id": 48,
+          "text": "The way they handle public criticism is a masterclass in deflection and arrogance.",
+          "sound": null,
+          "translation": "Cara mereka menangani kritik publik adalah kelas master dalam pengalihan dan arogansi.",
+          "corrects": ["The way they handle public criticism is a masterclass in deflection and arrogance."]
+        },
+        {
+          "id": 49,
+          "text": "I'm deeply moved by their tears when their privileges are slightly reduced.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh air mata mereka ketika hak istimewa mereka sedikit dikurangi.",
+          "corrects": ["I'm deeply moved by their tears when their privileges are slightly reduced.", "I am deeply moved by their tears when their privileges are slightly reduced."]
+        },
+        {
+          "id": 50,
+          "text": "It's a beautiful thing when the house of representatives acts like a house of rubber stamps.",
+          "sound": null,
+          "translation": "Sungguh hal yang indah ketika dewan perwakilan bertindak seperti rumah stempel karet.",
+          "corrects": ["It's a beautiful thing when the house of representatives acts like a house of rubber stamps.", "It is a beautiful thing when the house of representatives acts like a house of rubber stamps."]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Oligarchs & Corruption",
+      "items": [
+        {
+          "id": 51,
+          "text": "It's amazing how a single mining permit can make someone a billionaire overnight.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana satu izin tambang bisa membuat seseorang menjadi miliarder dalam semalam.",
+          "corrects": ["It's amazing how a single mining permit can make someone a billionaire overnight.", "It is amazing how a single mining permit can make someone a billionaire overnight."]
+        },
+        {
+          "id": 52,
+          "text": "We should be grateful the corruptors get such light sentences and nice prison cells.",
+          "sound": null,
+          "translation": "Kita harus bersyukur para koruptor mendapat hukuman ringan dan sel penjara yang bagus.",
+          "corrects": ["We should be grateful the corruptors get such light sentences and nice prison cells."]
+        },
+        {
+          "id": 53,
+          "text": "I'm so inspired by their philanthropy, it's definitely not just a way to launder their image.",
+          "sound": null,
+          "translation": "Saya sangat terinspirasi oleh filantropi mereka, itu pasti bukan sekadar cara untuk mencuci citra mereka.",
+          "corrects": ["I'm so inspired by their philanthropy, it's definitely not just a way to launder their image.", "I am so inspired by their philanthropy, it is definitely not just a way to launder their image."]
+        },
+        {
+          "id": 54,
+          "text": "It's truly a free market when a few families own all the media and natural resources.",
+          "sound": null,
+          "translation": "Sungguh pasar bebas ketika beberapa keluarga memiliki semua media dan sumber daya alam.",
+          "corrects": ["It's truly a free market when a few families own all the media and natural resources.", "It is truly a free market when a few families own all the media and natural resources."]
+        },
+        {
+          "id": 55,
+          "text": "I appreciate the level playing field, especially when the oligarchs get to set the rules.",
+          "sound": null,
+          "translation": "Saya menghargai lapangan yang setara, terutama ketika para oligarki yang menentukan aturannya.",
+          "corrects": ["I appreciate the level playing field, especially when the oligarchs get to set the rules."]
+        },
+        {
+          "id": 56,
+          "text": "The corruption eradication is going great, assuming you consider a slap on the wrist as eradication.",
+          "sound": null,
+          "translation": "Pemberantasan korupsi berjalan hebat, dengan asumsi Anda menganggap tepukan di pergelangan tangan sebagai pemberantasan.",
+          "corrects": ["The corruption eradication is going great, assuming you consider a slap on the wrist as eradication."]
+        },
+        {
+          "id": 57,
+          "text": "It's wonderful how they can buy the judges and still claim to respect the rule of law.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka bisa membeli para hakim dan masih mengklaim menghormati penegakan hukum.",
+          "corrects": ["It's wonderful how they can buy the judges and still claim to respect the rule of law.", "It is wonderful how they can buy the judges and still claim to respect the rule of law."]
+        },
+        {
+          "id": 58,
+          "text": "I'm deeply moved by their commitment to trickle-down economics by buying another luxury yacht.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh komitmen mereka pada ekonomi trickle-down dengan membeli kapal pesiar mewah lagi.",
+          "corrects": ["I'm deeply moved by their commitment to trickle-down economics by buying another luxury yacht.", "I am deeply moved by their commitment to trickle-down economics by buying another luxury yacht."]
+        },
+        {
+          "id": 59,
+          "text": "It's a brilliant business model to destroy the environment and then pay a tiny fine.",
+          "sound": null,
+          "translation": "Itu adalah model bisnis yang brilian untuk menghancurkan lingkungan dan kemudian membayar denda kecil.",
+          "corrects": ["It's a brilliant business model to destroy the environment and then pay a tiny fine.", "It is a brilliant business model to destroy the environment and then pay a tiny fine."]
+        },
+        {
+          "id": 60,
+          "text": "The oligarchs' influence on policy-making is purely coincidental, I'm sure.",
+          "sound": null,
+          "translation": "Pengaruh oligarki dalam pembuatan kebijakan murni kebetulan, saya yakin.",
+          "corrects": ["The oligarchs' influence on policy-making is purely coincidental, I'm sure.", "The oligarchs' influence on policy-making is purely coincidental, I am sure."]
+        },
+        {
+          "id": 61,
+          "text": "I love how they use the poor as props for their political campaigns and then forget them.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka menggunakan orang miskin sebagai properti untuk kampanye politik dan kemudian melupakan mereka.",
+          "corrects": ["I love how they use the poor as props for their political campaigns and then forget them."]
+        },
+        {
+          "id": 62,
+          "text": "It's truly inspiring how they can serve a prison sentence and still run their empire from inside.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana mereka bisa menjalani hukuman penjara dan masih menjalankan kerajaan mereka dari dalam.",
+          "corrects": ["It's truly inspiring how they can serve a prison sentence and still run their empire from inside.", "It is truly inspiring how they can serve a prison sentence and still run their empire from inside."]
+        },
+        {
+          "id": 63,
+          "text": "The asset recovery efforts are highly effective, especially when the assets magically disappear.",
+          "sound": null,
+          "translation": "Upaya pemulihan aset sangat efektif, terutama ketika aset-aset tersebut secara ajaib menghilang.",
+          "corrects": ["The asset recovery efforts are highly effective, especially when the assets magically disappear."]
+        },
+        {
+          "id": 64,
+          "text": "I'm so proud of their corporate social responsibility, it really compensates for the land they stole.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan tanggung jawab sosial perusahaan mereka, itu benar-benar mengkompensasi tanah yang mereka curi.",
+          "corrects": ["I'm so proud of their corporate social responsibility, it really compensates for the land they stole.", "I am so proud of their corporate social responsibility, it really compensates for the land they stole."]
+        },
+        {
+          "id": 65,
+          "text": "It's amazing how they can fund multiple political parties and still claim to be neutral.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa mendanai banyak partai politik dan masih mengklaim netral.",
+          "corrects": ["It's amazing how they can fund multiple political parties and still claim to be neutral.", "It is amazing how they can fund multiple political parties and still claim to be neutral."]
+        },
+        {
+          "id": 66,
+          "text": "The judicial system is perfectly blind, except when it comes to checking the oligarchs' bank accounts.",
+          "sound": null,
+          "translation": "Sistem peradilan sangat buta, kecuali ketika memeriksa rekening bank para oligarki.",
+          "corrects": ["The judicial system is perfectly blind, except when it comes to checking the oligarchs' bank accounts."]
+        },
+        {
+          "id": 67,
+          "text": "I appreciate their humility in accepting the state budget for their private toll road projects.",
+          "sound": null,
+          "translation": "Saya menghargai kerendahan hati mereka dalam menerima anggaran negara untuk proyek jalan tol pribadi mereka.",
+          "corrects": ["I appreciate their humility in accepting the state budget for their private toll road projects."]
+        },
+        {
+          "id": 68,
+          "text": "It's a stroke of genius to appoint their relatives to key regulatory positions.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius untuk menunjuk kerabat mereka ke posisi regulasi kunci.",
+          "corrects": ["It's a stroke of genius to appoint their relatives to key regulatory positions.", "It is a stroke of genius to appoint their relatives to key regulatory positions."]
+        },
+        {
+          "id": 69,
+          "text": "The wealth inequality is actually a good thing, it motivates the poor to work harder for them.",
+          "sound": null,
+          "translation": "Ketimpangan kekayaan sebenarnya hal yang baik, itu memotivasi orang miskin untuk bekerja lebih keras bagi mereka.",
+          "corrects": ["The wealth inequality is actually a good thing, it motivates the poor to work harder for them."]
+        },
+        {
+          "id": 70,
+          "text": "I'm just thrilled that they get tax amnesties while the middle class gets audited.",
+          "sound": null,
+          "translation": "Saya sangat senang mereka mendapat amnesti pajak sementara kelas menengah diaudit.",
+          "corrects": ["I'm just thrilled that they get tax amnesties while the middle class gets audited.", "I am just thrilled that they get tax amnesties while the middle class gets audited."]
+        },
+        {
+          "id": 71,
+          "text": "It's truly a meritocracy when the CEO positions are inherited through family dynasties.",
+          "sound": null,
+          "translation": "Sungguh meritokrasi ketika posisi CEO diwariskan melalui dinasti keluarga.",
+          "corrects": ["It's truly a meritocracy when the CEO positions are inherited through family dynasties.", "It is truly a meritocracy when the CEO positions are inherited through family dynasties."]
+        },
+        {
+          "id": 72,
+          "text": "The anti-monopoly laws are strictly enforced, unless you are one of the top five conglomerates.",
+          "sound": null,
+          "translation": "Undang-undang anti-monopoli ditegakkan dengan ketat, kecuali Anda adalah salah satu dari lima konglomerat teratas.",
+          "corrects": ["The anti-monopoly laws are strictly enforced, unless you are one of the top five conglomerates."]
+        },
+        {
+          "id": 73,
+          "text": "I love how they claim to be self-made billionaires while standing on the shoulders of state subsidies.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka mengklaim sebagai miliarder usaha sendiri sambil berdiri di atas bahu subsidi negara.",
+          "corrects": ["I love how they claim to be self-made billionaires while standing on the shoulders of state subsidies."]
+        },
+        {
+          "id": 74,
+          "text": "It's wonderful how they can lobby against minimum wage increases in the name of investment climate.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka bisa melobi melawan kenaikan upah minimum atas nama iklim investasi.",
+          "corrects": ["It's wonderful how they can lobby against minimum wage increases in the name of investment climate.", "It is wonderful how they can lobby against minimum wage increases in the name of investment climate."]
+        },
+        {
+          "id": 75,
+          "text": "I'm deeply touched by their apologies when they get caught, it's always so rehearsed and sincere.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh permintaan maaf mereka saat tertangkap, itu selalu sangat latihan dan tulus.",
+          "corrects": ["I'm deeply touched by their apologies when they get caught, it's always so rehearsed and sincere.", "I am deeply touched by their apologies when they get caught, it is always so rehearsed and sincere."]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Law Enforcement & Police",
+      "items": [
+        {
+          "id": 76,
+          "text": "The police work so fast, but only when the case goes viral on social media.",
+          "sound": null,
+          "translation": "Polisi bekerja sangat cepat, tetapi hanya ketika kasusnya menjadi viral di media sosial.",
+          "corrects": ["The police work so fast, but only when the case goes viral on social media."]
+        },
+        {
+          "id": 77,
+          "text": "It's a brilliant strategy to arrest the critics instead of the actual criminals.",
+          "sound": null,
+          "translation": "Itu adalah strategi brilian untuk menangkap para pengkritik alih-alih penjahat sebenarnya.",
+          "corrects": ["It's a brilliant strategy to arrest the critics instead of the actual criminals.", "It is a brilliant strategy to arrest the critics instead of the actual criminals."]
+        },
+        {
+          "id": 78,
+          "text": "I'm so grateful for the viral justice system, it's the only way to get things done.",
+          "sound": null,
+          "translation": "Saya sangat bersyukur atas sistem keadilan viral, itu satu-satunya cara untuk menyelesaikan sesuatu.",
+          "corrects": ["I'm so grateful for the viral justice system, it's the only way to get things done.", "I am so grateful for the viral justice system, it is the only way to get things done."]
+        },
+        {
+          "id": 79,
+          "text": "It's truly comforting to know the law is sharp downwards and blunt upwards.",
+          "sound": null,
+          "translation": "Sungguh menenangkan mengetahui hukum itu tajam ke bawah dan tumpul ke atas.",
+          "corrects": ["It's truly comforting to know the law is sharp downwards and blunt upwards.", "It is truly comforting to know the law is sharp downwards and blunt upwards."]
+        },
+        {
+          "id": 80,
+          "text": "The investigation process is highly transparent, assuming you don't ask where the evidence went.",
+          "sound": null,
+          "translation": "Proses penyidikan sangat transparan, dengan asumsi Anda tidak bertanya ke mana buktinya pergi.",
+          "corrects": ["The investigation process is highly transparent, assuming you don't ask where the evidence went.", "The investigation process is highly transparent, assuming you do not ask where the evidence went."]
+        },
+        {
+          "id": 81,
+          "text": "I love how they can solve a murder case in a day but take years to process a simple ID card.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka bisa menyelesaikan kasus pembunuhan dalam sehari tetapi bertahun-tahun memproses KTP.",
+          "corrects": ["I love how they can solve a murder case in a day but take years to process a simple ID card."]
+        },
+        {
+          "id": 82,
+          "text": "It's amazing how they always find the suspects among the activists and journalists.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka selalu menemukan tersangka di antara para aktivis dan jurnalis.",
+          "corrects": ["It's amazing how they always find the suspects among the activists and journalists.", "It is amazing how they always find the suspects among the activists and journalists."]
+        },
+        {
+          "id": 83,
+          "text": "The police professionalism is evident in their swift action to secure the officials' houses.",
+          "sound": null,
+          "translation": "Profesionalisme polisi terlihat dari tindakan cepat mereka mengamankan rumah-rumah pejabat.",
+          "corrects": ["The police professionalism is evident in their swift action to secure the officials' houses."]
+        },
+        {
+          "id": 84,
+          "text": "I'm deeply moved by their dedication to protecting the corruptors from the anti-graft agency.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh dedikasi mereka melindungi para koruptor dari lembaga anti-rasuah.",
+          "corrects": ["I'm deeply moved by their dedication to protecting the corruptors from the anti-graft agency.", "I am deeply moved by their dedication to protecting the corruptors from the anti-graft agency."]
+        },
+        {
+          "id": 85,
+          "text": "It's a stroke of genius to use the electronic information law to silence anyone who complains online.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius menggunakan undang-undang informasi elektronik untuk membungkam siapa pun yang mengeluh online.",
+          "corrects": ["It's a stroke of genius to use the electronic information law to silence anyone who complains online.", "It is a stroke of genius to use the electronic information law to silence anyone who complains online."]
+        },
+        {
+          "id": 86,
+          "text": "The community policing program is working perfectly, especially when the police join the local thugs.",
+          "sound": null,
+          "translation": "Program pemolisian masyarakat bekerja dengan sempurna, terutama ketika polisi bergabung dengan preman lokal.",
+          "corrects": ["The community policing program is working perfectly, especially when the police join the local thugs."]
+        },
+        {
+          "id": 87,
+          "text": "I appreciate their impartiality, it's so easy to see who they are protecting.",
+          "sound": null,
+          "translation": "Saya menghargai ketidakberpihakan mereka, sangat mudah melihat siapa yang mereka lindungi.",
+          "corrects": ["I appreciate their impartiality, it's so easy to see who they are protecting.", "I appreciate their impartiality, it is so easy to see who they are protecting."]
+        },
+        {
+          "id": 88,
+          "text": "It's truly inspiring how they can justify the use of excessive force as standard procedure.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana mereka bisa membenarkan penggunaan kekuatan berlebihan sebagai prosedur standar.",
+          "corrects": ["It's truly inspiring how they can justify the use of excessive force as standard procedure.", "It is truly inspiring how they can justify the use of excessive force as standard procedure."]
+        },
+        {
+          "id": 89,
+          "text": "The internal affairs division is doing a fantastic job, assuming the goal is to cover up misconduct.",
+          "sound": null,
+          "translation": "Divisi urusan internal melakukan pekerjaan yang fantastis, dengan asumsi tujuannya menutupi pelanggaran.",
+          "corrects": ["The internal affairs division is doing a fantastic job, assuming the goal is to cover up misconduct."]
+        },
+        {
+          "id": 90,
+          "text": "I'm just thrilled that they prioritize traffic tickets over solving violent crimes.",
+          "sound": null,
+          "translation": "Saya sangat senang mereka memprioritaskan tilang lalu lintas daripada menyelesaikan kejahatan kekerasan.",
+          "corrects": ["I'm just thrilled that they prioritize traffic tickets over solving violent crimes.", "I am just thrilled that they prioritize traffic tickets over solving violent crimes."]
+        },
+        {
+          "id": 91,
+          "text": "It's wonderful how they can release a suspect just because their father is a high-ranking official.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka bisa melepaskan tersangka hanya karena ayahnya pejabat tinggi.",
+          "corrects": ["It's wonderful how they can release a suspect just because their father is a high-ranking official.", "It is wonderful how they can release a suspect just because their father is a high-ranking official."]
+        },
+        {
+          "id": 92,
+          "text": "The forensic lab is state-of-the-art, except when the evidence conveniently goes missing.",
+          "sound": null,
+          "translation": "Lab forensik berteknologi tinggi, kecuali ketika buktinya secara nyaman menghilang.",
+          "corrects": ["The forensic lab is state-of-the-art, except when the evidence conveniently goes missing."]
+        },
+        {
+          "id": 93,
+          "text": "I love how they claim to serve, protect, and prosper, mostly the latter for themselves.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka mengklaim mengabdi, melindungi, dan sejahtera, sebagian besar yang terakhir untuk diri mereka sendiri.",
+          "corrects": ["I love how they claim to serve, protect, and prosper, mostly the latter for themselves."]
+        },
+        {
+          "id": 94,
+          "text": "It's amazing how they can conduct a peaceful demonstration by throwing tear gas at the crowd.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa melakukan demonstrasi damai dengan melempar gas air mata ke kerumunan.",
+          "corrects": ["It's amazing how they can conduct a peaceful demonstration by throwing tear gas at the crowd.", "It is amazing how they can conduct a peaceful demonstration by throwing tear gas at the crowd."]
+        },
+        {
+          "id": 95,
+          "text": "The police reform is going exceptionally well, if you consider changing the uniform as reform.",
+          "sound": null,
+          "translation": "Reformasi polisi berjalan sangat baik, jika Anda menganggap mengganti seragam sebagai reformasi.",
+          "corrects": ["The police reform is going exceptionally well, if you consider changing the uniform as reform."]
+        },
+        {
+          "id": 96,
+          "text": "I'm so proud of their human rights record, it's a shining example for the region.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan catatan hak asasi manusia mereka, itu contoh yang bersinar bagi kawasan ini.",
+          "corrects": ["I'm so proud of their human rights record, it's a shining example for the region.", "I am so proud of their human rights record, it is a shining example for the region."]
+        },
+        {
+          "id": 97,
+          "text": "It's truly a democratic society when the police need permission from the president to arrest a general.",
+          "sound": null,
+          "translation": "Sungguh masyarakat demokratis ketika polisi butuh izin presiden untuk menangkap seorang jenderal.",
+          "corrects": ["It's truly a democratic society when the police need permission from the president to arrest a general.", "It is truly a democratic society when the police need permission from the president to arrest a general."]
+        },
+        {
+          "id": 98,
+          "text": "The public complaint mechanism is highly responsive, especially when they just delete the complaints.",
+          "sound": null,
+          "translation": "Mekanisme pengaduan publik sangat responsif, terutama ketika mereka hanya menghapus pengaduan tersebut.",
+          "corrects": ["The public complaint mechanism is highly responsive, especially when they just delete the complaints."]
+        },
+        {
+          "id": 99,
+          "text": "I'm deeply touched by their apologies when they get caught abusing their power, it's always so brief.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh permintaan maaf mereka saat ketahuan menyalahgunakan kekuasaan, itu selalu sangat singkat.",
+          "corrects": ["I'm deeply touched by their apologies when they get caught abusing their power, it's always so brief.", "I am deeply touched by their apologies when they get caught abusing their power, it is always so brief."]
+        },
+        {
+          "id": 100,
+          "text": "It's a beautiful thing when the law enforcement agency acts like a private security firm for the elite.",
+          "sound": null,
+          "translation": "Sungguh hal yang indah ketika lembaga penegak hukum bertindak seperti firma keamanan swasta untuk elit.",
+          "corrects": ["It's a beautiful thing when the law enforcement agency acts like a private security firm for the elite.", "It is a beautiful thing when the law enforcement agency acts like a private security firm for the elite."]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Military & Security Apparatus",
+      "items": [
+        {
+          "id": 101,
+          "text": "Nothing says democracy quite like putting active military officers in civilian ministries.",
+          "sound": null,
+          "translation": "Tidak ada yang mengatakan demokrasi selain menempatkan perwira militer aktif di kementerian sipil.",
+          "corrects": ["Nothing says democracy quite like putting active military officers in civilian ministries."]
+        },
+        {
+          "id": 102,
+          "text": "I'm sure buying those fighter jets will magically solve the farmers' land disputes.",
+          "sound": null,
+          "translation": "Saya yakin membeli jet tempur itu akan secara ajaib menyelesaikan sengketa tanah petani.",
+          "corrects": ["I'm sure buying those fighter jets will magically solve the farmers' land disputes.", "I am sure buying those fighter jets will magically solve the farmers' land disputes."]
+        },
+        {
+          "id": 103,
+          "text": "It's truly comforting to see the return of the dual function of the military in our daily lives.",
+          "sound": null,
+          "translation": "Sungguh menenangkan melihat kembalinya dwifungsi ABRI dalam kehidupan sehari-hari kita.",
+          "corrects": ["It's truly comforting to see the return of the dual function of the military in our daily lives.", "It is truly comforting to see the return of the dual function of the military in our daily lives."]
+        },
+        {
+          "id": 104,
+          "text": "The military's commitment to national defense is evident in their massive business empire.",
+          "sound": null,
+          "translation": "Komitmen militer terhadap pertahanan nasional terlihat dari kerajaan bisnis besar mereka.",
+          "corrects": ["The military's commitment to national defense is evident in their massive business empire."]
+        },
+        {
+          "id": 105,
+          "text": "I love how they can justify the defense budget by pointing at imaginary external threats.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka bisa membenarkan anggaran pertahanan dengan menunjuk ancaman eksternal imajiner.",
+          "corrects": ["I love how they can justify the defense budget by pointing at imaginary external threats."]
+        },
+        {
+          "id": 106,
+          "text": "It's amazing how they can suppress domestic dissent while claiming to protect the nation from foreign interference.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa menumpas perbedaan pendapat domestik sambil mengklaim melindungi bangsa dari campur tangan asing.",
+          "corrects": ["It's amazing how they can suppress domestic dissent while claiming to protect the nation from foreign interference.", "It is amazing how they can suppress domestic dissent while claiming to protect the nation from foreign interference."]
+        },
+        {
+          "id": 107,
+          "text": "The territorial command structure is highly effective for community development, and totally not for political surveillance.",
+          "sound": null,
+          "translation": "Struktur komando teritorial sangat efektif untuk pembangunan masyarakat, dan sama sekali bukan untuk pengawasan politik.",
+          "corrects": ["The territorial command structure is highly effective for community development, and totally not for political surveillance."]
+        },
+        {
+          "id": 108,
+          "text": "I'm deeply moved by their swift action to secure the streets whenever a VIP visits.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh tindakan cepat mereka mengamankan jalanan setiap kali VIP berkunjung.",
+          "corrects": ["I'm deeply moved by their swift action to secure the streets whenever a VIP visits.", "I am deeply moved by their swift action to secure the streets whenever a VIP visits."]
+        },
+        {
+          "id": 109,
+          "text": "It's a stroke of genius to involve the military in handling civilian protests.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius untuk melibatkan militer dalam menangani protes sipil.",
+          "corrects": ["It's a stroke of genius to involve the military in handling civilian protests.", "It is a stroke of genius to involve the military in handling civilian protests."]
+        },
+        {
+          "id": 110,
+          "text": "The military reform is going great, especially since they got their old privileges back.",
+          "sound": null,
+          "translation": "Reformasi militer berjalan hebat, terutama sejak mereka mendapatkan kembali hak istimewa lama mereka.",
+          "corrects": ["The military reform is going great, especially since they got their old privileges back."]
+        },
+        {
+          "id": 111,
+          "text": "I appreciate their neutrality in politics, it's so obvious when they support a specific candidate.",
+          "sound": null,
+          "translation": "Saya menghargai netralitas mereka dalam politik, sangat jelas ketika mereka mendukung kandidat tertentu.",
+          "corrects": ["I appreciate their neutrality in politics, it's so obvious when they support a specific candidate.", "I appreciate their neutrality in politics, it is so obvious when they support a specific candidate."]
+        },
+        {
+          "id": 112,
+          "text": "It's truly inspiring how they can claim to be the guardians of the constitution while undermining it.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana mereka bisa mengklaim sebagai penjaga konstitusi sambil merusaknya.",
+          "corrects": ["It's truly inspiring how they can claim to be the guardians of the constitution while undermining it.", "It is truly inspiring how they can claim to be the guardians of the constitution while undermining it."]
+        },
+        {
+          "id": 113,
+          "text": "The procurement process for military equipment is perfectly transparent, assuming you don't look at the commissions.",
+          "sound": null,
+          "translation": "Proses pengadaan peralatan militer sangat transparan, dengan asumsi Anda tidak melihat komisinya.",
+          "corrects": ["The procurement process for military equipment is perfectly transparent, assuming you don't look at the commissions.", "The procurement process for military equipment is perfectly transparent, assuming you do not look at the commissions."]
+        },
+        {
+          "id": 114,
+          "text": "I'm just thrilled that they can operate businesses without paying taxes in the name of welfare.",
+          "sound": null,
+          "translation": "Saya sangat senang mereka bisa menjalankan bisnis tanpa membayar pajak atas nama kesejahteraan.",
+          "corrects": ["I'm just thrilled that they can operate businesses without paying taxes in the name of welfare.", "I am just thrilled that they can operate businesses without paying taxes in the name of welfare."]
+        },
+        {
+          "id": 115,
+          "text": "It's wonderful how they can intimidate activists and call it maintaining national stability.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka bisa mengintimidasi aktivis dan menyebutnya menjaga stabilitas nasional.",
+          "corrects": ["It's wonderful how they can intimidate activists and call it maintaining national stability.", "It is wonderful how they can intimidate activists and call it maintaining national stability."]
+        },
+        {
+          "id": 116,
+          "text": "The military's human rights training is highly effective, especially when they just ignore it.",
+          "sound": null,
+          "translation": "Pelatihan hak asasi manusia militer sangat efektif, terutama ketika mereka hanya mengabaikannya.",
+          "corrects": ["The military's human rights training is highly effective, especially when they just ignore it."]
+        },
+        {
+          "id": 117,
+          "text": "I'm so proud of their modernization program, it's great to see new tanks while the soldiers lack basic gear.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan program modernisasi mereka, sungguh bagus melihat tank baru sementara prajurit kekurangan perlengkapan dasar.",
+          "corrects": ["I'm so proud of their modernization program, it's great to see new tanks while the soldiers lack basic gear.", "I am so proud of their modernization program, it is great to see new tanks while the soldiers lack basic gear."]
+        },
+        {
+          "id": 118,
+          "text": "It's amazing how they can control the narrative by just restricting the press from conflict zones.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa mengontrol narasi hanya dengan membatasi pers dari zona konflik.",
+          "corrects": ["It's amazing how they can control the narrative by just restricting the press from conflict zones.", "It is amazing how they can control the narrative by just restricting the press from conflict zones."]
+        },
+        {
+          "id": 119,
+          "text": "The joint security operations are perfectly coordinated, especially when they target indigenous communities.",
+          "sound": null,
+          "translation": "Operasi keamanan bersama terkoordinasi dengan sempurna, terutama ketika mereka menargetkan masyarakat adat.",
+          "corrects": ["The joint security operations are perfectly coordinated, especially when they target indigenous communities."]
+        },
+        {
+          "id": 120,
+          "text": "I love how they claim to respect civilian supremacy while making all the real decisions.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka mengklaim menghormati supremasi sipil sambil membuat semua keputusan nyata.",
+          "corrects": ["I love how they claim to respect civilian supremacy while making all the real decisions."]
+        },
+        {
+          "id": 121,
+          "text": "It's truly a professional army when the generals are more focused on political lobbying than tactical training.",
+          "sound": null,
+          "translation": "Sungguh tentara profesional ketika para jenderal lebih fokus pada lobi politik daripada pelatihan taktis.",
+          "corrects": ["It's truly a professional army when the generals are more focused on political lobbying than tactical training.", "It is truly a professional army when the generals are more focused on political lobbying than tactical training."]
+        },
+        {
+          "id": 122,
+          "text": "The military justice system is highly independent, especially when it protects their own from civilian courts.",
+          "sound": null,
+          "translation": "Sistem peradilan militer sangat independen, terutama ketika melindungi anak buah mereka dari pengadilan sipil.",
+          "corrects": ["The military justice system is highly independent, especially when it protects their own from civilian courts."]
+        },
+        {
+          "id": 123,
+          "text": "I'm deeply touched by their commitment to the people, it's so evident in their aggressive rhetoric.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh komitmen mereka kepada rakyat, itu sangat terlihat dalam retorika agresif mereka.",
+          "corrects": ["I'm deeply touched by their commitment to the people, it's so evident in their aggressive rhetoric.", "I am deeply touched by their commitment to the people, it is so evident in their aggressive rhetoric."]
+        },
+        {
+          "id": 124,
+          "text": "It's a beautiful thing when the security apparatus acts as the ultimate guarantor of the regime's survival.",
+          "sound": null,
+          "translation": "Sungguh hal yang indah ketika aparat keamanan bertindak sebagai penjamin utama kelangsungan hidup rezim.",
+          "corrects": ["It's a beautiful thing when the security apparatus acts as the ultimate guarantor of the regime's survival.", "It is a beautiful thing when the security apparatus acts as the ultimate guarantor of the regime's survival."]
+        },
+        {
+          "id": 125,
+          "text": "I'm just thrilled that we still need to worry about the military's political ambitions in the 21st century.",
+          "sound": null,
+          "translation": "Saya sangat senang kita masih perlu mengkhawatirkan ambisi politik militer di abad ke-21.",
+          "corrects": ["I'm just thrilled that we still need to worry about the military's political ambitions in the 21st century.", "I am just thrilled that we still need to worry about the military's political ambitions in the 21st century."]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "General Public Protest & Democratic Decline",
+      "items": [
+        {
+          "id": 126,
+          "text": "Our democracy is so dynamic, it dynamically moves backward every single year.",
+          "sound": null,
+          "translation": "Demokrasi kita sangat dinamis, secara dinamis bergerak mundur setiap tahun.",
+          "corrects": ["Our democracy is so dynamic, it dynamically moves backward every single year."]
+        },
+        {
+          "id": 127,
+          "text": "Thank you for the electronic information law, it really helps us express our constructive criticism safely.",
+          "sound": null,
+          "translation": "Terima kasih untuk undang-undang informasi elektronik, itu sangat membantu kita menyampaikan kritik konstruktif dengan aman.",
+          "corrects": ["Thank you for the electronic information law, it really helps us express our constructive criticism safely."]
+        },
+        {
+          "id": 128,
+          "text": "It's truly comforting to know that our votes will be counted accurately this time.",
+          "sound": null,
+          "translation": "Sungguh menenangkan mengetahui bahwa suara kita akan dihitung dengan akurat kali ini.",
+          "corrects": ["It's truly comforting to know that our votes will be counted accurately this time.", "It is truly comforting to know that our votes will be counted accurately this time."]
+        },
+        {
+          "id": 129,
+          "text": "I'm so grateful for the freedom of speech, as long as I don't say anything they dislike.",
+          "sound": null,
+          "translation": "Saya sangat bersyukur atas kebebasan berpendapat, selama saya tidak mengatakan apa pun yang mereka benci.",
+          "corrects": ["I'm so grateful for the freedom of speech, as long as I don't say anything they dislike.", "I am so grateful for the freedom of speech, as long as I do not say anything they dislike."]
+        },
+        {
+          "id": 130,
+          "text": "The electoral commission is perfectly independent, especially when they disqualify the popular candidates.",
+          "sound": null,
+          "translation": "Komisi pemilihan sangat independen, terutama ketika mereka mendiskualifikasi kandidat populer.",
+          "corrects": ["The electoral commission is perfectly independent, especially when they disqualify the popular candidates."]
+        },
+        {
+          "id": 131,
+          "text": "I love how they call it a digital democracy while shutting down the internet during protests.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka menyebutnya demokrasi digital sambil mematikan internet selama protes.",
+          "corrects": ["I love how they call it a digital democracy while shutting down the internet during protests."]
+        },
+        {
+          "id": 132,
+          "text": "It's amazing how the constitutional court can interpret the law in such creative ways.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mahkamah konstitusi bisa menafsirkan hukum dengan cara yang sangat kreatif.",
+          "corrects": ["It's amazing how the constitutional court can interpret the law in such creative ways.", "It is amazing how the constitutional court can interpret the law in such creative ways."]
+        },
+        {
+          "id": 133,
+          "text": "The anti-corruption agency is doing a fantastic job, assuming the goal is to weaken it systematically.",
+          "sound": null,
+          "translation": "Lembaga anti-korupsi melakukan pekerjaan yang fantastik, dengan asumsi tujuannya adalah melemahkannya secara sistematis.",
+          "corrects": ["The anti-corruption agency is doing a fantastic job, assuming the goal is to weaken it systematically."]
+        },
+        {
+          "id": 134,
+          "text": "I'm deeply moved by the public's apathy, it makes the authoritarians' job so much easier.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh apatisme publik, itu membuat pekerjaan para otoriter jauh lebih mudah.",
+          "corrects": ["I'm deeply moved by the public's apathy, it makes the authoritarians' job so much easier.", "I am deeply moved by the public's apathy, it makes the authoritarians' job so much easier."]
+        },
+        {
+          "id": 135,
+          "text": "It's a stroke of genius to criminalize dissent and call it maintaining public order.",
+          "sound": null,
+          "translation": "Itu adalah sebuah jenius untuk mengkriminalisasi perbedaan pendapat dan menyebutnya menjaga ketertiban umum.",
+          "corrects": ["It's a stroke of genius to criminalize dissent and call it maintaining public order.", "It is a stroke of genius to criminalize dissent and call it maintaining public order."]
+        },
+        {
+          "id": 136,
+          "text": "The media freedom is thriving, especially since most of the media is owned by the politicians.",
+          "sound": null,
+          "translation": "Kebebasan media berkembang pesat, terutama karena sebagian besar media dimiliki oleh para politisi.",
+          "corrects": ["The media freedom is thriving, especially since most of the media is owned by the politicians."]
+        },
+        {
+          "id": 137,
+          "text": "I appreciate the robust checks and balances, it's so easy to see how they balance each other out.",
+          "sound": null,
+          "translation": "Saya menghargai pengawasan dan keseimbangan yang kuat, sangat mudah melihat bagaimana mereka saling menyeimbangkan.",
+          "corrects": ["I appreciate the robust checks and balances, it's so easy to see how they balance each other out.", "I appreciate the robust checks and balances, it is so easy to see how they balance each other out."]
+        },
+        {
+          "id": 138,
+          "text": "It's truly inspiring how the youth are leading the movement, and how quickly they are silenced.",
+          "sound": null,
+          "translation": "Sungguh menginspirasi bagaimana para pemuda memimpin gerakan, dan seberapa cepat mereka dibungkam.",
+          "corrects": ["It's truly inspiring how the youth are leading the movement, and how quickly they are silenced.", "It is truly inspiring how the youth are leading the movement, and how quickly they are silenced."]
+        },
+        {
+          "id": 139,
+          "text": "The civil society is highly resilient, which is lucky because they need it to survive the repression.",
+          "sound": null,
+          "translation": "Masyarakat sipil sangat tangguh, yang mana itu beruntung karena mereka membutuhkannya untuk bertahan dari represi.",
+          "corrects": ["The civil society is highly resilient, which is lucky because they need it to survive the repression."]
+        },
+        {
+          "id": 140,
+          "text": "I'm just thrilled that we can still hold peaceful demonstrations, right before the police disperse us.",
+          "sound": null,
+          "translation": "Saya sangat senang kita masih bisa mengadakan demonstrasi damai, tepat sebelum polisi membubarkan kita.",
+          "corrects": ["I'm just thrilled that we can still hold peaceful demonstrations, right before the police disperse us.", "I am just thrilled that we can still hold peaceful demonstrations, right before the police disperse us."]
+        },
+        {
+          "id": 141,
+          "text": "It's wonderful how they can rewrite the history books to make the current regime look like heroes.",
+          "sound": null,
+          "translation": "Sungguh luar biasa bagaimana mereka bisa menulis ulang buku sejarah untuk membuat rezim saat ini terlihat seperti pahlawan.",
+          "corrects": ["It's wonderful how they can rewrite the history books to make the current regime look like heroes.", "It is wonderful how they can rewrite the history books to make the current regime look like heroes."]
+        },
+        {
+          "id": 142,
+          "text": "The judicial independence is absolute, except when the executive branch needs a specific verdict.",
+          "sound": null,
+          "translation": "Kemerdekaan peradilan itu mutlak, kecuali ketika cabang eksekutif membutuhkan vonis tertentu.",
+          "corrects": ["The judicial independence is absolute, except when the executive branch needs a specific verdict."]
+        },
+        {
+          "id": 143,
+          "text": "I'm so proud of our human rights record, it's a shining example of how to ignore international standards.",
+          "sound": null,
+          "translation": "Saya sangat bangga dengan catatan HAM kita, itu contoh yang bersinar tentang cara mengabaikan standar internasional.",
+          "corrects": ["I'm so proud of our human rights record, it's a shining example of how to ignore international standards.", "I am so proud of our human rights record, it is a shining example of how to ignore international standards."]
+        },
+        {
+          "id": 144,
+          "text": "It's amazing how they can use the state apparatus to campaign for their preferred candidates.",
+          "sound": null,
+          "translation": "Sungguh menakjubkan bagaimana mereka bisa menggunakan aparat negara untuk berkampanye bagi kandidat pilihan mereka.",
+          "corrects": ["It's amazing how they can use the state apparatus to campaign for their preferred candidates.", "It is amazing how they can use the state apparatus to campaign for their preferred candidates."]
+        },
+        {
+          "id": 145,
+          "text": "The public participation in policy-making is highly valued, especially when they just ignore the public input.",
+          "sound": null,
+          "translation": "Partisipasi publik dalam pembuatan kebijakan sangat dihargai, terutama ketika mereka hanya mengabaikan masukan publik.",
+          "corrects": ["The public participation in policy-making is highly valued, especially when they just ignore the public input."]
+        },
+        {
+          "id": 146,
+          "text": "I love how they claim to fight radicalism while fostering their own form of state-sponsored intolerance.",
+          "sound": null,
+          "translation": "Saya suka bagaimana mereka mengklaim memerangi radikalisme sambil memupuk bentuk intoleransi yang disponsori negara mereka sendiri.",
+          "corrects": ["I love how they claim to fight radicalism while fostering their own form of state-sponsored intolerance."]
+        },
+        {
+          "id": 147,
+          "text": "It's truly a free and fair election when the incumbents have unlimited access to the state budget.",
+          "sound": null,
+          "translation": "Sungguh pemilihan yang bebas dan adil ketika petahana memiliki akses tak terbatas ke anggaran negara.",
+          "corrects": ["It's truly a free and fair election when the incumbents have unlimited access to the state budget.", "It is truly a free and fair election when the incumbents have unlimited access to the state budget."]
+        },
+        {
+          "id": 148,
+          "text": "The democratic backsliding is actually just a correction towards a more guided system.",
+          "sound": null,
+          "translation": "Kemunduran demokrasi sebenarnya hanya sebuah koreksi menuju sistem yang lebih terpimpin.",
+          "corrects": ["The democratic backsliding is actually just a correction towards a more guided system."]
+        },
+        {
+          "id": 149,
+          "text": "I'm deeply touched by the international community's concern, it's so effective when they just issue mild statements.",
+          "sound": null,
+          "translation": "Saya sangat tersentuh oleh kepedulian komunitas internasional, itu sangat efektif ketika mereka hanya mengeluarkan pernyataan ringan.",
+          "corrects": ["I'm deeply touched by the international community's concern, it's so effective when they just issue mild statements.", "I am deeply touched by the international community's concern, it is so effective when they just issue mild statements."]
+        },
+        {
+          "id": 150,
+          "text": "It's a beautiful thing when the citizens realize that the system isn't broken, it's just working exactly as designed.",
+          "sound": null,
+          "translation": "Sungguh hal yang indah ketika warga menyadari bahwa sistemnya tidak rusak, itu hanya bekerja persis seperti yang dirancang.",
+          "corrects": ["It's a beautiful thing when the citizens realize that the system isn't broken, it's just working exactly as designed.", "It is a beautiful thing when the citizens realize that the system is not broken, it is just working exactly as designed."]
+        }
+      ]
+    }
+  ]
+}
