@@ -1,0 +1,1363 @@
+{
+  "meta": {
+    "title": "Listening: Daily Conversation and Activity",
+    "description": "Listen to short recordings about daily life and answer the questions. The correct answers require basic inference and paraphrasing.",
+    "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
+    "author": "Cheries",
+    "created": "2026- is 12-27",
+    "soundpath": "./qsound/beginner/english/listening/daily/",
+    "config": { "active": true }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the first thing the speaker does?",
+        "passage": "I usually wake up when the sun comes up. Then I stretch my arms and make a hot cup of coffee before checking my phone.",
+        "sound": "daily_q1.mp3"
+      },
+      "options": {
+        "A": { "text": "Prepares a warm beverage", "correct": true },
+        "B": { "text": "Checks social media" },
+        "C": { "text": "Goes for a run" },
+        "D": { "text": "Takes a shower" }
+      },
+      "explanation": {
+        "text": "Transcript: '...make a hot cup of coffee...' This is paraphrased as preparing a warm beverage.",
+        "topic": "Listening",
+        "concept": "Listening for details and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does he leave early?",
+        "passage": "My brother takes the bus to work every weekday. He leaves his house at seven o'clock to avoid the heavy traffic on the main roads.",
+        "sound": "daily_q2.mp3"
+      },
+      "options": {
+        "A": { "text": "To catch an earlier train" },
+        "B": { "text": "To escape crowded streets", "correct": true },
+        "C": { "text": "To buy breakfast" },
+        "D": { "text": "To meet his boss" }
+      },
+      "explanation": {
+        "text": "Transcript: '...avoid the heavy traffic...' This is paraphrased as escaping crowded streets.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Where will the speaker get groceries?",
+        "passage": "I need to buy some fresh vegetables and milk for dinner tonight. The local supermarket is closed, so I will visit the small corner store instead.",
+        "sound": "daily_q3.mp3"
+      },
+      "options": {
+        "A": { "text": "A large shopping mall" },
+        "B": { "text": "An online website" },
+        "C": { "text": "A neighborhood retail shop", "correct": true },
+        "D": { "text": "A farmer's market" }
+      },
+      "explanation": {
+        "text": "Transcript: '...visit the small corner store instead.' This is paraphrased as a neighborhood retail shop.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What will they do because of the weather?",
+        "passage": "It is raining heavily outside, so we cannot go to the park. Let us stay indoors and play some board games while drinking hot chocolate.",
+        "sound": "daily_q4.mp3"
+      },
+      "options": {
+        "A": { "text": "Go for a walk" },
+        "B": { "text": "Watch a movie" },
+        "C": { "text": "Clean the house" },
+        "D": { "text": "Enjoy indoor recreational activities", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...stay indoors and play some board games...' This is paraphrased as enjoying indoor recreational activities.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is Sarah's favorite pastime?",
+        "passage": "On weekends, Sarah loves to paint beautiful landscapes in her garden. She uses bright colors to capture the flowers and trees around her house.",
+        "sound": "daily_q5.mp3"
+      },
+      "options": {
+        "A": { "text": "Creating visual art outdoors", "correct": true },
+        "B": { "text": "Planting vegetables" },
+        "C": { "text": "Taking photographs" },
+        "D": { "text": "Reading books" }
+      },
+      "explanation": {
+        "text": "Transcript: '...paint beautiful landscapes in her garden.' This is paraphrased as creating visual art outdoors.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the father preparing?",
+        "passage": "My father is in the kitchen making a large pot of soup. He adds carrots, potatoes, and chicken to make it very healthy and tasty.",
+        "sound": "daily_q6.mp3"
+      },
+      "options": {
+        "A": { "text": "A grilled sandwich" },
+        "B": { "text": "A nutritious liquid meal", "correct": true },
+        "C": { "text": "A fruit salad" },
+        "D": { "text": "A baked cake" }
+      },
+      "explanation": {
+        "text": "Transcript: '...making a large pot of soup.' This is paraphrased as a nutritious liquid meal.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the speaker plan to do?",
+        "passage": "I have a terrible headache and a sore throat today. I think I should stay in bed, rest, and drink plenty of fluids to feel better.",
+        "sound": "daily_q7.mp3"
+      },
+      "options": {
+        "A": { "text": "Go to work" },
+        "B": { "text": "Visit a friend" },
+        "C": { "text": "Recover by relaxing at home", "correct": true },
+        "D": { "text": "Go to the gym" }
+      },
+      "explanation": {
+        "text": "Transcript: '...stay in bed, rest, and drink plenty of fluids...' This is paraphrased as recovering by relaxing at home.",
+        "topic": "Listening",
+        "concept": "Listening for intention"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the family doing on Saturday?",
+        "passage": "Every Saturday morning, we clean the entire house. I sweep the floors, my sister wipes the tables, and my mother washes the dirty clothes.",
+        "sound": "daily_q8.mp3"
+      },
+      "options": {
+        "A": { "text": "Performing household maintenance tasks", "correct": true },
+        "B": { "text": "Cooking a big breakfast" },
+        "C": { "text": "Watching television" },
+        "D": { "text": "Going shopping" }
+      },
+      "explanation": {
+        "text": "Transcript: '...clean the entire house. I sweep... wipes... washes...' This is paraphrased as performing household maintenance tasks.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does John maintain his physical condition?",
+        "passage": "To stay fit, John runs for thirty minutes every evening after work. He wears comfortable shoes and listens to his favorite music while jogging in the park.",
+        "sound": "daily_q9.mp3"
+      },
+      "options": {
+        "A": { "text": "By doing cardiovascular exercise daily", "correct": true },
+        "B": { "text": "By lifting heavy weights" },
+        "C": { "text": "By swimming in a pool" },
+        "D": { "text": "By playing video games" }
+      },
+      "explanation": {
+        "text": "Transcript: '...runs for thirty minutes every evening...' This is paraphrased as doing cardiovascular exercise daily.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's morning routine with the pet?",
+        "passage": "We have a small dog named Max. Every morning, I take him for a short walk around the neighborhood and give him fresh water and food.",
+        "sound": "daily_q10.mp3"
+      },
+      "options": {
+        "A": { "text": "Teaching him new tricks" },
+        "B": { "text": "Providing care and a brief stroll", "correct": true },
+        "C": { "text": "Taking him to the vet" },
+        "D": { "text": "Giving him a bath" }
+      },
+      "explanation": {
+        "text": "Transcript: '...take him for a short walk... give him fresh water and food.' This is paraphrased as providing care and a brief stroll.",
+        "topic": "Listening",
+        "concept": "Listening for paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker read at night?",
+        "passage": "Before going to sleep, I always read a few chapters of a novel. It helps me relax my mind and forget about the stress of the day.",
+        "sound": "daily_q11.mp3"
+      },
+      "options": {
+        "A": { "text": "To learn a new language" },
+        "B": { "text": "To finish homework" },
+        "C": { "text": "To achieve mental relaxation", "correct": true },
+        "D": { "text": "To fall asleep faster" }
+      },
+      "explanation": {
+        "text": "Transcript: '...helps me relax my mind and forget about the stress...' This is paraphrased as achieving mental relaxation.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the advantage of the train?",
+        "passage": "The train to the city center is very fast and convenient. It only takes twenty minutes to arrive, which is much better than driving a car.",
+        "sound": "daily_q12.mp3"
+      },
+      "options": {
+        "A": { "text": "It is cheaper than a bus" },
+        "B": { "text": "It has comfortable seats" },
+        "C": { "text": "It offers a quick journey", "correct": true },
+        "D": { "text": "It runs all night" }
+      },
+      "explanation": {
+        "text": "Transcript: '...very fast and convenient. It only takes twenty minutes...' This is paraphrased as offering a quick journey.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker suggest this place?",
+        "passage": "Let us go to that new Italian restaurant for lunch. I heard they serve delicious pasta and have a very friendly and welcoming staff.",
+        "sound": "daily_q13.mp3"
+      },
+      "options": {
+        "A": { "text": "For its tasty food and good service", "correct": true },
+        "B": { "text": "Because it is very cheap" },
+        "C": { "text": "Because it is close to home" },
+        "D": { "text": "Because it has live music" }
+      },
+      "explanation": {
+        "text": "Transcript: '...delicious pasta and have a very friendly and welcoming staff.' This is paraphrased as tasty food and good service.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker preparing to do?",
+        "passage": "It is getting very cold outside, so I need to put on my thick winter coat and a warm scarf before I step out the door.",
+        "sound": "daily_q14.mp3"
+      },
+      "options": {
+        "A": { "text": "Go swimming" },
+        "B": { "text": "Dress warmly for low temperatures", "correct": true },
+        "C": { "text": "Clean the garage" },
+        "D": { "text": "Pack a suitcase" }
+      },
+      "explanation": {
+        "text": "Transcript: '...put on my thick winter coat and a warm scarf...' This is paraphrased as dressing warmly for low temperatures.",
+        "topic": "Listening",
+        "concept": "Listening for context clues"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's immediate problem?",
+        "passage": "My phone battery is almost dead, and I forgot my charger at home. I need to find a place to plug it in before it turns off completely.",
+        "sound": "daily_q15.mp3"
+      },
+      "options": {
+        "A": { "text": "A broken screen" },
+        "B": { "text": "No internet connection" },
+        "C": { "text": "A lack of electrical power for their device", "correct": true },
+        "D": { "text": "Too many notifications" }
+      },
+      "explanation": {
+        "text": "Transcript: '...battery is almost dead... find a place to plug it in...' This is paraphrased as a lack of electrical power for their device.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What must the students complete?",
+        "passage": "The teacher gave us a lot of homework for the weekend. We have to write an essay and solve ten math problems by Monday morning.",
+        "sound": "daily_q16.mp3"
+      },
+      "options": {
+        "A": { "text": "A group project" },
+        "B": { "text": "A science experiment" },
+        "C": { "text": "An oral presentation" },
+        "D": { "text": "Academic assignments over the weekend", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...write an essay and solve ten math problems...' This is paraphrased as academic assignments over the weekend.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's financial goal?",
+        "passage": "I need to go to the bank to deposit some money into my savings account. I also want to ask the teller about their interest rates.",
+        "sound": "daily_q17.mp3"
+      },
+      "options": {
+        "A": { "text": "To add funds to their reserve account", "correct": true },
+        "B": { "text": "To apply for a loan" },
+        "C": { "text": "To open a checking account" },
+        "D": { "text": "To withdraw cash" }
+      },
+      "explanation": {
+        "text": "Transcript: '...deposit some money into my savings account.' This is paraphrased as adding funds to their reserve account.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the purpose of the gathering?",
+        "passage": "My friends and I are planning to meet at the coffee shop this afternoon. We will talk about our recent trips and share funny stories.",
+        "sound": "daily_q18.mp3"
+      },
+      "options": {
+        "A": { "text": "To study for an exam" },
+        "B": { "text": "To exchange personal experiences and anecdotes", "correct": true },
+        "C": { "text": "To celebrate a birthday" },
+        "D": { "text": "To discuss business plans" }
+      },
+      "explanation": {
+        "text": "Transcript: '...talk about our recent trips and share funny stories.' This is paraphrased as exchanging personal experiences and anecdotes.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the grandmother care for her plants?",
+        "passage": "My grandmother spends hours in her backyard growing tomatoes and roses. She waters them every day and removes the weeds to keep the plants healthy.",
+        "sound": "daily_q19.mp3"
+      },
+      "options": {
+        "A": { "text": "By buying expensive fertilizer" },
+        "B": { "text": "By building a greenhouse" },
+        "C": { "text": "By providing hydration and removing unwanted vegetation", "correct": true },
+        "D": { "text": "By hiring a gardener" }
+      },
+      "explanation": {
+        "text": "Transcript: '...waters them every day and removes the weeds...' This is paraphrased as providing hydration and removing unwanted vegetation.",
+        "topic": "Listening",
+        "concept": "Listening for paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What kind of location are they visiting?",
+        "passage": "We are packing our suitcases for a long vacation next week. We need to bring warm clothes because the destination is a snowy mountain region.",
+        "sound": "daily_q20.mp3"
+      },
+      "options": {
+        "A": { "text": "A tropical beach" },
+        "B": { "text": "A busy city center" },
+        "C": { "text": "A desert landscape" },
+        "D": { "text": "A cold, elevated geographical area", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...destination is a snowy mountain region.' This is paraphrased as a cold, elevated geographical area.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's work situation?",
+        "passage": "My office is very busy today. I have to answer many emails, attend two meetings, and finish an important report before five o'clock.",
+        "sound": "daily_q21.mp3"
+      },
+      "options": {
+        "A": { "text": "Experiencing a high volume of tasks", "correct": true },
+        "B": { "text": "Having a very relaxed day" },
+        "C": { "text": "Looking for a new job" },
+        "D": { "text": "Training a new employee" }
+      },
+      "explanation": {
+        "text": "Transcript: '...very busy today... answer many emails, attend two meetings, and finish an important report...' This is paraphrased as experiencing a high volume of tasks.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does classical music affect the speaker?",
+        "passage": "I love listening to classical music when I study. The soft piano and violin sounds help me concentrate and block out any distracting background noise.",
+        "sound": "daily_q22.mp3"
+      },
+      "options": {
+        "A": { "text": "It makes them feel sleepy" },
+        "B": { "text": "It improves their focus and blocks distractions", "correct": true },
+        "C": { "text": "It makes them want to dance" },
+        "D": { "text": "It helps them learn lyrics" }
+      },
+      "explanation": {
+        "text": "Transcript: '...help me concentrate and block out any distracting background noise.' This is paraphrased as improving focus and blocking distractions.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How did the film impact the viewers?",
+        "passage": "We watched a very funny comedy film last night. We laughed so much that our stomachs hurt, and it was the perfect way to end the week.",
+        "sound": "daily_q23.mp3"
+      },
+      "options": {
+        "A": { "text": "It made them feel sad" },
+        "B": { "text": "It confused them greatly" },
+        "C": { "text": "It caused intense amusement and physical reactions", "correct": true },
+        "D": { "text": "It made them fall asleep" }
+      },
+      "explanation": {
+        "text": "Transcript: '...laughed so much that our stomachs hurt...' This is paraphrased as causing intense amusement and physical reactions.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the result of the speaker's baking?",
+        "passage": "On Sunday afternoons, I like to bake chocolate chip cookies. The smell of vanilla and melted butter fills the whole kitchen and makes everyone happy.",
+        "sound": "daily_q24.mp3"
+      },
+      "options": {
+        "A": { "text": "A messy kitchen" },
+        "B": { "text": "A burnt dessert" },
+        "C": { "text": "An angry family" },
+        "D": { "text": "A pleasant aroma that brings joy", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: 'The smell of vanilla and melted butter fills the whole kitchen and makes everyone happy.' This is paraphrased as a pleasant aroma that brings joy.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the man do during his park visits?",
+        "passage": "He always carries a small camera in his bag. He enjoys taking pictures of birds and trees whenever he visits the national park on weekends.",
+        "sound": "daily_q25.mp3"
+      },
+      "options": {
+        "A": { "text": "Capturing images of nature", "correct": true },
+        "B": { "text": "Feeding the wildlife" },
+        "C": { "text": "Running long distances" },
+        "D": { "text": "Meeting with friends" }
+      },
+      "explanation": {
+        "text": "Transcript: '...taking pictures of birds and trees...' This is paraphrased as capturing images of nature.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker's evening chore?",
+        "passage": "I have a large pile of dirty clothes in my bedroom. I need to sort them by color and wash them in the machine this evening.",
+        "sound": "daily_q26.mp3"
+      },
+      "options": {
+        "A": { "text": "Cooking dinner" },
+        "B": { "text": "Organizing and cleaning soiled garments", "correct": true },
+        "C": { "text": "Doing homework" },
+        "D": { "text": "Walking the dog" }
+      },
+      "explanation": {
+        "text": "Transcript: '...sort them by color and wash them in the machine...' This is paraphrased as organizing and cleaning soiled garments.",
+        "topic": "Listening",
+        "concept": "Listening for paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What are the benefits of the speaker's chosen transport?",
+        "passage": "Riding a bicycle is a great way to explore the city. It is cheap, good for the environment, and helps me stay active and healthy.",
+        "sound": "daily_q27.mp3"
+      },
+      "options": {
+        "A": { "text": "It is fast and luxurious" },
+        "B": { "text": "It is comfortable and quiet" },
+        "C": { "text": "It is economical, eco-friendly, and promotes fitness", "correct": true },
+        "D": { "text": "It is safe in all weather" }
+      },
+      "explanation": {
+        "text": "Transcript: '...cheap, good for the environment, and helps me stay active and healthy.' This is paraphrased as economical, eco-friendly, and promotes fitness.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the woman's weekend activity?",
+        "passage": "Every Saturday, she volunteers at the local animal shelter. She feeds the cats, cleans their cages, and helps them find loving families to adopt them.",
+        "sound": "daily_q28.mp3"
+      },
+      "options": {
+        "A": { "text": "Working at a veterinary clinic" },
+        "B": { "text": "Selling pet supplies" },
+        "C": { "text": "Training dogs for competitions" },
+        "D": { "text": "Providing unpaid care for homeless pets", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...volunteers at the local animal shelter. She feeds the cats, cleans their cages...' This is paraphrased as providing unpaid care for homeless pets.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the speaker consume to start the day?",
+        "passage": "For breakfast, I usually eat a bowl of oatmeal with fresh berries and a glass of orange juice. It gives me energy for the whole morning.",
+        "sound": "daily_q29.mp3"
+      },
+      "options": {
+        "A": { "text": "A nutritious morning meal with fruit and liquid", "correct": true },
+        "B": { "text": "A heavy fried breakfast" },
+        "C": { "text": "Just a cup of black coffee" },
+        "D": { "text": "A large pastry and soda" }
+      },
+      "explanation": {
+        "text": "Transcript: '...oatmeal with fresh berries and a glass of orange juice.' This is paraphrased as a nutritious morning meal with fruit and liquid.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the speaker feel about the delay?",
+        "passage": "The bus is running late again. I have been standing at this stop for twenty minutes, and I am starting to feel very impatient and cold.",
+        "sound": "daily_q30.mp3"
+      },
+      "options": {
+        "A": { "text": "Happy and relaxed" },
+        "B": { "text": "Annoyed and physically chilly", "correct": true },
+        "C": { "text": "Excited and energetic" },
+        "D": { "text": "Confused and lost" }
+      },
+      "explanation": {
+        "text": "Transcript: '...starting to feel very impatient and cold.' This is paraphrased as annoyed and physically chilly.",
+        "topic": "Listening",
+        "concept": "Listening for emotion and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why is the speaker getting a haircut?",
+        "passage": "I need to visit the barber shop this weekend. My hair is getting too long, and I want a neat, short style for my new job.",
+        "sound": "daily_q31.mp3"
+      },
+      "options": {
+        "A": { "text": "To follow a new fashion trend" },
+        "B": { "text": "Because it is too expensive to maintain" },
+        "C": { "text": "To achieve a professional appearance", "correct": true },
+        "D": { "text": "To donate it to charity" }
+      },
+      "explanation": {
+        "text": "Transcript: '...want a neat, short style for my new job.' This is paraphrased as achieving a professional appearance.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why do they visit the pool in summer?",
+        "passage": "During the hot summer months, we go to the community pool every afternoon. The cool water is very refreshing and helps us beat the high temperatures.",
+        "sound": "daily_q32.mp3"
+      },
+      "options": {
+        "A": { "text": "To learn how to swim" },
+        "B": { "text": "To meet new friends" },
+        "C": { "text": "To compete in races" },
+        "D": { "text": "To cool down and feel refreshed", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...cool water is very refreshing and helps us beat the high temperatures.' This is paraphrased as cooling down and feeling refreshed.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How is the speaker celebrating the occasion?",
+        "passage": "Tomorrow is my mother's birthday. I bought her a beautiful silk scarf and a box of her favorite chocolates to show her how much I care.",
+        "sound": "daily_q33.mp3"
+      },
+      "options": {
+        "A": { "text": "By giving thoughtful presents", "correct": true },
+        "B": { "text": "By throwing a large party" },
+        "C": { "text": "By taking her on a trip" },
+        "D": { "text": "By cooking a special dinner" }
+      },
+      "explanation": {
+        "text": "Transcript: '...bought her a beautiful silk scarf and a box of her favorite chocolates...' This is paraphrased as giving thoughtful presents.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Where are they practicing driving skills?",
+        "passage": "My father is teaching me how to drive a car. We practice in an empty parking lot so I can learn to steer and use the brakes safely.",
+        "sound": "daily_q34.mp3"
+      },
+      "options": {
+        "A": { "text": "On a busy highway" },
+        "B": { "text": "In an unoccupied vehicle area", "correct": true },
+        "C": { "text": "In a residential neighborhood" },
+        "D": { "text": "At a driving school facility" }
+      },
+      "explanation": {
+        "text": "Transcript: '...practice in an empty parking lot...' This is paraphrased as an unoccupied vehicle area.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the purpose of the speaker's journal?",
+        "passage": "I keep a personal diary where I write about my daily experiences. It helps me remember important events and understand my own feelings better.",
+        "sound": "daily_q35.mp3"
+      },
+      "options": {
+        "A": { "text": "To practice handwriting" },
+        "B": { "text": "To track daily expenses" },
+        "C": { "text": "To record memories and analyze emotions", "correct": true },
+        "D": { "text": "To plan future vacations" }
+      },
+      "explanation": {
+        "text": "Transcript: '...remember important events and understand my own feelings better.' This is paraphrased as recording memories and analyzing emotions.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What are the uncle's morning responsibilities?",
+        "passage": "My uncle lives on a farm. He wakes up very early to feed the cows, collect fresh eggs, and drive his tractor to plow the fields.",
+        "sound": "daily_q36.mp3"
+      },
+      "options": {
+        "A": { "text": "Selling produce at the market" },
+        "B": { "text": "Repairing farm equipment" },
+        "C": { "text": "Managing financial accounts" },
+        "D": { "text": "Animal care and agricultural preparation", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...feed the cows, collect fresh eggs, and drive his tractor to plow the fields.' This is paraphrased as animal care and agricultural preparation.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did the speaker call a specialist?",
+        "passage": "The kitchen sink is leaking water everywhere. I called a professional plumber to come and fix the pipes before the floor gets completely ruined.",
+        "sound": "daily_q37.mp3"
+      },
+      "options": {
+        "A": { "text": "To stop water damage from worsening", "correct": true },
+        "B": { "text": "To install a new sink" },
+        "C": { "text": "To clean the kitchen thoroughly" },
+        "D": { "text": "To check the water pressure" }
+      },
+      "explanation": {
+        "text": "Transcript: '...fix the pipes before the floor gets completely ruined.' This is paraphrased as stopping water damage from worsening.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the sister do to improve her performance?",
+        "passage": "My sister takes ballet classes twice a week. She practices her movements and stretches for hours to improve her flexibility and grace on the stage.",
+        "sound": "daily_q38.mp3"
+      },
+      "options": {
+        "A": { "text": "She watches instructional videos" },
+        "B": { "text": "She engages in rigorous physical practice", "correct": true },
+        "C": { "text": "She buys new dance shoes" },
+        "D": { "text": "She listens to classical music" }
+      },
+      "explanation": {
+        "text": "Transcript: '...practices her movements and stretches for hours...' This is paraphrased as engaging in rigorous physical practice.",
+        "topic": "Listening",
+        "concept": "Listening for paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What was the atmosphere like during the activity?",
+        "passage": "We went to the lake early this morning to catch some fish. The water was very calm, and we enjoyed the peaceful silence of nature.",
+        "sound": "daily_q39.mp3"
+      },
+      "options": {
+        "A": { "text": "Loud and chaotic" },
+        "B": { "text": "Windy and stormy" },
+        "C": { "text": "Tranquil and quiet", "correct": true },
+        "D": { "text": "Crowded and noisy" }
+      },
+      "explanation": {
+        "text": "Transcript: '...water was very calm, and we enjoyed the peaceful silence...' This is paraphrased as tranquil and quiet.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker need new footwear?",
+        "passage": "I need a new pair of shoes for running. The ones I have are worn out, and my feet hurt after jogging for more than ten minutes.",
+        "sound": "daily_q40.mp3"
+      },
+      "options": {
+        "A": { "text": "Because they are out of style" },
+        "B": { "text": "Because they are the wrong size" },
+        "C": { "text": "Because they are on sale" },
+        "D": { "text": "Because their current pair is damaged and causes discomfort", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...worn out, and my feet hurt...' This is paraphrased as the current pair being damaged and causing discomfort.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the goal of the gathering?",
+        "passage": "The manager called a quick meeting to discuss the new project. We need to assign tasks to everyone and set a deadline for next Friday.",
+        "sound": "daily_q41.mp3"
+      },
+      "options": {
+        "A": { "text": "To distribute responsibilities and establish a timeline", "correct": true },
+        "B": { "text": "To celebrate a company anniversary" },
+        "C": { "text": "To interview new candidates" },
+        "D": { "text": "To complain about working conditions" }
+      },
+      "explanation": {
+        "text": "Transcript: '...assign tasks to everyone and set a deadline...' This is paraphrased as distributing responsibilities and establishing a timeline.",
+        "topic": "Listening",
+        "concept": "Listening for main idea"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What did the group do at night?",
+        "passage": "Last weekend, we slept in a tent in the forest. We built a fire, roasted marshmallows, and looked at the bright stars in the dark sky.",
+        "sound": "daily_q42.mp3"
+      },
+      "options": {
+        "A": { "text": "They played board games" },
+        "B": { "text": "They enjoyed outdoor survival activities and stargazing", "correct": true },
+        "C": { "text": "They hiked up a mountain" },
+        "D": { "text": "They swam in a river" }
+      },
+      "explanation": {
+        "text": "Transcript: '...built a fire, roasted marshmallows, and looked at the bright stars...' This is paraphrased as enjoying outdoor survival activities and stargazing.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker choose this location?",
+        "passage": "I go to the public library every Tuesday to borrow new books. It is a quiet place where I can study without any loud interruptions.",
+        "sound": "daily_q43.mp3"
+      },
+      "options": {
+        "A": { "text": "Because it has free Wi-Fi" },
+        "B": { "text": "Because it is close to home" },
+        "C": { "text": "For a silent environment conducive to learning", "correct": true },
+        "D": { "text": "Because it has comfortable chairs" }
+      },
+      "explanation": {
+        "text": "Transcript: '...quiet place where I can study without any loud interruptions.' This is paraphrased as a silent environment conducive to learning.",
+        "topic": "Listening",
+        "concept": "Listening for inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 44,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the artist achieve accurate colors?",
+        "passage": "The artist uses oil paints to create realistic portraits. She mixes different colors on her palette to get the perfect shade for the subject's skin.",
+        "sound": "daily_q44.mp3"
+      },
+      "options": {
+        "A": { "text": "By buying expensive brushes" },
+        "B": { "text": "By using digital software" },
+        "C": { "text": "By copying famous paintings" },
+        "D": { "text": "By blending pigments on a surface", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...mixes different colors on her palette...' This is paraphrased as blending pigments on a surface.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How will the speaker dry their clothes?",
+        "passage": "The weather forecast says it will be sunny and warm all week. I plan to hang my laundry outside to dry in the fresh air and sunshine.",
+        "sound": "daily_q45.mp3"
+      },
+      "options": {
+        "A": { "text": "By exposing them to natural outdoor elements", "correct": true },
+        "B": { "text": "By using a dryer machine" },
+        "C": { "text": "By hanging them in the bathroom" },
+        "D": { "text": "By taking them to a laundromat" }
+      },
+      "explanation": {
+        "text": "Transcript: '...hang my laundry outside to dry in the fresh air and sunshine.' This is paraphrased as exposing them to natural outdoor elements.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the purpose of the speaker's visit?",
+        "passage": "I have a scheduled appointment with the dentist tomorrow. I need to get my teeth cleaned and check if I have any cavities that need filling.",
+        "sound": "daily_q46.mp3"
+      },
+      "options": {
+        "A": { "text": "To get a tooth extracted" },
+        "B": { "text": "To receive oral hygiene maintenance and inspection", "correct": true },
+        "C": { "text": "To get braces fitted" },
+        "D": { "text": "To buy toothpaste" }
+      },
+      "explanation": {
+        "text": "Transcript: '...get my teeth cleaned and check if I have any cavities...' This is paraphrased as receiving oral hygiene maintenance and inspection.",
+        "topic": "Listening",
+        "concept": "Listening for paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the speaker preparing for the visitors?",
+        "passage": "We are having guests for dinner tonight. I am roasting a whole chicken and making a fresh green salad with tomatoes and cucumbers.",
+        "sound": "daily_q47.mp3"
+      },
+      "options": {
+        "A": { "text": "A vegetarian pasta dish" },
+        "B": { "text": "A grilled steak" },
+        "C": { "text": "A cooked poultry dish and vegetable side", "correct": true },
+        "D": { "text": "A seafood platter" }
+      },
+      "explanation": {
+        "text": "Transcript: '...roasting a whole chicken and making a fresh green salad...' This is paraphrased as a cooked poultry dish and vegetable side.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the speaker want from the clerk?",
+        "passage": "I need to mail this package to my friend in another country. I will buy some stamps and ask the clerk for the fastest shipping option.",
+        "sound": "daily_q48.mp3"
+      },
+      "options": {
+        "A": { "text": "The cheapest mailing method" },
+        "B": { "text": "The quickest delivery method available", "correct": true },
+        "C": { "text": "A tracking number only" },
+        "D": { "text": "A refund on the postage" }
+      },
+      "explanation": {
+        "text": "Transcript: '...ask the clerk for the fastest shipping option.' This is paraphrased as the quickest delivery method available.",
+        "topic": "Listening",
+        "concept": "Listening for specific details"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What are the benefits of the speaker's routine?",
+        "passage": "Every morning, I do yoga for twenty minutes. It helps me stretch my muscles, calm my mind, and start the day with a positive attitude.",
+        "sound": "daily_q49.mp3"
+      },
+      "options": {
+        "A": { "text": "Physical flexibility and mental tranquility", "correct": true },
+        "B": { "text": "Weight loss and muscle building" },
+        "C": { "text": "Improved cardiovascular health" },
+        "D": { "text": "Better sleep quality at night" }
+      },
+      "explanation": {
+        "text": "Transcript: '...stretch my muscles, calm my mind...' This is paraphrased as physical flexibility and mental tranquility.",
+        "topic": "Listening",
+        "concept": "Listening for summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What caused the delay in leaving the store?",
+        "passage": "The supermarket was very crowded today. I had to wait in a long line at the checkout counter to pay for my milk, bread, and eggs.",
+        "sound": "daily_q50.mp3"
+      },
+      "options": {
+        "A": { "text": "The cashier was on a break" },
+        "B": { "text": "A large number of people waiting to pay", "correct": true },
+        "C": { "text": "The credit card machine was broken" },
+        "D": { "text": "The speaker forgot their wallet" }
+      },
+      "explanation": {
+        "text": "Transcript: '...very crowded today. I had to wait in a long line at the checkout counter...' This is paraphrased as a large number of people waiting to pay.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 20, "normal": 40, "easy": 80 }
+      }
+    }
+  ]
+}
