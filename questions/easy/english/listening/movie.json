@@ -1,0 +1,823 @@
+{
+  "meta": {
+    "title": "Listening: Movie",
+    "description": "Listen to short recordings about movies and answer the questions. The correct answers require inference and paraphrasing.",
+    "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
+    "author": "Cheries",
+    "created": "2026-12-27",
+    "soundpath": "./qsound/beginner_intermediate/english/listening/movie/",
+    "config": { "active": true }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did the speaker choose to stay indoors?",
+        "passage": "I decided to stay in tonight instead of going out. The rain is pouring heavily outside, so I ordered some pizza and put on a classic comedy film to cheer myself up.",
+        "sound": "movie_q1.mp3"
+      },
+      "options": {
+        "A": { "text": "Due to severe weather conditions", "correct": true },
+        "B": { "text": "To save money" },
+        "C": { "text": "Because of illness" },
+        "D": { "text": "To finish homework" }
+      },
+      "explanation": {
+        "text": "Transcript: 'The rain is pouring heavily outside.' This indicates severe weather conditions, prompting the speaker to stay inside.",
+        "topic": "Listening",
+        "concept": "Listening for inference and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What aspect of the film impressed the global audience?",
+        "passage": "The director spent over three years developing the storyline and casting the perfect actors. The final production features stunning visual effects and a deeply moving soundtrack that captivated audiences worldwide.",
+        "sound": "movie_q2.mp3"
+      },
+      "options": {
+        "A": { "text": "The low budget" },
+        "B": { "text": "The captivating audiovisual elements", "correct": true },
+        "C": { "text": "The short runtime" },
+        "D": { "text": "The historical accuracy" }
+      },
+      "explanation": {
+        "text": "Transcript: '...features stunning visual effects and a deeply moving soundtrack...' This is paraphrased as captivating audiovisual elements.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What caused the delay in the film showing?",
+        "passage": "We arrived at the cinema ten minutes early to buy our tickets and grab some popcorn. Unfortunately, the screening was delayed due to a technical glitch with the projector in the main hall.",
+        "sound": "movie_q3.mp3"
+      },
+      "options": {
+        "A": { "text": "Late arrival of the audience" },
+        "B": { "text": "A shortage of snacks" },
+        "C": { "text": "Equipment malfunction", "correct": true },
+        "D": { "text": "Bad weather outside" }
+      },
+      "explanation": {
+        "text": "Transcript: '...delayed due to a technical glitch with the projector...' A technical glitch with a projector is an equipment malfunction.",
+        "topic": "Listening",
+        "concept": "Listening for context clues"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What saved the movie from being a complete disappointment?",
+        "passage": "Although the plot was somewhat predictable, the lead actor delivered a phenomenal performance that made the entire experience worthwhile. His ability to convey deep emotion kept me engaged until the very end.",
+        "sound": "movie_q4.mp3"
+      },
+      "options": {
+        "A": { "text": "The unpredictable storyline" },
+        "B": { "text": "The beautiful cinematography" },
+        "C": { "text": "The fast pacing" },
+        "D": { "text": "The exceptional acting", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...the lead actor delivered a phenomenal performance...' This is paraphrased as exceptional acting.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How did the group secure their preferred seating?",
+        "passage": "My friends and I are planning to watch the new superhero blockbuster this weekend. We already reserved our seats online to ensure we get the best view of the screen without any obstructions.",
+        "sound": "movie_q5.mp3"
+      },
+      "options": {
+        "A": { "text": "By purchasing tickets via the internet", "correct": true },
+        "B": { "text": "By arriving an hour early" },
+        "C": { "text": "By asking the staff for help" },
+        "D": { "text": "By upgrading to a VIP lounge" }
+      },
+      "explanation": {
+        "text": "Transcript: 'We already reserved our seats online...' This means purchasing tickets via the internet.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What technology enabled the filming of this documentary?",
+        "passage": "The documentary explores the hidden lives of deep-sea creatures, revealing behaviors that scientists have never observed before. It uses advanced underwater cameras to capture footage in the darkest parts of the ocean.",
+        "sound": "movie_q6.mp3"
+      },
+      "options": {
+        "A": { "text": "Satellite imaging" },
+        "B": { "text": "Sophisticated aquatic recording devices", "correct": true },
+        "C": { "text": "Drone photography" },
+        "D": { "text": "Infrared thermal sensors" }
+      },
+      "explanation": {
+        "text": "Transcript: '...uses advanced underwater cameras to capture footage...' This is paraphrased as sophisticated aquatic recording devices.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker favor subtitled movies?",
+        "passage": "I usually prefer watching foreign films with subtitles rather than dubbed versions. Hearing the original voices helps me appreciate the authentic emotions and cultural nuances that are often lost in translation.",
+        "sound": "movie_q7.mp3"
+      },
+      "options": {
+        "A": { "text": "They are easier to read" },
+        "B": { "text": "They are shorter in length" },
+        "C": { "text": "They preserve the genuine emotional delivery", "correct": true },
+        "D": { "text": "They have better special effects" }
+      },
+      "explanation": {
+        "text": "Transcript: '...appreciate the authentic emotions...' This is paraphrased as preserving genuine emotional delivery.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Who primarily benefits from this cinematic event?",
+        "passage": "The film festival showcases independent movies from emerging directors around the globe. It provides a valuable platform for artists who lack the financial backing of major studios to share their unique visions.",
+        "sound": "movie_q8.mp3"
+      },
+      "options": {
+        "A": { "text": "Major Hollywood studios" },
+        "B": { "text": "Famous celebrity actors" },
+        "C": { "text": "Ticket scalpers" },
+        "D": { "text": "Unfunded creative filmmakers", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...emerging directors... who lack the financial backing of major studios...' This is paraphrased as unfunded creative filmmakers.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What sparked the lengthy conversation among the coworkers?",
+        "passage": "After watching the thrilling mystery, I spent hours discussing the unexpected twist ending with my colleagues. We all had different theories about the true identity of the main antagonist.",
+        "sound": "movie_q9.mp3"
+      },
+      "options": {
+        "A": { "text": "The surprising plot conclusion", "correct": true },
+        "B": { "text": "The high ticket prices" },
+        "C": { "text": "The famous cast members" },
+        "D": { "text": "The beautiful theater interior" }
+      },
+      "explanation": {
+        "text": "Transcript: '...discussing the unexpected twist ending...' This is paraphrased as the surprising plot conclusion.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the main advantage of the theater's new upgrade?",
+        "passage": "The cinema has recently upgraded its sound system to provide an immersive audio experience. Now, every explosion and whisper feels incredibly realistic, making viewers feel as though they are actually inside the scene.",
+        "sound": "movie_q10.mp3"
+      },
+      "options": {
+        "A": { "text": "Cheaper concession prices" },
+        "B": { "text": "A highly realistic auditory environment", "correct": true },
+        "C": { "text": "More comfortable seating" },
+        "D": { "text": "Faster ticket purchasing" }
+      },
+      "explanation": {
+        "text": "Transcript: '...immersive audio experience... feels incredibly realistic...' This is paraphrased as a highly realistic auditory environment.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did she avoid watching the follow-up film?",
+        "passage": "She decided to skip the highly anticipated sequel because the first installment received terrible reviews from critics. She did not want to waste her time and money on a poorly written script.",
+        "sound": "movie_q11.mp3"
+      },
+      "options": {
+        "A": { "text": "She was too busy with work" },
+        "B": { "text": "The tickets were sold out" },
+        "C": { "text": "Negative professional evaluations of the original", "correct": true },
+        "D": { "text": "She disliked the lead actor" }
+      },
+      "explanation": {
+        "text": "Transcript: '...the first installment received terrible reviews from critics.' This is paraphrased as negative professional evaluations of the original.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What specific element of the movie received critical acclaim?",
+        "passage": "The historical drama accurately depicts the fashion and architecture of the eighteenth century. The costume designer won an award for meticulously recreating the intricate details of the royal garments worn during that era.",
+        "sound": "movie_q12.mp3"
+      },
+      "options": {
+        "A": { "text": "The modern musical score" },
+        "B": { "text": "The fast-paced action sequences" },
+        "C": { "text": "The comedic dialogue" },
+        "D": { "text": "The precise period clothing", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...meticulously recreating the intricate details of the royal garments...' This is paraphrased as precise period clothing.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What forced the group to abandon the movie early?",
+        "passage": "We had to leave the theater halfway through the screening because the person sitting behind us kept talking loudly on their phone. It was impossible to concentrate on the dialogue with such a disturbance.",
+        "sound": "movie_q13.mp3"
+      },
+      "options": {
+        "A": { "text": "Disruptive behavior from another patron", "correct": true },
+        "B": { "text": "A sudden power outage" },
+        "C": { "text": "An urgent family emergency" },
+        "D": { "text": "Feeling unwell from the snacks" }
+      },
+      "explanation": {
+        "text": "Transcript: '...person sitting behind us kept talking loudly on their phone.' This is paraphrased as disruptive behavior from another patron.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What makes this cartoon appealing to a broad demographic?",
+        "passage": "The animated feature is not just for children; it contains sophisticated humor and complex themes that adults can deeply appreciate. The layered storytelling ensures that viewers of all ages find it engaging.",
+        "sound": "movie_q14.mp3"
+      },
+      "options": {
+        "A": { "text": "Its short running time" },
+        "B": { "text": "Its multi-layered narrative and mature jokes", "correct": true },
+        "C": { "text": "Its lack of dialogue" },
+        "D": { "text": "Its low production cost" }
+      },
+      "explanation": {
+        "text": "Transcript: '...sophisticated humor and complex themes... layered storytelling...' This is paraphrased as multi-layered narrative and mature jokes.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why did the speaker reject the scary movie?",
+        "passage": "I always read the synopsis before choosing a film to ensure it aligns with my personal tastes. Last night, I avoided a horror movie because I am easily frightened by sudden loud noises and dark scenes.",
+        "sound": "movie_q15.mp3"
+      },
+      "options": {
+        "A": { "text": "The ticket was too expensive" },
+        "B": { "text": "The showtime was inconvenient" },
+        "C": { "text": "Susceptibility to being startled", "correct": true },
+        "D": { "text": "The actors were unknown" }
+      },
+      "explanation": {
+        "text": "Transcript: '...I am easily frightened by sudden loud noises...' This is paraphrased as susceptibility to being startled.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How did the filmmaker achieve a genuine atmosphere?",
+        "passage": "The indie film was shot entirely on location in a remote village, giving it an authentic and gritty atmosphere. The director refused to use any digital sets or green screens to maintain artistic integrity.",
+        "sound": "movie_q16.mp3"
+      },
+      "options": {
+        "A": { "text": "By hiring famous actors" },
+        "B": { "text": "By using advanced computer graphics" },
+        "C": { "text": "By writing a complex script" },
+        "D": { "text": "By filming in actual remote environments", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...shot entirely on location in a remote village...' This is paraphrased as filming in actual remote environments.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What aspect of action movies does the brother focus on?",
+        "passage": "My brother is a huge fan of martial arts cinema. He spends his weekends analyzing the choreography of fight scenes and studying the different combat styles portrayed by various legendary actors.",
+        "sound": "movie_q17.mp3"
+      },
+      "options": {
+        "A": { "text": "The planned physical combat sequences", "correct": true },
+        "B": { "text": "The romantic subplots" },
+        "C": { "text": "The background music" },
+        "D": { "text": "The special makeup effects" }
+      },
+      "explanation": {
+        "text": "Transcript: '...analyzing the choreography of fight scenes...' This is paraphrased as the planned physical combat sequences.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Who is the primary target of this promotional offer?",
+        "passage": "The movie theater offers a special discount for students who present a valid university identification card. This initiative aims to make entertainment more accessible to young people on a tight budget.",
+        "sound": "movie_q18.mp3"
+      },
+      "options": {
+        "A": { "text": "Senior citizens" },
+        "B": { "text": "Individuals with limited financial resources in academia", "correct": true },
+        "C": { "text": "Frequent moviegoers" },
+        "D": { "text": "Families with young children" }
+      },
+      "explanation": {
+        "text": "Transcript: '...students... on a tight budget.' This is paraphrased as individuals with limited financial resources in academia.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What was the main criticism of the blockbuster?",
+        "passage": "Although the special effects were groundbreaking, the characters lacked depth and development. The audience found it difficult to care about their fate because their motivations were never clearly explained throughout the story.",
+        "sound": "movie_q19.mp3"
+      },
+      "options": {
+        "A": { "text": "The outdated visual effects" },
+        "B": { "text": "The confusing plot twists" },
+        "C": { "text": "Poorly developed personalities and motives", "correct": true },
+        "D": { "text": "The excessive length of the film" }
+      },
+      "explanation": {
+        "text": "Transcript: '...characters lacked depth and development... motivations were never clearly explained...' This is paraphrased as poorly developed personalities and motives.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How did the group create a comfortable viewing environment?",
+        "passage": "We decided to host a movie marathon at home instead of going to the cinema. We prepared a variety of snacks, dimmed the lights, and queued up three classic films back-to-back for a cozy evening.",
+        "sound": "movie_q20.mp3"
+      },
+      "options": {
+        "A": { "text": "By buying expensive theater tickets" },
+        "B": { "text": "By inviting a large crowd" },
+        "C": { "text": "By watching only documentaries" },
+        "D": { "text": "By adjusting the lighting and preparing refreshments", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...prepared a variety of snacks, dimmed the lights...' This is paraphrased as adjusting the lighting and preparing refreshments.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the central theme of this biographical film?",
+        "passage": "The biographical picture chronicles the early struggles of a famous musician before he achieved global stardom. It highlights his relentless dedication to his craft and the numerous rejections he faced from record labels.",
+        "sound": "movie_q21.mp3"
+      },
+      "options": {
+        "A": { "text": "Perseverance through early career hardships", "correct": true },
+        "B": { "text": "The lavish lifestyle of celebrities" },
+        "C": { "text": "The technical aspects of music production" },
+        "D": { "text": "The rivalry between different bands" }
+      },
+      "explanation": {
+        "text": "Transcript: '...early struggles... relentless dedication... numerous rejections...' This is paraphrased as perseverance through early career hardships.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What does the speaker value most about the cinema experience?",
+        "passage": "I find that watching films in a crowded theater enhances the overall experience. Hearing the collective gasps and laughter of the audience creates a shared energy that you simply cannot replicate at home.",
+        "sound": "movie_q22.mp3"
+      },
+      "options": {
+        "A": { "text": "The ability to pause the movie" },
+        "B": { "text": "The communal emotional response of the crowd", "correct": true },
+        "C": { "text": "The availability of unlimited refills" },
+        "D": { "text": "The absence of commercial breaks" }
+      },
+      "explanation": {
+        "text": "Transcript: '...collective gasps and laughter... shared energy...' This is paraphrased as the communal emotional response of the crowd.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What core subject does this futuristic movie examine?",
+        "passage": "The science fiction epic explores the consequences of artificial intelligence surpassing human intelligence. It raises profound philosophical questions about consciousness and what it truly means to be alive in a digital age.",
+        "sound": "movie_q23.mp3"
+      },
+      "options": {
+        "A": { "text": "Space exploration and alien contact" },
+        "B": { "text": "Time travel and historical alteration" },
+        "C": { "text": "The existential implications of advanced technology", "correct": true },
+        "D": { "text": "Environmental collapse and survival" }
+      },
+      "explanation": {
+        "text": "Transcript: '...consequences of artificial intelligence... philosophical questions about consciousness...' This is paraphrased as the existential implications of advanced technology.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What is the primary function of the film festival's jury?",
+        "passage": "The annual cinematic event gathers industry professionals to evaluate the submissions and award prizes to the most innovative works. It serves as a crucial networking opportunity for aspiring filmmakers seeking distribution.",
+        "sound": "movie_q24.mp3"
+      },
+      "options": {
+        "A": { "text": "To sell tickets to the public" },
+        "B": { "text": "To manage the venue's logistics" },
+        "C": { "text": "To evaluate and select the best productions", "correct": true },
+        "D": { "text": "To direct the upcoming movies" }
+      },
+      "explanation": {
+        "text": "Transcript: '...evaluate the submissions and award prizes...' This is paraphrased as evaluating and selecting the best productions.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What drives the success of this romantic film?",
+        "passage": "The romantic comedy relies heavily on witty banter and situational humor rather than grand, dramatic gestures. The chemistry between the two lead actors makes their believable relationship the heart of the entire narrative.",
+        "sound": "movie_q25.mp3"
+      },
+      "options": {
+        "A": { "text": "The natural rapport between the main stars", "correct": true },
+        "B": { "text": "The spectacular visual effects" },
+        "C": { "text": "The tragic ending" },
+        "D": { "text": "The historical setting" }
+      },
+      "explanation": {
+        "text": "Transcript: 'The chemistry between the two lead actors...' This is paraphrased as the natural rapport between the main stars.",
+        "topic": "Listening",
+        "concept": "Listening for specific details and inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How did the health crisis alter the film industry's distribution?",
+        "passage": "Due to the pandemic, many studios shifted their release strategy, opting to premiere their latest blockbusters directly on streaming platforms. This bypassed the traditional theatrical window and changed how audiences consume new content.",
+        "sound": "movie_q26.mp3"
+      },
+      "options": {
+        "A": { "text": "By increasing ticket prices significantly" },
+        "B": { "text": "By skipping cinemas for digital platforms", "correct": true },
+        "C": { "text": "By producing only short films" },
+        "D": { "text": "By banning all international releases" }
+      },
+      "explanation": {
+        "text": "Transcript: '...premiere their latest blockbusters directly on streaming platforms.' This is paraphrased as skipping cinemas for digital platforms.",
+        "topic": "Listening",
+        "concept": "Listening for cause and effect"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How does the movie maintain audience engagement?",
+        "passage": "The suspenseful thriller keeps viewers on the edge of their seats through meticulous pacing and a haunting musical score. Every scene builds tension, leading to a climax that is both shocking and deeply satisfying.",
+        "sound": "movie_q27.mp3"
+      },
+      "options": {
+        "A": { "text": "Through frequent comedic relief" },
+        "B": { "text": "By using bright, cheerful colors" },
+        "C": { "text": "Through careful timing and an eerie soundtrack", "correct": true },
+        "D": { "text": "By revealing the ending immediately" }
+      },
+      "explanation": {
+        "text": "Transcript: '...meticulous pacing and a haunting musical score.' This is paraphrased as careful timing and an eerie soundtrack.",
+        "topic": "Listening",
+        "concept": "Listening for main idea and summarization"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "Why does the speaker review the classification of a film?",
+        "passage": "I always check the age rating before allowing my younger siblings to watch a new release. Some movies contain intense violence or strong language that is entirely inappropriate for children and could cause unnecessary distress.",
+        "sound": "movie_q28.mp3"
+      },
+      "options": {
+        "A": { "text": "To find the shortest movie available" },
+        "B": { "text": "To ensure it has a famous cast" },
+        "C": { "text": "To check the ticket price" },
+        "D": { "text": "To protect minors from unsuitable material", "correct": true }
+      },
+      "explanation": {
+        "text": "Transcript: '...check the age rating... inappropriate for children...' This is paraphrased as protecting minors from unsuitable material.",
+        "topic": "Listening",
+        "concept": "Listening for inference and context"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 1,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "What method did the director use to ensure authenticity?",
+        "passage": "The documentary filmmaker spent five years living with the indigenous community to capture their daily routines authentically. This immersive approach resulted in a powerful and respectful portrayal of their unique cultural traditions.",
+        "sound": "movie_q29.mp3"
+      },
+      "options": {
+        "A": { "text": "Prolonged immersion within the community", "correct": true },
+        "B": { "text": "Using actors to recreate the events" },
+        "C": { "text": "Relying on historical archives only" },
+        "D": { "text": "Conducting brief, formal interviews" }
+      },
+      "explanation": {
+        "text": "Transcript: '...spent five years living with the indigenous community...' This is paraphrased as prolonged immersion within the community.",
+        "topic": "Listening",
+        "concept": "Listening for vocabulary inference"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Listen to the audio, then choose the best answer.",
+        "question": "How was the exciting final sequence achieved?",
+        "passage": "The movie's climax features a spectacular car chase through the narrow streets of a European city. The stunt coordinators performed most of the maneuvers practically, avoiding computer-generated imagery to maintain a sense of real danger.",
+        "sound": "movie_q30.mp3"
+      },
+      "options": {
+        "A": { "text": "Through extensive digital animation" },
+        "B": { "text": "By executing real-life stunts", "correct": true },
+        "C": { "text": "By using miniature models" },
+        "D": { "text": "By filming from a helicopter only" }
+      },
+      "explanation": {
+        "text": "Transcript: '...performed most of the maneuvers practically, avoiding computer-generated imagery...' This is paraphrased as executing real-life stunts.",
+        "topic": "Listening",
+        "concept": "Listening for synonyms and paraphrasing"
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 2,
+        "time_in_seconds": { "fast": 25, "normal": 45, "easy": 90 }
+      }
+    }
+  ]
+}
