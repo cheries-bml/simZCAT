@@ -14,7 +14,7 @@ export function openModal({ title, body, actions = [{ label: "OK", value: true, 
     let result = dismissValue;
     // const dlg = el("dialog", { className: `modal${wide ? " modal-wide" : ""}${wide === "xl" ? " modal-xl" : ""}${wide === "lg" ? " modal-lg" : ""}${className ? ` ${className}` : ""}`, "aria-labelledby": titleId });
     // className: `modal${wide ? " modal-wide" : ""}${wide === "xl" ? " modal-xl" : ""}${wide === "lg" ? " modal-lg" : ""}${wide === "fullscreen" ? " modal-fullscreen" : ""}${className ? ` ${className}` : ""}`,
-    const dlg = el("dialog", { className: wide ? ` modal-${wide}` : " modal-wide", "aria-labelledby": titleId });
+    const dlg = el("dialog", { className: wide ? `modal modal-${wide}` : "modal modal-wide", "aria-labelledby": titleId });
     dlg.setAttribute("role", role);
     const close = (value) => { result = value; dlg.close(); };
     if (persistent) { actions = []; dlg.addEventListener("cancel", (e) => e.preventDefault()); } // no Esc, no ×, no backdrop
