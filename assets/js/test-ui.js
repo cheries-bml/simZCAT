@@ -736,13 +736,14 @@ function openWaitModal(seconds, ctx) {
   bar.style.setProperty("--dur", `${seconds}s`);
   let remaining = seconds;
   const timer = setInterval(() => { remaining -= 1; left.textContent = String(Math.max(remaining, 0)); }, 1000);
+  const gifFile = Math.floor(Math.random() * 6) + 1;
   const body = el("div", { className: "wait" },
-    el("img", { className: "wait-gif-image", src: "./assets/img/gif/bunny.gif" }),
+    el("img", { className: "wait-gif-image", src: `./assets/img/gif/${gifFile}.gif` }),
     el("div", { className: "wait-spinner", "aria-hidden": "true" }),
     el("p", { className: "wait-message"}, waitMessage),
     el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
     el("div", { className: "wait-track" }, bar));
-  return openModal({ title: "Please wait", body, persistent: true, wide: "xl", autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
+  return openModal({ title: "Please wait", body, persistent: true, wide: "waiting", autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
 }
 
 function image(img) {
