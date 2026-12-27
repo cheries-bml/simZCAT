@@ -739,7 +739,7 @@ function openWaitModal(seconds, ctx) {
   const gifFile = Math.floor(Math.random() * 6) + 1;
   const body = el("div", { className: "wait" },
     el("img", { className: "wait-gif-image", src: `./assets/img/gif/${gifFile}.gif` }),
-    el("div", { className: "wait-spinner", "aria-hidden": "true" }),
+    // el("div", { className: "wait-spinner", "aria-hidden": "true" }),
     el("p", { className: "wait-message"}, waitMessage),
     el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
     el("div", { className: "wait-track" }, bar));
