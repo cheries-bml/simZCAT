@@ -2,7 +2,7 @@
 import { el, mount } from "./util.js";
 import { icon } from "./icons.js";
 import { sounds, SoundManager } from "./sound.js";
-import { fmtTime } from "./test-engine.js";
+// import { fmtTime } from "./test-engine.js";
 
 const LOOK = {
   idle: ["volume", "Listen"],
