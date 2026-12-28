@@ -7,6 +7,7 @@ import { sounds } from "./sound.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { renderToolbar, openFilterWindow } from "./filters.js";
 import { renderPagination } from "./pagination.js";
+import { openWaitModal } from "./waiting.js";
 import { openParticipants, leaderboardNode, participantAnswersNode } from "./participants-ui.js";
 import { listParticipants } from "./participants.js";
 import { getFavorites, toggleFavorite } from "./favorites.js";
@@ -445,7 +446,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     if (!waitSeconds) { go(target); return; }
     account();
     r.waiting = true;
-    await openWaitModal(waitSeconds, ctx);
+    await openWaitModal(waitSeconds, ctx, "Next question in");
     r.last = Date.now();
     r.waiting = false;
     if (!r.finished) go(target);
@@ -726,24 +727,6 @@ function startRun(root, ctx, test, pace, settings = {}) {
   tick();
   drawQuestion();
   drawPalette();
-}
-
-function openWaitModal(seconds, ctx) {
-  const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
-  const waitMessage = ctx.config.waitMessage[randidx]
-  const left = el("strong", { textContent: String(seconds) });
-  const bar = el("span", { className: "wait-bar" });
-  bar.style.setProperty("--dur", `${seconds}s`);
-  let remaining = seconds;
-  const timer = setInterval(() => { remaining -= 1; left.textContent = String(Math.max(remaining, 0)); }, 1000);
-  const gifFile = Math.floor(Math.random() * 11) + 1;
-  const body = el("div", { className: "wait" },
-    el("img", { className: "wait-gif-image", src: `./assets/img/gif/${gifFile}.gif` }),
-    // el("div", { className: "wait-spinner", "aria-hidden": "true" }),
-    el("p", { className: "wait-message"}, waitMessage),
-    el("p", { className: "wait-text", role: "status" }, "Next question in ", left, " s"),
-    el("div", { className: "wait-track" }, bar));
-  return openModal({ title: "Please wait", body, persistent: true, wide: "waiting", autoCloseMs: seconds * 1000 }).finally(() => clearInterval(timer));
 }
 
 function image(img) {

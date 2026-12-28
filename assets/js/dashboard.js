@@ -60,6 +60,7 @@ function renderSettings() {
 async function show(id, opts) {
   if (!(await canLeave())) return; // a running test asks for confirmation first
   sounds.stop();
+  document.body.classList.remove("hide-topbar"); // a page may hide the top menu; the next page starts with it shown
   const section = SECTIONS.find((s) => s.id === id);
   content.replaceChildren(...section.render(opts));
   document.querySelectorAll("#nav button").forEach((b) => {

@@ -118,10 +118,11 @@ function topicCard(t, progress, onOpen) {
 function showTopic(root, ctx, topic) {
   sounds.stop();
   const progress = loadProgress(ctx.session.username);
-  const start = (section, fromStart = false) => renderPractice(root, ctx, topic, section, {
-    fromStart,
+  const start = (section, mode = "all") => renderPractice(root, ctx, topic, section, {
+    mode,
     onBack: () => showTopic(root, ctx, topic),
-    onAgain: () => start(section, true),
+    onAgain: () => start(section, "all"),
+    onContinue: () => start(section, "skipped"),
   });
   mount(root,
     el("button", { className: "link-btn", type: "button", textContent: "← All topics", onclick: () => showList(root, ctx) }),
@@ -136,12 +137,20 @@ function showTopic(root, ctx, topic) {
       el("h2", {}, icon("keyboard", { size: 20 }), "Sections"),
       el("div", { className: "lt-sections" }, ...topic.sections.map((section) => {
         const total = section.items.length, done = L.doneCount(progress, topic, section);
-        return el("button", { type: "button", className: "lt-section", onclick: () => start(section) },
+        const skipped = L.skippedItems(progress, topic, section).length;
+        return el("div", { className: "lt-section" },
           el("span", { className: "lt-section-main" },
             el("strong", { textContent: section.title }),
-            el("span", { className: "muted", textContent: `${plural(total, "sentence")} · ${done} done` }),
+            el("span", { className: "muted", textContent: `${plural(total, "sentence")} · ${done} done${skipped ? ` · ${skipped} skipped` : ""}` }),
             el("span", { className: "lt-bar", "aria-hidden": "true" }, el("span", { style: `width:${(done / total) * 100}%` }))),
-          el("span", { className: "lt-go" }, done === total ? "Practise again" : done ? "Continue" : "Start", icon("chevron", { size: 18 })));
+          el("span", { className: "lt-section-actions" },
+            // Continue: only the sentences that were skipped. Start / Practise again: every sentence, from the first.
+            el("button", {
+              type: "button", className: "btn btn-ghost js-continue", disabled: !skipped,
+              title: skipped ? `Practise the ${plural(skipped, "sentence")} you skipped` : "No sentences were skipped",
+              onclick: () => start(section, "skipped"),
+            }, skipped ? `Continue (${skipped})` : "Continue"),
+            el("button", { type: "button", className: "btn js-start", onclick: () => start(section, "all") }, done || skipped ? "Practise again" : "Start")));
       }))));
   window.scrollTo({ top: 0 });
 }

@@ -2,30 +2,37 @@
 //   Ctrl (pressed and released on its own)  play / replay the sentence
 //   Enter                                   check the answer; after a correct answer: next sentence
 //   Esc                                     clear what was typed
+//   Alt+A  show the answer     Alt+S  skip the sentence (asks first)     Alt+T  show / hide the translation
 import { el, mount } from "./util.js";
 import { icon } from "./icons.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { sounds } from "./sound.js";
+import { confirmModal } from "./modal.js";
+import { openWaitModal } from "./waiting.js";
+import { createViewToggles, topbarToggle } from "./view-toggles.js";
 import * as L from "./litype-engine.js";
-import { loadOptions, saveOptions, loadProgress, markDone } from "./litype-store.js";
+import { loadOptions, saveOptions, loadProgress, markDone, markSkipped } from "./litype-store.js";
 
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
-export function renderPractice(root, ctx, topic, section, { fromStart = false, onBack, onAgain }) {
+/** mode "all": every sentence of the section from the first; mode "skipped": only the sentences that were skipped. */
+export function renderPractice(root, ctx, topic, section, { mode = "all", onBack, onAgain, onContinue }) {
   sounds.stop();
   const user = ctx.session.username;
-  const items = section.items;
+  const items = mode === "skipped" ? L.skippedItems(loadProgress(user), topic, section) : section.items;
+  const waitMax = ctx.config.waitingTime?.max ?? L.MAX_WAIT_SECONDS;
   let opts = loadOptions();
-  const doneBefore = new Set(L.doneKeys(loadProgress(user), topic.path, section.key));
-  let index = fromStart ? 0 : Math.max(0, items.findIndex((i) => !doneBefore.has(i.key))); // the first sentence not typed correctly yet
+  let index = 0;
   const results = items.map(() => ({ attempts: 0, correct: false, firstTry: false, revealed: false, skipped: false }));
   let state = "typing"; // "typing" | "wrong" | "correct" | "revealed" | "done"
   let showTranslation = false;
-  let input = null, feedback = null, bar = null;
+  let busy = false;     // a window (waiting, confirmation) is open
+  let input = null, feedback = null, bar = null, translationBtn = null, translationSlot = null;
 
   const stage = el("div");
   const item = () => items[index];
-  const source = () => ({ path: item().sound, text: item().text }); // no sound file, or a broken one: the browser reads the sentence
+  const source = () => ({ path: item().sound, text: item().text, voice: item().voice }); // no sound file, or a broken one: the browser reads it
+  const finished = () => state === "correct" || state === "revealed" || state === "done";
 
   function play() {
     sounds.stop(); // pressing again starts the sentence from the beginning
@@ -47,27 +54,23 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     input.setAttribute("autocorrect", "off");
     feedback = el("div", { className: "lt-feedback-slot", "aria-live": "polite" });
     bar = el("span", {});
-    const translation = it.translation
-      ? el("button", {
-          type: "button", className: "chip-btn", "aria-pressed": String(showTranslation),
-          onclick: (e) => { showTranslation = !showTranslation; e.currentTarget.setAttribute("aria-pressed", String(showTranslation)); drawTranslation(); },
-        }, icon("book", { size: 15 }), "Translation")
+    translationSlot = el("p", { className: "lt-translation", lang: "id" });
+    translationBtn = it.translation
+      ? el("button", { type: "button", className: "chip-btn js-translation", title: "Show or hide the translation (Alt+T)", "aria-pressed": String(showTranslation), onclick: toggleTranslation }, icon("book", { size: 15 }), "Translation")
       : null;
-    const translationSlot = el("p", { className: "lt-translation", lang: "id" });
-    function drawTranslation() { translationSlot.textContent = showTranslation && it.translation ? it.translation : ""; translationSlot.hidden = !translationSlot.textContent; }
     drawTranslation();
 
     mount(stage, el("section", { className: "panel lt-card" },
       el("div", { className: "lt-progress" },
-        el("span", { className: "muted", textContent: `Sentence ${index + 1} of ${items.length}` }),
+        el("span", { className: "muted", textContent: `${mode === "skipped" ? "Skipped sentence" : "Sentence"} ${index + 1} of ${items.length}` }),
         el("span", { className: "lt-bar", "aria-hidden": "true" }, bar)),
       createSoundPlayer(source()),
       input,
       el("div", { className: "lt-actions" },
-        el("button", { type: "button", className: "btn js-check", onclick: () => check() }, icon("tick", { size: 18 }), "Check"),
-        el("button", { type: "button", className: "btn btn-ghost js-reveal", onclick: reveal, textContent: "Show answer" }),
-        el("button", { type: "button", className: "btn btn-ghost js-skip", onclick: skip }, "Skip", icon("skip", { size: 18 })),
-        translation),
+        el("button", { type: "button", className: "btn js-check", title: "Check (Enter)", onclick: () => check() }, icon("tick", { size: 18 }), "Check"),
+        el("button", { type: "button", className: "btn btn-ghost js-reveal", title: "Show the answer (Alt+A)", onclick: reveal, textContent: "Show answer" }),
+        el("button", { type: "button", className: "btn btn-ghost js-skip", title: "Skip this sentence (Alt+S)", onclick: skip }, "Skip", icon("skip", { size: 18 })),
+        translationBtn),
       translationSlot,
       feedback));
     paintBar();
@@ -75,13 +78,24 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     if (opts.autoPlay) setTimeout(play, 0);
   }
 
+  function drawTranslation() {
+    translationSlot.textContent = showTranslation && item().translation ? item().translation : "";
+    translationSlot.hidden = !translationSlot.textContent;
+    translationBtn?.setAttribute("aria-pressed", String(showTranslation));
+  }
+  function toggleTranslation() {
+    if (state === "done" || !item().translation) return;
+    showTranslation = !showTranslation;
+    drawTranslation();
+  }
+
   function paintBar() { bar.style.width = `${((index + (state === "correct" || state === "revealed" ? 1 : 0)) / items.length) * 100}%`; }
 
   // ----- checking -----
   function check({ count = true } = {}) {
-    if (state === "correct" || state === "revealed" || state === "done") return;
+    if (finished()) return;
     const it = item(), r = results[index];
-    if (!input.value.trim()) { showMessage("Type what you hear first.", "empty"); return; }
+    if (!input.value.trim()) { mount(feedback, el("p", { className: "lt-hint", textContent: "Type what you hear first." })); return; }
     if (count) r.attempts++;
     if (L.isCorrect(it, input.value, opts)) {
       state = "correct";
@@ -95,10 +109,6 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
       showWrong(L.diffAnswer(it, input.value, opts));
     }
     paintBar();
-  }
-
-  function showMessage(text) {
-    mount(feedback, el("p", { className: "lt-hint", textContent: text }));
   }
 
   const gapNode = (g) => {
@@ -139,7 +149,7 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
   }
 
   function reveal() {
-    if (state === "correct" || state === "revealed" || state === "done") return;
+    if (finished() || busy) return;
     state = "revealed";
     results[index].revealed = true;
     // input.readOnly = true;
@@ -147,15 +157,34 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     paintBar();
   }
 
-  function skip() {
-    if (state === "correct" || state === "revealed" || state === "done") return;
+  /** Skipping asks first, so that a click or a key press by accident does not lose the sentence. */
+  async function skip() {
+    if (finished() || busy) return;
+    busy = true;
+    const ok = await confirmModal("Skip this sentence?", "You can come back to the sentences you skipped with Continue.", { confirmLabel: "Skip" });
+    busy = false;
+    if (!root.isConnected) return;
+    if (!ok) { input.focus(); return; }
     results[index].skipped = true;
-    next();
+    markSkipped(user, topic.path, section.key, item().key);
+    await advance();
   }
 
-  function next() {
-    if (state === "done") return;
-    if (index < items.length - 1) { index++; drawItem(); } else showDone();
+  // The next sentence: after the pause (the waiting window), if the options ask for one.
+  function next() { advance(); }
+  async function advance() {
+    if (busy || state === "done") return;
+    if (results[index].revealed && !results[index].correct) markSkipped(user, topic.path, section.key, item().key); // gave up
+    if (index >= items.length - 1) { showDone(); return; } // no next sentence, so nothing to wait for
+    const seconds = Math.min(opts.waitSeconds || 0, waitMax);
+    if (seconds > 0) {
+      busy = true;
+      await openWaitModal(seconds, "Next sentence in");
+      busy = false;
+      if (!root.isConnected || state === "done") return;
+    }
+    index++;
+    drawItem();
   }
 
   // ----- the end of the section -----
@@ -163,9 +192,10 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
     state = "done";
     sounds.stop();
     const correct = results.filter((r) => r.correct).length;
+    const left = L.skippedItems(loadProgress(user), topic, section).length;
     const stat = (value, label) => el("div", {}, el("strong", { textContent: String(value) }), el("span", { className: "muted", textContent: label }));
     mount(stage, el("section", { className: "panel lt-card lt-done" },
-      el("div", { className: "lt-success" }, icon("check-circle", { size: 34 }), el("h2", { textContent: "Section complete" })),
+      el("div", { className: "lt-success" }, icon("check-circle", { size: 34 }), el("h2", { textContent: mode === "skipped" ? "Skipped sentences done" : "Section complete" })),
       el("p", { className: "lede", textContent: `${section.title} · ${topic.topic}` }),
       el("div", { className: "lt-stats" },
         stat(`${correct} / ${items.length}`, "typed correctly"),
@@ -174,36 +204,61 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
         stat(results.filter((r) => r.revealed).length, "answers shown"),
         stat(results.filter((r) => r.skipped).length, "skipped")),
       el("div", { className: "lt-actions" },
-        el("button", { type: "button", className: "btn", onclick: () => { cleanup(); onAgain(); } }, "Practise again"),
-        el("button", { type: "button", className: "btn btn-ghost", onclick: () => { cleanup(); onBack(); } }, "Back to the topic"))));
+        left ? el("button", { type: "button", className: "btn js-continue-skipped", onclick: () => { leave(); onContinue(); } }, `Practise the ${plural(left, "skipped sentence")}`) : null,
+        el("button", { type: "button", className: left ? "btn btn-ghost" : "btn", onclick: () => { leave(); onAgain(); } }, "Practise again"),
+        el("button", { type: "button", className: "btn btn-ghost", onclick: () => { leave(); onBack(); } }, "Back to the topic"))));
   }
 
   // ----- options -----
-  const OPTIONS = [
-    ["caseSensitive", "Case sensitive", "Capital letters must match. Off: capitals do not matter."],
-    ["extraSpaces", "Ignore extra spaces", "Spaces at the ends and repeated spaces do not matter."],
-    ["ignoreSpecial", "Ignore special characters", 'Marks such as , . ? ! " \' - are not compared.'],
-    ["autoPlay", "Play automatically", "Play each sentence when it appears."],
-  ];
+  const save = (patch) => { opts = { ...opts, ...patch }; saveOptions(opts); };
+  const checkbox = (key, label, hint) => el("label", { className: "lt-option" },
+    el("input", {
+      type: "checkbox", checked: opts[key], dataset: { option: key },
+      onchange: (e) => { save({ [key]: e.target.checked }); if (state === "wrong") check({ count: false }); }, // show the result with the new setting
+    }),
+    el("span", {}, el("strong", { textContent: label }), el("small", { className: "muted", textContent: hint })));
+  const radio = (value, label) => el("label", { className: "lt-radio" },
+    el("input", { type: "radio", name: "lt-sound", value, checked: (value === "auto") === opts.autoPlay, onchange: () => save({ autoPlay: value === "auto" }) }), label);
   const optionsPanel = el("fieldset", { className: "lt-options" }, el("legend", { textContent: "Options" }),
-    ...OPTIONS.map(([key, label, hint]) => el("label", { className: "lt-option" },
+    checkbox("caseSensitive", "Case sensitive", "Capital letters must match. Off: capitals do not matter."),
+    checkbox("extraSpaces", "Ignore extra spaces", "Spaces at the ends and repeated spaces do not matter."),
+    checkbox("ignoreSpecial", "Ignore special characters", 'Marks such as , . ? ! " \' - are not compared.'),
+    el("div", { className: "lt-option lt-sound", role: "radiogroup", "aria-label": "Sound" },
+      el("span", {}, el("strong", { textContent: "Sound" }), el("small", { className: "muted", textContent: "Auto play starts each sentence by itself; with manual play, press the play button or Ctrl." }),
+        el("span", { className: "lt-radios" }, radio("auto", "Auto play"), radio("manual", "Manual play")))),
+    el("label", { className: "lt-option lt-wait" },
       el("input", {
-        type: "checkbox", checked: opts[key], dataset: { option: key },
-        onchange: (e) => {
-          opts = { ...opts, [key]: e.target.checked };
-          saveOptions(opts);
-          if (key !== "autoPlay" && state === "wrong") check({ count: false }); // show the result with the new settings
-        },
+        type: "number", min: 0, max: waitMax, step: 1, placeholder: "0", value: opts.waitSeconds || "", dataset: { option: "waitSeconds" }, "aria-label": "Pause after Next (seconds)",
+        oninput: (e) => save({ waitSeconds: Math.min(Math.max(Math.floor(Number(e.target.value)) || 0, 0), waitMax) }),
       }),
-      el("span", {}, el("strong", { textContent: label }), el("small", { className: "muted", textContent: hint })))));
+      el("span", {}, el("strong", { textContent: "Pause after Next (seconds)" }), el("small", { className: "muted", textContent: "A short waiting window before the next sentence. Empty or 0: go straight on." }))));
+
+  // ----- more room: hide the top menu, the title and the options -----
+  const head = el("div", { className: "iread-head" },
+    el("div", { className: "card-tags" }, topic.level ? el("span", { className: `level-pill lv-${topic.level}`, textContent: topic.level[0].toUpperCase() + topic.level.slice(1) }) : null),
+    el("h1", { textContent: section.title }));
+  const views = createViewToggles({
+    page: "litype",
+    toggles: [
+      topbarToggle,
+      { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
+      { id: "options", label: "Options", title: "the options", apply: (visible) => { optionsPanel.hidden = !visible; } },
+    ],
+  });
 
   // ----- keyboard -----
   let ctrlAlone = false;
-  const cleanup = () => { window.removeEventListener("keydown", onKeyDown); window.removeEventListener("keyup", onKeyUp); };
+  function leave() { window.removeEventListener("keydown", onKeyDown); window.removeEventListener("keyup", onKeyUp); views.dispose(); }
   function onKeyDown(e) {
-    if (!root.isConnected) { cleanup(); return; } // the page was left
+    if (!root.isConnected) { window.removeEventListener("keydown", onKeyDown); window.removeEventListener("keyup", onKeyUp); return; } // the page was left
+    if (document.querySelector("dialog[open]")) return; // a window is open: its own buttons and keys
     if (e.key === "Control") { if (!e.repeat) ctrlAlone = true; return; }
     ctrlAlone = false; // another key while Ctrl is held (Ctrl+C, Ctrl+V ...) is not a tap on Ctrl
+    if (e.altKey && !e.ctrlKey && !e.metaKey) {
+      const action = { KeyA: reveal, KeyS: skip, KeyT: toggleTranslation }[e.code];
+      if (action && state !== "done") { e.preventDefault(); if (!e.repeat) action(); }
+      return;
+    }
     if (e.key === "Enter") {
       const t = e.target;
       if (t !== input && t !== document.body && !t.classList?.contains("js-next")) return; // buttons and checkboxes keep their own Enter
@@ -220,23 +275,23 @@ export function renderPractice(root, ctx, topic, section, { fromStart = false, o
   function onKeyUp(e) {
     if (e.key === "Control" && ctrlAlone) {
       ctrlAlone = false;
-      if (root.isConnected && state !== "done") play();
+      if (root.isConnected && state !== "done" && !document.querySelector("dialog[open]")) play();
     }
   }
   window.addEventListener("keydown", onKeyDown);
   window.addEventListener("keyup", onKeyUp);
 
+  const key = (k, text) => el("span", {}, el("kbd", { textContent: k }), ` ${text}`);
   mount(root,
-    el("button", { className: "link-btn", type: "button", textContent: `← ${topic.topic}`, onclick: () => { cleanup(); onBack(); } }),
-    el("div", { className: "iread-head" },
-      el("div", { className: "card-tags" }, topic.level ? el("span", { className: `level-pill lv-${topic.level}`, textContent: topic.level[0].toUpperCase() + topic.level.slice(1) }) : null),
-      el("h1", { textContent: section.title })),
+    el("div", { className: "view-row" },
+      el("button", { className: "link-btn", type: "button", textContent: `← ${topic.topic}`, onclick: () => { leave(); onBack(); } }),
+      views.node),
+    head,
     stage,
     optionsPanel,
     el("p", { className: "lt-shortcuts muted" }, icon("keyboard", { size: 16 }),
-      el("span", {}, el("kbd", { textContent: "Ctrl" }), " play / replay"), " · ",
-      el("span", {}, el("kbd", { textContent: "Enter" }), " check, then next"), " · ",
-      el("span", {}, el("kbd", { textContent: "Esc" }), " clear")));
-  drawItem();
+      key("Ctrl", "play / replay"), " · ", key("Enter", "check, then next"), " · ", key("Esc", "clear"), " · ",
+      key("Alt+A", "show answer"), " · ", key("Alt+S", "skip"), " · ", key("Alt+T", "translation")));
+  if (items.length) drawItem(); else mount(stage, el("p", { className: "panel", textContent: "No skipped sentences." }));
   window.scrollTo({ top: 0 });
 }

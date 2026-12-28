@@ -880,6 +880,19 @@ details.notes summary { cursor: pointer; font-weight: 600; }
 .lt-shortcuts { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; font-size: .9rem; }
 kbd { padding: .05rem .4rem; font-family: ui-monospace, monospace; font-size: .8rem; background: var(--bg); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; }
 
+/* ---------- Show / hide parts of a page, Litype v2 ---------- */
+body.hide-topbar .topbar { display: none; }
+.view-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: .25rem; }
+.view-toggles { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; }
+.view-toggles .muted { margin-right: .2rem; font-size: .82rem; }
+.lt-section-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lt-section { cursor: default; }
+.lt-section:hover { border-color: var(--line); }
+.lt-sound .lt-radios { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-top: .35rem; }
+.lt-radio { display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; font-weight: 600; }
+.lt-wait input[type="number"] { width: 5rem; padding: .35rem .5rem; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.lt-wait { align-items: center; }
+
 /* ------------- My custom style ------------*/
 .modal-fullscreen {
   position: fixed;

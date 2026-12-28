@@ -27,22 +27,22 @@ const MESSAGES = {
 export function createSoundPlayer(source, { preload = true } = {}) {
   const src = typeof source === "string" ? { path: source } : source;
   const fileUrl = src.path ? SoundManager.resolve(src.path) : null;
-  const speechKey = src.text ? SoundManager.speechKey(src.text, src.lang || sounds.speech.lang) : null;
+  const hasText = !!src.text || !!src.parts?.length;
+  const speechKey = hasText ? SoundManager.speechKeyOf(src, sounds.speech.lang) : null;
   const mine = (url) => !!url && (url === fileUrl || url === speechKey);
   if (preload) {
     if (src.path) sounds.preload(src.path);
-    if (src.text) SoundManager.warmSpeech();
+    if (hasText) SoundManager.warmSpeech();
   }
 
   const bar = el("span", { className: "sound-bar" });
-  // const time = el("span", { className: "sound-time" });
+  const time = el("span", { className: "sound-time" });
   const msg = el("span", { className: "sound-msg", role: "status" });
   const btn = el("button", { type: "button", className: "sound-btn", onclick: () => sounds.toggleSource(src) });
   const eq = el("span", { className: "sound-eq", "aria-hidden": "true" }, el("i"), el("i"), el("i"));
   const node = el("div", { className: "sound-player" },
     btn,
-    // el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), time, eq),
-    el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), eq),
+    el("div", { className: "sound-meter" }, el("div", { className: "sound-track" }, bar), time, eq),
     msg);
 
   function paint({ state, reason = "", mode = "file", currentTime = 0, duration = 0, progress }) {
@@ -63,7 +63,7 @@ export function createSoundPlayer(source, { preload = true } = {}) {
     paint(mine(info.url) ? info : { state: "idle" });
   });
 
-  const speechOk = !!src.text && SoundManager.speechSupported();
+  const speechOk = hasText && SoundManager.speechSupported();
   if (src.path && !SoundManager.canPlay(src.path) && !speechOk) paint({ state: "error", reason: "unsupported" });
   else if (!src.path && !speechOk) paint({ state: "error", reason: "nospeech" });
   else paint({ state: "idle" });

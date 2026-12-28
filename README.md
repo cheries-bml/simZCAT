@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.5.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.6.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -48,6 +48,9 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── litype-ui.js       Litype topic list and sections
 │       ├── litype-practice.js Litype typing practice
 │       ├── litype-store.js    Litype options and progress (localStorage)
+│       ├── voices.js          Voice slots for the browser's speech (no DOM)
+│       ├── waiting.js         The waiting window (Test and Litype)
+│       ├── view-toggles.js    Show / hide the menu, title and panels of a page
 │       ├── tabs.js            Reusable tabs component
 │       └── viewer.js          Reusable full screen viewer (text size, window size)
 ├── data/
@@ -148,7 +151,7 @@ A tool for teaching listening and reading with passages and conversations, plus 
 The files are written by hand, so they are read leniently: stray spaces around keys and text are ignored; `vocab` or `vocabulary`; `question`, `questions` or `practice`; `answer` or `answerIndex`; `example` or `examples` (text or a list); `grammar` as a list or a single object; `type` `dialogue`, `dialog` or `conversation`. An explanation that is only punctuation is not shown. `audio` is added to `soundpath` (sub-folders are fine) and may also be a full `https://` address. `"active": false` hides the whole file. **`passage_id`** (readings) and **`dialogue_id`** (dialogues) hold the same text in Bahasa Indonesia, in the same form as `passage` and `dialogue`; a `dialogue_id` line without a `speaker` takes the speaker of the English line with the same number, and a plain string is accepted as a line. They are optional, and searching also looks in them.
 
 **The lesson page** (click a card) has the audio player at the top and the rest on **tabs** (arrow keys, Home and End move between them; a tab is left out when the item has nothing for it):
-- **Passage (eng)** / **Dialogue (eng)**: the text. Words from the item's vocabulary are highlighted (also as plurals, -ed and -ing forms); click one to see its meaning, part of speech and examples in a bar above the text (**Open in Vocabulary** jumps to the Vocabulary tab). A speaker button next to each paragraph or line reads it aloud. **Hide text** hides the text for listening practice. For dialogues: chat bubbles with each speaker's name, role and colour (any of violet, green, orange, blue, red, teal, pink, yellow, gray; case does not matter), and **Role-play**: hide a speaker's lines so a student can say them; click a hidden line to show it.
+- **Passage (eng)** / **Dialogue (eng)**: the text. Words from the item's vocabulary are highlighted (also as plurals, -ed and -ing forms); click one to see its meaning, part of speech and examples in a bar above the text (**Open in Vocabulary** jumps to the Vocabulary tab). A speaker button next to each paragraph or line reads it aloud. **Hide text** hides the text for listening practice. For dialogues: chat bubbles with each speaker's name, role and colour (any of violet, green, orange, blue, red, teal, pink, yellow, gray; case does not matter), and **Role-play**: hide a speaker's lines so a student can say them; click a hidden line to show it. In a dialogue each speaker has a voice for the browser's speech (see "Voices").
 - **Passage (id)** / **Dialogue (id)**: the Indonesian text (`passage_id` / `dialogue_id`), with the same speakers and colours. Its speaker buttons use an Indonesian voice (`speech.langId` in `data/config.json`, default `id-ID`; the browser needs such a voice installed). Hide text and role-play are shared with the English tab.
 - **Vocabulary**: a card for every word (meaning, part of speech, examples, a button that says the word, **Show in the text**).
 - **Grammar and sentence patterns** and **Questions** (answers appear when asked for, one at a time or all together).
@@ -159,6 +162,13 @@ The text tabs have an **Fs** button (full screen) that opens the same text in a 
 ## Reusable tabs (`assets/js/tabs.js`)
 
 `createTabs({ label, selected, className, onSelect, tabs: [{ id, label, icon, render, persist }] })` returns `{ node, select(id, { focus }), refresh(), selected, ids }`. It follows the WAI-ARIA tabs pattern (roles, `aria-selected`, `aria-controls`, one tab in the tab order, arrow keys, Home and End). `render()` returns a node, a list of nodes or `null`; `persist: true` builds the content once and keeps it, otherwise it is built again each time the tab opens. Falsy entries in `tabs` are skipped. The Iread lesson page and the Participants dialog both use it.
+
+## Voices (the browser's text to speech)
+
+Where the browser reads a text aloud (a sentence without a sound file, a missing or broken file, the speaker buttons in Iread), a **voice slot** can be named: `male1`, `male2`, `male3`, `female1`, `female2`, `female3`. The Web Speech API does not say whether a voice is a man's or a woman's, and every device has different voices, so `assets/js/voices.js` guesses the gender from the voice's name (Microsoft David, Zira, Mark, Hazel ...; Google UK English Female ...; macOS Alex, Samantha ...; Android `male_1`) and maps `male2` to the second man's voice of the language, and so on. A device with too few voices uses a voice again with a different pitch, so the slots still sound different; some voices (online ones) ignore the pitch. A name that is not one of the six is ignored (the usual voice is used).
+- **Litype:** `"sound": { "file": "a.mp3", "voice": "female1" }` (see below).
+- **Iread:** a reading has `"voice": "female1"` (or one for the whole file); a dialogue gives each speaker `"voice"` in `speakers`. Speakers without one get free slots in turn (female1, male1, female2 ...). Without an audio file, a dialogue is read aloud line by line, each line in its speaker's voice. The Indonesian text uses an Indonesian voice (`speech.langId`).
+- `speech.voice` in `data/config.json` may name a default slot for everything that has none.
 
 ## Litype: listen and typing
 
@@ -173,27 +183,28 @@ The **Litype** menu (between **Iread** and **Files**) opens **Listen and Typing*
   "sections": [
     { "id": 1, "title": "At the Coffee Shop",
       "items": [
-        { "id": 1, "text": "Hi, can I get a large iced latte with oat milk, please?", "sound": "audio/coffee-shop/01.mp3",
+        { "id": 1, "text": "Hi, can I get a large iced latte with oat milk, please?", "sound": { "file": "audio/coffee-shop/01.mp3", "voice": "female1" },
           "translation": "Halo, boleh saya pesan ...", "corrects": ["Hi, can I get a large iced latte with oat milk, please?"] },
-        { "id": 2, "text": "I am going to ask a question about the topic later.", "sound": null,
+        { "id": 2, "text": "I am going to ask a question about the topic later.", "sound": { "voice": "male2" },
           "corrects": ["I am going to ask ...", "I'm gonna ask a question about the topic later."] }
       ] }
   ]
 }
 ```
 - **`meta.topic`** is the name of the topic on its card. **`verified: true`** shows a "Verified" label. `config.active: false` hides the file.
-- **`sound`** is added to `meta.soundpath`. With `null`, or a missing or broken file, the browser reads **`text`** aloud (see "Questions with sound"; `speech` in `data/config.json`).
+- **`sound`** is `{ "file": "a.mp3", "voice": "female1" }`. The file is added to `meta.soundpath` and played if it exists; if there is no file, or it is missing or broken, the browser reads **`text`** aloud in the voice (see "Voices"; `meta.voice` is the default for a whole file, and a sentence may also have its own `"voice"`). Older files still work: `"sound": "a.mp3"` is a file without a voice and `"sound": null` is read aloud in the usual voice.
 - **`corrects`** lists every sentence that is accepted (the `text` is always accepted too), for example `I am going to` and `I'm gonna`. **`translation`** is shown on request and after the answer.
 - Stray spaces in keys and text are ignored. A file with `items` and no `sections` becomes one section.
 
-**The pages.** The list shows every topic as a card, with **Filter** (by level), a **search** box (topic, description, sections, sentences, translations; typing clears the filters) and pages (`litypePerPage` in `data/config.json`). A topic shows its sections with how many sentences were typed correctly; **Start** / **Continue** opens the practice.
+**The pages.** The list shows every topic as a card, with **Filter** (by level), a **search** box (topic, description, sections, sentences, translations; typing clears the filters) and pages (`litypePerPage` in `data/config.json`). A topic shows its sections with how many sentences were typed correctly and skipped. Each section has two buttons: **Start** (**Practise again** once there is progress) practises every sentence from the first; **Continue** practises only the sentences that were **skipped** (Skip, or given up with Show answer) and is off when there are none. A sentence leaves the skipped list when it is typed correctly.
 
 **The practice.** Listen (the player, or the keyboard), type in the box, press **Enter**.
 - **Wrong:** the words that are wrong are highlighted in red and a dashed gap shows where a word is missing; the summary counts them ("1 word wrong · 1 word missing"). Fix the text and press Enter again.
 - **Correct:** **You are correct** with a tick, the sentence and its translation, and a **Next** button (press **Enter** or click it). The last sentence says **Finish** and shows a summary.
-- **Show answer** reveals the sentence (it does not count as typed correctly); **Skip** goes on; **Translation** shows the translation any time.
-- **Options** (check boxes, remembered in the browser; changing one re-checks the answer on screen): **Case sensitive** (off: capitals do not matter); **Ignore extra spaces** (spaces at the ends and repeated spaces); **Ignore special characters** (every character that is not a letter, a digit or a space, such as `, . ? ! " ' -`); **Play automatically**. Typographic quotes and dashes (’ “ ” –) always count as plain ones.
-- **Keys:** **Ctrl**, pressed and released on its own, plays or replays the sentence (Ctrl+C and so on do not); **Enter** checks, then goes to the next sentence; **Esc** clears the box.
+- **Show answer** (`Alt+A`) reveals the sentence (it does not count as typed correctly, and the sentence is listed as skipped); **Skip** (`Alt+S`) asks "Skip this sentence?" first, so a stray click or key does not lose it; **Translation** (`Alt+T`) shows or hides the translation.
+- **Options** (remembered in the browser; changing a check box re-checks the answer on screen): **Case sensitive** (off: capitals do not matter); **Ignore extra spaces** (spaces at the ends and repeated spaces); **Ignore special characters** (every character that is not a letter, a digit or a space, such as `, . ? ! " ' -`); **Sound**: **Auto play** plays each sentence when it appears, **Manual play** only when the play button or Ctrl is pressed; **Pause after Next (seconds)**: a number box, empty or 0 = none; with a number, the same kind of "Please wait" window as on the Test page opens when moving to the next sentence (after Next or Enter, and after a confirmed Skip; not after the last sentence). Typographic quotes and dashes (’ “ ” –) always count as plain ones.
+- **Keys:** **Ctrl**, pressed and released on its own, plays or replays the sentence (Ctrl+C and so on do not); **Enter** checks, then goes to the next sentence; **Esc** clears the box; **Alt+A** show answer; **Alt+S** skip; **Alt+T** translation.
+- **More room:** the buttons **Menu**, **Title** and **Options** above the sentence hide and show the top menu, the title and the options panel; the choice is remembered, and the menu is shown again when you leave the practice.
 - Sentences typed correctly are remembered for each user (`app.litype.progress` in localStorage).
 
 Permission: `litype.view` (all demo roles).

@@ -2,6 +2,16 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.6.0 - Voices, and more control in Litype and Iread
+
+- **Voices** for the browser's text to speech: six slots (`male1-3`, `female1-3`) mapped to the voices of the device (`assets/js/voices.js`); a device with few voices uses a voice again with another pitch. One reading can use several voices.
+- **Litype data:** `"sound": { "file": "a.mp3", "voice": "female1" }`. The file is played if it exists, otherwise the sentence is read aloud in the voice. Older files (`"sound": "a.mp3"`, `null`) still work.
+- **Iread:** a reading's `voice`, and a voice for every speaker of a dialogue (given in turn when not set); without an audio file a dialogue is read aloud line by line, each in its speaker's voice; the speaker buttons use the same voices.
+- **Litype sections:** two buttons, **Start / Practise again** (all sentences from the first) and **Continue** (only the sentences that were skipped).
+- **Litype practice:** Skip asks for confirmation; shortcuts Alt+A (show answer), Alt+S (skip), Alt+T (translation); options **Sound** (auto play / manual play) and **Pause after Next (seconds)** (a waiting window like the Test page's); buttons to hide and show the top menu, the title and the options.
+- **Iread lesson:** buttons to hide and show the top menu, the title and the audio player.
+- The waiting window is now one shared component (`waiting.js`); the show / hide buttons are another (`view-toggles.js`).
+
 ## 1.5.0 - Litype (listen and typing)
 
 - New **Litype** menu between Iread and Files: **Listen and Typing**, a dictation practice. Data files live in `litype/<level>/` (`meta.topic`, `sections`, `items` with `text`, `sound`, `translation`, `corrects`); `manifests/litype-manifest.json` is built by `scripts/build_manifest.py`, which also warns about missing sound files.

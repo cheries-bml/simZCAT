@@ -5,6 +5,7 @@ import { icon } from "./icons.js";
 import { can } from "./auth.js";
 import { createTabs } from "./tabs.js";
 import { openViewer } from "./viewer.js";
+import { createViewToggles, topbarToggle } from "./view-toggles.js";
 import { createSoundPlayer } from "./sound-ui.js";
 import { sounds, SoundManager } from "./sound.js";
 import * as E from "./test-engine.js";
@@ -23,6 +24,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
   const dialogue = item.type === "dialogue";
   const noun = dialogue ? "Dialogue" : "Passage";
   const matcher = I.vocabMatcher(item.vocab);
+  const wordVoice = item.voice ?? item.speakers[0]?.voice; // the voice that says a vocabulary word
 
   // What the tabs share: the chosen vocabulary word, hidden text, role-play.
   let selected = -1;                // index of the vocabulary entry chosen in the text or in the list
@@ -35,8 +37,9 @@ export function renderLesson(root, ctx, item, { onBack }) {
   let englishSlot = null;
 
   const speakerOf = (id) => item.speakers.find((s) => s.id === id) ?? { id, name: id || "?", role: "", color: "" };
-  const ttsButton = (text, label, lang) => (speechOk
-    ? el("button", { type: "button", className: "icon-btn icon-btn-sm line-tts", title: "Read aloud", "aria-label": label, onclick: () => sounds.toggleSource({ text, ...(lang ? { lang } : {}) }) }, icon("volume", { size: 16 }))
+  // voice: one of the six voice slots (male1 ... female3); without one, the usual voice
+  const ttsButton = (text, label, lang, voice) => (speechOk
+    ? el("button", { type: "button", className: "icon-btn icon-btn-sm line-tts", title: "Read aloud", "aria-label": label, onclick: () => sounds.toggleSource({ text, ...(lang ? { lang } : {}), ...(voice ? { voice } : {}) }) }, icon("volume", { size: 16 }))
     : null);
 
   function select(i) {
@@ -79,7 +82,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
         el("div", { className: "bubble", ...(hidden ? { role: "button", tabindex: "0", title: "Click to show this line", onclick: show, onkeydown: (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } } } : {}) },
           el("span", { className: "who" }, el("strong", { textContent: spk.name }), spk.role ? ` · ${spk.role}` : ""),
           el("p", { className: "said" }, ...withVocab(line.text))),
-        hidden ? null : ttsButton(line.text, `Read ${spk.name}'s line aloud`, voice));
+        hidden ? null : ttsButton(line.text, `Read ${spk.name}'s line aloud`, voice, spk.voice));
     }
 
     function draw() {
@@ -92,7 +95,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
         mount(slot, lines.map(lineNode));
       } else {
         mount(slot, passage.split(/\n\s*\n/).filter((p) => p.trim()).map((par) =>
-          el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice))));
+          el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice, item.voice))));
       }
     }
     const view = { draw };
@@ -107,7 +110,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
           el("div", { className: "lookup-head" },
             el("strong", { className: "lookup-word", textContent: v.word }),
             v.pos ? el("span", { className: "badge badge-soft", textContent: v.pos }) : null,
-            ttsButton(v.word, `Hear the word ${v.word}`)),
+            ttsButton(v.word, `Hear the word ${v.word}`, undefined, wordVoice)),
           v.meaning ? el("p", { className: "lookup-meaning", textContent: v.meaning }) : null,
           v.examples.length ? el("ul", { className: "lookup-examples" }, ...v.examples.map((x) => richText(x, "li"))) : null,
           el("div", { className: "lookup-foot" },
@@ -154,7 +157,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
       el("div", { className: "lookup-head" },
         el("strong", { className: "lookup-word", textContent: v.word }),
         v.pos ? el("span", { className: "badge badge-soft", textContent: v.pos }) : null,
-        ttsButton(v.word, `Hear the word ${v.word}`)),
+        ttsButton(v.word, `Hear the word ${v.word}`, undefined, wordVoice)),
       v.meaning ? el("p", { className: "lookup-meaning", textContent: v.meaning }) : null,
       v.examples.length ? el("ul", { className: "lookup-examples" }, ...v.examples.map((x) => richText(x, "li"))) : null,
       tabs.ids.includes("en") ? el("button", {
@@ -195,7 +198,10 @@ export function renderLesson(root, ctx, item, { onBack }) {
   }
 
   // ----- the page -----
-  const player = item.audioPath || item.ttsText ? createSoundPlayer({ path: item.audioPath, text: item.ttsText }) : null;
+  // Without an audio file the text is read aloud: a dialogue with a voice for each speaker, a reading in its voice.
+  const player = item.audioPath || item.ttsText
+    ? createSoundPlayer({ path: item.audioPath, text: item.ttsText, ...(item.voice ? { voice: item.voice } : {}), ...(item.speechParts ? { parts: item.speechParts } : {}) })
+    : null;
   const hasEnglish = dialogue ? item.lines.length > 0 : item.passage.trim() !== "";
   const canNotes = can(ctx.session, ctx.roles, "iread.notes") && item.notes.trim() !== "";
   tabs = createTabs({
@@ -211,15 +217,32 @@ export function renderLesson(root, ctx, item, { onBack }) {
     ],
   });
 
+  const head = el("div", { className: "iread-head" },
+    el("div", { className: "card-tags" },
+      el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
+      item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
+    el("h1", { textContent: item.title }),
+    el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") }));
+  const listen = player ? el("section", { className: "panel iread-listen" }, player) : null;
+
+  // More room to read: hide the top menu, the title and the audio.
+  const views = createViewToggles({
+    page: "iread",
+    toggles: [
+      topbarToggle,
+      { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
+      ...(listen ? [{ id: "audio", label: "Audio", title: "the audio player", apply: (visible) => { listen.hidden = !visible; } }] : []),
+    ],
+  });
+
   mount(root,
-    el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: onBack }),
     el("div", { className: "iread-head" },
       el("div", { className: "leftSide" },
         el("h1", { textContent: item.title }),
           el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") })
       ),
       el("div", { className: "rightSide" },
-        el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: onBack }),
+        el("button", { className: "link-btn", type: "button", textContent: "← Back", onclick: () => { views.dispose(); onBack(); }}),
         el("div", { className: "card-tags" },
           el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
           item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),

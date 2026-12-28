@@ -1,6 +1,7 @@
 // Interactive reading ("Iread"): reading passages and dialogues with audio, vocabulary, grammar and questions.
 // Pure functions (no DOM), so they can be tested on their own.
 import { facetLabel, soundFile } from "./test-engine.js";
+import { normalizeVoiceSlot, assignVoices } from "./voices.js";
 
 export const TYPE_LABELS = { reading: "Reading", dialogue: "Dialogue" };
 
@@ -32,8 +33,12 @@ function normalizeItem(it, index, data, path, where) {
     .map((l, i) => ({ speaker: String(l.speaker ?? lines[i]?.speaker ?? ""), text: String(l.text ?? "") })).filter((l) => l.text);
   const type = /^(dialog|convers)/i.test(String(it.type ?? "")) || ((lines.length || linesId.length) && !it.passage) ? "dialogue" : "reading";
   const speakers = asArray(it.speakers).filter((s) => s && typeof s === "object")
-    .map((s) => ({ id: String(s.id ?? s.name ?? ""), name: String(s.name ?? s.id ?? ""), role: String(s.role ?? ""), color: String(s.color ?? "").toLowerCase() }));
+    .map((s) => ({ id: String(s.id ?? s.name ?? ""), name: String(s.name ?? s.id ?? ""), role: String(s.role ?? ""), color: String(s.color ?? "").toLowerCase(), voice: s.voice }));
   for (const l of [...lines, ...linesId]) if (l.speaker && !speakers.some((s) => s.id === l.speaker)) speakers.push({ id: l.speaker, name: l.speaker, role: "", color: "" });
+  // Voices for the browser's speech: a speaker's own "voice" (male1 ... female3), or one that is given in turn.
+  const voiceOf = assignVoices(speakers);
+  speakers.forEach((s) => { s.voice = voiceOf[s.id]; });
+  const voice = normalizeVoiceSlot(it.voice ?? data.voice); // for a reading: null = the usual voice
 
   const audioRaw = firstOf(it, "audio", "sound");
   const audioPath = audioRaw
@@ -56,10 +61,12 @@ function normalizeItem(it, index, data, path, where) {
   const collection = String(data.title ?? path.split("/").pop());
   const level = String(it.level ?? "").toLowerCase();
   const ttsText = (type === "dialogue" ? lines.map((l) => l.text).join(" ") : passage).replace(/\s+/g, " ").trim();
+  // A dialogue read aloud: every line in the voice of its speaker.
+  const speechParts = type === "dialogue" ? lines.map((l) => ({ text: l.text, voice: voiceOf[l.speaker] })) : null;
   return {
     uid: `${path}#${id}`, id, index, path, type, title, level, course: where.course, topic: where.topic,
     collection, description: String(data.description ?? ""), author: String(data.author ?? ""),
-    audioPath, passage, lines, passageId, linesId, hasId: type === "dialogue" ? linesId.length > 0 : passageId.trim() !== "", speakers, vocab, grammar, questions, notes, ttsText,
+    audioPath, voice, speechParts, passage, lines, passageId, linesId, hasId: type === "dialogue" ? linesId.length > 0 : passageId.trim() !== "", speakers, vocab, grammar, questions, notes, ttsText,
     search: [title, collection, data.description, data.author, TYPE_LABELS[type], level, where.course, where.topic,
       ...vocab.flatMap((v) => [v.word, v.meaning]), ...grammar.map((g) => g.title), passage, ...lines.map((l) => l.text), passageId, ...linesId.map((l) => l.text)].join(" ").toLowerCase(),
   };

@@ -119,7 +119,10 @@ def build_litype() -> None:
             base = str(meta.get("soundpath") or "").strip() # pyright: ignore[reportOptionalMemberAccess]
             for section in data["sections"]:
                 for item in (section.get("items") or []) if isinstance(section, dict) else []:
-                    sound = str(item.get("sound") or "").strip() if isinstance(item, dict) else ""
+                    raw = item.get("sound") if isinstance(item, dict) else None
+                    if isinstance(raw, dict):  # { "file": "a.mp3", "voice": "female1" }
+                        raw = raw.get("file") or raw.get("path")
+                    sound = str(raw or "").strip()
                     if base and sound and not base.lower().startswith(("http:", "https:")) and not (ROOT / base.lstrip("/") / sound.lstrip("./")).is_file():
                         print(f"warning: missing sound file {base}{sound} (used in {rel}, item {item.get('id')}); the sentence is read aloud instead", file=sys.stderr)
     write(OUT_LITYPE, files, "listen-and-typing file(s)")

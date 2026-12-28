@@ -1,5 +1,5 @@
 // What Litype remembers in this browser: the options, and for each user which sentences were typed correctly.
-import { normalizeOptions, addDone } from "./litype-engine.js";
+import { normalizeOptions, addDone, addSkipped } from "./litype-engine.js";
 
 const OPTIONS = "app.litype.options";
 const PROGRESS = "app.litype.progress";
@@ -15,9 +15,12 @@ export function loadProgress(user) {
   return all && typeof all === "object" && all[user] && typeof all[user] === "object" ? all[user] : {};
 }
 
-export function markDone(user, topicPath, sectionKey, itemKey) {
+function mark(change, user, topicPath, sectionKey, itemKey) {
   const all = read(PROGRESS);
   const mine = all && typeof all === "object" ? all : {};
-  mine[user] = addDone(mine[user], topicPath, sectionKey, itemKey);
+  mine[user] = change(mine[user], topicPath, sectionKey, itemKey);
   write(PROGRESS, mine);
 }
+
+export const markDone = (user, topicPath, sectionKey, itemKey) => mark(addDone, user, topicPath, sectionKey, itemKey);
+export const markSkipped = (user, topicPath, sectionKey, itemKey) => mark(addSkipped, user, topicPath, sectionKey, itemKey);

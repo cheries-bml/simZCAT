@@ -22,6 +22,7 @@ const MIME = {
 };
 
 import { speechChunks } from "./test-engine.js";
+import { resolveVoice, normalizeVoiceSlot } from "./voices.js";
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const KEEP_AWAKE_MS = 10000;    // how long the output is held after a sound stops
@@ -44,7 +45,7 @@ export class SoundManager {
   #keep = null;
   #keepTimer = 0;
   leadInMs = 300;       // pause before a sound starts when the output may be asleep (0 = none)
-  speech = { lang: "en-US", rate: 1 }; // defaults for reading text aloud
+  speech = { lang: "en-US", rate: 1, voice: null }; // defaults for reading text aloud (voice: one of the six voice slots, see voices.js)
 
   /** File extension of a path or URL, lowercase, without query or hash. */
   static extension(path) { return (String(path).split(/[?#]/)[0].split(".").pop() || "").toLowerCase(); }
@@ -66,6 +67,21 @@ export class SoundManager {
 
   static speechKey(text, lang) { return `speech:${lang}:${text}`; }
 
+  /** What identifies a reading: the language, the voice and the text (or the voice and text of every part). */
+  static speechKeyOf(src, defaultLang) {
+    const lang = src.lang || defaultLang;
+    const body = src.parts?.length ? src.parts.map((p) => `${p.voice || ""}=${p.text}`).join("|") : `${src.voice || ""}=${src.text}`;
+    return `speech:${lang}:${body}`;
+  }
+
+  /** The voice and pitch for a voice slot ("female1" ...); without a slot, the usual voice for the language. */
+  static voiceFor(lang, slot) {
+    try {
+      if (normalizeVoiceSlot(slot)) return resolveVoice(window.speechSynthesis.getVoices() || [], slot, lang);
+    } catch { /* fall through to the usual voice */ }
+    return { voice: SoundManager.pickVoice(lang), pitch: 1 };
+  }
+
   /** Loads the browser's voice list ahead of time (many browsers fill it in late). */
   static warmSpeech() {
     try { if (SoundManager.speechSupported()) window.speechSynthesis.getVoices(); } catch { /* ignore */ }
@@ -86,6 +102,7 @@ export class SoundManager {
     if (speech && typeof speech === "object") {
       if (typeof speech.lang === "string" && speech.lang) this.speech.lang = speech.lang;
       if (Number.isFinite(speech.rate)) this.speech.rate = Math.min(Math.max(speech.rate, 0.5), 2);
+      if ("voice" in speech) this.speech.voice = normalizeVoiceSlot(speech.voice);
     }
   }
 
@@ -263,11 +280,15 @@ export class SoundManager {
     }
   }
 
-  /** Reads a text aloud with the browser's voice (Web Speech API). Resumes if it was paused. */
-  async speak(text, { lang, rate } = {}) {
+  /**
+   * Reads a text aloud with the browser's voice (Web Speech API). Resumes if it was paused.
+   * voice: one of the six voice slots. parts: [{ text, voice, lang? }] reads several texts one after the other, each in its voice
+   * (a dialogue); text is then only what identifies the reading.
+   */
+  async speak(text, { lang, rate, voice, parts } = {}) {
     lang ||= this.speech.lang;
     rate ||= this.speech.rate;
-    const key = SoundManager.speechKey(text, lang);
+    const key = SoundManager.speechKeyOf({ text, lang, voice, parts }, this.speech.lang);
     if (this.#url === key && this.#state === "paused" && SoundManager.speechSupported()) {
       window.speechSynthesis.resume();
       this.#set("playing");
@@ -289,7 +310,9 @@ export class SoundManager {
     await this.#warmUp();
     if (!outputWasAwake && this.leadInMs) await sleep(this.leadInMs);
     if (token !== this.#token) return false;
-    this.#speech = { chunks: speechChunks(text), index: 0, done: 0, total: text.length || 1, progress: 0 };
+    const pieces = parts?.length ? parts : [{ text, voice }];
+    const chunks = pieces.flatMap((p) => speechChunks(p.text).map((c) => ({ text: c, voice: p.voice ?? voice ?? this.speech.voice, lang: p.lang })));
+    this.#speech = { chunks, index: 0, done: 0, total: chunks.reduce((n, c) => n + c.text.length + 1, 0) || 1, progress: 0 };
     this.#say(token, lang, rate);
     return true;
   }
@@ -299,11 +322,12 @@ export class SoundManager {
     const sp = this.#speech;
     if (!sp || token !== this.#token) return;
     const chunk = sp.chunks[sp.index];
-    const utterance = new window.SpeechSynthesisUtterance(chunk);
-    utterance.lang = lang;
+    const utterance = new window.SpeechSynthesisUtterance(chunk.text);
+    utterance.lang = chunk.lang || lang;
     utterance.rate = rate;
-    const voice = SoundManager.pickVoice(lang);
+    const { voice, pitch } = SoundManager.voiceFor(utterance.lang, chunk.voice);
     if (voice) utterance.voice = voice;
+    if (pitch !== 1) utterance.pitch = pitch;
     utterance.onstart = () => { if (token === this.#token && this.#state !== "playing") this.#set("playing"); };
     utterance.onboundary = (e) => {
       if (token !== this.#token) return;
@@ -312,7 +336,7 @@ export class SoundManager {
     };
     utterance.onend = () => {
       if (token !== this.#token) return;
-      sp.done += chunk.length + 1;
+      sp.done += chunk.text.length + 1;
       sp.index += 1;
       sp.progress = Math.min(1, sp.done / sp.total);
       if (sp.index < sp.chunks.length) this.#say(token, lang, rate);
@@ -326,12 +350,13 @@ export class SoundManager {
   }
 
   /**
-   * src: { path?, text?, lang?, rate? }. Plays the file; when there is none, or it cannot be used, reads the text aloud.
+   * src: { path?, text?, voice?, parts?, lang?, rate? }. Plays the file; when there is none, or it cannot be used, reads the text
+   * aloud (in the voice slot `voice`, or each of `parts` in its own voice).
    * Resolves true when something started.
    */
   async playSource(src) {
-    const text = src.text && SoundManager.speechSupported() ? src.text : "";
-    const speechKey = text ? SoundManager.speechKey(text, src.lang || this.speech.lang) : null;
+    const text = (src.text || src.parts?.length) && SoundManager.speechSupported() ? src.text || " " : "";
+    const speechKey = text ? SoundManager.speechKeyOf(src, this.speech.lang) : null;
     if (speechKey && this.#url === speechKey) return this.speak(text, src); // resume / replay the reading
     const fileUsable = src.path && SoundManager.canPlay(src.path) && !this.#bad.has(SoundManager.resolve(src.path));
     if (fileUsable) {
@@ -375,7 +400,7 @@ export class SoundManager {
 
   /** Like playSource, but pauses when this source is the one playing. */
   toggleSource(src) {
-    const keys = [src.path && SoundManager.resolve(src.path), src.text && SoundManager.speechKey(src.text, src.lang || this.speech.lang)];
+    const keys = [src.path && SoundManager.resolve(src.path), (src.text || src.parts?.length) && SoundManager.speechKeyOf(src, this.speech.lang)];
     if (keys.includes(this.#url) && this.#state === "playing") { this.pause(); return Promise.resolve(false); }
     return this.playSource(src);
   }

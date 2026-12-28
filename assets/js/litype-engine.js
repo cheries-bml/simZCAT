@@ -1,16 +1,23 @@
 // Listen and Typing (Litype): the user hears a sentence and types it. Pure functions (no DOM), so they can be tested on their own.
 import { soundFile } from "./test-engine.js";
 import { trimDeep, asArray } from "./iread-engine.js";
+import { normalizeVoiceSlot } from "./voices.js";
 
 // The groups of the Filter window on the Litype page.
 export const LITYPE_FACETS = [{ key: "level", label: "Level" }];
 
 // How an answer is compared with the sentence.
-export const DEFAULT_OPTIONS = { caseSensitive: false, extraSpaces: true, ignoreSpecial: true, autoPlay: true };
+// waitSeconds: the pause (a waiting window) before the next sentence; 0 = none.
+export const DEFAULT_OPTIONS = { caseSensitive: false, extraSpaces: true, ignoreSpecial: true, autoPlay: true, waitSeconds: 0 };
+export const MAX_WAIT_SECONDS = 30;
 
-/** Saved options checked: anything that is not true / false falls back to the default. */
+/** Saved options checked: a yes / no option that is not true / false, or a number that is not a number, falls back to the default. */
 export function normalizeOptions(o) {
-  return Object.fromEntries(Object.entries(DEFAULT_OPTIONS).map(([k, d]) => [k, typeof o?.[k] === "boolean" ? o[k] : d]));
+  return Object.fromEntries(Object.entries(DEFAULT_OPTIONS).map(([k, d]) => {
+    if (typeof d === "boolean") return [k, typeof o?.[k] === "boolean" ? o[k] : d];
+    const n = Math.floor(Number(o?.[k]));
+    return [k, Number.isFinite(n) ? Math.min(Math.max(n, 0), MAX_WAIT_SECONDS) : d];
+  }));
 }
 
 // ----- reading the data files -----
@@ -35,9 +42,14 @@ export function normalizeCollection(raw, path, { base = "litype" } = {}) {
     const id = s.id ?? si + 1;
     const items = asArray(s.items).filter(isObj).map((it, ii) => {
       const text = String(it.text ?? "");
-      const sound = it.sound ? soundFile({ meta: { soundpath: meta.soundpath } }, { data: { sound: String(it.sound) } }) ?? String(it.sound) : null;
+      // "sound": "file.mp3" (older files) or { "file": "file.mp3", "voice": "female1" }. No file, or a file that is missing:
+      // the sentence is read aloud, in the voice (one of the six slots) when there is one.
+      const s = isObj(it.sound) ? it.sound : { file: it.sound };
+      const file = String(s.file ?? s.path ?? "").trim();
+      const sound = file ? soundFile({ meta: { soundpath: meta.soundpath } }, { data: { sound: file } }) ?? file : null;
+      const voice = normalizeVoiceSlot(s.voice ?? it.voice ?? meta.voice);
       const accepted = [...new Set([...asArray(it.corrects).map(String), text].filter((a) => a.trim() !== ""))];
-      return { id: it.id ?? ii + 1, key: String(it.id ?? ii + 1), text, sound, translation: String(it.translation ?? ""), accepted };
+      return { id: it.id ?? ii + 1, key: String(it.id ?? ii + 1), text, sound, voice, translation: String(it.translation ?? ""), accepted };
     }).filter((it) => it.text.trim() !== "");
     return { id, key: String(id), title: String(s.title ?? `Section ${si + 1}`), items };
   }).filter((s) => s.items.length);
@@ -128,13 +140,34 @@ export function diffAnswer(item, input, o = DEFAULT_OPTIONS) {
   return { tokens: result, gaps, wrong, missing, spacing: wrong === 0 && missing === 0 && !isCorrect(item, input, o) };
 }
 
-// ----- progress: which sentences were typed correctly -----
-// progress = { [topicPath]: { [sectionKey]: [itemKey, ...] } }
-export function addDone(progress, topicPath, sectionKey, itemKey) {
+// ----- progress: which sentences were typed correctly, and which were skipped -----
+// progress = { [topicPath]: { [sectionKey]: { done: [itemKey, ...], skipped: [itemKey, ...] } } }
+// (An older version saved just the list of done sentences for a section; that is still read.)
+export function sectionProgress(progress, topicPath, sectionKey) {
+  const s = progress?.[topicPath]?.[sectionKey];
+  if (Array.isArray(s)) return { done: s.map(String), skipped: [] };
+  const list = (v) => (Array.isArray(v) ? v.map(String) : []);
+  const done = list(s?.done);
+  return { done, skipped: list(s?.skipped).filter((k) => !done.includes(k)) };
+}
+
+function change(progress, topicPath, sectionKey, fn) {
   const next = structuredClone(progress ?? {});
-  const list = ((next[topicPath] ??= {})[sectionKey] ??= []);
-  if (!list.includes(itemKey)) list.push(itemKey);
+  const now = sectionProgress(next, topicPath, sectionKey);
+  (next[topicPath] ??= {})[sectionKey] = fn(now);
   return next;
 }
-export const doneKeys = (progress, topicPath, sectionKey) => progress?.[topicPath]?.[sectionKey] ?? [];
+
+/** Typed correctly (it is no longer skipped). */
+export const addDone = (progress, topicPath, sectionKey, itemKey) =>
+  change(progress, topicPath, sectionKey, (s) => ({ done: s.done.includes(itemKey) ? s.done : [...s.done, itemKey], skipped: s.skipped.filter((k) => k !== itemKey) }));
+
+/** Skipped, or given up with Show answer (unless it was typed correctly before). */
+export const addSkipped = (progress, topicPath, sectionKey, itemKey) =>
+  change(progress, topicPath, sectionKey, (s) => ({ done: s.done, skipped: s.done.includes(itemKey) || s.skipped.includes(itemKey) ? s.skipped : [...s.skipped, itemKey] }));
+
+export const doneKeys = (progress, topicPath, sectionKey) => sectionProgress(progress, topicPath, sectionKey).done;
+export const skippedKeys = (progress, topicPath, sectionKey) => sectionProgress(progress, topicPath, sectionKey).skipped;
 export const doneCount = (progress, topic, section) => section.items.filter((i) => doneKeys(progress, topic.path, section.key).includes(i.key)).length;
+/** The sentences of a section that were skipped, in their order. */
+export const skippedItems = (progress, topic, section) => section.items.filter((i) => skippedKeys(progress, topic.path, section.key).includes(i.key));
