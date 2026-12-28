@@ -83,8 +83,8 @@
       "level": "B1",
       "audio": "b1-dialogue-phrase-01.mp3",
       "speakers": [
-        { "id": "leo", "name": "Leo", "role": "Frustrated Roommate", "color": "Orange" },
-        { "id": "sam", "name": "Sam", "role": "Defensive Roommate", "color": "Green" }
+      { "id": "leo", "name": "Leo", "role": "Frustrated Roommate", "color": "Orange", "voice": "david"},
+        { "id": "sam", "name": "Sam", "role": "Defensive Roommate", "color": "Green", "voice": "mark" }
       ],
       "dialogue": [
         {
