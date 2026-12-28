@@ -234,7 +234,7 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .q-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .q-num { font-weight: 700; margin-right: auto; }
 .badge-soft { background: var(--bg); color: var(--muted); }
-.chip-btn { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: .2rem .8rem; cursor: pointer; }
+.chip-btn { font: inherit; font-size: .85rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: .2rem .5rem; cursor: pointer; }
 .chip-btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
 .hint-box { background: var(--warn-soft); border-left: 3px solid var(--warn-line); padding: .3rem .4rem; border-radius: var(--radius); font-size: .8rem; margin: 0 0 .5rem; }
 .q-img { display: block; max-width: 100%; object-fit: contain; border-radius: var(--radius); margin: 0 0 1rem; }
@@ -916,7 +916,7 @@ body.hide-topbar .topbar { display: none; }
 	margin-right: auto;
 	display: flex;
 	align-items: center;
-	gap: .5rem;
+	gap: .3rem;
 }
 
 .iread-head {
