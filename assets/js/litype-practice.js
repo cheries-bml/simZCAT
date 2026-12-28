@@ -284,7 +284,8 @@ export function renderPractice(root, ctx, topic, section, { mode = "all", onBack
   const key = (k, text) => el("span", {}, el("kbd", { textContent: k }), ` ${text}`);
   mount(root,
     el("div", { className: "view-row" },
-      el("button", { className: "link-btn", type: "button", textContent: `← ${topic.topic}`, onclick: () => { leave(); onBack(); } }),
+      // el("button", { className: "link-btn", type: "button", textContent: `← ${topic.topic}`, onclick: () => { leave(); onBack(); } }),
+      el("button", { className: "link-btn", type: "button", textContent: `← Back`, onclick: () => { leave(); onBack(); } }),
       views.node),
     head,
     stage,
