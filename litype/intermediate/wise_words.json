@@ -18,7 +18,7 @@
         {
           "id": 1,
           "text": "Actions speak louder than words.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Tindakan lebih bermakna daripada kata-kata.",
           "corrects": [
             "Actions speak louder than words."
@@ -27,7 +27,7 @@
         {
           "id": 2,
           "text": "A journey of a thousand miles begins with a single step.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Perjalanan seribu mil dimulai dengan satu langkah.",
           "corrects": [
             "A journey of a thousand miles begins with a single step."
@@ -36,7 +36,7 @@
         {
           "id": 3,
           "text": "Rome wasn't built in a day.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Roma tidak dibangun dalam sehari.",
           "corrects": [
             "Rome wasn't built in a day.",
@@ -46,7 +46,7 @@
         {
           "id": 4,
           "text": "Better late than never.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Lebih baik terlambat daripada tidak sama sekali.",
           "corrects": [
             "Better late than never."
@@ -55,7 +55,7 @@
         {
           "id": 5,
           "text": "Don't count your chickens before they hatch.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jangan menghitung anak ayam sebelum menetas.",
           "corrects": [
             "Don't count your chickens before they hatch.",
@@ -65,7 +65,7 @@
         {
           "id": 6,
           "text": "Every cloud has a silver lining.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Ada hikmah di balik setiap musibah.",
           "corrects": [
             "Every cloud has a silver lining."
@@ -74,7 +74,7 @@
         {
           "id": 7,
           "text": "Practice makes perfect.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Latihan membuat sempurna.",
           "corrects": [
             "Practice makes perfect."
@@ -83,7 +83,7 @@
         {
           "id": 8,
           "text": "The early bird catches the worm.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Siapa cepat dia dapat.",
           "corrects": [
             "The early bird catches the worm."
@@ -92,7 +92,7 @@
         {
           "id": 9,
           "text": "Two heads are better than one.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Dua kepala lebih baik daripada satu.",
           "corrects": [
             "Two heads are better than one."
@@ -101,7 +101,7 @@
         {
           "id": 10,
           "text": "When in Rome, do as the Romans do.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Di mana bumi dipijak, di situ langit dijunjung.",
           "corrects": [
             "When in Rome, do as the Romans do."
@@ -110,7 +110,7 @@
         {
           "id": 11,
           "text": "Don't put all your eggs in one basket.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jangan menaruh semua telur dalam satu keranjang.",
           "corrects": [
             "Don't put all your eggs in one basket.",
@@ -120,7 +120,7 @@
         {
           "id": 12,
           "text": "A picture is worth a thousand words.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Satu gambar bermakna seribu kata.",
           "corrects": [
             "A picture is worth a thousand words."
@@ -129,7 +129,7 @@
         {
           "id": 13,
           "text": "Honesty is the best policy.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Kejujuran adalah kebijakan terbaik.",
           "corrects": [
             "Honesty is the best policy."
@@ -138,7 +138,7 @@
         {
           "id": 14,
           "text": "Look before you leap.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Berpikir dua kali sebelum bertindak.",
           "corrects": [
             "Look before you leap."
@@ -147,7 +147,7 @@
         {
           "id": 15,
           "text": "The pen is mightier than the sword.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Pena lebih tajam daripada pedang.",
           "corrects": [
             "The pen is mightier than the sword."
@@ -156,7 +156,7 @@
         {
           "id": 16,
           "text": "Where there's a will, there's a way.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Di mana ada kemauan, di situ ada jalan.",
           "corrects": [
             "Where there's a will, there's a way.",
@@ -166,7 +166,7 @@
         {
           "id": 17,
           "text": "You can't judge a book by its cover.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jangan menilai buku dari sampulnya.",
           "corrects": [
             "You can't judge a book by its cover.",
@@ -177,7 +177,7 @@
         {
           "id": 18,
           "text": "A friend in need is a friend indeed.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Teman dalam kesulitan adalah teman sejati.",
           "corrects": [
             "A friend in need is a friend indeed."
@@ -186,7 +186,7 @@
         {
           "id": 19,
           "text": "Good things come to those who wait.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Hal-hal baik datang kepada mereka yang menunggu.",
           "corrects": [
             "Good things come to those who wait."
@@ -195,7 +195,7 @@
         {
           "id": 20,
           "text": "Haste makes waste.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Terburu-buru membuat pemborosan.",
           "corrects": [
             "Haste makes waste."
@@ -204,7 +204,7 @@
         {
           "id": 21,
           "text": "It's never too late to learn.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Tidak pernah ada kata terlambat untuk belajar.",
           "corrects": [
             "It's never too late to learn.",
@@ -214,7 +214,7 @@
         {
           "id": 22,
           "text": "Knowledge is power.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Pengetahuan adalah kekuatan.",
           "corrects": [
             "Knowledge is power."
@@ -223,7 +223,7 @@
         {
           "id": 23,
           "text": "A penny saved is a penny earned.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Hemat pangkal kaya.",
           "corrects": [
             "A penny saved is a penny earned."
@@ -232,7 +232,7 @@
         {
           "id": 24,
           "text": "All that glitters is not gold.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Tidak semua yang berkilau adalah emas.",
           "corrects": [
             "All that glitters is not gold."
@@ -241,7 +241,7 @@
         {
           "id": 25,
           "text": "Better safe than sorry.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Lebih baik aman daripada menyesal.",
           "corrects": [
             "Better safe than sorry."
@@ -256,7 +256,7 @@
         {
           "id": 26,
           "text": "Remember that actions speak louder than words in this industry.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Ingatlah bahwa tindakan lebih bermakna daripada kata-kata di industri ini.",
           "corrects": [
             "Remember that actions speak louder than words in this industry."
@@ -265,7 +265,7 @@
         {
           "id": 27,
           "text": "Teamwork makes the dream work, so let's collaborate on this.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Kerja sama tim mewujudkan impian, jadi mari kita berkolaborasi dalam hal ini.",
           "corrects": [
             "Teamwork makes the dream work, so let's collaborate on this.",
@@ -275,7 +275,7 @@
         {
           "id": 28,
           "text": "We need to work smarter, not harder, to meet this deadline.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Kita perlu bekerja lebih cerdas, bukan lebih keras, untuk memenuhi tenggat waktu ini.",
           "corrects": [
             "We need to work smarter, not harder, to meet this deadline."
@@ -284,7 +284,7 @@
         {
           "id": 29,
           "text": "A chain is only as strong as its weakest link.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Rantai hanya sekuat mata rantai yang paling lemah.",
           "corrects": [
             "A chain is only as strong as its weakest link."
@@ -293,7 +293,7 @@
         {
           "id": 30,
           "text": "Let's not reinvent the wheel; we can use the existing template.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Mari kita tidak menciptakan kembali roda; kita bisa menggunakan templat yang ada.",
           "corrects": [
             "Let's not reinvent the wheel; we can use the existing template.",
@@ -303,7 +303,7 @@
         {
           "id": 31,
           "text": "Measure twice, cut once when planning the budget.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Ukur dua kali, potong sekali saat merencanakan anggaran.",
           "corrects": [
             "Measure twice, cut once when planning the budget."
@@ -312,7 +312,7 @@
         {
           "id": 32,
           "text": "The proof of the pudding is in the eating, so let's test the product.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Buktinya ada pada hasilnya, jadi mari kita uji produknya.",
           "corrects": [
             "The proof of the pudding is in the eating, so let's test the product.",
@@ -322,7 +322,7 @@
         {
           "id": 33,
           "text": "Necessity is the mother of invention, which is why we adapted.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Kebutuhan adalah ibu dari penemuan, itulah sebabnya kita beradaptasi.",
           "corrects": [
             "Necessity is the mother of invention, which is why we adapted."
@@ -331,7 +331,7 @@
         {
           "id": 34,
           "text": "We must strike while the iron is hot and launch the campaign now.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Kita harus memanfaatkan kesempatan selagi ada dan meluncurkan kampanye sekarang.",
           "corrects": [
             "We must strike while the iron is hot and launch the campaign now."
@@ -340,7 +340,7 @@
         {
           "id": 35,
           "text": "Sometimes you have to spend money to make money.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Terkadang Anda harus mengeluarkan uang untuk menghasilkan uang.",
           "corrects": [
             "Sometimes you have to spend money to make money."
@@ -349,7 +349,7 @@
         {
           "id": 36,
           "text": "A smooth sea never made a skilled sailor, so embrace this challenge.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Laut yang tenang tidak pernah menjadikan pelaut yang terampil, jadi rangkullah tantangan ini.",
           "corrects": [
             "A smooth sea never made a skilled sailor, so embrace this challenge."
@@ -358,7 +358,7 @@
         {
           "id": 37,
           "text": "Fortune favors the bold, so let's pitch the innovative idea.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Keberuntungan memihak yang berani, jadi mari kita ajukan ide inovatif ini.",
           "corrects": [
             "Fortune favors the bold, so let's pitch the innovative idea.",
@@ -368,7 +368,7 @@
         {
           "id": 38,
           "text": "Keep your eyes on the prize and don't get distracted by minor issues.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Tetap fokus pada tujuan dan jangan teralihkan oleh masalah kecil.",
           "corrects": [
             "Keep your eyes on the prize and don't get distracted by minor issues.",
@@ -378,7 +378,7 @@
         {
           "id": 39,
           "text": "Rome wasn't built in a day, so be patient with the onboarding process.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Roma tidak dibangun dalam sehari, jadi bersabarlah dengan proses orientasi ini.",
           "corrects": [
             "Rome wasn't built in a day, so be patient with the onboarding process.",
@@ -388,7 +388,7 @@
         {
           "id": 40,
           "text": "The early bird catches the worm, so let's submit the proposal early.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Siapa cepat dia dapat, jadi mari kita kirimkan proposalnya lebih awal.",
           "corrects": [
             "The early bird catches the worm, so let's submit the proposal early.",
@@ -398,7 +398,7 @@
         {
           "id": 41,
           "text": "Two heads are better than one, so let's brainstorm this together.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Dua kepala lebih baik daripada satu, jadi mari kita berdiskusi bersama.",
           "corrects": [
             "Two heads are better than one, so let's brainstorm this together.",
@@ -408,7 +408,7 @@
         {
           "id": 42,
           "text": "Better safe than sorry when it comes to data security protocols.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Lebih baik aman daripada menyesal ketika berbicara tentang protokol keamanan data.",
           "corrects": [
             "Better safe than sorry when it comes to data security protocols."
@@ -417,7 +417,7 @@
         {
           "id": 43,
           "text": "Don't count your chickens before they hatch regarding the new client deal.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Jangan menghitung anak ayam sebelum menetas terkait kesepakatan klien baru ini.",
           "corrects": [
             "Don't count your chickens before they hatch regarding the new client deal.",
@@ -427,7 +427,7 @@
         {
           "id": 44,
           "text": "Every cloud has a silver lining, even in this current market downturn.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Ada hikmah di balik setiap musibah, bahkan dalam penurunan pasar saat ini.",
           "corrects": [
             "Every cloud has a silver lining, even in this current market downturn."
@@ -436,7 +436,7 @@
         {
           "id": 45,
           "text": "Where there's a will, there's a way to overcome this technical hurdle.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Di mana ada kemauan, di situ ada jalan untuk mengatasi hambatan teknis ini.",
           "corrects": [
             "Where there's a will, there's a way to overcome this technical hurdle.",
@@ -446,7 +446,7 @@
         {
           "id": 46,
           "text": "Practice makes perfect, so let's rehearse the presentation one more time.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Latihan membuat sempurna, jadi mari kita latih presentasinya satu kali lagi.",
           "corrects": [
             "Practice makes perfect, so let's rehearse the presentation one more time.",
@@ -456,7 +456,7 @@
         {
           "id": 47,
           "text": "Look before you leap before signing that binding contract.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Berpikir dua kali sebelum bertindak sebelum menandatangani kontrak yang mengikat tersebut.",
           "corrects": [
             "Look before you leap before signing that binding contract."
@@ -465,7 +465,7 @@
         {
           "id": 48,
           "text": "Time is money, so let's stay focused on the meeting agenda.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Waktu adalah uang, jadi mari kita tetap fokus pada agenda rapat.",
           "corrects": [
             "Time is money, so let's stay focused on the meeting agenda.",
@@ -475,7 +475,7 @@
         {
           "id": 49,
           "text": "The customer is always right, so we must address their feedback promptly.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Pelanggan selalu benar, jadi kita harus menanggapi umpan balik mereka dengan segera.",
           "corrects": [
             "The customer is always right, so we must address their feedback promptly."
@@ -484,7 +484,7 @@
         {
           "id": 50,
           "text": "Fail forward and learn from your mistakes to improve our strategy.",
-          "sound": null,
+          "sound": { "file": null, "voice": "male2"},
           "translation": "Gagal untuk maju dan belajar dari kesalahan Anda untuk meningkatkan strategi kita.",
           "corrects": [
             "Fail forward and learn from your mistakes to improve our strategy."
@@ -499,7 +499,7 @@
         {
           "id": 51,
           "text": "A journey of a thousand miles begins with a single step.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Perjalanan seribu mil dimulai dengan satu langkah.",
           "corrects": [
             "A journey of a thousand miles begins with a single step."
@@ -508,7 +508,7 @@
         {
           "id": 52,
           "text": "This too shall pass, so stay strong during difficult times.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Ini juga akan berlalu, jadi tetaplah kuat di masa-masa sulit.",
           "corrects": [
             "This too shall pass, so stay strong during difficult times."
@@ -517,7 +517,7 @@
         {
           "id": 53,
           "text": "What doesn't kill you makes you stronger.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Apa yang tidak membunuhmu membuatmu lebih kuat.",
           "corrects": [
             "What doesn't kill you makes you stronger.",
@@ -527,7 +527,7 @@
         {
           "id": 54,
           "text": "The grass is always greener on the other side, but appreciate what you have.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Rumput tetangga selalu terlihat lebih hijau, tetapi hargailah apa yang Anda miliki.",
           "corrects": [
             "The grass is always greener on the other side, but appreciate what you have."
@@ -536,7 +536,7 @@
         {
           "id": 55,
           "text": "You can't have your cake and eat it too, so you must make a choice.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Anda tidak bisa memiliki kue dan memakannya sekaligus, jadi Anda harus membuat pilihan.",
           "corrects": [
             "You can't have your cake and eat it too, so you must make a choice.",
@@ -547,7 +547,7 @@
         {
           "id": 56,
           "text": "Don't cry over spilled milk; we can fix this mistake.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jangan menangisi susu yang tumpah; kita bisa memperbaiki kesalahan ini.",
           "corrects": [
             "Don't cry over spilled milk; we can fix this mistake.",
@@ -557,7 +557,7 @@
         {
           "id": 57,
           "text": "The best things in life are free, like spending time with family.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Hal-hal terbaik dalam hidup itu gratis, seperti menghabiskan waktu bersama keluarga.",
           "corrects": [
             "The best things in life are free, like spending time with family."
@@ -566,7 +566,7 @@
         {
           "id": 58,
           "text": "All good things must come to an end eventually.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Semua hal baik pada akhirnya harus berakhir.",
           "corrects": [
             "All good things must come to an end eventually."
@@ -575,7 +575,7 @@
         {
           "id": 59,
           "text": "A rolling stone gathers no moss, so find some stability.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Batu yang bergulir tidak ditumbuhi lumut, jadi temukanlah sedikit kestabilan.",
           "corrects": [
             "A rolling stone gathers no moss, so find some stability."
@@ -584,7 +584,7 @@
         {
           "id": 60,
           "text": "Still waters run deep, so don't underestimate the quiet ones.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Air yang tenang menghanyutkan, jadi jangan remehkan orang-orang yang pendiam.",
           "corrects": [
             "Still waters run deep, so don't underestimate the quiet ones.",
@@ -594,7 +594,7 @@
         {
           "id": 61,
           "text": "The apple doesn't fall far from the tree.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Buah jatuh tidak jauh dari pohonnya.",
           "corrects": [
             "The apple doesn't fall far from the tree.",
@@ -604,7 +604,7 @@
         {
           "id": 62,
           "text": "Beauty is only skin deep, character is what truly matters.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Kecantikan hanya sedalam kulit, karakterlah yang benar-benar penting.",
           "corrects": [
             "Beauty is only skin deep, character is what truly matters."
@@ -613,7 +613,7 @@
         {
           "id": 63,
           "text": "Charity begins at home, so help your local community first.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Kedermawanan dimulai dari rumah, jadi bantu komunitas lokal Anda terlebih dahulu.",
           "corrects": [
             "Charity begins at home, so help your local community first."
@@ -622,7 +622,7 @@
         {
           "id": 64,
           "text": "Out of sight, out of mind, so keep your work visible to the team.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jauh di mata, jauh di hati, jadi buatlah pekerjaan Anda tetap terlihat oleh tim.",
           "corrects": [
             "Out of sight, out of mind, so keep your work visible to the team."
@@ -631,7 +631,7 @@
         {
           "id": 65,
           "text": "Absence makes the heart grow fonder.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jauh di mata, dekat di hati.",
           "corrects": [
             "Absence makes the heart grow fonder."
@@ -640,7 +640,7 @@
         {
           "id": 66,
           "text": "Better to have loved and lost than never to have loved at all.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Lebih baik pernah mencintai dan kehilangan daripada tidak pernah mencintai sama sekali.",
           "corrects": [
             "Better to have loved and lost than never to have loved at all."
@@ -649,7 +649,7 @@
         {
           "id": 67,
           "text": "A watched pot never boils, so stop checking the oven constantly.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Panci yang diawasi tidak akan pernah mendidih, jadi berhentilah memeriksa oven terus-menerus.",
           "corrects": [
             "A watched pot never boils, so stop checking the oven constantly."
@@ -658,7 +658,7 @@
         {
           "id": 68,
           "text": "When the going gets tough, the tough get going.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Ketika keadaan menjadi sulit, orang-orang tangguh akan terus maju.",
           "corrects": [
             "When the going gets tough, the tough get going."
@@ -667,7 +667,7 @@
         {
           "id": 69,
           "text": "You reap what you sow, so put in the effort now.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Anda menuai apa yang Anda tanam, jadi berikan usaha Anda sekarang.",
           "corrects": [
             "You reap what you sow, so put in the effort now."
@@ -676,7 +676,7 @@
         {
           "id": 70,
           "text": "The road to hell is paved with good intentions.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Jalan menuju neraka dipenuhi dengan niat baik.",
           "corrects": [
             "The road to hell is paved with good intentions."
@@ -685,7 +685,7 @@
         {
           "id": 71,
           "text": "Silence is golden, especially during a negotiation.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Diam itu emas, terutama selama negosiasi.",
           "corrects": [
             "Silence is golden, especially during a negotiation."
@@ -694,7 +694,7 @@
         {
           "id": 72,
           "text": "Laughter is the best medicine for a stressful day.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Tawa adalah obat terbaik untuk hari yang penuh stres.",
           "corrects": [
             "Laughter is the best medicine for a stressful day."
@@ -703,7 +703,7 @@
         {
           "id": 73,
           "text": "Rome wasn't built in a day, and neither is a meaningful life.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Roma tidak dibangun dalam sehari, begitu juga dengan kehidupan yang bermakna.",
           "corrects": [
             "Rome wasn't built in a day, and neither is a meaningful life.",
@@ -713,7 +713,7 @@
         {
           "id": 74,
           "text": "Actions speak louder than words, so show me your true dedication.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Tindakan lebih bermakna daripada kata-kata, jadi tunjukkan dedikasi sejatimu.",
           "corrects": [
             "Actions speak louder than words, so show me your true dedication."
@@ -722,7 +722,7 @@
         {
           "id": 75,
           "text": "A friend in need is a friend indeed, and I will always support you.",
-          "sound": null,
+          "sound": { "file": null, "voice": "female2"},
           "translation": "Teman dalam kesulitan adalah teman sejati, dan aku akan selalu mendukungmu.",
           "corrects": [
             "A friend in need is a friend indeed, and I will always support you."
