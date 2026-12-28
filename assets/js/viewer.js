@@ -68,12 +68,12 @@ export async function openViewer({ title, render }) {
     if (active?.disabled) reset.focus(); // a button that was just switched off cannot keep the focus
   }
   function changeSize(size) { prefs.size = size; savePrefs(prefs); paint(); }
-
   view.append(
-    el("div", { className: "viewer-bar" },
-      el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
-      el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons)),
-    el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
+      el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)),
+      el("div", { className: "viewer-bar" },
+          el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
+          el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons)),
+  );
   paint();
 
   const done = openModal({
