@@ -535,7 +535,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
         el("span", { className: "q-num", textContent: `Q ${i + 1} of ${n}` }),
         q.config?.level ? el("span", { className: "badge", textContent: `Lv ${q.config.level}` }) : null,
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Correction" : "MulChoice" }),
-        flagBtn, participantsBtn, answerBtn, explainBtn, showHideRunnerBar),
+        // flagBtn, participantsBtn, answerBtn, explainBtn, showHideRunnerBar),
+        flagBtn, participantsBtn, showHideRunnerBar),
       (d.hint && (q.config.show_hint === undefined || q.config.show_hint === true)) ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       listen ? createSoundPlayer(listen) : null,
       image(d.image),
@@ -546,7 +547,8 @@ function startRun(root, ctx, test, pace, settings = {}) {
         ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
         : null,
       el("div", { className: "q-nav" },
-        el("button", { className: "btn btn-ghost", type: "button", textContent: "← Previous", disabled: i === 0, onclick: () => go(i - 1) }),
+        answerBtn, explainBtn,
+        el("button", { className: "btn btn-ghost", type: "button", textContent: "← Prev", disabled: i === 0, onclick: () => go(i - 1) }),
         i < n - 1
           ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
           : el("button", { className: "btn", type: "button", textContent: "Finish test", onclick: () => submit() })));
