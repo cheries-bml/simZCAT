@@ -9,8 +9,8 @@ const LOOK = {
   loading: ["volume", "Loading…"],
   playing: ["pause", "Pause"],
   paused: ["play", "Resume"],
-  ended: ["replay", "Listen again"],
-  error: ["warn", "Try again"],
+  ended: ["replay", "Replay"],
+  error: ["warn", "Retry"],
 };
 const MESSAGES = {
   unsupported: "Your browser cannot play this audio format.",
