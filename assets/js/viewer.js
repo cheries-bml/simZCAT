@@ -6,11 +6,11 @@ import { el } from "./util.js";
 import { openModal } from "./modal.js";
 
 export const VIEWER_SIZES = [
-  { id: "small", label: "Small" },
-  { id: "medium", label: "Medium" },
-  { id: "large", label: "Large" },
-  { id: "xlarge", label: "Extra large" },
-  { id: "full", label: "Full screen" },
+  // { id: "small", label: "Small" },
+  // { id: "medium", label: "Medium" },
+  // { id: "large", label: "Large" },
+  // { id: "xlarge", label: "Extra large" },
+  { id: "full", label: "Full screen" }
 ];
 export const TEXT_SCALES = [0.8, 0.9, 1, 1.15, 1.3, 1.5, 1.75, 2, 2.5, 3];
 const KEY = "app.viewer";
@@ -69,10 +69,10 @@ export async function openViewer({ title, render }) {
   }
   function changeSize(size) { prefs.size = size; savePrefs(prefs); paint(); }
   view.append(
-      el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)),
       el("div", { className: "viewer-bar" },
           el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
           el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons)),
+      el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean))
   );
   paint();
 
