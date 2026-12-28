@@ -547,7 +547,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
         ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
         : null,
       el("div", { className: "q-nav" },
-        el("div", {}, answerBtn, explainBtn, showHideRunnerBar),
+        el("div", { className: "test-left-btn"}, answerBtn, explainBtn, showHideRunnerBar),
         el("button", { className: "btn btn-ghost", type: "button", textContent: "← Prev", disabled: i === 0, onclick: () => go(i - 1) }),
         i < n - 1
           ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })

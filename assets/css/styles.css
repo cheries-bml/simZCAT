@@ -990,6 +990,13 @@ input.cb-marker {
     max-height: min(90vw, 38rem);
 }
 
+.q-nav div.test-left-btn {
+	margin-right: auto;
+	display: flex;
+	align-items: center;
+	gap: .5rem;
+}
+
   /* 5-stop holographic spectrum */
   background-image: linear-gradient(
     115deg,
