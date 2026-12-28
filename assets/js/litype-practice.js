@@ -179,7 +179,7 @@ export function renderPractice(root, ctx, topic, section, { mode = "all", onBack
     const seconds = Math.min(opts.waitSeconds || 0, waitMax);
     if (seconds > 0) {
       busy = true;
-      await openWaitModal(seconds, "Next sentence in");
+      await openWaitModal(seconds, ctx, "Next sentence in");
       busy = false;
       if (!root.isConnected || state === "done") return;
     }
