@@ -6,7 +6,7 @@ import { openModal } from "./modal.js";
 export function openWaitModal(seconds, ctx, label = "Next question in") {
   const randidx = Math.floor(Math.random() * ctx.config.waitMessage.length);
   const waitMessage = ctx.config.waitMessage[randidx]
-  const gifFile = Math.floor(Math.random() * 11) + 1;
+  const gifFile = Math.floor(Math.random() * 17) + 1;
   const left = el("strong", { textContent: String(seconds) });
   const bar = el("span", { className: "wait-bar" });
   bar.style.setProperty("--dur", `${seconds}s`);
