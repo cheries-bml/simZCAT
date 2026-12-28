@@ -990,7 +990,7 @@ input.cb-marker {
     max-height: min(90vw, 38rem);
 }
 
-.q-nav div.test-left-btn {
+div.test-left-btn {
 	margin-right: auto;
 	display: flex;
 	align-items: center;
