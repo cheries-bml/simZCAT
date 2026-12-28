@@ -504,7 +504,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
     });
     flagBtn.prepend(icon("flag", { size: 15 }));
     const participantsBtn = canParticipants
-      ? el("button", { type: "button", className: "chip-btn js-participants", textContent: "Participants", onclick: openParticipantsDialog })
+      ? el("button", { type: "button", className: "chip-btn js-participants", textContent: "Viewers", onclick: openParticipantsDialog })
       : null;
     participantsBtn?.prepend(icon("people", { size: 15 }));
     const answerBtn = E.allowed(test, special, "show_answer")
@@ -536,7 +536,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
         q.config?.level ? el("span", { className: "badge", textContent: `Lv ${q.config.level}` }) : null,
         el("span", { className: "badge badge-soft", textContent: q.type === "correction" ? "Correction" : "MulChoice" }),
         // flagBtn, participantsBtn, answerBtn, explainBtn, showHideRunnerBar),
-        flagBtn, participantsBtn, showHideRunnerBar),
+        flagBtn, participantsBtn),
       (d.hint && (q.config.show_hint === undefined || q.config.show_hint === true)) ? el("p", { className: "hint-box", textContent: d.hint }) : null,
       listen ? createSoundPlayer(listen) : null,
       image(d.image),
@@ -547,7 +547,7 @@ function startRun(root, ctx, test, pace, settings = {}) {
         ? el("div", { className: "answer-box", role: "status" }, el("strong", { textContent: "Correct answer: " }), E.correctAnswerText(q))
         : null,
       el("div", { className: "q-nav" },
-        answerBtn, explainBtn,
+        el("div", { className: "q-nav" }, answerBtn, explainBtn, showHideRunnerBar),
         el("button", { className: "btn btn-ghost", type: "button", textContent: "← Prev", disabled: i === 0, onclick: () => go(i - 1) }),
         i < n - 1
           ? el("button", { className: "btn", type: "button", textContent: "Next →", onclick: () => goNext(i + 1) })
