@@ -912,6 +912,13 @@ body.hide-topbar .topbar { display: none; }
     gap: .7rem;
 }
 
+.bottom-lbuttons {
+	margin-right: auto;
+	display: flex;
+	align-items: center;
+	gap: .5rem;
+}
+
 .iread-head {
     display: flex;
     flex-direction: row;
@@ -988,13 +995,6 @@ input.cb-marker {
     height: auto;
     max-width: min(90vw, 38rem);
     max-height: min(90vw, 38rem);
-}
-
-.bottom-lbuttons {
-	margin-right: auto;
-	display: flex;
-	align-items: center;
-	gap: .5rem;
 }
 
   /* 5-stop holographic spectrum */
