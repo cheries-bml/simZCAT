@@ -70,7 +70,7 @@ export async function openViewer({ title, render }) {
   function changeSize(size) { prefs.size = size; savePrefs(prefs); paint(); }
   view.append(
       el("div", { className: "viewer-bar" },
-          el("div", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger,
+          el("div", { className: "viewer-label" }, smaller, reset, bigger),
           // el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
           // el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons)
       ),
