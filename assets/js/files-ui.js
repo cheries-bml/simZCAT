@@ -107,7 +107,7 @@ function openViewer(f) {
   const meta = [E.crumb(f), E.KIND_LABELS[f.kind], E.humanSize(f.size)].filter(Boolean).join(" · ");
   return openModal({
     // title: f.title, wide: "xl",
-    title: f.title, wide: true, className: "modal-viewer",
+    title: f.title, wide: "fullscreen", className: "modal-viewer",
     body: el("div", { className: "viewer" }, el("p", { className: "muted viewer-meta", textContent: meta }), preview(f, url)),
     actions: [
       { label: "Open in new tab", href: url, icon: icon("open", { size: 16 }) },
