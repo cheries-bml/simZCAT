@@ -157,13 +157,11 @@ export async function openViewer({ title, render }) {
   }
 
   view.append(
-      el("div", { className: "viewer-bar" },
-          el("div", { className: "viewer-label" }, smaller, reset, bigger),
-          // el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
-          // el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons)
-      ),
-      el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean))
-  );
+    el("div", { className: "viewer-bar" },
+      el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
+      el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons),
+      el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Auto scroll" }), playBtn, resetScrollBtn, slider, speedOut)),
+    el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
   paint();
 
   const done = openModal({
