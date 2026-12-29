@@ -1,10 +1,15 @@
 {
   "meta": {
-    "title": "Advanced English Relative Clauses 02",
+    "title": "Advanced Relative Clauses 02",
     "description": "A comprehensive assessment of advanced relative clauses integrating multiple complex grammar topics.",
     "info": "This test evaluates proficiency in advanced relative clauses, combining topics such as subject-verb agreement, preposition placement, tense consistency, and clause reduction.",
     "author": "AI English Expert",
-    "config": { "active": true }
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": false,
+      "active": true
+    }
   },
   "questions": [
     {
@@ -12,11 +17,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct verb form to complete the sentence, paying attention to the quantifier in the relative clause.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/committee.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The board of directors is meeting today to discuss the new merger. The committee, many of ___ to the new policy, will resign if it passes.",
         "question": "The committee, many of whom ___ to the new policy, will resign."
       },
       "options": {
@@ -51,12 +51,7 @@
       "id": 2,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. This sentence combines relative clauses with preposition placement and subject-verb agreement.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/professor.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The professor, to who I spoke yesterday, gave a lecture which the students was fascinated by."
+        "hint": "Click the incorrect parts and type the correct form. This sentence combines relative clauses with preposition placement and subject-verb agreement."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The professor,", "clickable": false },
@@ -94,11 +89,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct reduced relative clause form that also maintains proper participle agreement.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/artifacts.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "Archaeologists recently uncovered a hidden tomb. The artifacts found inside are now being analyzed.",
         "question": "The artifacts ___ in the tomb date back to the Ming dynasty."
       },
       "options": {
@@ -133,12 +123,7 @@
       "id": 4,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on cleft sentences and tense consistency in relative clauses.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/manager.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "It was the manager who has approved the budget that caused the controversy last week."
+        "hint": "Click the incorrect parts and type the correct form. Focus on cleft sentences and tense consistency in relative clauses."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "It was", "clickable": false },
@@ -176,11 +161,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct verb form to complete the relative clause, considering the subjunctive mood and subject-verb agreement.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/system.jpg",
-          "orientation": "square"
-        },
-        "passage": "The IT department is implementing a new security protocol. It is crucial that the new system remains secure at all times.",
         "question": "It is crucial that the new system, which ___ all user data, remains secure."
       },
       "options": {
@@ -215,12 +195,7 @@
       "id": 6,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses, pronoun reference, and subject-verb agreement.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/ceo.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "The CEO, along with the board members who was present at the meeting, have decided to resign."
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses, pronoun reference, and subject-verb agreement."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The CEO,", "clickable": false },
@@ -259,11 +234,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct relative adverb and conjunction to complete the sentence.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/reason.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The employee was late for the third time this week. His manager asked for an explanation.",
         "question": "The only reason ___ he was late was ___ his car broke down."
       },
       "options": {
@@ -298,12 +268,7 @@
       "id": 8,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns for people.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/candidates.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The candidates, all of which were interviewed by the panel, showed great potential."
+        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns for people."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The candidates,", "clickable": false },
@@ -340,11 +305,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct relative clause structure that incorporates an infinitive phrase.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/person.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "Sarah is known for her kindness. She never hesitates to help others.",
         "question": "She is the kind of person ___ to help others, regardless of the circumstances."
       },
       "options": {
@@ -379,12 +339,7 @@
       "id": 10,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses and redundant pronouns.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/novel.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "The novel, which I read it last night, was incredibly captivating."
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses and redundant pronouns."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The novel,", "clickable": false },
@@ -420,11 +375,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct relative pronoun to complete the non-defining clause in a conditional sentence.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/data.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The researchers have been collecting data for ten years. If the data proves accurate, the theory will be validated.",
         "question": "If the data, ___ was collected over a decade, proves accurate, the theory will be validated."
       },
       "options": {
@@ -459,12 +409,7 @@
       "id": 12,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on relative adverbs vs. relative pronouns.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/city.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "This is the city where I was born in, and where I spent my childhood."
+        "hint": "Click the incorrect parts and type the correct form. Focus on relative adverbs vs. relative pronouns."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "This is", "clickable": false },
@@ -502,11 +447,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct reduced relative clause that indicates a completed passive action.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/manuscript.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "A renowned scholar edited the manuscript. It was published after the scholar's death.",
         "question": "The manuscript, ___ by a renowned scholar, was published posthumously."
       },
       "options": {
@@ -541,12 +481,7 @@
       "id": 14,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns in non-defining clauses.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/books.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The books, none of them have been returned, belong to the library."
+        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns in non-defining clauses."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The books,", "clickable": false },
@@ -582,11 +517,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct relative pronoun and conjunction to complete the sentence.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/reason.jpg",
-          "orientation": "square"
-        },
-        "passage": "The employee gave an explanation for his absence. He was ill.",
         "question": "The reason ___ he gave for his absence was ___ he was ill."
       },
       "options": {
@@ -621,12 +551,7 @@
       "id": 16,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on reduced relative clauses and participle tense.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/researchers.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The researchers studying the phenomenon for years have finally published their findings."
+        "hint": "Click the incorrect parts and type the correct form. Focus on reduced relative clauses and participle tense."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The researchers", "clickable": false },
@@ -662,11 +587,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct relative pronoun to introduce a non-defining clause expressing concession.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/policy.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The new policy seems fair on the surface. However, it has many hidden flaws.",
         "question": "The new policy, ___ seems fair on the surface, has many hidden flaws."
       },
       "options": {
@@ -701,12 +621,7 @@
       "id": 18,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with 'one of those who'.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/people.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "He is one of those people who always complains about the weather."
+        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with 'one of those who'."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He is", "clickable": false },
@@ -742,11 +657,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct modal perfect form to complete the conditional relative clause.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/instructions.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "The accident happened because the instructions were ignored. If they had been followed, the accident would not have happened.",
         "question": "The instructions, which ___ followed carefully, would have prevented the accident."
       },
       "options": {
@@ -781,12 +691,7 @@
       "id": 20,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on double relative pronoun errors.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/car.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The car that which he bought last year is already breaking down."
+        "hint": "Click the incorrect parts and type the correct form. Focus on double relative pronoun errors."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The car", "clickable": false },
@@ -822,11 +727,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct relative pronoun to complete the inverted prepositional relative clause.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/tree.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "There was an ancient tree in the yard. A family of owls lived in the hollow of the tree.",
         "question": "The ancient tree, in the hollow of ___ lived a family of owls, was cut down."
       },
       "options": {
@@ -861,12 +761,7 @@
       "id": 22,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on formal preposition placement with relative pronouns.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/committee.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The committee to who the proposal was submitted has not yet responded."
+        "hint": "Click the incorrect parts and type the correct form. Focus on formal preposition placement with relative pronouns."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The committee", "clickable": false },
@@ -902,11 +797,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct future perfect form to complete the relative clause in a time clause.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/project.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "You will arrive at 5 PM. The project will be completed by 4 PM.",
         "question": "By the time you arrive, the project, which ___ completed by then, will be ready for review."
       },
       "options": {
@@ -941,12 +831,7 @@
       "id": 24,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on the relative pronoun 'as' in sentential relative clauses.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/earth.jpg",
-          "orientation": "square"
-        },
-        "passage": "As are known to all, the earth revolves around the sun."
+        "hint": "Click the incorrect parts and type the correct form. Focus on the relative pronoun 'as' in sentential relative clauses."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "As are", "clickable": true, "isError": true, "correctAnswers": [ "As is" ] },
@@ -982,11 +867,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct relative pronoun for the cleft sentence emphasizing the subject.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/weather.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The flight delays were caused by a sudden change in weather. Nothing else caused them.",
         "question": "It was the sudden change in weather ___ caused the flight delays."
       },
       "options": {
@@ -1021,12 +901,7 @@
       "id": 26,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-restrictive 'that' errors.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/museum.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "The museum, that was built in 1920, is currently undergoing renovations."
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-restrictive 'that' errors."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The museum,", "clickable": false },
@@ -1062,11 +937,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Choose the correct relative pronoun to complete the quantifier phrase.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/sisters.jpg",
-          "orientation": "portrait"
-        },
-        "passage": "I have two sisters. Both of them are doctors.",
         "question": "I have two sisters, both of ___ are doctors."
       },
       "options": {
@@ -1101,12 +971,7 @@
       "id": 28,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on missing antecedents and conjunction errors.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/voice.jpg",
-          "orientation": "square"
-        },
-        "passage": "He spoke in a loud voice, that everyone in the room could hear him clearly."
+        "hint": "Click the incorrect parts and type the correct form. Focus on missing antecedents and conjunction errors."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "He spoke", "clickable": false },
@@ -1144,11 +1009,6 @@
       "type": "multiple_choice",
       "data": {
         "hint": "Select the correct relative pronoun to refer to the entire preceding clause.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/exam.jpg",
-          "orientation": "landscape"
-        },
-        "passage": "He failed the exam. This surprised everyone.",
         "question": "He failed the exam, ___ surprised everyone."
       },
       "options": {
@@ -1183,12 +1043,7 @@
       "id": 30,
       "type": "correction",
       "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with uncountable nouns in relative clauses.",
-        "image": {
-          "url": "https://via.placeholder.com/400x200/software.jpg",
-          "orientation": "square"
-        },
-        "passage": "The new software, which are designed to help users, has many bugs."
+        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with uncountable nouns in relative clauses."
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The new", "clickable": false },
