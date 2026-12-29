@@ -253,7 +253,7 @@ pre { margin: 0; overflow-x: auto; font-size: .85rem; background: var(--bg); pad
 .opt input { accent-color: var(--accent); }
 .opt-key { font-weight: 700; color: var(--muted); width: 1.2rem; }
 
-.sentence { margin: 0 0 1rem; padding: .35rem 1rem; font-size: 1.15rem; line-height: 2.2; background: var(--sentence-bg); border: 1px solid var(--sentence-line); border-radius: var(--radius); }
+.sentence { margin: 0 0 1rem; padding: .35rem 1rem; font-size: 1.15rem; line-height: 1.6; background: var(--sentence-bg); border: 1px solid var(--sentence-line); border-radius: var(--radius); }
 .sentence-tools { margin: 0 0 1rem; }
 .seg {
   font: inherit; color: inherit; background: var(--surface); cursor: pointer;
