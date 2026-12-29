@@ -204,47 +204,39 @@ export function renderLesson(root, ctx, item, { onBack }) {
     label: "Lesson sections",
     className: "iread-tabs",
     tabs: [
-      hasEnglish ? { id: "en", label: `${noun} (en)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en").nodes } : null,
+      hasEnglish ? { id: "en", label: `${noun} (eng)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("en").nodes } : null,
       item.hasId ? { id: "id", label: `${noun} (id)`, icon: typeIcon(item.type), persist: true, render: () => textPanel("id").nodes } : null,
-      item.vocab.length ? { id: "vocab", label: "Vocab", icon: "file", persist: true, render: vocabPanel } : null,
-      item.grammar.length ? { id: "grammar", label: "Grammar", icon: "test", persist: true, render: grammarPanel } : null,
-      item.questions.length ? { id: "questions", label: "Query", icon: "chat", persist: true, render: questionsPanel } : null,
-      canNotes ? { id: "notes", label: "Notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
+      item.vocab.length ? { id: "vocab", label: "Vocabulary", icon: "file", persist: true, render: vocabPanel } : null,
+      item.grammar.length ? { id: "grammar", label: "Grammar and sentence patterns", icon: "test", persist: true, render: grammarPanel } : null,
+      item.questions.length ? { id: "questions", label: "Questions", icon: "chat", persist: true, render: questionsPanel } : null,
+      canNotes ? { id: "notes", label: "Teacher notes", icon: "pencil", persist: true, render: () => richText(item.notes, "div", "notes-body") } : null,
     ],
   });
 
-  // const head = el("div", { className: "iread-head" },
-  //   el("div", { className: "card-tags" },
-  //     el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
-  //     item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
-  //   el("h1", { textContent: item.title }),
-  //   el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") }));
-  // const listen = player ? el("section", { className: "panel iread-listen" }, player) : null;
+  const head = el("div", { className: "iread-head" },
+    el("div", { className: "card-tags" },
+      el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
+      item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
+    el("h1", { textContent: item.title }),
+    el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") }));
+  const listen = player ? el("section", { className: "panel iread-listen" }, player) : null;
 
   // More room to read: hide the top menu, the title and the audio.
-  // const views = createViewToggles({
-  //   page: "iread",
-  //   toggles: [
-  //     topbarToggle,
-  //     { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
-  //     ...(listen ? [{ id: "audio", label: "Audio", title: "the audio player", apply: (visible) => { listen.hidden = !visible; } }] : []),
-  //   ],
-  // });
+  const views = createViewToggles({
+    page: "iread",
+    toggles: [
+      topbarToggle,
+      { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
+      ...(listen ? [{ id: "audio", label: "Audio", title: "the audio player", apply: (visible) => { listen.hidden = !visible; } }] : []),
+    ],
+  });
 
   mount(root,
-    el("div", { className: "iread-head" },
-      el("div", { className: "leftSide" },
-        el("h1", { textContent: item.title }),
-          el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") })
-      ),
-      el("div", { className: "rightSide" },
-        el("button", { className: "link-btn", type: "button", textContent: "← Back", onclick: () => { views.dispose(); onBack(); }}),
-        el("div", { className: "card-tags" },
-          el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
-          item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
-      )
-    ),
-    player ? el("section", { className: "panel iread-listen" }, player) : null,
+    el("div", { className: "view-row" },
+      el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: () => { views.dispose(); onBack(); } }),
+      views.node),
+    head,
+    listen,
     el("section", { className: "panel iread-tabpanel" }, tabs.node));
   window.scrollTo({ top: 0 });
 }
