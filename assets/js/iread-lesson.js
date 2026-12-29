@@ -11,13 +11,9 @@ import { sounds, SoundManager } from "./sound.js";
 import * as E from "./test-engine.js";
 import * as I from "./iread-engine.js";
 
-// The top menu is hidden while a test runs, to leave more room.
-const setTesting = (on) => document.body.classList.toggle("testing", on);
-
 export const typeIcon = (type) => (type === "dialogue" ? "chat" : "book");
 
 export function renderLesson(root, ctx, item, { onBack }) {
-  setTesting(true);
   sounds.stop();
   const speechOk = SoundManager.speechSupported();
   const idLang = ctx.config.speech?.langId || "id-ID"; // the voice for the Indonesian text
@@ -217,23 +213,23 @@ export function renderLesson(root, ctx, item, { onBack }) {
     ],
   });
 
-  const head = el("div", { className: "iread-head" },
-    el("div", { className: "card-tags" },
-      el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
-      item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
-    el("h1", { textContent: item.title }),
-    el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") }));
-  const listen = player ? el("section", { className: "panel iread-listen" }, player) : null;
+  // const head = el("div", { className: "iread-head" },
+  //   el("div", { className: "card-tags" },
+  //     el("span", { className: `type-pill type-${item.type}` }, icon(typeIcon(item.type), { size: 14 }), I.TYPE_LABELS[item.type]),
+  //     item.level ? el("span", { className: `level-pill lv-${item.level}`, textContent: E.facetLabel(item.level) }) : null),
+  //   el("h1", { textContent: item.title }),
+  //   el("p", { className: "lede", textContent: [item.collection, item.author].filter(Boolean).join(" · ") }));
+  // const listen = player ? el("section", { className: "panel iread-listen" }, player) : null;
 
   // More room to read: hide the top menu, the title and the audio.
-  const views = createViewToggles({
-    page: "iread",
-    toggles: [
-      topbarToggle,
-      { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
-      ...(listen ? [{ id: "audio", label: "Audio", title: "the audio player", apply: (visible) => { listen.hidden = !visible; } }] : []),
-    ],
-  });
+  // const views = createViewToggles({
+  //   page: "iread",
+  //   toggles: [
+  //     topbarToggle,
+  //     { id: "head", label: "Title", title: "the title", apply: (visible) => { head.hidden = !visible; } },
+  //     ...(listen ? [{ id: "audio", label: "Audio", title: "the audio player", apply: (visible) => { listen.hidden = !visible; } }] : []),
+  //   ],
+  // });
 
   mount(root,
     el("div", { className: "iread-head" },

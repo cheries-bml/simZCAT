@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.6.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.7.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -214,9 +214,10 @@ Permission: `litype.view` (all demo roles).
 On the **Passage (eng)**, **Passage (id)**, **Dialogue (eng)** and **Dialogue (id)** tabs, **Fs** opens the text in a window made for reading aloud in a classroom or on a projector. The window shows the same text as the tab, with highlighted vocabulary (click a word for its meaning), speaker buttons, **Hide text** and, for dialogues, **Role-play**. These share their state with the tab, so a word chosen or a speaker hidden in the window is still so when it closes.
 - **Text size:** **A−** and **A+** change it in steps (80%, 90%, 100%, 115%, 130%, 150%, 175%, 200%, 250%, 300%); the percentage button goes back to 100%. The keys `+`, `-` and `0` do the same. In a dialogue the names, bubbles and avatars grow with the text.
 - **Window size:** **Small**, **Medium**, **Large**, **Extra large** and **Full screen** (the whole browser window). The controls stay at the top while the text scrolls.
-- Both choices are remembered in this browser. **Esc** or **Close** closes the window and returns to the Fs button.
+- **Auto scroll** (next to the other labels in the bar): **Play** scrolls the text by itself, smoothly, like a teleprompter; the button then says **Pause**. **Reset** stops it and goes back to the top. The slider sets the speed from **0 to 50 pixels a second** (10 to begin with) and can be changed while it runs; with 0 the text stands still. It stops by itself at the end, and Play at the end starts again from the top. Scroll by hand while it runs and it goes on from where you left it. Play is off (and says why) when the whole text fits in the window. Changing the text size or the window size while it runs is fine. It starts paused every time the window opens.
+- The text size, window size and speed are remembered in this browser. **Esc** or **Close** closes the window and returns to the Fs button.
 
-It is a reusable component: `openViewer({ title, render })` in `assets/js/viewer.js`, where `render()` returns `{ content, dispose }`; the content scales through the CSS variable `--ts` (see `.viewer` in `assets/css/styles.css`).
+It is a reusable component: `openViewer({ title, render })` in `assets/js/viewer.js`, where `render()` returns `{ content, dispose }`; the content scales through the CSS variable `--ts` (see `.viewer` in `assets/css/styles.css`). The auto scroll uses `requestAnimationFrame` and the time that has passed since the last frame, so the speed is the same on a 60 Hz and a 144 Hz screen; the position is kept as a decimal number (browsers may show only whole pixels, and a slow speed would otherwise never move), and a step is at most 100 ms long, so the text does not jump after the tab was in the background.
 
 ## Files (teaching materials)
 

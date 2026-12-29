@@ -2,6 +2,12 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.7.0 - Auto scroll in the full screen viewer
+
+- The viewer opened by the **Fs** button (Iread) can scroll the text by itself: **Play** / **Pause**, **Reset** and a speed slider from 0 to 50 pixels a second, in a new "Auto scroll" group in the bar next to "Text size" and "Window".
+- Smooth and exact: it runs on `requestAnimationFrame` with the time between frames, so the speed does not depend on the screen's refresh rate; it stops at the end, goes on from where the user scrolled by hand, and is off when the text fits.
+- The speed is remembered (`app.viewer` in localStorage); the scrolling always starts paused.
+
 ## 1.6.0 - Voices, and more control in Litype and Iread
 
 - **Voices** for the browser's text to speech: six slots (`male1-3`, `female1-3`) mapped to the voices of the device (`assets/js/voices.js`); a device with few voices uses a voice again with another pitch. One reading can use several voices.
