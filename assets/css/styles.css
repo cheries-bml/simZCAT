@@ -144,11 +144,11 @@ body {
   background: var(--surface); border-bottom: 1px solid var(--line);
 }
 .topbar-title { font-size: 1.05rem; letter-spacing: -.01em; }
-.nav { display: flex; gap: .25rem; flex: 1; flex-wrap: wrap; }
+.nav { display: flex; gap: .15rem; flex: 1; flex-wrap: wrap; }
 .nav button {
-  font: inherit; font-weight: 500; color: var(--muted);
+  font: inherit; font-weight: 400; color: var(--muted);
   background: none; border: 0; border-bottom: 2px solid transparent;
-  padding: .4rem .75rem; cursor: pointer;
+  padding: .2rem .4rem; cursor: pointer;
 }
 .nav button:hover { color: var(--ink); }
 .nav button[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
