@@ -11,7 +11,6 @@
       "id": 1,
       "type": "multiple_choice",
       "data": {
-        "hint": "Choose the correct verb form to complete the sentence, paying attention to the quantifier in the relative clause.",
         "question": "The committee, many of whom ___ to the new policy, will resign."
       },
       "options": {
@@ -45,9 +44,6 @@
     {
       "id": 2,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. This sentence combines relative clauses with preposition placement and subject-verb agreement."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The professor,", "clickable": false },
         { "id": "s2", "text": "to who", "clickable": true, "isError": true, "correctAnswers": [ "to whom" ] },
@@ -82,10 +78,7 @@
     {
       "id": 3,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct reduced relative clause form that also maintains proper participle agreement.",
-        "question": "The artifacts ___ in the tomb date back to the Ming dynasty."
-      },
+      "data": { "question": "The artifacts ___ in the tomb date back to the Ming dynasty." },
       "options": {
         "A": { "text": "discovered", "correct": true },
         "B": { "text": "discovering", "correct": false },
@@ -117,9 +110,6 @@
     {
       "id": 4,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on cleft sentences and tense consistency in relative clauses."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "It was", "clickable": false },
         { "id": "s2", "text": "the manager", "clickable": true, "isError": false },
@@ -154,10 +144,7 @@
     {
       "id": 5,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct verb form to complete the relative clause, considering the subjunctive mood and subject-verb agreement.",
-        "question": "It is crucial that the new system, which ___ all user data, remains secure."
-      },
+      "data": { "question": "It is crucial that the new system, which ___ all user data, remains secure." },
       "options": {
         "A": { "text": "encrypts", "correct": true },
         "B": { "text": "encrypt", "correct": false },
@@ -189,9 +176,6 @@
     {
       "id": 6,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses, pronoun reference, and subject-verb agreement."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The CEO,", "clickable": false },
         { "id": "s2", "text": "along with", "clickable": true, "isError": false },
@@ -227,10 +211,7 @@
     {
       "id": 7,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct relative adverb and conjunction to complete the sentence.",
-        "question": "The only reason ___ he was late was ___ his car broke down."
-      },
+      "data": { "question": "The only reason ___ he was late was ___ his car broke down." },
       "options": {
         "A": { "text": "why / that", "correct": true },
         "B": { "text": "that / why", "correct": false },
@@ -262,9 +243,6 @@
     {
       "id": 8,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns for people."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The candidates,", "clickable": false },
         { "id": "s2", "text": "all of", "clickable": false },
@@ -298,10 +276,7 @@
     {
       "id": 9,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct relative clause structure that incorporates an infinitive phrase.",
-        "question": "She is the kind of person ___ to help others, regardless of the circumstances."
-      },
+      "data": { "question": "She is the kind of person ___ to help others, regardless of the circumstances." },
       "options": {
         "A": { "text": "who is always willing", "correct": true },
         "B": { "text": "which is always willing", "correct": false },
@@ -333,9 +308,6 @@
     {
       "id": 10,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses and redundant pronouns."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The novel,", "clickable": false },
         { "id": "s2", "text": "which I", "clickable": false },
@@ -368,10 +340,7 @@
     {
       "id": 11,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct relative pronoun to complete the non-defining clause in a conditional sentence.",
-        "question": "If the data, ___ was collected over a decade, proves accurate, the theory will be validated."
-      },
+      "data": { "question": "If the data, ___ was collected over a decade, proves accurate, the theory will be validated." },
       "options": {
         "A": { "text": "that", "correct": false },
         "B": { "text": "which", "correct": true },
@@ -403,9 +372,6 @@
     {
       "id": 12,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on relative adverbs vs. relative pronouns."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "This is", "clickable": false },
         { "id": "s2", "text": "the city", "clickable": false },
@@ -440,10 +406,7 @@
     {
       "id": 13,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct reduced relative clause that indicates a completed passive action.",
-        "question": "The manuscript, ___ by a renowned scholar, was published posthumously."
-      },
+      "data": { "question": "The manuscript, ___ by a renowned scholar, was published posthumously." },
       "options": {
         "A": { "text": "having been edited", "correct": true },
         "B": { "text": "which edited", "correct": false },
@@ -475,9 +438,6 @@
     {
       "id": 14,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns in non-defining clauses."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The books,", "clickable": false },
         { "id": "s2", "text": "none of", "clickable": false },
@@ -510,10 +470,7 @@
     {
       "id": 15,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct relative pronoun and conjunction to complete the sentence.",
-        "question": "The reason ___ he gave for his absence was ___ he was ill."
-      },
+      "data": { "question": "The reason ___ he gave for his absence was ___ he was ill." },
       "options": {
         "A": { "text": "why / because", "correct": false },
         "B": { "text": "that / that", "correct": true },
@@ -545,9 +502,6 @@
     {
       "id": 16,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on reduced relative clauses and participle tense."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The researchers", "clickable": false },
         { "id": "s2", "text": "studying the", "clickable": true, "isError": true, "correctAnswers": [ "who have studied", "who have been studying" ] },
@@ -580,10 +534,7 @@
     {
       "id": 17,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct relative pronoun to introduce a non-defining clause expressing concession.",
-        "question": "The new policy, ___ seems fair on the surface, has many hidden flaws."
-      },
+      "data": { "question": "The new policy, ___ seems fair on the surface, has many hidden flaws." },
       "options": {
         "A": { "text": "that", "correct": false },
         "B": { "text": "which", "correct": true },
@@ -615,9 +566,6 @@
     {
       "id": 18,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with 'one of those who'."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "He is", "clickable": false },
         { "id": "s2", "text": "one of", "clickable": false },
@@ -650,10 +598,7 @@
     {
       "id": 19,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct modal perfect form to complete the conditional relative clause.",
-        "question": "The instructions, which ___ followed carefully, would have prevented the accident."
-      },
+      "data": { "question": "The instructions, which ___ followed carefully, would have prevented the accident." },
       "options": {
         "A": { "text": "had been", "correct": true },
         "B": { "text": "have been", "correct": false },
@@ -685,9 +630,6 @@
     {
       "id": 20,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on double relative pronoun errors."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The car", "clickable": false },
         { "id": "s2", "text": "that which", "clickable": true, "isError": true, "correctAnswers": [ "that", "which" ] },
@@ -720,10 +662,7 @@
     {
       "id": 21,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct relative pronoun to complete the inverted prepositional relative clause.",
-        "question": "The ancient tree, in the hollow of ___ lived a family of owls, was cut down."
-      },
+      "data": { "question": "The ancient tree, in the hollow of ___ lived a family of owls, was cut down." },
       "options": {
         "A": { "text": "that", "correct": false },
         "B": { "text": "which", "correct": true },
@@ -755,9 +694,6 @@
     {
       "id": 22,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on formal preposition placement with relative pronouns."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The committee", "clickable": false },
         { "id": "s2", "text": "to who", "clickable": true, "isError": true, "correctAnswers": [ "to whom" ] },
@@ -790,10 +726,7 @@
     {
       "id": 23,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct future perfect form to complete the relative clause in a time clause.",
-        "question": "By the time you arrive, the project, which ___ completed by then, will be ready for review."
-      },
+      "data": { "question": "By the time you arrive, the project, which ___ completed by then, will be ready for review." },
       "options": {
         "A": { "text": "will have been", "correct": true },
         "B": { "text": "will be", "correct": false },
@@ -825,9 +758,6 @@
     {
       "id": 24,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on the relative pronoun 'as' in sentential relative clauses."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "As are", "clickable": true, "isError": true, "correctAnswers": [ "As is" ] },
         { "id": "s2", "text": "known to", "clickable": false },
@@ -860,10 +790,7 @@
     {
       "id": 25,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct relative pronoun for the cleft sentence emphasizing the subject.",
-        "question": "It was the sudden change in weather ___ caused the flight delays."
-      },
+      "data": { "question": "It was the sudden change in weather ___ caused the flight delays." },
       "options": {
         "A": { "text": "which", "correct": false },
         "B": { "text": "that", "correct": true },
@@ -895,9 +822,6 @@
     {
       "id": 26,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on non-restrictive 'that' errors."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The museum,", "clickable": false },
         { "id": "s2", "text": "that was", "clickable": true, "isError": true, "correctAnswers": [ "which was" ] },
@@ -930,10 +854,7 @@
     {
       "id": 27,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Choose the correct relative pronoun to complete the quantifier phrase.",
-        "question": "I have two sisters, both of ___ are doctors."
-      },
+      "data": { "question": "I have two sisters, both of ___ are doctors." },
       "options": {
         "A": { "text": "them", "correct": false },
         "B": { "text": "whom", "correct": true },
@@ -965,9 +886,6 @@
     {
       "id": 28,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on missing antecedents and conjunction errors."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "He spoke", "clickable": false },
         { "id": "s2", "text": "in a", "clickable": false },
@@ -1002,10 +920,7 @@
     {
       "id": 29,
       "type": "multiple_choice",
-      "data": {
-        "hint": "Select the correct relative pronoun to refer to the entire preceding clause.",
-        "question": "He failed the exam, ___ surprised everyone."
-      },
+      "data": { "question": "He failed the exam, ___ surprised everyone." },
       "options": {
         "A": { "text": "that", "correct": false },
         "B": { "text": "which", "correct": true },
@@ -1037,9 +952,6 @@
     {
       "id": 30,
       "type": "correction",
-      "data": {
-        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with uncountable nouns in relative clauses."
-      },
       "multiErrorSegments": [
         { "id": "s1", "text": "The new", "clickable": false },
         { "id": "s2", "text": "software, which", "clickable": false },
