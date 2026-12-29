@@ -1,0 +1,1228 @@
+{
+  "meta": {
+    "title": "Advanced English Relative Clauses 02",
+    "description": "A comprehensive assessment of advanced relative clauses integrating multiple complex grammar topics.",
+    "info": "This test evaluates proficiency in advanced relative clauses, combining topics such as subject-verb agreement, preposition placement, tense consistency, and clause reduction.",
+    "author": "AI English Expert",
+    "config": {
+      "show_answer": false,
+      "show_explanation": false,
+      "no_timer": false,
+      "active": true
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct verb form to complete the sentence, paying attention to the quantifier in the relative clause.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/committee.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The board of directors is meeting today to discuss the new merger. The committee, many of ___ to the new policy, will resign if it passes.",
+        "question": "The committee, many of whom ___ to the new policy, will resign."
+      },
+      "options": {
+        "A": { "text": "objects", "correct": false },
+        "B": { "text": "object", "correct": true },
+        "C": { "text": "are objecting", "correct": true },
+        "D": { "text": "has objected", "correct": false },
+        "E": { "text": "is objecting", "correct": false }
+      },
+      "explanation": {
+        "text": "This question combines Relative Clauses with Subject-Verb Agreement. The relative pronoun 'whom' refers to 'many', which is plural. Therefore, the verb must be plural ('object' or 'are objecting').",
+        "topic": "Relative Clauses & Subject-Verb Agreement",
+        "concept": "Quantifiers in relative clauses dictate the number of the verb.",
+        "formula": "Quantifier (many/some/few) + of + whom/which + Plural/Singular Verb",
+        "examples": [
+          "The students, many of <b>whom are</b> studying abroad, will return soon.",
+          "The cake, some of <b>which was</b> eaten, is in the fridge."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 2,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. This sentence combines relative clauses with preposition placement and subject-verb agreement.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/professor.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The professor, to who I spoke yesterday, gave a lecture which the students was fascinated by."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The professor,", "clickable": false },
+        { "id": "s2", "text": "to who", "clickable": true, "isError": true, "correctAnswers": [ "to whom" ] },
+        { "id": "s3", "text": "I spoke", "clickable": false },
+        { "id": "s4", "text": "yesterday,", "clickable": true, "isError": false },
+        { "id": "s5", "text": "gave a lecture", "clickable": false },
+        { "id": "s6", "text": "which the", "clickable": false },
+        { "id": "s7", "text": "students was", "clickable": true, "isError": true, "correctAnswers": [ "students were" ] },
+        { "id": "s8", "text": "fascinated by.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct forms are 'to whom' instead of 'to who' (preposition + whom for people) and 'students were' instead of 'students was' (plural subject requires plural verb).",
+        "topic": "Relative Clauses & Preposition Placement / Agreement",
+        "concept": "Formal preposition placement and matching verb to subject.",
+        "formula": "Preposition + whom/which + Subject + Verb",
+        "examples": [
+          "The man <b>to whom</b> I spoke is my uncle.",
+          "The students <b>were</b> fascinated by the lecture."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 25,
+          "normal": 45,
+          "easy": 70
+        }
+      }
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct reduced relative clause form that also maintains proper participle agreement.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/artifacts.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "Archaeologists recently uncovered a hidden tomb. The artifacts found inside are now being analyzed.",
+        "question": "The artifacts ___ in the tomb date back to the Ming dynasty."
+      },
+      "options": {
+        "A": { "text": "discovered", "correct": true },
+        "B": { "text": "discovering", "correct": false },
+        "C": { "text": "were discovered", "correct": false },
+        "D": { "text": "which discovered", "correct": false },
+        "E": { "text": "having discovered", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Reduced Relative Clauses and Passive Voice. 'Discovered' is the past participle used as a reduced passive relative clause ('which were discovered').",
+        "topic": "Reduced Relative Clauses & Passive Voice",
+        "concept": "Using past participles to reduce passive relative clauses.",
+        "formula": "Noun + Past Participle (Passive meaning)",
+        "examples": [
+          "The car <b>parked</b> outside is mine. (The car which is parked...)",
+          "The letters <b>sent</b> yesterday arrived today."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 4,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on cleft sentences and tense consistency in relative clauses.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/manager.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "It was the manager who has approved the budget that caused the controversy last week."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "It was", "clickable": false },
+        { "id": "s2", "text": "the manager", "clickable": true, "isError": false },
+        { "id": "s3", "text": "who has", "clickable": true, "isError": true, "correctAnswers": [ "who had" ] },
+        { "id": "s4", "text": "approved the", "clickable": false },
+        { "id": "s5", "text": "budget that", "clickable": false },
+        { "id": "s6", "text": "caused the", "clickable": false },
+        { "id": "s7", "text": "controversy last", "clickable": true, "isError": false },
+        { "id": "s8", "text": "week.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'who had' instead of 'who has'. In a cleft sentence referring to a past event ('caused... last week'), the relative clause must use the past perfect tense to show anteriority.",
+        "topic": "Cleft Sentences & Tense Consistency",
+        "concept": "Maintaining sequence of tenses in cleft sentences.",
+        "formula": "It + be (past) + Noun + who/that + had + V3",
+        "examples": [
+          "It was John <b>who had finished</b> the work before the deadline.",
+          "It was the storm <b>that had caused</b> the power outage."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct verb form to complete the relative clause, considering the subjunctive mood and subject-verb agreement.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/system.jpg",
+          "orientation": "square"
+        },
+        "passage": "The IT department is implementing a new security protocol. It is crucial that the new system remains secure at all times.",
+        "question": "It is crucial that the new system, which ___ all user data, remains secure."
+      },
+      "options": {
+        "A": { "text": "encrypts", "correct": true },
+        "B": { "text": "encrypt", "correct": false },
+        "C": { "text": "encrypting", "correct": false },
+        "D": { "text": "be encrypted", "correct": false },
+        "E": { "text": "are encrypting", "correct": false }
+      },
+      "explanation": {
+        "text": "This question combines Relative Clauses with Subject-Verb Agreement. The relative pronoun 'which' refers to 'the new system' (singular), so the verb must be 'encrypts'. The main clause uses the subjunctive 'remains' (or 'remain' in strict subjunctive, but 'encrypts' is standard indicative in the relative clause).",
+        "topic": "Relative Clauses & Subject-Verb Agreement",
+        "concept": "Matching the verb in a relative clause to its singular antecedent.",
+        "formula": "Singular Antecedent + which/that + Verb(s/es)",
+        "examples": [
+          "The software, which <b>protects</b> files, is essential.",
+          "The machine, which <b>processes</b> data, is fast."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 6,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses, pronoun reference, and subject-verb agreement.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/ceo.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "The CEO, along with the board members who was present at the meeting, have decided to resign."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The CEO,", "clickable": false },
+        { "id": "s2", "text": "along with", "clickable": true, "isError": false },
+        { "id": "s3", "text": "the board", "clickable": false },
+        { "id": "s4", "text": "members who", "clickable": false },
+        { "id": "s5", "text": "was present", "clickable": true, "isError": true, "correctAnswers": [ "were present" ] },
+        { "id": "s6", "text": "at the", "clickable": false },
+        { "id": "s7", "text": "meeting, have", "clickable": true, "isError": true, "correctAnswers": [ "meeting, has" ] },
+        { "id": "s8", "text": "decided to", "clickable": false },
+        { "id": "s9", "text": "resign.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct forms are 'were present' (matching plural 'members') and 'has' (matching singular subject 'The CEO', as 'along with' does not change the subject's number).",
+        "topic": "Non-defining Clauses & Subject-Verb Agreement",
+        "concept": "Agreement inside the relative clause and ignoring intervening prepositional phrases in the main clause.",
+        "formula": "Subject 1 + along with + Subject 2 + Singular Verb",
+        "examples": [
+          "The manager, along with the employees who <b>were</b> working, <b>has</b> left.",
+          "The teacher, together with the students who <b>were</b> present, <b>is</b> here."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct relative adverb and conjunction to complete the sentence.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/reason.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The employee was late for the third time this week. His manager asked for an explanation.",
+        "question": "The only reason ___ he was late was ___ his car broke down."
+      },
+      "options": {
+        "A": { "text": "why / that", "correct": true },
+        "B": { "text": "that / why", "correct": false },
+        "C": { "text": "which / because", "correct": false },
+        "D": { "text": "for which / that", "correct": false },
+        "E": { "text": "why / because", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Adverbs and Noun Clauses. 'Why' is the relative adverb modifying 'reason'. 'That' introduces the predicative noun clause explaining the reason. 'Because' is redundant after 'The reason is'.",
+        "topic": "Relative Adverbs & Noun Clauses",
+        "concept": "Using 'why' for reason and 'that' for predicative clauses.",
+        "formula": "The reason why + Subject + Verb + is/was + that + Clause",
+        "examples": [
+          "The reason <b>why</b> I called is <b>that</b> I need help.",
+          "That is the reason <b>why</b> she left."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 8,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns for people.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/candidates.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The candidates, all of which were interviewed by the panel, showed great potential."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The candidates,", "clickable": false },
+        { "id": "s2", "text": "all of", "clickable": false },
+        { "id": "s3", "text": "which were", "clickable": true, "isError": true, "correctAnswers": [ "whom were" ] },
+        { "id": "s4", "text": "interviewed by", "clickable": false },
+        { "id": "s5", "text": "the panel,", "clickable": true, "isError": false },
+        { "id": "s6", "text": "showed great", "clickable": false },
+        { "id": "s7", "text": "potential.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'whom were' instead of 'which were'. When referring to people ('candidates') after a quantifier ('all of'), the objective case 'whom' must be used, not 'which'.",
+        "topic": "Quantifiers & Relative Pronouns",
+        "concept": "Using 'whom' for people and 'which' for things after quantifiers.",
+        "formula": "Quantifier + of + whom (people) / which (things)",
+        "examples": [
+          "The artists, all of <b>whom</b> are talented, won awards.",
+          "The cars, all of <b>which</b> are red, are for sale."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct relative clause structure that incorporates an infinitive phrase.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/person.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "Sarah is known for her kindness. She never hesitates to help others.",
+        "question": "She is the kind of person ___ to help others, regardless of the circumstances."
+      },
+      "options": {
+        "A": { "text": "who is always willing", "correct": true },
+        "B": { "text": "which is always willing", "correct": false },
+        "C": { "text": "always willing", "correct": true },
+        "D": { "text": "whom is always willing", "correct": false },
+        "E": { "text": "whose always willing", "correct": false }
+      },
+      "explanation": {
+        "text": "This question combines Relative Clauses with Infinitive Phrases. 'Who is always willing' is the full relative clause. 'Always willing' is the reduced form (omitting 'who is'). 'Which' and 'whom' are incorrect for a person acting as the subject.",
+        "topic": "Relative Clauses & Infinitive Phrases",
+        "concept": "Reducing relative clauses before infinitive phrases.",
+        "formula": "Noun + (who/which is) + Adjective + to + Verb",
+        "examples": [
+          "He is the man <b>(who is)</b> ready to lead.",
+          "She is the candidate <b>(who is)</b> best suited for the job."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-defining clauses and redundant pronouns.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/novel.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "The novel, which I read it last night, was incredibly captivating."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The novel,", "clickable": false },
+        { "id": "s2", "text": "which I", "clickable": false },
+        { "id": "s3", "text": "read it", "clickable": true, "isError": true, "correctAnswers": [ "read" ] },
+        { "id": "s4", "text": "last night,", "clickable": true, "isError": false },
+        { "id": "s5", "text": "was incredibly", "clickable": false },
+        { "id": "s6", "text": "captivating.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'read' instead of 'read it'. In a relative clause, the relative pronoun 'which' already acts as the object of 'read', making the additional pronoun 'it' redundant and grammatically incorrect.",
+        "topic": "Non-defining Clauses & Redundant Pronouns",
+        "concept": "Avoiding double objects in relative clauses.",
+        "formula": "Relative Pronoun (Object) + Subject + Verb (No extra pronoun)",
+        "examples": [
+          "The book <b>which</b> I read was good. (Not: which I read it)",
+          "The car <b>that</b> he bought is fast."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct relative pronoun to complete the non-defining clause in a conditional sentence.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/data.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The researchers have been collecting data for ten years. If the data proves accurate, the theory will be validated.",
+        "question": "If the data, ___ was collected over a decade, proves accurate, the theory will be validated."
+      },
+      "options": {
+        "A": { "text": "that", "correct": false },
+        "B": { "text": "which", "correct": true },
+        "C": { "text": "what", "correct": false },
+        "D": { "text": "it", "correct": false },
+        "E": { "text": "who", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Pronouns in Non-defining Clauses within Conditional Sentences. 'Which' is required for a non-defining clause referring to 'data' (thing). 'That' cannot be used in non-defining clauses.",
+        "topic": "Relative Pronouns & Conditional Sentences",
+        "concept": "Using 'which' for non-defining clauses and avoiding 'that'.",
+        "formula": "If + Noun + , which + Verb + , + Main Clause",
+        "examples": [
+          "If the report, <b>which</b> is confidential, is leaked, we will be in trouble.",
+          "The system, <b>which</b> is new, works well."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 12,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on relative adverbs vs. relative pronouns.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/city.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "This is the city where I was born in, and where I spent my childhood."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "This is", "clickable": false },
+        { "id": "s2", "text": "the city", "clickable": false },
+        { "id": "s3", "text": "where I", "clickable": true, "isError": true, "correctAnswers": [ "which I", "that I" ] },
+        { "id": "s4", "text": "was born", "clickable": false },
+        { "id": "s5", "text": "in, and", "clickable": true, "isError": false },
+        { "id": "s6", "text": "where I", "clickable": false },
+        { "id": "s7", "text": "spent my", "clickable": false },
+        { "id": "s8", "text": "childhood.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'which I' or 'that I' instead of 'where I'. Because the preposition 'in' is stranded at the end of the clause ('born in'), the relative pronoun must be 'which' or 'that', not the relative adverb 'where'.",
+        "topic": "Relative Adverbs vs. Pronouns & Preposition Stranding",
+        "concept": "Using pronouns when prepositions are stranded, and adverbs when they are not.",
+        "formula": "Noun + which/that + Subject + Verb + Preposition",
+        "examples": [
+          "This is the house <b>which</b> I live <b>in</b>. (Or: <b>where</b> I live)",
+          "The town <b>that</b> I grew up <b>in</b> is small."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct reduced relative clause that indicates a completed passive action.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/manuscript.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "A renowned scholar edited the manuscript. It was published after the scholar's death.",
+        "question": "The manuscript, ___ by a renowned scholar, was published posthumously."
+      },
+      "options": {
+        "A": { "text": "having been edited", "correct": true },
+        "B": { "text": "which edited", "correct": false },
+        "C": { "text": "was edited", "correct": false },
+        "D": { "text": "editing", "correct": false },
+        "E": { "text": "to be edited", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Reduced Relative Clauses and Passive Perfect Participles. 'Having been edited' emphasizes that the editing was completed before the main action (publishing) occurred.",
+        "topic": "Reduced Relative Clauses & Perfect Participles",
+        "concept": "Using perfect passive participles to show anteriority.",
+        "formula": "Noun + having been + V3 + , + Main Clause",
+        "examples": [
+          "The bridge, <b>having been completed</b> early, was opened today.",
+          "The book, <b>having been translated</b>, is now available."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 25,
+          "normal": 45,
+          "easy": 70
+        }
+      }
+    },
+    {
+      "id": 14,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on quantifiers and relative pronouns in non-defining clauses.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/books.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The books, none of them have been returned, belong to the library."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The books,", "clickable": false },
+        { "id": "s2", "text": "none of", "clickable": false },
+        { "id": "s3", "text": "them have", "clickable": true, "isError": true, "correctAnswers": [ "which have" ] },
+        { "id": "s4", "text": "been returned,", "clickable": true, "isError": false },
+        { "id": "s5", "text": "belong to", "clickable": false },
+        { "id": "s6", "text": "the library.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'which have' instead of 'them have'. In a non-defining relative clause, a relative pronoun ('which') is required to connect the clause to the antecedent ('books'). 'Them' is a personal pronoun and creates a comma splice.",
+        "topic": "Quantifiers & Relative Pronouns",
+        "concept": "Using relative pronouns instead of personal pronouns in relative clauses.",
+        "formula": "Noun + , + Quantifier + of + which/whom + Verb + ,",
+        "examples": [
+          "The cars, none of <b>which</b> are new, are cheap.",
+          "The students, some of <b>whom</b> were late, missed the bus."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct relative pronoun and conjunction to complete the sentence.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/reason.jpg",
+          "orientation": "square"
+        },
+        "passage": "The employee gave an explanation for his absence. He was ill.",
+        "question": "The reason ___ he gave for his absence was ___ he was ill."
+      },
+      "options": {
+        "A": { "text": "why / because", "correct": false },
+        "B": { "text": "that / that", "correct": true },
+        "C": { "text": "which / why", "correct": false },
+        "D": { "text": "for which / that", "correct": false },
+        "E": { "text": "why / that", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Pronouns and Noun Clauses. 'That' (or 'which') is the relative pronoun acting as the object of 'gave'. The second 'that' introduces the predicative noun clause. 'Why' cannot be the object of 'gave'.",
+        "topic": "Relative Pronouns & Noun Clauses",
+        "concept": "Distinguishing between relative pronouns and conjunctions.",
+        "formula": "The reason + that/which + Subject + Verb + is/was + that + Clause",
+        "examples": [
+          "The reason <b>that</b> he gave was <b>that</b> he was sick.",
+          "The excuse <b>which</b> she made was <b>that</b> she was tired."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 16,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on reduced relative clauses and participle tense.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/researchers.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The researchers studying the phenomenon for years have finally published their findings."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The researchers", "clickable": false },
+        { "id": "s2", "text": "studying the", "clickable": true, "isError": true, "correctAnswers": [ "who have studied", "who have been studying" ] },
+        { "id": "s3", "text": "phenomenon for", "clickable": false },
+        { "id": "s4", "text": "years have", "clickable": true, "isError": false },
+        { "id": "s5", "text": "finally published", "clickable": false },
+        { "id": "s6", "text": "their findings.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'who have studied' or 'who have been studying'. The present participle 'studying' with a duration ('for years') is awkward here; a full relative clause with present perfect or present perfect continuous is required to show the action started in the past and continues to the present.",
+        "topic": "Reduced Relative Clauses & Participle Tense",
+        "concept": "Using full relative clauses for actions with duration.",
+        "formula": "Noun + who/that + have/has + V3 / been + V-ing",
+        "examples": [
+          "The team <b>who has been working</b> hard will succeed.",
+          "The man <b>who has lived</b> here for years is my neighbor."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct relative pronoun to introduce a non-defining clause expressing concession.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/policy.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The new policy seems fair on the surface. However, it has many hidden flaws.",
+        "question": "The new policy, ___ seems fair on the surface, has many hidden flaws."
+      },
+      "options": {
+        "A": { "text": "that", "correct": false },
+        "B": { "text": "which", "correct": true },
+        "C": { "text": "what", "correct": false },
+        "D": { "text": "it", "correct": false },
+        "E": { "text": "who", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Pronouns in Non-defining Clauses. 'Which' is the correct pronoun for a thing ('policy') in a non-defining clause. 'That' cannot be used in non-defining clauses.",
+        "topic": "Relative Pronouns & Concession",
+        "concept": "Using 'which' for non-defining clauses.",
+        "formula": "Noun + , + which + Verb + , + Main Clause",
+        "examples": [
+          "The plan, <b>which</b> looks good, has risks.",
+          "The idea, <b>which</b> seems simple, is complex."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with 'one of those who'.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/people.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "He is one of those people who always complains about the weather."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He is", "clickable": false },
+        { "id": "s2", "text": "one of", "clickable": false },
+        { "id": "s3", "text": "those people", "clickable": false },
+        { "id": "s4", "text": "who always", "clickable": false },
+        { "id": "s5", "text": "complains about", "clickable": true, "isError": true, "correctAnswers": [ "complain about" ] },
+        { "id": "s6", "text": "the weather.", "clickable": true, "isError": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'complain about' instead of 'complains about'. In the structure 'one of those + plural noun + who/that', the relative pronoun refers to the plural noun ('people'), so the verb must be plural.",
+        "topic": "Relative Clauses & Subject-Verb Agreement",
+        "concept": "Agreement in 'one of those who' structures.",
+        "formula": "One of those + Plural Noun + who/that + Plural Verb",
+        "examples": [
+          "She is one of the students who <b>study</b> hard.",
+          "He is one of the men who <b>work</b> here."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct modal perfect form to complete the conditional relative clause.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/instructions.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "The accident happened because the instructions were ignored. If they had been followed, the accident would not have happened.",
+        "question": "The instructions, which ___ followed carefully, would have prevented the accident."
+      },
+      "options": {
+        "A": { "text": "had been", "correct": true },
+        "B": { "text": "have been", "correct": false },
+        "C": { "text": "were", "correct": false },
+        "D": { "text": "are", "correct": false },
+        "E": { "text": "would be", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Clauses and Modal Perfects in Conditionals. The main clause uses 'would have prevented' (third conditional), so the relative clause must use the past perfect passive 'had been followed' to maintain tense consistency.",
+        "topic": "Relative Clauses & Modal Perfects",
+        "concept": "Maintaining third conditional tense in relative clauses.",
+        "formula": "Noun + which + had been + V3 + , + would have + V3",
+        "examples": [
+          "The rules, if they <b>had been</b> followed, would have helped.",
+          "The advice, which <b>had been</b> given, would have worked."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 25,
+          "normal": 45,
+          "easy": 70
+        }
+      }
+    },
+    {
+      "id": 20,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on double relative pronoun errors.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/car.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The car that which he bought last year is already breaking down."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The car", "clickable": false },
+        { "id": "s2", "text": "that which", "clickable": true, "isError": true, "correctAnswers": [ "that", "which" ] },
+        { "id": "s3", "text": "he bought", "clickable": false },
+        { "id": "s4", "text": "last year", "clickable": true, "isError": false },
+        { "id": "s5", "text": "is already", "clickable": false },
+        { "id": "s6", "text": "breaking down.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'that' or 'which' instead of 'that which'. Using both relative pronouns together is redundant and grammatically incorrect. Choose one based on the clause type (defining or non-defining).",
+        "topic": "Relative Pronouns & Redundancy",
+        "concept": "Avoiding double relative pronouns.",
+        "formula": "Noun + that/which + Subject + Verb",
+        "examples": [
+          "The book <b>that</b> I read was good.",
+          "The car <b>which</b> he bought is fast."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct relative pronoun to complete the inverted prepositional relative clause.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/tree.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "There was an ancient tree in the yard. A family of owls lived in the hollow of the tree.",
+        "question": "The ancient tree, in the hollow of ___ lived a family of owls, was cut down."
+      },
+      "options": {
+        "A": { "text": "that", "correct": false },
+        "B": { "text": "which", "correct": true },
+        "C": { "text": "whom", "correct": false },
+        "D": { "text": "it", "correct": false },
+        "E": { "text": "what", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Pronouns with Prepositions and Inversion. 'Which' is required after the preposition 'of' when referring to a thing ('tree'). 'That' cannot follow a preposition, and 'it' would create a run-on sentence.",
+        "topic": "Relative Pronouns & Prepositional Inversion",
+        "concept": "Using 'which' after prepositions in non-defining clauses.",
+        "formula": "Noun + , + Preposition + of + which + Verb + Subject + ,",
+        "examples": [
+          "The house, on the roof of <b>which</b> sat a cat, is old.",
+          "The box, in the bottom of <b>which</b> lay a key, was heavy."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 22,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on formal preposition placement with relative pronouns.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/committee.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The committee to who the proposal was submitted has not yet responded."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The committee", "clickable": false },
+        { "id": "s2", "text": "to who", "clickable": true, "isError": true, "correctAnswers": [ "to whom" ] },
+        { "id": "s3", "text": "the proposal", "clickable": false },
+        { "id": "s4", "text": "was submitted", "clickable": true, "isError": false },
+        { "id": "s5", "text": "has not", "clickable": false },
+        { "id": "s6", "text": "yet responded.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'to whom' instead of 'to who'. In formal English, when a preposition precedes the relative pronoun referring to a person, the objective case 'whom' must be used.",
+        "topic": "Relative Pronouns & Formal Preposition Placement",
+        "concept": "Using 'whom' after prepositions.",
+        "formula": "Preposition + whom + Subject + Verb",
+        "examples": [
+          "The person <b>to whom</b> I spoke is my boss.",
+          "The team <b>with whom</b> I work is great."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct future perfect form to complete the relative clause in a time clause.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/project.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "You will arrive at 5 PM. The project will be completed by 4 PM.",
+        "question": "By the time you arrive, the project, which ___ completed by then, will be ready for review."
+      },
+      "options": {
+        "A": { "text": "will have been", "correct": true },
+        "B": { "text": "will be", "correct": false },
+        "C": { "text": "has been", "correct": false },
+        "D": { "text": "is being", "correct": false },
+        "E": { "text": "would be", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Relative Clauses and Future Perfect Tense. The phrase 'by then' indicates an action completed before a future time ('you arrive'), requiring the future perfect passive 'will have been completed'.",
+        "topic": "Relative Clauses & Future Perfect Tense",
+        "concept": "Using future perfect in relative clauses for anterior future actions.",
+        "formula": "By the time + Present, Noun + which + will have been + V3",
+        "examples": [
+          "By noon, the food, which <b>will have been</b> cooked, will be ready.",
+          "By tomorrow, the report, which <b>will have been</b> finished, will be sent."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 5,
+        "time_in_seconds": {
+          "fast": 30,
+          "normal": 50,
+          "easy": 80
+        }
+      }
+    },
+    {
+      "id": 24,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on the relative pronoun 'as' in sentential relative clauses.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/earth.jpg",
+          "orientation": "square"
+        },
+        "passage": "As are known to all, the earth revolves around the sun."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "As are", "clickable": true, "isError": true, "correctAnswers": [ "As is" ] },
+        { "id": "s2", "text": "known to", "clickable": false },
+        { "id": "s3", "text": "all, the", "clickable": true, "isError": false },
+        { "id": "s4", "text": "earth revolves", "clickable": false },
+        { "id": "s5", "text": "around the", "clickable": false },
+        { "id": "s6", "text": "sun.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'As is' instead of 'As are'. In the fixed sentential relative clause 'As is known to all', the relative pronoun 'As' refers to the entire following clause and takes a singular verb.",
+        "topic": "Sentential Relative Clauses & Subject-Verb Agreement",
+        "concept": "Using 'As is' in fixed expressions.",
+        "formula": "As is + V3 + to all, + Main Clause",
+        "examples": [
+          "<b>As is</b> expected, the team won.",
+          "<b>As is</b> often the case, he was late."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct relative pronoun for the cleft sentence emphasizing the subject.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/weather.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The flight delays were caused by a sudden change in weather. Nothing else caused them.",
+        "question": "It was the sudden change in weather ___ caused the flight delays."
+      },
+      "options": {
+        "A": { "text": "which", "correct": false },
+        "B": { "text": "that", "correct": true },
+        "C": { "text": "who", "correct": false },
+        "D": { "text": "what", "correct": false },
+        "E": { "text": "whose", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Cleft Sentences and Relative Pronouns. In an 'It is/was... that...' cleft sentence emphasizing a thing, 'that' is the standard and preferred relative pronoun, though 'which' is sometimes used informally. 'That' is the correct answer in formal tests.",
+        "topic": "Cleft Sentences & Relative Pronouns",
+        "concept": "Using 'that' in cleft sentences.",
+        "formula": "It + be + Emphasized Noun + that + Clause",
+        "examples": [
+          "It was the rain <b>that</b> ruined the picnic.",
+          "It is the manager <b>that</b> makes the decision."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 35,
+          "easy": 55
+        }
+      }
+    },
+    {
+      "id": 26,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on non-restrictive 'that' errors.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/museum.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "The museum, that was built in 1920, is currently undergoing renovations."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The museum,", "clickable": false },
+        { "id": "s2", "text": "that was", "clickable": true, "isError": true, "correctAnswers": [ "which was" ] },
+        { "id": "s3", "text": "built in", "clickable": false },
+        { "id": "s4", "text": "1920, is", "clickable": true, "isError": false },
+        { "id": "s5", "text": "currently undergoing", "clickable": false },
+        { "id": "s6", "text": "renovations.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'which was' instead of 'that was'. The relative pronoun 'that' cannot be used in non-defining (non-restrictive) relative clauses, which are set off by commas. 'Which' must be used instead.",
+        "topic": "Non-defining Clauses & Relative Pronouns",
+        "concept": "Avoiding 'that' in non-defining clauses.",
+        "formula": "Noun + , + which + Verb + , + Main Clause",
+        "examples": [
+          "The car, <b>which</b> is red, is fast.",
+          "My house, <b>which</b> is old, needs repairs."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Choose the correct relative pronoun to complete the quantifier phrase.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/sisters.jpg",
+          "orientation": "portrait"
+        },
+        "passage": "I have two sisters. Both of them are doctors.",
+        "question": "I have two sisters, both of ___ are doctors."
+      },
+      "options": {
+        "A": { "text": "them", "correct": false },
+        "B": { "text": "whom", "correct": true },
+        "C": { "text": "which", "correct": false },
+        "D": { "text": "who", "correct": false },
+        "E": { "text": "whose", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Quantifiers and Relative Pronouns. After a quantifier ('both of') referring to people ('sisters') in a non-defining clause, the objective relative pronoun 'whom' must be used. 'Them' would create a comma splice.",
+        "topic": "Quantifiers & Relative Pronouns",
+        "concept": "Using 'whom' after quantifiers for people.",
+        "formula": "Noun + , + Quantifier + of + whom + Verb + ,",
+        "examples": [
+          "I have two brothers, both of <b>whom</b> are tall.",
+          "She has three dogs, all of <b>which</b> are friendly."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 28,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on missing antecedents and conjunction errors.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/voice.jpg",
+          "orientation": "square"
+        },
+        "passage": "He spoke in a loud voice, that everyone in the room could hear him clearly."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "He spoke", "clickable": false },
+        { "id": "s2", "text": "in a", "clickable": false },
+        { "id": "s3", "text": "loud voice,", "clickable": false },
+        { "id": "s4", "text": "that everyone", "clickable": true, "isError": true, "correctAnswers": [ "so that everyone", "which meant everyone" ] },
+        { "id": "s5", "text": "in the", "clickable": false },
+        { "id": "s6", "text": "room could", "clickable": true, "isError": false },
+        { "id": "s7", "text": "hear him", "clickable": false },
+        { "id": "s8", "text": "clearly.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'so that everyone' or 'which meant everyone'. 'That' cannot be used after a comma to introduce a result clause. 'So that' indicates purpose/result, and 'which meant' creates a correct sentential relative clause.",
+        "topic": "Relative Clauses & Conjunctions",
+        "concept": "Using correct conjunctions or relative pronouns for result clauses.",
+        "formula": "Main Clause + , + so that / which meant + Clause",
+        "examples": [
+          "He ran fast, <b>so that</b> he won.",
+          "He missed the bus, <b>which meant</b> he was late."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 25,
+          "normal": 45,
+          "easy": 70
+        }
+      }
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "data": {
+        "hint": "Select the correct relative pronoun to refer to the entire preceding clause.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/exam.jpg",
+          "orientation": "landscape"
+        },
+        "passage": "He failed the exam. This surprised everyone.",
+        "question": "He failed the exam, ___ surprised everyone."
+      },
+      "options": {
+        "A": { "text": "that", "correct": false },
+        "B": { "text": "which", "correct": true },
+        "C": { "text": "what", "correct": false },
+        "D": { "text": "it", "correct": false },
+        "E": { "text": "who", "correct": false }
+      },
+      "explanation": {
+        "text": "This question tests Sentential Relative Clauses. 'Which' is the correct relative pronoun to refer to the entire preceding clause ('He failed the exam'). 'That' cannot be used in non-defining clauses, and 'it' would create a comma splice.",
+        "topic": "Sentential Relative Clauses",
+        "concept": "Using 'which' to refer to a whole clause.",
+        "formula": "Main Clause + , + which + Verb + Object",
+        "examples": [
+          "He passed the test, <b>which</b> made us happy.",
+          "She left early, <b>which</b> was a pity."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 3,
+        "time_in_seconds": {
+          "fast": 15,
+          "normal": 30,
+          "easy": 50
+        }
+      }
+    },
+    {
+      "id": 30,
+      "type": "correction",
+      "data": {
+        "hint": "Click the incorrect parts and type the correct form. Focus on subject-verb agreement with uncountable nouns in relative clauses.",
+        "image": {
+          "url": "https://via.placeholder.com/400x200/software.jpg",
+          "orientation": "square"
+        },
+        "passage": "The new software, which are designed to help users, has many bugs."
+      },
+      "multiErrorSegments": [
+        { "id": "s1", "text": "The new", "clickable": false },
+        { "id": "s2", "text": "software, which", "clickable": false },
+        { "id": "s3", "text": "are designed", "clickable": true, "isError": true, "correctAnswers": [ "is designed" ] },
+        { "id": "s4", "text": "to help", "clickable": false },
+        { "id": "s5", "text": "users, has", "clickable": true, "isError": false },
+        { "id": "s6", "text": "many bugs.", "clickable": false }
+      ],
+      "explanation": {
+        "text": "The correct form is 'is designed' instead of 'are designed'. The antecedent 'software' is an uncountable noun and takes a singular verb, even though it ends in 'ware' and might look plural. The main clause verb 'has' is correctly singular.",
+        "topic": "Relative Clauses & Subject-Verb Agreement",
+        "concept": "Matching verb to uncountable antecedents.",
+        "formula": "Uncountable Noun + , + which + Singular Verb + ,",
+        "examples": [
+          "The information, which <b>is</b> confidential, is safe.",
+          "The equipment, which <b>was</b> new, broke down."
+        ]
+      },
+      "config": {
+        "show_answer": true,
+        "show_explanation": true,
+        "level": 4,
+        "time_in_seconds": {
+          "fast": 20,
+          "normal": 40,
+          "easy": 60
+        }
+      }
+    }
+  ]
+}
