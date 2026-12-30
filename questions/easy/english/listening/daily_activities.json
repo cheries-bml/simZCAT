@@ -5,7 +5,7 @@
     "info": "Each listening question has a Listen button. Read the question and options before listening. Note that the correct answers are paraphrased and do not use the exact words from the audio passage.",
     "author": "Cheries",
     "created": "2026- is 12-27",
-    "soundpath": "./qsound/beginner/english/listening/daily_activities/",
+    "soundpath": "./qsound/easy/english/listening/daily_activities/",
     "config": { "active": true }
   },
   "questions": [
