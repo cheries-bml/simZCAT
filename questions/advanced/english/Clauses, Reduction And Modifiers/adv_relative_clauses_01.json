@@ -108,7 +108,7 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "The band, all of", "clickable": false },
-        { "id": "s2", "text": "which", "clickable": true, "correctAnswers": ["whose"] },
+        { "id": "s2", "text": "which", "clickable": true, "isError": true, "correctAnswers": ["whose"] },
         { "id": "s3", "text": "members", "clickable": false },
         { "id": "s4", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["are"] },
         { "id": "s5", "text": "classically trained,", "clickable": false },
@@ -117,16 +117,16 @@
         { "id": "s8", "text": "several albums,", "clickable": false },
         { "id": "s9", "text": "each of it have", "clickable": true, "isError": true, "correctAnswers": ["each of which has"] },
         { "id": "s10", "text": "achieved", "clickable": false },
-        { "id": "s11", "text": "commercially", "clickable": true, "correctAnswers": ["commercial"] },
+        { "id": "s11", "text": "commercially", "clickable": true, "isError":true, "correctAnswers": ["commercial"] },
         { "id": "s12", "text": "success.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines <em>advanced relative clauses</em> with <em>quantifiers</em> and <em>subject-verb agreement</em>.<br><strong>all of whose members</strong> is needed to show that the members belong to the band.<br><strong>Members</strong> is plural, requiring <strong>are</strong>.<br><strong>Eac</strong> is singular, requiring <strong>has</strong> and <strong>which</strong> is the correct word since we need <b>relative pronoun</b> not a <b>personal pronoun</b> (it).<br><strong>commercial</strong> is the correct adjective",
+        "text": "This combines <em>advanced relative clauses</em> with <em>quantifiers</em> and <em>subject-verb agreement</em>.<br><strong>all of whose members</strong> is needed to show that the members belong to the band.<br><strong>Members</strong> is plural, requiring <strong>are</strong>.<br><strong>Each</strong> is singular, requiring <strong>has</strong> and <strong>which</strong> is the correct word since we need <b>relative pronoun</b> not a <b>personal pronoun</b> (it).<br><strong>commercial</strong> is the correct adjective",
         "topic": "Advanced Relative Clauses + Quantifiers + Subject-Verb Agreement",
         "concept": "Agreement with quantifiers in relative clauses",
         "formula": "Noun, all of whose + plural noun + plural verb; each of which + singular verb",
         "examples": [
-          "The team, all of whose players <b>are</b> professionals, has won, each of whom <b>has</b> a trophy."
+          "The team, all of <b>whose</b> players <b>are</b> professionals, has won, each of <b>whom has</b> a trophy."
         ]
       },
       "config": {
