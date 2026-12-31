@@ -77,7 +77,7 @@ export async function openViewer({ title, render }) {
     sizeButtons.push(
       el("button", {
         type: "button", className: "chip-btn", textContent: "+RSpace", dataset: { rspace: 3 }, onclick: () => {
-          document.querySelector("div.viewer")?.classList.add("rspace");
+              document.querySelector("div.viewer")?.classList.toggle("rspace");
         }
     })
   )
