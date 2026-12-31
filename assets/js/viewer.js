@@ -8,11 +8,11 @@ import { icon } from "./icons.js";
 import { openModal } from "./modal.js";
 
 export const VIEWER_SIZES = [
-  { id: "small", label: "Small" },
-  { id: "medium", label: "Medium" },
-  { id: "large", label: "Large" },
-  { id: "xlarge", label: "Extra large" },
-  { id: "full", label: "Full screen" },
+  { id: "small", label: "sm" },
+  { id: "medium", label: "md" },
+  { id: "large", label: "lg" },
+  { id: "xlarge", label: "xl" },
+  { id: "full", label: "fs" },
 ];
 export const TEXT_SCALES = [0.8, 0.9, 1, 1.15, 1.3, 1.5, 1.75, 2, 2.5, 3];
 const KEY = "app.viewer";
@@ -76,7 +76,7 @@ export async function openViewer({ title, render }) {
   // add 'addRightSpaceBtn' to 'sizeButtons' array
     sizeButtons.push(
       el("button", {
-        type: "button", className: "chip-btn", textContent: "+RSpace", dataset: { rspace: 3 }, onclick: () => {
+        type: "button", className: "chip-btn", textContent: ">>", dataset: { rspace: 3 }, onclick: () => {
               document.querySelector("div.viewer")?.classList.toggle("rspace");
         }
     })
