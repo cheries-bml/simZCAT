@@ -45,12 +45,15 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The artist, whose latest album", "clickable": false },
-        { "id": "s2", "text": "have been", "clickable": true, "isError": true, "correctAnswers": ["has been"] },
-        { "id": "s3", "text": " a critical success,", "clickable": false },
-        { "id": "s4", "text": "demanded that the label", "clickable": false },
-        { "id": "s5", "text": "releases", "clickable": true, "isError": true, "correctAnswers": ["release"] },
-        { "id": "s6", "text": " the vinyl immediately.", "clickable": false }
+        { "id": "s1", "text": "The artist,", "clickable": false },
+        { "id": "s2", "text": "whose", "clickable": true },
+        { "id": "s3", "text": "latest album", "clickable": false },
+        { "id": "s4", "text": "have been", "clickable": true, "isError": true, "correctAnswers": ["has been"] },
+        { "id": "s5", "text": " a critical success,", "clickable": false },
+        { "id": "s6", "text": "demanded", "clickable": true },
+        { "id": "s7", "text": "that the label", "clickable": false },
+        { "id": "s8", "text": "releases", "clickable": true, "isError": true, "correctAnswers": ["release"] },
+        { "id": "s9", "text": " the vinyl immediately.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines an advanced non-defining relative clause with the mandative subjunctive. 'Album' is singular, requiring 'has been'. After 'demanded that', the subjunctive requires the base form 'release'.",
@@ -104,15 +107,19 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The band, all of whose members", "clickable": false },
-        { "id": "s2", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["are"] },
-        { "id": "s3", "text": " classically trained,", "clickable": false },
-        { "id": "s4", "text": "has released several albums,", "clickable": false },
-        { "id": "s5", "text": "each of which have", "clickable": true, "isError": true, "correctAnswers": ["each of which has"] },
-        { "id": "s6", "text": " achieved commercial success.", "clickable": false }
+        { "id": "s1", "text": "The band, all of", "clickable": false },
+        { "id": "s2", "text": "which", "clickable": true, "correctAnswers": ["whose"] },
+        { "id": "s3", "text": "members", "clickable": false },
+        { "id": "s4", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["are"] },
+        { "id": "s5", "text": "classically trained,", "clickable": false },
+        { "id": "s6", "text": "has released several albums,", "clickable": false },
+        { "id": "s7", "text": "each of it have", "clickable": true, "isError": true, "correctAnswers": ["each of which has"] },
+        { "id": "s8", "text": "achieved.", "clickable": false },
+        { "id": "s9", "text": "commercially", "clickable": true, "correctAnswers": ["commercial"] },
+        { "id": "s10", "text": "success.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines advanced relative clauses with quantifiers and subject-verb agreement. 'Members' is plural, requiring 'are'. 'Each' is singular, requiring 'has'.",
+        "text": "This combines advanced relative clauses with quantifiers and subject-verb agreement.\n\n'all of whose members' is needed to show that the members belong to the band.\n\n'Members' is plural, requiring 'are'.\n\n'Each' is singular, requiring 'has' and 'which' is the correct word since we need <b>relative pronoun</b> not a <b>personal pronoun</b> (it).\n\n'commercial' is the correct adjective",
         "topic": "Advanced Relative Clauses + Quantifiers + Subject-Verb Agreement",
         "concept": "Agreement with quantifiers in relative clauses",
         "formula": "Noun, all of whose + plural noun + plural verb; each of which + singular verb",
