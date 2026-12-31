@@ -1057,12 +1057,7 @@ input.cb-marker {
     cursor: all-scroll;
 }
 
-/* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
-.wait-message {
-  display: inline-block;
-  font-weight: 900;
-  line-height: 1.3;
-  letter-spacing: 0.16em;
+div.viewer.rspace { padding-right: 3rem; }
 
 .wait-gif-image {
     width: 100%;
@@ -1071,7 +1066,12 @@ input.cb-marker {
     max-height: min(90vw, 38rem);
 }
 
-div.viewer.rspace { padding-right: 3rem; }
+/* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
+.wait-message {
+  display: inline-block;
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
 
   /* 5-stop holographic spectrum */
   background-image: linear-gradient(
