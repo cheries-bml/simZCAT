@@ -75,9 +75,11 @@ export async function openViewer({ title, render }) {
   }));
   // add 'addRightSpaceBtn' to 'sizeButtons' array
     sizeButtons.push(
-        el("button", {
-            type: "button", className: "chip-btn", textContent: "+RSpace", dataset: { rspace: 3 }, onclick: () => {alert("hello")} //document.querySelector("div.viewer-content").classList.add("rspace")
-      })
+      el("button", {
+        type: "button", className: "chip-btn", textContent: "+RSpace", dataset: { rspace: 3 }, onclick: () => {
+          document.querySelector("div.viewer-content")?.classList.add("rspace");
+        }
+    })
   )
 
   function paint() {
