@@ -1071,7 +1071,7 @@ input.cb-marker {
     max-height: min(90vw, 38rem);
 }
 
-div.viewer-content.rspace { padding-right: 3rem; }
+div.viewer.rspace { padding-right: 3rem; }
 
   /* 5-stop holographic spectrum */
   background-image: linear-gradient(
