@@ -13,7 +13,12 @@ export function el(tag, props = {}, ...children) {
 }
 
 // Replace the children of `root`, ignoring null/false entries.
-export const mount = (root, ...nodes) => root.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
+// export const mount = (root, ...nodes) => root.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
+export const mount = (root, ...nodes) => {
+    if (!root) return null;
+    root.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
+    return root;
+}
 
 // Question files may contain light HTML (<b>, <br> ...). Keep an allowlist, drop everything else.
 const ALLOWED = new Set(["B", "I", "U", "EM", "STRONG", "BR", "P", "SPAN", "SUB", "SUP", "CODE", "UL", "OL", "LI", "MARK"]);
