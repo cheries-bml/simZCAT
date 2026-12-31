@@ -930,7 +930,7 @@ body.hide-topbar .topbar { display: none; }
   .modal-viewer .modal-head h2 { font-size: 1rem; }
   .modal-viewer .modal-body { padding: 1rem; }
   .modal-viewer .modal-foot { padding: .6rem .75rem calc(.6rem + env(safe-area-inset-bottom)); }
-  .viewer-window { display: none; }
+  /*.viewer-window { display: none; }*/
   .viewer-controls .chip-btn, .modal-viewer .modal-foot > .btn { min-height: 2.6rem; }
   .viewer .line { max-width: 100%; }
 }
