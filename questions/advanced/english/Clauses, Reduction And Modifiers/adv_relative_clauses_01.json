@@ -173,13 +173,13 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "It is the", "clickable": false },
-        { "id": "s1", "text": "conductor", "clickable": true },
-        { "id": "s2", "text": "which", "clickable": true, "isError": true, "correctAnswers": ["who"] },
-        { "id": "s3", "text": "leads the orchestra", "clickable": false },
-        { "id": "s4", "text": "who", "clickable": true },
-        { "id": "s4", "text": "the critics", "clickable": false },
-        { "id": "s5", "text": "praises", "clickable": true, "isError": true, "correctAnswers": ["praise"] },
-        { "id": "s6", "text": "the most.", "clickable": false }
+        { "id": "s2", "text": "conductor", "clickable": true },
+        { "id": "s3", "text": "which", "clickable": true, "isError": true, "correctAnswers": ["who"] },
+        { "id": "s4", "text": "leads the orchestra", "clickable": false },
+        { "id": "s5", "text": "who", "clickable": true },
+        { "id": "s6", "text": "the critics", "clickable": false },
+        { "id": "s7", "text": "praises", "clickable": true, "isError": true, "correctAnswers": ["praise"] },
+        { "id": "s8", "text": "the most.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines a cleft sentence with an embedded relative clause. 'Conductor' is a person, requiring 'who' (not 'which'). 'Critics' is plural, requiring the plural verb 'praise'.",
