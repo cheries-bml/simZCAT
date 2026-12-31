@@ -18,8 +18,8 @@ export function openModal({ title, body, actions = [{ label: "OK", value: true, 
     const dlg = el("dialog", { className: wide ? `modal modal-${wide}` : "modal modal-wide", "aria-labelledby": titleId });
     dlg.setAttribute("role", role);
     // add custom attributes and custom class to modal
-    if (!attrs) { Object.entries(attrs).forEach(([key, value]) => { dlg.setAttribute(key, value); }) }
-    if (!className) { dlg.classList.add(className); }
+    if (attrs) { Object.entries(attrs).forEach(([key, value]) => { dlg.setAttribute(key, value); }) }
+    if (className) { dlg.classList.add(className); }
     const close = (value) => { result = value; dlg.close(); };
     if (persistent) { actions = []; dlg.addEventListener("cancel", (e) => e.preventDefault()); } // no Esc, no ×, no backdrop
 
