@@ -73,6 +73,12 @@ export async function openViewer({ title, render }) {
   const sizeButtons = VIEWER_SIZES.map((s) => el("button", {
     type: "button", className: "chip-btn", textContent: s.label, dataset: { size: s.id }, "aria-pressed": "false", onclick: () => changeSize(s.id),
   }));
+  // add 'addRightSpaceBtn' to 'sizeButtons' array
+    sizeButtons.push(
+        el("button", {
+            type: "button", className: "chip-btn", textContent: "+RSpace", dataset: { rspace: 3 }, onclick: () => { document.querySelector("div.viewer-content").classList.add("rspace") }
+      })
+  )
 
   function paint() {
     view.style.setProperty("--ts", String(prefs.scale));
@@ -158,9 +164,9 @@ export async function openViewer({ title, render }) {
 
   // The controls are in the footer of the window, with the Close button: the text has the whole window above it.
   const controls = el("div", { className: "viewer-controls" },
-    el("div", { className: "viewer-group viewer-textsize", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
+    el("div", { className: "viewer-group viewer-textsize", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "FtSize" }), smaller, reset, bigger),
     el("div", { className: "viewer-group viewer-window", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons),
-    el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Auto scroll" }), playBtn, resetScrollBtn, slider, speedOut),
+    el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Scroll" }), playBtn, resetScrollBtn, slider, speedOut),
     [tools].flat().filter(Boolean).length ? el("div", { className: "viewer-group viewer-tools" }, ...[tools].flat().filter(Boolean)) : null);
   view.append(el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
   paint();
