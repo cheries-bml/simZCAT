@@ -8,7 +8,8 @@ let counter = 0;
  * or `dismissValue` when closed with Esc, the × button or a backdrop click.
  * actions: [{ label, value, primary, danger }]
  */
-export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "", onOpen = null, foot = null }) {
+// export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "", onOpen = null, foot = null }) {
+export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = null, onOpen = null, foot = null }, attrs = null) {
   return new Promise((resolve) => {
     const titleId = `modal-title-${++counter}`;
     let result = dismissValue;
@@ -16,6 +17,9 @@ export function openModal({ title, body, actions = [{ label: "OK", value: true, 
     // className: `modal${wide ? " modal-wide" : ""}${wide === "xl" ? " modal-xl" : ""}${wide === "lg" ? " modal-lg" : ""}${wide === "fullscreen" ? " modal-fullscreen" : ""}${className ? ` ${className}` : ""}`,
     const dlg = el("dialog", { className: wide ? `modal modal-${wide}` : "modal modal-wide", "aria-labelledby": titleId });
     dlg.setAttribute("role", role);
+    // add custom attributes and custom class to modal
+    if (!attrs) { Object.entries(attrs).forEach(([key, value]) => { dlg.setAttribute(key, value); }) }
+    if (!className) { dlg.classList.add(className); }
     const close = (value) => { result = value; dlg.close(); };
     if (persistent) { actions = []; dlg.addEventListener("cancel", (e) => e.preventDefault()); } // no Esc, no ×, no backdrop
 
