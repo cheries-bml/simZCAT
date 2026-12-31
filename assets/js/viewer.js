@@ -166,9 +166,9 @@ export async function openViewer({ title, render }) {
 
   // The controls are in the footer of the window, with the Close button: the text has the whole window above it.
   const controls = el("div", { className: "viewer-controls" },
-    el("div", { className: "viewer-group viewer-textsize", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "FtSize" }), smaller, reset, bigger),
-    el("div", { className: "viewer-group viewer-window", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons),
-    el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Scroll" }), playBtn, resetScrollBtn, slider, speedOut),
+    el("div", { className: "viewer-group viewer-textsize", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "" }), smaller, reset, bigger),
+    el("div", { className: "viewer-group viewer-window", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "" }), ...sizeButtons),
+    el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "" }), playBtn, resetScrollBtn, slider, speedOut),
     [tools].flat().filter(Boolean).length ? el("div", { className: "viewer-group viewer-tools" }, ...[tools].flat().filter(Boolean)) : null);
   view.append(el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
   paint();
