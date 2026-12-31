@@ -84,7 +84,8 @@ export function renderLesson(root, ctx, item, { onBack }) {
 
     function draw() {
       mount(hideBtn, icon(textHidden ? "eye" : "eye-off", { size: 15 }), textHidden ? "Show text" : "Hide text");
-      hideBtn.setAttribute("aria-pressed", String(textHidden));
+      // hideBtn.setAttribute("aria-pressed", String(textHidden));
+      if (hideBtn) { hideBtn.setAttribute("aria-pressed", String(textHidden)); }
       roleBtns.forEach((b) => b.setAttribute("aria-pressed", String(masked.has(b.dataset.speaker))));
       if (textHidden) {
         mount(slot, el("div", { className: "text-hidden" }, icon("eye-off", { size: 28 }), el("p", { textContent: "The text is hidden. Listen first, then press Show text." })));
