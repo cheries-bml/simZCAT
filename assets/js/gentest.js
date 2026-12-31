@@ -94,7 +94,7 @@ export async function openGenTest(tests, { initialCourse } = {}) {
   for (;;) {
     if (!items) {
       const go = await openModal({
-        title: "Generate a test", wide: true, className: "modal-gen", dismissValue: false, body: paramsBody(),
+        title: "Generate a test", wide: true, className: "modal-viewer", dismissValue: false, body: paramsBody(),
         actions: [{ label: "Cancel", value: false }, { label: "Generate", value: true, primary: true }],
       });
       if (!go) return null;
@@ -106,7 +106,7 @@ export async function openGenTest(tests, { initialCourse } = {}) {
       items = E.generateItems(gp, plan, { shuffle });
     }
     const choice = await openModal({
-      title: "Your generated test", wide: true, className: "modal-gen", dismissValue: false, body: previewBody(),
+      title: "Your generated test", wide: true, className: "modal-viewer", dismissValue: false, body: previewBody(),
       actions: [{ label: "Back", value: "back" }, { label: "Regenerate", value: "regen" }, { label: "Save to MyTest", value: "save" }, { label: "Start test", value: "start", primary: true }],
     });
     if (choice === "back") { items = null; continue; }
