@@ -112,11 +112,13 @@
         { "id": "s3", "text": "members", "clickable": false },
         { "id": "s4", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["are"] },
         { "id": "s5", "text": "classically trained,", "clickable": false },
-        { "id": "s6", "text": "has released several albums,", "clickable": false },
-        { "id": "s7", "text": "each of it have", "clickable": true, "isError": true, "correctAnswers": ["each of which has"] },
-        { "id": "s8", "text": "achieved.", "clickable": false },
-        { "id": "s9", "text": "commercially", "clickable": true, "correctAnswers": ["commercial"] },
-        { "id": "s10", "text": "success.", "clickable": false }
+        { "id": "s6", "text": "has", "clickable": false },
+        { "id": "s7", "text": "released", "clickable": true },
+        { "id": "s8", "text": "several albums,", "clickable": false },
+        { "id": "s9", "text": "each of it have", "clickable": true, "isError": true, "correctAnswers": ["each of which has"] },
+        { "id": "s10", "text": "achieved", "clickable": false },
+        { "id": "s11", "text": "commercially", "clickable": true, "correctAnswers": ["commercial"] },
+        { "id": "s12", "text": "success.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines advanced relative clauses with quantifiers and subject-verb agreement.\n\n'all of whose members' is needed to show that the members belong to the band.\n\n'Members' is plural, requiring 'are'.\n\n'Each' is singular, requiring 'has' and 'which' is the correct word since we need <b>relative pronoun</b> not a <b>personal pronoun</b> (it).\n\n'commercial' is the correct adjective",
@@ -170,12 +172,14 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "It is the conductor", "clickable": false },
-        { "id": "s2", "text": "which leads", "clickable": true, "isError": true, "correctAnswers": ["who leads"] },
-        { "id": "s3", "text": " the orchestra", "clickable": false },
-        { "id": "s4", "text": "who the critics", "clickable": false },
+        { "id": "s1", "text": "It is the", "clickable": false },
+        { "id": "s1", "text": "conductor", "clickable": true },
+        { "id": "s2", "text": "which", "clickable": true, "isError": true, "correctAnswers": ["who"] },
+        { "id": "s3", "text": "leads the orchestra", "clickable": false },
+        { "id": "s4", "text": "who", "clickable": true },
+        { "id": "s4", "text": "the critics", "clickable": false },
         { "id": "s5", "text": "praises", "clickable": true, "isError": true, "correctAnswers": ["praise"] },
-        { "id": "s6", "text": " the most.", "clickable": false }
+        { "id": "s6", "text": "the most.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines a cleft sentence with an embedded relative clause. 'Conductor' is a person, requiring 'who' (not 'which'). 'Critics' is plural, requiring the plural verb 'praise'.",
