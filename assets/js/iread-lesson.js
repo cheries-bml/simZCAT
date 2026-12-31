@@ -52,7 +52,8 @@ export function renderLesson(root, ctx, item, { onBack }) {
     const voice = english ? undefined : idLang;
     const slot = el("div", { className: dialogue ? "dialogue" : "passage-text", lang });
     const lookup = english ? el("div", { className: "lookup lookup-bar" }) : null;
-    const hideBtn = el("button", { type: "button", className: "chip-btn js-hide-text", onclick: () => { textHidden = !textHidden; textViews.forEach((v) => v.draw()); } });
+    // const hideBtn = el("button", { type: "button", className: "chip-btn js-hide-text", onclick: () => { textHidden = !textHidden; textViews.forEach((v) => v.draw()); } });
+      const hideBtn = null;
     const roleBtns = dialogue && item.speakers.length > 1
       ? item.speakers.map((s) => el("button", {
           type: "button", className: "chip-btn", dataset: { speaker: s.id }, "aria-pressed": "false",
