@@ -2,6 +2,13 @@
 
 Versions follow major.minor.patch. A new feature raises the minor number, a fix raises the patch number, and a change that breaks existing data files raises the major number.
 
+## 1.8.0 - Viewer controls in the footer, responsive top menu
+
+- **Full screen viewer (Iread):** the text size buttons, the window size buttons, the auto scroll controls (Play, Reset, speed slider) and **Hide text** moved from a bar above the text to the footer of the window (`div.modal-foot`), next to **Close**. The text now has the whole window above the footer.
+- **Layouts for widescreen and phone:** on a wide screen the footer controls sit in one or two rows; in a narrow window the footer is compact (it follows the width of the window, using a container query), and on a phone held upright the window fills the screen, the window size buttons are left out and Close is a full-width button. No sideways scrolling.
+- **Top menu:** a responsive navbar like Bootstrap's: one row when everything fits, otherwise a hamburger button that slides a panel open (menu items as full-width rows, user controls below). The choice between the two is measured, so it follows the number of items. Closes after choosing a page, with Esc and with a click outside; opens and closes with `aria-expanded`.
+- New: `assets/js/navbar.js`; `openModal` can take extra content for its footer (`foot`).
+
 ## 1.7.0 - Auto scroll in the full screen viewer
 
 - The viewer opened by the **Fs** button (Iread) can scroll the text by itself: **Play** / **Pause**, **Reset** and a speed slider from 0 to 50 pixels a second, in a new "Auto scroll" group in the bar next to "Text size" and "Window".

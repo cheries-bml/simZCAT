@@ -8,7 +8,7 @@ let counter = 0;
  * or `dismissValue` when closed with Esc, the × button or a backdrop click.
  * actions: [{ label, value, primary, danger }]
  */
-export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "", onOpen = null }) {
+export function openModal({ title, body, actions = [{ label: "OK", value: true, primary: true }], dismissValue = null, wide = false, role = "dialog", persistent = false, autoCloseMs = 0, className = "", onOpen = null, foot = null }) {
   return new Promise((resolve) => {
     const titleId = `modal-title-${++counter}`;
     let result = dismissValue;
@@ -24,7 +24,7 @@ export function openModal({ title, body, actions = [{ label: "OK", value: true, 
         el("h2", { id: titleId, textContent: title }),
         persistent ? null : el("button", { type: "button", className: "modal-x", "aria-label": "Close", textContent: "×", onclick: () => close(dismissValue) })),
       el("div", { className: "modal-body" }, body),
-      actions.length ? el("div", { className: "modal-foot" }, ...actions.map((a) => {
+      actions.length || foot ? el("div", { className: "modal-foot" }, ...[foot].flat().filter(Boolean), ...actions.map((a) => {
         const cls = `btn${a.primary ? "" : " btn-ghost"}${a.danger ? " btn-danger" : ""}`;
         if (a.href) { // a link that leaves the dialog open: open in a new tab, or download
           return el("a", { href: a.href, className: cls, ...(a.download ? { download: "" } : { target: "_blank", rel: "noopener noreferrer" }) }, a.icon ?? null, a.label);

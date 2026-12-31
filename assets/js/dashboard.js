@@ -11,6 +11,7 @@ import { renderReports } from "./reports.js";
 import { renderFiles } from "./files-ui.js";
 import { renderIread } from "./iread-ui.js";
 import { renderLitype } from "./litype-ui.js";
+import { setupNavbar } from "./navbar.js";
 import { renderAbout } from "./about.js";
 import { renderPasswordTool } from "./password-tool.js";
 
@@ -114,6 +115,8 @@ async function init() {
 
   $("nav").replaceChildren(...allowed.filter((s) => s.id !== "overview").map((s) =>
     el("button", { type: "button", dataset: { id: s.id }, onclick: () => show(s.id) }, icon(s.icon, { size: 18 }), s.label)));
+
+  setupNavbar({ header: document.querySelector(".topbar"), toggler: $("nav-toggle"), collapse: $("topbar-collapse"), nav: $("nav"), brand });
 
   const start = allowed.find((s) => s.id === location.hash.slice(1)) ?? allowed[0];
   if (!start) { logout(data.config); return; }

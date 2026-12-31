@@ -127,19 +127,23 @@ export function renderLesson(root, ctx, item, { onBack }) {
       type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
       onclick: () => showFullScreen(lang, fsBtn),
     }, icon("fullscreen", { size: 16 }), "Fs");
-    const tools = el("div", { className: "text-tools" }, hideBtn, ...(roleBtns.length ? [el("span", { className: "muted", textContent: "Role-play: hide the lines of" }), ...roleBtns] : []), fsBtn);
+    const roleRow = roleBtns.length ? [el("span", { className: "muted", textContent: "Role-play: hide the lines of" }), ...roleBtns] : [];
+    // In the full screen window, Hide text is a control in its footer; the role-play buttons stay above the text.
+    const tools = viewer
+      ? (roleRow.length ? el("div", { className: "text-tools" }, ...roleRow) : null)
+      : el("div", { className: "text-tools" }, hideBtn, ...roleRow, fsBtn);
     const dispose = () => { // the viewer closed: stop updating its copy
       textViews.splice(textViews.indexOf(view), 1);
       if (hook) selectionHooks.splice(selectionHooks.indexOf(hook), 1);
     };
-    return { nodes: [tools, lookup, slot], dispose };
+    return { nodes: [tools, lookup, slot], footer: viewer ? [hideBtn] : [], dispose };
   }
 
   /** The Fs button: the same text in a window with text size and window size controls. */
   async function showFullScreen(lang, trigger) {
     await openViewer({
       title: `${noun} (${lang === "en" ? "eng" : "id"}) · ${item.title}`,
-      render: () => { const panel = textPanel(lang, { viewer: true }); return { content: panel.nodes, dispose: panel.dispose }; },
+      render: () => { const panel = textPanel(lang, { viewer: true }); return { content: panel.nodes, tools: panel.footer, dispose: panel.dispose }; },
     });
     trigger?.focus();
   }

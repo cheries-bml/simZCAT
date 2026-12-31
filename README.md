@@ -1,6 +1,6 @@
 # ZCat by Cheries
 
-**Version 1.7.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
+**Version 1.8.0** (see `CHANGELOG.md`; 1.0.0 is kept as a locked final release).
 
 Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and JavaScript; users, roles, settings and questions all live in JSON files. The browser only ever makes GET requests for those files.
 
@@ -52,7 +52,8 @@ Static login + computer-assisted test app for GitHub Pages. Plain HTML, CSS and 
 │       ├── waiting.js         The waiting window (Test and Litype)
 │       ├── view-toggles.js    Show / hide the menu, title and panels of a page
 │       ├── tabs.js            Reusable tabs component
-│       └── viewer.js          Reusable full screen viewer (text size, window size)
+│       ├── viewer.js          Reusable full screen viewer (text size, window size, auto scroll)
+│       └── navbar.js          Responsive top menu (folds into a hamburger button)
 ├── data/
 │   └── config.json  roles.json  users.json  contact.json
 ├── manifests/
@@ -209,11 +210,15 @@ The **Litype** menu (between **Iread** and **Files**) opens **Listen and Typing*
 
 Permission: `litype.view` (all demo roles).
 
+## The top menu (responsive, like a Bootstrap navbar)
+
+With room for it, the menu and the user controls (theme buttons, name, role, Sign out) sit in one row. When they do not fit, they fold into a panel that a **hamburger button** at the right of the logo opens and closes with a short slide. Whether they fit is measured, so it also depends on how many menu items the user's roles give them (an admin has more items than a student), not on fixed screen widths. In the folded menu the items are full-width rows that are easy to tap, the page you are on is marked, and the user controls are below them, ending in a full-width **Sign out**. The panel closes after choosing a page, with **Esc** (the focus goes back to the hamburger button) and with a click or tap outside it; it unfolds by itself when the window becomes wide enough. The code is `assets/js/navbar.js` and the `.topbar` rules in `assets/css/styles.css`.
+
 ## Full screen viewer (the Fs button)
 
-On the **Passage (eng)**, **Passage (id)**, **Dialogue (eng)** and **Dialogue (id)** tabs, **Fs** opens the text in a window made for reading aloud in a classroom or on a projector. The window shows the same text as the tab, with highlighted vocabulary (click a word for its meaning), speaker buttons, **Hide text** and, for dialogues, **Role-play**. These share their state with the tab, so a word chosen or a speaker hidden in the window is still so when it closes.
+On the **Passage (eng)**, **Passage (id)**, **Dialogue (eng)** and **Dialogue (id)** tabs, **Fs** opens the text in a window made for reading aloud in a classroom or on a projector. The window shows the text and nothing else above the footer: **all the controls (text size, window size, auto scroll and Hide text) are in the footer with the Close button.** On a wide screen they sit in one or two rows; in a narrow window, and on a phone held upright, the footer becomes compact (text size and Hide text in one row, Play / Reset / speed in the next, then a full-width Close) and the window fills the screen. The window shows the same text as the tab, with highlighted vocabulary (click a word for its meaning), speaker buttons, **Hide text** and, for dialogues, **Role-play**. These share their state with the tab, so a word chosen or a speaker hidden in the window is still so when it closes.
 - **Text size:** **A−** and **A+** change it in steps (80%, 90%, 100%, 115%, 130%, 150%, 175%, 200%, 250%, 300%); the percentage button goes back to 100%. The keys `+`, `-` and `0` do the same. In a dialogue the names, bubbles and avatars grow with the text.
-- **Window size:** **Small**, **Medium**, **Large**, **Extra large** and **Full screen** (the whole browser window). The controls stay at the top while the text scrolls.
+- **Window size:** **Small**, **Medium**, **Large**, **Extra large** and **Full screen** (the whole browser window). On a phone held upright the window always takes the whole screen, so these buttons are not shown.
 - **Auto scroll** (next to the other labels in the bar): **Play** scrolls the text by itself, smoothly, like a teleprompter; the button then says **Pause**. **Reset** stops it and goes back to the top. The slider sets the speed from **0 to 50 pixels a second** (10 to begin with) and can be changed while it runs; with 0 the text stands still. It stops by itself at the end, and Play at the end starts again from the top. Scroll by hand while it runs and it goes on from where you left it. Play is off (and says why) when the whole text fits in the window. Changing the text size or the window size while it runs is fine. It starts paused every time the window opens.
 - The text size, window size and speed are remembered in this browser. **Esc** or **Close** closes the window and returns to the Fs button.
 

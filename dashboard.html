@@ -14,12 +14,19 @@
 <body class="app-page" hidden>
   <header class="topbar">
     <a id="brand" class="brand" href="#overview" aria-label="Home"></a>
-    <nav id="nav" class="nav" aria-label="Sections"></nav>
-    <div class="topbar-user">
-      <span class="theme-controls" id="theme-controls"></span>
-      <span id="user-name"></span>
-      <span id="user-role" class="badge"></span>
-      <button id="logout-btn" class="btn btn-ghost" type="button">Sign out</button>
+    <button id="nav-toggle" class="navbar-toggler" type="button" aria-controls="topbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <div id="topbar-collapse" class="topbar-collapse">
+      <div class="topbar-collapse-inner">
+        <nav id="nav" class="nav" aria-label="Sections"></nav>
+        <div class="topbar-user">
+          <span class="theme-controls" id="theme-controls"></span>
+          <span id="user-name"></span>
+          <span id="user-role" class="badge"></span>
+          <button id="logout-btn" class="btn btn-ghost" type="button">Sign out</button>
+        </div>
+      </div>
     </div>
   </header>
 

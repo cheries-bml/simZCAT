@@ -63,7 +63,7 @@ function savePrefs(prefs) {
  */
 export async function openViewer({ title, render }) {
   const prefs = loadPrefs();
-  const { content, dispose } = render();
+  const { content, dispose, tools } = render(); // tools: more controls for the footer (for example Hide text)
   let dlg = null;
 
   const view = el("div", { className: "viewer" });
@@ -156,16 +156,17 @@ export async function openViewer({ title, render }) {
     pos = lastRead = 0;
   }
 
-  view.append(
-    el("div", { className: "viewer-bar" },
-      el("div", { className: "viewer-group", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
-      el("div", { className: "viewer-group", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons),
-      el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Auto scroll" }), playBtn, resetScrollBtn, slider, speedOut)),
-    el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
+  // The controls are in the footer of the window, with the Close button: the text has the whole window above it.
+  const controls = el("div", { className: "viewer-controls" },
+    el("div", { className: "viewer-group viewer-textsize", role: "group", "aria-label": "Text size" }, el("span", { className: "viewer-label", textContent: "Text size" }), smaller, reset, bigger),
+    el("div", { className: "viewer-group viewer-window", role: "group", "aria-label": "Window size" }, el("span", { className: "viewer-label", textContent: "Window" }), ...sizeButtons),
+    el("div", { className: "viewer-group viewer-scroll", role: "group", "aria-label": "Auto scroll" }, el("span", { className: "viewer-label", textContent: "Auto scroll" }), playBtn, resetScrollBtn, slider, speedOut),
+    [tools].flat().filter(Boolean).length ? el("div", { className: "viewer-group viewer-tools" }, ...[tools].flat().filter(Boolean)) : null);
+  view.append(el("div", { className: "viewer-content" }, ...[content].flat().filter(Boolean)));
   paint();
 
   const done = openModal({
-    title, body: view, wide: true, className: "modal-viewer", actions: [{ label: "Close", primary: true }],
+    title, body: view, wide: true, className: "modal-viewer", foot: controls, actions: [{ label: "Close", primary: true }],
     onOpen: (d) => {
       dlg = d;
       paint();
