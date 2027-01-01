@@ -88,7 +88,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
       if (hideBtn) { hideBtn.setAttribute("aria-pressed", String(textHidden)); }
       roleBtns.forEach((b) => b.setAttribute("aria-pressed", String(masked.has(b.dataset.speaker))));
       // add opening section to the dialog or passage
-      mount(slot, el("div", { className: "opening-text" },
+      slot.addChild(el("div", { className: "opening-text" },
         el("div", { textContent: "Are you ready?" }),
         el("div", { textContent: "3" }),
         el("div", { textContent: "2" }),
@@ -103,7 +103,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
           el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice, item.voice))));
       }
       // add closing section to the dialog or passage
-      mount(slot, el("div", { className: "closing-text" },
+      slot.addChid(el("div", { className: "closing-text" },
         el("div", { textContent: "Congrats.." }),
         el("div", { textContent: "You did it" }),
         el("div", { textContent: "Good job 😁" })
