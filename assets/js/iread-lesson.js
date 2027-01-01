@@ -87,13 +87,6 @@ export function renderLesson(root, ctx, item, { onBack }) {
       // hideBtn.setAttribute("aria-pressed", String(textHidden));
       if (hideBtn) { hideBtn.setAttribute("aria-pressed", String(textHidden)); }
       roleBtns.forEach((b) => b.setAttribute("aria-pressed", String(masked.has(b.dataset.speaker))));
-      // add opening section to the dialog or passage
-      slot.append(el("div", { className: "opening-text" },
-        el("div", { textContent: "Are you ready?" }),
-        el("div", { textContent: "3" }),
-        el("div", { textContent: "2" }),
-        el("div", { textContent: "1" })
-      ));
       if (textHidden) {
         mount(slot, el("div", { className: "text-hidden" }, icon("eye-off", { size: 28 }), el("p", { textContent: "The text is hidden. Listen first, then press Show text." })));
       } else if (dialogue) {
@@ -102,12 +95,6 @@ export function renderLesson(root, ctx, item, { onBack }) {
         mount(slot, passage.split(/\n\s*\n/).filter((p) => p.trim()).map((par) =>
           el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice, item.voice))));
       }
-      // add closing section to the dialog or passage
-      slot.append(el("div", { className: "closing-text" },
-        el("div", { textContent: "Congrats.." }),
-        el("div", { textContent: "You did it" }),
-        el("div", { textContent: "Good job 😁" })
-      ));
     }
     const view = { draw };
     textViews.push(view);
@@ -138,15 +125,16 @@ export function renderLesson(root, ctx, item, { onBack }) {
     }
     draw();
 
-    const fsBtn = viewer ? null : el("button", {
-      type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
-      onclick: () => showFullScreen(lang, fsBtn),
-    }, icon("fullscreen", { size: 16 }), "Fs");
+    // const fsBtn = viewer ? null : el("button", {
+    //   type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
+    //   onclick: () => showFullScreen(lang, fsBtn),
+    // }, icon("fullscreen", { size: 16 }), "Fs");
     const roleRow = roleBtns.length ? [el("span", { className: "muted", textContent: "Role-play: hide the lines of" }), ...roleBtns] : [];
     // In the full screen window, Hide text is a control in its footer; the role-play buttons stay above the text.
     const tools = viewer
       ? (roleRow.length ? el("div", { className: "text-tools" }, ...roleRow) : null)
-      : el("div", { className: "text-tools" }, hideBtn, ...roleRow, fsBtn);
+      // : el("div", { className: "text-tools" }, hideBtn, ...roleRow, fsBtn);
+      : el("div", { className: "text-tools" }, hideBtn, ...roleRow);
     const dispose = () => { // the viewer closed: stop updating its copy
       textViews.splice(textViews.indexOf(view), 1);
       if (hook) selectionHooks.splice(selectionHooks.indexOf(hook), 1);
@@ -250,10 +238,17 @@ export function renderLesson(root, ctx, item, { onBack }) {
     ],
   });
 
+  const fsBtn = viewer ? null : el("button", {
+    type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
+    onclick: () => showFullScreen(lang, fsBtn),
+  }, icon("fullscreen", { size: 16 }), "Fs");
+
   mount(root,
     el("div", { className: "view-row" },
-      el("button", { className: "link-btn", type: "button", textContent: "← All items", onclick: () => { views.dispose(); onBack(); } }),
-      views.node),
+      el("button", { className: "link-btn", type: "button", textContent: "← Back", onclick: () => { views.dispose(); onBack(); } }),
+      views.node,
+      fsBtn
+    ),
     head,
     listen,
     el("section", { className: "panel iread-tabpanel" }, tabs.node));

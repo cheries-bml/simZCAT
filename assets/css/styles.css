@@ -678,11 +678,11 @@ html[data-mode="dark"] .modal { box-shadow: 0 0 0 1px rgba(255, 255, 255, .26), 
 .iread-side { position: sticky; top: 1rem; }
 @media (max-width: 960px) { .iread-layout { grid-template-columns: 1fr; } .iread-side { position: static; } }
 .iread-p { display: flex; align-items: flex-start; gap: .6rem; }
-.iread-p p { flex: 1; margin: 0 0 .7rem; font-size: 1.5rem; line-height: 1.2; white-space: pre-line; }
+.iread-p p { flex: 1; margin: 0 0 .7rem; font-size: 1.5rem; line-height: 1.5; white-space: pre-line; }
 .line-tts { flex: none; opacity: .75; }
 .line-tts:hover { opacity: 1; }
 .icon-btn-sm { width: 1.9rem; height: 1.9rem; }
-.vocab-word { font: inherit; color: inherit; padding: 0 .1rem; cursor: pointer; background: color-mix(in srgb, var(--warn-line) 20%, transparent); border: 0; border-bottom: 2px solid var(--warn-line); border-radius: 3px; }
+.vocab-word { font: inherit; line-height: 1.2; color: inherit; padding: 0 .1rem; cursor: pointer; background: color-mix(in srgb, var(--warn-line) 20%, transparent); border: 0; border-bottom: 2px solid var(--warn-line); border-radius: 3px; }
 .vocab-word:hover { background: color-mix(in srgb, var(--warn-line) 38%, transparent); }
 .vocab-word.is-selected { color: var(--accent-ink); background: var(--accent); border-bottom-color: var(--accent); }
 .text-hidden { display: grid; justify-items: center; gap: .5rem; padding: 2.5rem 1rem; color: var(--muted); text-align: center; }
@@ -1064,14 +1064,6 @@ div.viewer.rspace { padding-right: 3rem; }
     height: auto;
     max-width: min(90vw, 38rem);
     max-height: min(90vw, 38rem);
-}
-
-div.opening-text, div.closing-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    gap: .7rem;
 }
 
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
