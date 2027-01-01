@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Advanced Relative Clauses 01",
+    "title": "Adv Relative Clauses 01",
     "description": "Advanced English grammar topics themed around Music and Artists",
     "info": "This test includes 30 questions focusing on combined C1-C2 level grammar structures, primarily featuring Advanced Relative Clauses paired with other complex topics like inversion, subjunctive mood, conditionals, and more.",
     "author": "Qwen3.7",
@@ -233,12 +233,15 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The singer, who is known", "clickable": false },
-        { "id": "s2", "text": "for her ability", "clickable": false },
-        { "id": "s3", "text": "to hit high notes,", "clickable": false },
-        { "id": "s4", "text": "avoids to perform", "clickable": true, "isError": true, "correctAnswers": ["avoids performing"] },
-        { "id": "s5", "text": "live without", "clickable": false },
-        { "id": "s6", "text": "a proper warm-up.", "clickable": false }
+        { "id": "s1", "text": "The singer", "clickable": false },
+        { "id": "s2", "text": "that", "clickable": true, "isError": true, "correctAnswers": ["who"] },
+        { "id": "s3", "text": "is known for", "clickable": false },
+        { "id": "s4", "text": "her ability", "clickable": true },
+        { "id": "s5", "text": "to hit high notes,", "clickable": false },
+        { "id": "s6", "text": "avoids to perform", "clickable": true, "isError": true, "correctAnswers": ["avoids performing"] },
+        { "id": "s7", "text": "live without", "clickable": false },
+        { "id": "s8", "text": "a proper.", "clickable": true },
+        { "id": "s9", "text": "warm-up.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines a non-defining relative clause with verb patterns. The verb 'avoid' must be followed by a gerund ('performing'), not a to-infinitive.",
@@ -292,16 +295,19 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The album, which", "clickable": false },
-        { "id": "s2", "text": "was highly anticipated,", "clickable": false },
-        { "id": "s3", "text": "therefore, failed", "clickable": true, "isError": true, "correctAnswers": ["however, failed"] },
-        { "id": "s4", "text": "to meet expectations,", "clickable": false },
-        { "id": "s5", "text": "which is a fact", "clickable": false },
-        { "id": "s6", "text": "that disappoints", "clickable": false },
-        { "id": "s7", "text": "many fans.", "clickable": false }
+        { "id": "s1", "text": "The album,", "clickable": false },
+        { "id": "s2", "text": "which", "clickable": true },
+        { "id": "s3", "text": "were,", "clickable": true, "isError": true, "correctAnswers": ["was"] },
+        { "id": "s4", "text": "highly anticipated,", "clickable": false },
+        { "id": "s5", "text": "therefore, failed", "clickable": true, "isError": true, "correctAnswers": ["however, failed"] },
+        { "id": "s6", "text": "to meet expectations,", "clickable": false },
+        { "id": "s7", "text": "that", "clickable": true, "isError": true, "correctAnswers": ["which"] },
+        { "id": "s8", "text": "is a fact that", "clickable": false },
+        { "id": "s9", "text": "disappoint", "clickable": true, "isError": true, "correctAnswers": ["disappoints"] },
+        { "id": "s10", "text": "many fans.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines non-defining relative clauses with discourse markers. 'However' is the correct contrastive marker here, not 'therefore', which indicates a result.",
+        "text": "This combines non-defining relative clauses with discourse markers. <b>The album</b> is singular, so <b>was</b> is the correct verb to be use. <b>However</b> is the correct contrastive marker here, not <b>therefore</b>, which indicates a result.",
         "topic": "Advanced Relative Clauses + Discourse Markers",
         "concept": "Contrastive discourse markers in relative clause structures",
         "formula": "Noun, which + was + adjective, however, + verb + to-infinitive, which + is + noun",
@@ -353,13 +359,13 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "A number of the songs,", "clickable": false },
-        { "id": "s2", "text": "which was written", "clickable": true, "isError": true, "correctAnswers": ["which were written"] },
-        { "id": "s3", "text": " by the same composer,", "clickable": false },
+        { "id": "s2", "text": "which was wrote", "clickable": true, "isError": true, "correctAnswers": ["which were written"] },
+        { "id": "s3", "text": "by the same composer,", "clickable": false },
         { "id": "s4", "text": "has topped", "clickable": true, "isError": true, "correctAnswers": ["have topped"] },
-        { "id": "s5", "text": " the charts, while", "clickable": false },
+        { "id": "s5", "text": "the charts, while", "clickable": false },
         { "id": "s6", "text": "the number of albums", "clickable": false },
         { "id": "s7", "text": "released are", "clickable": true, "isError": true, "correctAnswers": ["released is"] },
-        { "id": "s8", "text": " decreasing.", "clickable": false }
+        { "id": "s8", "text": "decreasing.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines advanced relative clauses with subject-verb agreement rules. 'A number of' takes a plural verb ('were', 'have'), while 'the number of' takes a singular verb ('is').",
@@ -413,16 +419,19 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The artist, who", "clickable": false },
-        { "id": "s2", "text": "if he had practiced", "clickable": true, "isError": true, "correctAnswers": [", if he had practiced"] },
-        { "id": "s3", "text": " more, he", "clickable": true, "isError": true, "correctAnswers": [""] },
-        { "id": "s4", "text": "would be performing", "clickable": false },
-        { "id": "s5", "text": " at the main stage", "clickable": false },
-        { "id": "s6", "text": "now, is playing", "clickable": false },
-        { "id": "s7", "text": "in a small venue.", "clickable": false }
+        { "id": "s1", "text": "The artist,", "clickable": false },
+        { "id": "s2", "text": "who", "clickable": true, "isError": true, "correctAnswers": ["who,"] },
+        { "id": "s3", "text": "if he had", "clickable": false },
+        { "id": "s4", "text": "practiced", "clickable": true },
+        { "id": "s5", "text": "more", "clickable": true, "isError": true, "correctAnswers": ["more,"] },
+        { "id": "s6", "text": "would", "clickable": false },
+        { "id": "s7", "text": "performing", "clickable": true, "isError": true, "correctAnswers": ["be performing"] },
+        { "id": "s8", "text": "at the main stage now,", "clickable": false },
+        { "id": "s9", "text": "is playing", "clickable": true },
+        { "id": "s10", "text": "in a small venue.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with a mixed conditional. The relative pronoun 'who' acts as the subject of the conditional, so the second 'he' is redundant and must be removed.",
+        "text": "<p>This sentence contains <b>three errors</b> involving punctuation and verb form inside a nested conditional clause:</p><ul><li><b>\"who\" &rarr; \"who,\" (s2):</b> Add a comma after <b>who</b>. Because the conditional phrase <i>\"if he had practiced more\"</i> interrupts the relative clause, it must be set off with commas on both sides.</li><li><b>\"more\" &rarr; \"more,\" (s5):</b> Add a closing comma after <b>more</b> to complete the parenthetical interruption before continuing the main relative clause.</li><li><b>\"performing\" &rarr; \"be performing\" (s7):</b> The modal verb <b>would</b> must be followed by the base form of a verb. To form the conditional continuous tense, add the auxiliary verb <b>be</b> before <b>performing</b>.</li></ul><p><b>Correct sentence:</b><br>\"The artist, <b>who,</b> if he had practiced <b>more,</b> would <b>be performing</b> at the main stage now, is playing in a small venue.\"</p>",
         "topic": "Advanced Relative Clauses + Mixed Conditionals",
         "concept": "Embedding conditionals within relative clauses",
         "formula": "Noun, who, if + subject + had + past participle, would + be + verb-ing, + main verb",
@@ -473,12 +482,15 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The vocalist, who", "clickable": false },
-        { "id": "s2", "text": "not only she sings", "clickable": true, "isError": true, "correctAnswers": ["not only sings"] },
-        { "id": "s3", "text": " beautifully, but", "clickable": false },
-        { "id": "s4", "text": "she also plays", "clickable": true, "isError": true, "correctAnswers": ["also plays"] },
-        { "id": "s5", "text": " the piano, is", "clickable": false },
-        { "id": "s6", "text": "a true talent.", "clickable": false }
+        { "id": "s1", "text": "The vocalist,", "clickable": false },
+        { "id": "s2", "text": "who", "clickable": true },
+        { "id": "s3", "text": "not only", "clickable": false },
+        { "id": "s4", "text": "she sing", "clickable": true, "isError": true, "correctAnswers": ["sings"] },
+        { "id": "s5", "text": "beautifully, but", "clickable": false },
+        { "id": "s6", "text": "she also plays", "clickable": true, "isError": true, "correctAnswers": ["also plays"] },
+        { "id": "s7", "text": "the piano,", "clickable": false },
+        { "id": "s8", "text": "is", "clickable": true },
+        { "id": "s9", "text": "a true talent.", "clickable": false }
       ],
       "explanation": {
         "text": "This combines a non-defining relative clause with 'not only... but also' inversion. When 'not only' begins the relative clause, it triggers subject-auxiliary inversion, but since the relative pronoun 'who' is the subject, it becomes 'who not only sings'.",
@@ -504,10 +516,10 @@
         "question": "The manager, _____ decisions the band resents, is someone it is high time they _____."
       },
       "options": {
-        "A": { "text": "whose / replaced", "correct": true },
-        "B": { "text": "whom / replace", "correct": false },
-        "C": { "text": "whose / replace", "correct": false },
-        "D": { "text": "who / replaced", "correct": false }
+        "A": { "text": "who / replaced", "correct": false },
+        "B": { "text": "whose / replaced", "correct": true },
+        "C": { "text": "whom / replace", "correct": false },
+        "D": { "text": "whose / replace", "correct": false }
       },
       "explanation": {
         "text": "This combines a possessive relative clause ('whose decisions') with the 'it's high time' structure, which requires the past subjunctive ('replaced').",
@@ -532,15 +544,16 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The pianist, who", "clickable": false },
-        { "id": "s2", "text": "plays as though", "clickable": false },
-        { "id": "s3", "text": "he is", "clickable": true, "isError": true, "correctAnswers": ["he were"] },
-        { "id": "s4", "text": " a virtuoso,", "clickable": false },
-        { "id": "s5", "text": "is actually", "clickable": false },
-        { "id": "s6", "text": "a beginner.", "clickable": false }
+        { "id": "s1", "text": "The pianist,", "clickable": false },
+        { "id": "s2", "text": "who", "clickable": true },
+        { "id": "s3", "text": "plays as though he", "clickable": false },
+        { "id": "s4", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["were"] },
+        { "id": "s5", "text": "a virtuoso,", "clickable": false },
+        { "id": "s6", "text": "was actually", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+        { "id": "s7", "text": "a beginner.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with 'as though' + past subjunctive ('were') to describe an unreal or hypothetical present situation.",
+        "text": "<ul><li><b>\"is\" &rarr; \"were\":</b> Use the subjunctive <b>were</b> instead of <b>is</b> after <i>\"as though\"</i> to express an unreal or hypothetical comparison.</li><li><b>\"was actually\" &rarr; \"is\":</b> Change past-tense <b>was actually</b> to present-tense <b>is</b> to match the current timeframe of the sentence.</li></ul>",
         "topic": "Advanced Relative Clauses + As Though / As If",
         "concept": "Unreal comparisons within relative clauses",
         "formula": "Noun, who + verb + as though + subject + past subjunctive (were)",
@@ -591,20 +604,21 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The artist, under no", "clickable": false },
-        { "id": "s2", "text": "circumstances who", "clickable": true, "isError": true, "correctAnswers": ["circumstances, who"] },
-        { "id": "s3", "text": " should be", "clickable": true, "isError": true, "correctAnswers": ["should under no circumstances be"] },
-        { "id": "s4", "text": " interrupted while", "clickable": false },
-        { "id": "s5", "text": "recording, is", "clickable": false },
-        { "id": "s6", "text": "very sensitive.", "clickable": false }
-      ],
+          { "id": "s1", "text": "Under no circumstances", "clickable": false },
+          { "id": "s2", "text": "you should", "clickable": true, "isError": true, "correctAnswers": ["should you"] },
+          { "id": "s3", "text": "interrupt the artist,", "clickable": false },
+          { "id": "s4", "text": "who", "clickable": true },
+          { "id": "s5", "text": "is deeply focused", "clickable": false },
+          { "id": "s6", "text": "while recording.", "clickable": true }
+        ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with negative adverbial inversion. The phrase 'under no circumstances' must follow the relative pronoun and trigger inversion ('should under no circumstances be').",
-        "topic": "Advanced Relative Clauses + Negative Adverbial Inversion",
-        "concept": "Negative inversion within relative clauses",
-        "formula": "Noun, who + should + under no circumstances + be + past participle",
+        "text": "<ul><li><b>\"you should\" &rarr; \"should you\":</b> Fronted negative adverbials like <i>\"Under no circumstances\"</i> require subject-auxiliary inversion, placing the modal verb <b>should</b> before the subject <b>you</b>.</li></ul>",
+        "topic": "Negative Adverbial Inversion + Non-Defining Relative Clauses",
+        "concept": "Subject-auxiliary inversion after fronted negative adverbials",
+        "formula": "Under no circumstances + auxiliary (should) + subject + base verb + object, + who + verb",
         "examples": [
-          "The document, which <b>should under no circumstances be</b> leaked, is secure."
+          "Under no circumstances <b>should you</b> disturb the pianist, <b>who</b> is rehearsing for tonight's concert.",
+          "Rarely <b>do we</b> meet a composer, <b>who</b> writes every arrangement by hand."
         ]
       },
       "config": {
