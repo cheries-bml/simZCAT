@@ -146,7 +146,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
   async function showFullScreen(lang, trigger) {
     await openViewer({
       // title: `${noun} (${lang === "en" ? "eng" : "id"}) · ${item.title}`,
-      title: item.title.splice(0, 35),
+      title: item.title.slice(0, 35),
       render: () => { const panel = textPanel(lang, { viewer: true }); return { content: panel.nodes, tools: panel.footer, dispose: panel.dispose }; },
     });
     trigger?.focus();
