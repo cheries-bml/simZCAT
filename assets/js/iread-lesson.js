@@ -53,7 +53,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
     const slot = el("div", { className: dialogue ? "dialogue" : "passage-text", lang });
     const lookup = english ? el("div", { className: "lookup lookup-bar" }) : null;
     // const hideBtn = el("button", { type: "button", className: "chip-btn js-hide-text", onclick: () => { textHidden = !textHidden; textViews.forEach((v) => v.draw()); } });
-      const hideBtn = null;
+    const hideBtn = null;
     const roleBtns = dialogue && item.speakers.length > 1
       ? item.speakers.map((s) => el("button", {
           type: "button", className: "chip-btn", dataset: { speaker: s.id }, "aria-pressed": "false",
@@ -87,6 +87,13 @@ export function renderLesson(root, ctx, item, { onBack }) {
       // hideBtn.setAttribute("aria-pressed", String(textHidden));
       if (hideBtn) { hideBtn.setAttribute("aria-pressed", String(textHidden)); }
       roleBtns.forEach((b) => b.setAttribute("aria-pressed", String(masked.has(b.dataset.speaker))));
+      // add opening section to the dialog or passage
+      mount(slot, el("div", { className: "opening-text" },
+        el("div", { textContent: "Are you ready?" }),
+        el("div", { textContent: "3" }),
+        el("div", { textContent: "2" }),
+        el("div", { textContent: "1" })
+      ));
       if (textHidden) {
         mount(slot, el("div", { className: "text-hidden" }, icon("eye-off", { size: 28 }), el("p", { textContent: "The text is hidden. Listen first, then press Show text." })));
       } else if (dialogue) {
@@ -95,6 +102,12 @@ export function renderLesson(root, ctx, item, { onBack }) {
         mount(slot, passage.split(/\n\s*\n/).filter((p) => p.trim()).map((par) =>
           el("div", { className: "iread-p" }, el("p", {}, ...withVocab(par)), ttsButton(par.replace(/\s+/g, " "), "Read this paragraph aloud", voice, item.voice))));
       }
+      // add closing section to the dialog or passage
+      mount(slot, el("div", { className: "closing-text" },
+        el("div", { textContent: "Congrats.." }),
+        el("div", { textContent: "You did it" }),
+        el("div", { textContent: "Good job 😁" })
+      ));
     }
     const view = { draw };
     textViews.push(view);

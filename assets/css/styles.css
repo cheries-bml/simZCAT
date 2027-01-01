@@ -1066,6 +1066,14 @@ div.viewer.rspace { padding-right: 3rem; }
     max-height: min(90vw, 38rem);
 }
 
+div.opening-text, div.closing-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: .7rem;
+}
+
 /* Preset 1: Prism Shimmer — Animated multi-color holographic gradient text */
 .wait-message {
   display: inline-block;
