@@ -240,7 +240,7 @@ export function renderLesson(root, ctx, item, { onBack }) {
 
   const fsBtn = el("button", {
     type: "button", className: "chip-btn js-fs", title: "Full screen view", "aria-label": "Full screen view",
-    onclick: () => showFullScreen(lang, fsBtn),
+    onclick: () => showFullScreen("en", fsBtn),
   }, icon("fullscreen", { size: 16 }), "Fs");
 
   mount(root,
