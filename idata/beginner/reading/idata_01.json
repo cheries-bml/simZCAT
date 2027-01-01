@@ -11,7 +11,7 @@
       "id": 1,
       "title": "School Announcement - Library Closure",
       "type": "reading",
-      "level": "Intermediate",
+      "level": "B1",
       "audio": "passage-01.mp3",
       "passage": "Announcement: Library Closure\n\nDear students,\n\nPlease note that the school library will be closed temporarily from Monday, June 9 to Friday, June 13 for annual maintenance.\n\nDuring this period, all books currently borrowed must be returned by Friday, June 6. The return desk will be open from 8 a.m. to 3 p.m. No new books will be lent during the closure.\n\nStudents who need study materials are advised to borrow books before the closure. Digital resources, however, will still be available through the school website. You can access e-books and journals with your student account.\n\nWe apologize for any inconvenience. The library will be reopened on Monday, June 16 with new books and better facilities.\n\nThank you for your understanding.\n\nSchool Library Team",
       "vocab": [
@@ -109,12 +109,12 @@
       ]
     },
     {
-      "id ": 2,
-      "title ": "Business Email - Office Relocation ",
-      "type ": "reading",
-      "level ": "Intermediate ",
-      "audio ": "passage-02.mp3 ",
-      "passage ": "Subject: Important Update Regarding Our Office Relocation\n\nDear Team,\n\nI am writing to inform you that our company will be relocating to a new office building next month. The move is scheduled to take place from Friday, October 20 to Sunday, October 22.\n\nDuring this transition, regular office operations will be suspended. All employees are required to pack their personal items and work materials by Thursday, October 19. Moving boxes and labels will be provided by the facilities department.\n\nPlease note that remote work will be permitted on Monday, October 23, while we finalize the setup at the new location. The new office is equipped with modern meeting rooms and a larger cafeteria.\n\nWe appreciate your cooperation during this exciting transition. If you have any questions, please contact the HR department.\n\nBest regards,\nManagement Team ",
+      "id": 2,
+      "title": "Business Email - Office Relocation ",
+      "type": "reading",
+      "level": "B1",
+      "audio": "passage-02.mp3 ",
+      "passage": "Subject: Important Update Regarding Our Office Relocation\n\nDear Team,\n\nI am writing to inform you that our company will be relocating to a new office building next month. The move is scheduled to take place from Friday, October 20 to Sunday, October 22.\n\nDuring this transition, regular office operations will be suspended. All employees are required to pack their personal items and work materials by Thursday, October 19. Moving boxes and labels will be provided by the facilities department.\n\nPlease note that remote work will be permitted on Monday, October 23, while we finalize the setup at the new location. The new office is equipped with modern meeting rooms and a larger cafeteria.\n\nWe appreciate your cooperation during this exciting transition. If you have any questions, please contact the HR department.\n\nBest regards,\nManagement Team ",
       "vocab ": [
         {
           "word ": "relocate ",
@@ -209,7 +209,7 @@
       "id": 3,
       "title": "At the Library - Borrowing Books",
       "type": "dialogue",
-      "level": "Intermediate",
+      "level": "B1",
       "audio": "audio/lesson-02.mp3",
       "speakers": [
         {

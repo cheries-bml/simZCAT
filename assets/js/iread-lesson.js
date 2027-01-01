@@ -145,7 +145,8 @@ export function renderLesson(root, ctx, item, { onBack }) {
   /** The Fs button: the same text in a window with text size and window size controls. */
   async function showFullScreen(lang, trigger) {
     await openViewer({
-      title: `${noun} (${lang === "en" ? "eng" : "id"}) · ${item.title}`,
+      // title: `${noun} (${lang === "en" ? "eng" : "id"}) · ${item.title}`,
+      title: item.title.splice(0, 35),
       render: () => { const panel = textPanel(lang, { viewer: true }); return { content: panel.nodes, tools: panel.footer, dispose: panel.dispose }; },
     });
     trigger?.focus();
