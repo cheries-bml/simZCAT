@@ -275,8 +275,8 @@
       "level": "B2",
       "audio": "b2-dialogue-phrase-01.mp3",
       "speakers": [
-        { "id": "mia", "name": "Mia", "role": "Pink", "color": "Plump" },
-        { "id": "jake", "name": "Jake", "role": "Practical Friend", "color": "Blue" }
+        { "id": "mia", "name": "Mia", "role": "Pink", "color": "Plump", "voice": "female2" },
+        { "id": "jake", "name": "Jake", "role": "Practical Friend", "color": "Blue", "voice": "male3" }
       ],
       "dialogue": [
         {

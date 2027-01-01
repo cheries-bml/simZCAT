@@ -212,15 +212,9 @@
       "level": "B1",
       "audio": "audio/lesson-02.mp3",
       "speakers": [
-        {
-          "id": "rina", "name": "Rina", "role": "Student", "color": "Violet"
-        },
-        {
-          "id": "dimas", "name": "Dimas", "role": "Student", "color": "green"
-        },
-        {
-          "id": "putri", "name": "Ms. Putri", "role": "Librarian", "color": "Orange"
-        }
+        { "id": "rina", "name": "Rina", "role": "Student", "color": "Violet", "voice": "female1" },
+        { "id": "dimas", "name": "Dimas", "role": "Student", "color": "green", "voice": "male2" },
+        { "id": "putri", "name": "Ms. Putri", "role": "Librarian", "color": "Orange", "voice": "female3" }
       ],
       "dialogue": [
         { "speaker": "rina", "text": "Excuse me, Ms. Putri. Can I borrow these two books?" },
