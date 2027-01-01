@@ -549,7 +549,7 @@
         { "id": "s3", "text": "plays as though he", "clickable": false },
         { "id": "s4", "text": "is", "clickable": true, "isError": true, "correctAnswers": ["were"] },
         { "id": "s5", "text": "a virtuoso,", "clickable": false },
-        { "id": "s6", "text": "was actually", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+        { "id": "s6", "text": "was actually", "clickable": true, "isError": true, "correctAnswers": ["is", "is actually"] },
         { "id": "s7", "text": "a beginner.", "clickable": false }
       ],
       "explanation": {
