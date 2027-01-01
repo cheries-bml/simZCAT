@@ -205,9 +205,9 @@
         "question": "The musician _____ playing the cello, _____ a master of the instrument, received a standing ovation."
       },
       "options": {
-        "A": { "text": "who was / being", "correct": true },
-        "B": { "text": "was / was", "correct": false },
-        "C": { "text": "who / being", "correct": false },
+        "A": { "text": "was / was", "correct": false },
+        "B": { "text": "who / being", "correct": false },
+        "C": { "text": "who was / being", "correct": true },
         "D": { "text": "who was / was being", "correct": false }
       },
       "explanation": {
@@ -240,7 +240,7 @@
         { "id": "s5", "text": "to hit high notes,", "clickable": false },
         { "id": "s6", "text": "avoids to perform", "clickable": true, "isError": true, "correctAnswers": ["avoids performing"] },
         { "id": "s7", "text": "live without", "clickable": false },
-        { "id": "s8", "text": "a proper.", "clickable": true },
+        { "id": "s8", "text": "a proper", "clickable": true },
         { "id": "s9", "text": "warm-up.", "clickable": false }
       ],
       "explanation": {
@@ -267,10 +267,10 @@
         "question": "The more complex the composition, _____ the musician, _____ reputation precedes him, finds it to play."
       },
       "options": {
-        "A": { "text": "the harder / whose", "correct": true },
-        "B": { "text": "the harder / who", "correct": false },
-        "C": { "text": "the hardest / whose", "correct": false },
-        "D": { "text": "the harder / whom", "correct": false }
+        "A": { "text": "the harder / who", "correct": false },
+        "B": { "text": "the hardest / whose", "correct": false },
+        "C": { "text": "the harder / whom", "correct": false },
+        "D": { "text": "the harder / whose", "correct": true }
       },
       "explanation": {
         "text": "This combines a double comparative structure with a non-defining relative clause using the possessive relative pronoun 'whose'.",
@@ -330,9 +330,9 @@
         "question": "The artist, _____ latest work revolutionized the genre, would have won the Grammy had it not been for the controversy."
       },
       "options": {
-        "A": { "text": "whose", "correct": true },
-        "B": { "text": "who", "correct": false },
-        "C": { "text": "whom", "correct": false },
+        "A": { "text": "who", "correct": false },
+        "B": { "text": "whom", "correct": false },
+        "C": { "text": "whose", "correct": true },
         "D": { "text": "which", "correct": false }
       },
       "explanation": {
