@@ -2,7 +2,7 @@
   "title": "English Practice Materials 02",
   "description": "A collection of reading passages and conversations for A1, B1, and C1 levels, designed for reading, pronunciation, and conversation practice.",
   "author": "Language Learning Team",
-  "soundpath": "./qsound/interactive/mixed/engish/iread/",
+  "soundpath": "./qsound/easy/engish/listening/idata_02/",
   "config": {
     "active": true
   },
@@ -12,7 +12,7 @@
       "title": "Daily Routine - My Morning",
       "type": "reading",
       "level": "A1",
-      "audio": "a1-reading-01.mp3",
+      "audio": "1.mp3",
       "passage": "My name is Leo. I live in a small town with my family. Every day, I wake up at 7:00 AM. First, I wash my face and brush my teeth. Then, I eat breakfast in the kitchen. I usually have toast and milk. At 8:00 AM, I walk to school with my best friend, Sam. I like my school because the teachers are nice and I have many friends. After school, we play football in the park. I go home at 5:00 PM and eat dinner with my parents. I am very happy.",
       "vocab": [
         {
@@ -89,7 +89,7 @@
       "title": "At the Cafe - Ordering Food",
       "type": "dialogue",
       "level": "A1",
-      "audio": "a1-dialogue-01.mp3",
+      "audio": "2.mp3",
       "speakers": [
         { "id": "tom", "name": "Tom", "role": "Waiter", "color": "Blue" },
         { "id": "anna", "name": "Anna", "role": "Customer", "color": "Pink" }
@@ -220,7 +220,7 @@
       "title": "Travel Blog - A Trip to Kyoto",
       "type": "reading",
       "level": "B1",
-      "audio": "b1-reading-01.mp3",
+      "audio": "3.mp3",
       "passage": "Last spring, I traveled to Kyoto, Japan, for a week-long vacation. It was an unforgettable experience. When I arrived at the airport, the weather was perfect and the cherry blossoms were blooming everywhere. On my first day, I visited the famous Kinkaku-ji, also known as the Golden Pavilion. While I was taking photos, a local guide offered to show me around the beautiful gardens. \n\nThe next day, I explored the traditional streets of Gion. Although the area was quite crowded with tourists, I managed to find a quiet tea house where I enjoyed matcha and traditional sweets. I highly recommend visiting Kyoto in the spring. The combination of rich history, stunning nature, and delicious food makes it a perfect destination for anyone who loves traveling.",
       "vocab": [
         {
@@ -296,7 +296,7 @@
       "title": "Job Interview - Applying for a Position",
       "type": "dialogue",
       "level": "B1",
-      "audio": "b1-dialogue-01.mp3",
+      "audio": "4.mp3",
       "speakers": [
         { "id": "davis", "name": "Mr. Davis", "role": "Interviewer", "color": "Blue" },
         { "id": "maya", "name": "Maya", "role": "Candidate", "color": "Pink" }
@@ -427,7 +427,7 @@
       "title": "Tech Article - The Impact of AI on Modern Workplaces",
       "type": "reading",
       "level": "C1",
-      "audio": "c1-reading-01.mp3",
+      "audio": "5.mp3",
       "passage": "The rapid integration of artificial intelligence into modern corporate structures has precipitated a paradigm shift in how businesses operate. Not only has AI streamlined mundane tasks, but it has also fundamentally redefined the skill sets required of the modern workforce. Seldom has a technological advancement so profoundly disrupted traditional employment models.\n\nWhile skeptics argue that automation will render human labor obsolete, proponents maintain that AI serves as a catalyst for innovation rather than a replacement for human ingenuity. To mitigate the potential displacement of workers, organizations must proactively invest in reskilling initiatives. Only by fostering a symbiotic relationship between human intellect and machine efficiency can companies hope to thrive in this unprecedented era of digital transformation. Were it not for these adaptive strategies, many enterprises would undoubtedly face insurmountable challenges in the coming decade.",
       "vocab": [
         {
@@ -503,7 +503,7 @@
       "title": "Academic Debate - Climate Change Policies",
       "type": "dialogue",
       "level": "C1",
-      "audio": "c1-dialogue-01.mp3",
+      "audio": "6.mp3",
       "speakers": [
         { "id": "aris", "name": "Dr. Aris", "role": "Moderator", "color": "Blue" },
         { "id": "elena", "name": "Elena", "role": "Environmentalist", "color": "Orange" },
