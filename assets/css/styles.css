@@ -933,6 +933,7 @@ body.hide-topbar .topbar { display: none; }
   /*.viewer-window { display: none; }*/
   .viewer-controls .chip-btn, .modal-viewer .modal-foot > .btn { min-height: 2.6rem; }
   .viewer .line { max-width: 100%; }
+  .q-card { padding: .5rem; }
 }
 
 /* ---------- The top menu: one row when it fits, a hamburger panel when it does not (like a Bootstrap navbar) ---------- */
