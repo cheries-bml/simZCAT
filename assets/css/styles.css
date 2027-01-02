@@ -1062,7 +1062,8 @@ div.viewer.rspace { padding-right: 3rem; }
 .wait-gif-image {
     width: 100%;
     height: auto;
-    max-width: min(90vw, 38rem);
+    /*max-width: min(90vw, 38rem);*/
+    max-width: 18rem;
     max-height: min(90vw, 38rem);
 }
 
