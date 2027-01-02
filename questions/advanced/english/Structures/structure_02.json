@@ -1,0 +1,877 @@
+{
+ "meta": {
+  "title": "Adv Structure Correction Test",
+  "description": "Identify and correct grammatical errors in advanced English sentences.",
+  "info": "This test evaluates C1/C2 level English structural knowledge, combining multiple advanced topics per question. Click on the incorrect segments to correct them. Some questions may have multiple errors or no errors at all.",
+  "author": "Qwen3.7",
+  "config": { "active": true }
+ },
+ "questions": [
+  {
+   "id": 1,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Rarely do I", "clickable": true, "isError": false },
+    { "id": "s2", "text": "suggest that", "clickable": true, "isError": false },
+    { "id": "s3", "text": "he is", "clickable": true, "isError": true, "correctAnswers": ["he be"] },
+    { "id": "s4", "text": "promoted so", "clickable": true, "isError": false },
+    { "id": "s5", "text": "quickly.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This sentence combines <b>negative inversion</b> ('Rarely do I') and the <b>mandative subjunctive</b>. After 'suggest that', the base form of the verb ('be') must be used, not the indicative 'is'.",
+    "topic": "Inversion & Subjunctive",
+    "concept": "Negative adverbial inversion with mandative subjunctive",
+    "formula": "Negative Adverb + Auxiliary + Subject + Verb + that + Subject + Base Verb",
+    "examples": [
+     "Seldom <b>do we</b> demand that he <b>be</b> present.",
+     "Never <b>did I</b> insist that she <b>stay</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 2,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Seen from", "clickable": true, "isError": true, "correctAnswers": ["Seeing from", "When seen from"] },
+    { "id": "s2", "text": "a distance,", "clickable": true, "isError": false },
+    { "id": "s3", "text": "the mountains,", "clickable": true, "isError": false },
+    { "id": "s4", "text": "which looks", "clickable": true, "isError": true, "correctAnswers": ["which look"] },
+    { "id": "s5", "text": "majestic, inspire", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>participle clauses</b> and <b>relative clauses</b>. 'Seen from' implies the mountains are doing the seeing, which is a dangling modifier; it should be 'Seeing from' (active) or 'When seen from' (passive). Additionally, 'mountains' is plural, so the relative clause verb must be 'look', not 'looks'.",
+    "topic": "Participle & Relative Clauses",
+    "concept": "Dangling modifiers and subject-verb agreement",
+    "formula": "Participle Phrase + Plural Subject + Relative Pronoun + Plural Verb",
+    "examples": [
+     "<b>When viewed</b> from afar, the stars, which <b>shine</b> brightly, amaze us.",
+     "<b>Looking</b> out the window, the birds, which <b>sing</b> loudly, are visible."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 3,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It was", "clickable": true, "isError": false },
+    { "id": "s2", "text": "John that", "clickable": true, "isError": false },
+    { "id": "s3", "text": "would have", "clickable": true, "isError": false },
+    { "id": "s4", "text": "won if", "clickable": true, "isError": false },
+    { "id": "s5", "text": "he didn't", "clickable": true, "isError": true, "correctAnswers": ["he hadn't"] },
+    { "id": "s6", "text": "practice.", "clickable": true, "isError": true, "correctAnswers": ["practiced."] }
+   ],
+   "explanation": {
+    "text": "This combines <b>cleft sentences</b> and the <b>third conditional</b>. The cleft structure 'It was John that' is correct, but the conditional clause refers to a past unreal situation, requiring the past perfect ('hadn't practiced'), not the past simple ('didn't practice').",
+    "topic": "Cleft Sentences & Conditionals",
+    "concept": "Third conditional in cleft structures",
+    "formula": "It + was + Subject + that + would have + Past Participle + if + Subject + had + Past Participle",
+    "examples": [
+     "It was Mary <b>that</b> would have <b>succeeded</b> if she <b>had tried</b>.",
+     "It was the plan <b>that</b> would have <b>worked</b> if we <b>had followed</b> it."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 4,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "looking forward", "clickable": true, "isError": false },
+    { "id": "s2", "text": "to meet", "clickable": true, "isError": true, "correctAnswers": ["to meeting"] },
+    { "id": "s3", "text": "him despite", "clickable": true, "isError": false },
+    { "id": "s4", "text": "of being", "clickable": true, "isError": true, "correctAnswers": ["being", "in spite of being"] },
+    { "id": "s5", "text": "busy.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>prepositional verbs</b> and <b>concessive phrases</b>. 'Look forward to' requires a gerund ('meeting'). 'Despite' is a preposition and cannot be followed by 'of'; use 'despite being' or 'in spite of being'.",
+    "topic": "Gerunds & Prepositions",
+    "concept": "Preposition + gerund and concessive prepositions",
+    "formula": "look forward to + gerund; despite + noun/gerund",
+    "examples": [
+     "I look forward <b>to seeing</b> you <b>despite</b> the rain.",
+     "She looks forward <b>to starting</b> <b>in spite of</b> the delays."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 5,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "prefers reading", "clickable": true, "isError": false },
+    { "id": "s2", "text": "books, to", "clickable": true, "isError": true, "correctAnswers": ["books,"] },
+    { "id": "s3", "text": "watch movies,", "clickable": true, "isError": true, "correctAnswers": ["watching movies,"] },
+    { "id": "s4", "text": "and listening", "clickable": true, "isError": false },
+    { "id": "s5", "text": "to music.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>parallelism</b> and <b>gerund usage</b>. Items in a list must share the same grammatical form. Since 'reading' and 'listening' are gerunds, 'to watch' must be changed to the gerund 'watching', and the infinitive marker 'to' must be removed.",
+    "topic": "Parallelism & Gerunds",
+    "concept": "Parallel structure in gerund lists",
+    "formula": "Verb + gerund, gerund, and gerund",
+    "examples": [
+     "She enjoys <b>cooking</b>, <b>baking</b>, and <b>eating</b>.",
+     "He prefers <b>running</b>, <b>swimming</b>, and <b>cycling</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 6,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Neither of", "clickable": true, "isError": false },
+    { "id": "s2", "text": "the students", "clickable": true, "isError": false },
+    { "id": "s3", "text": "have submitted", "clickable": true, "isError": true, "correctAnswers": ["has submitted"] },
+    { "id": "s4", "text": "their assignment", "clickable": true, "isError": true, "correctAnswers": ["his or her assignment", "his assignment"] },
+    { "id": "s5", "text": "on time.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>subject-verb agreement</b> and <b>pronoun-antecedent agreement</b>. 'Neither' is singular, requiring the singular verb 'has'. In formal English, the singular pronoun 'his or her' (or 'his') must agree with the singular antecedent 'Neither'.",
+    "topic": "Agreement",
+    "concept": "Singular indefinite pronouns and matching pronouns",
+    "formula": "Neither of + plural noun + singular verb + singular pronoun",
+    "examples": [
+     "Neither of the candidates <b>has</b> finished <b>his or her</b> speech.",
+     "Each of the players <b>has</b> <b>his</b> own uniform."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 7,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Not only", "clickable": true, "isError": false },
+    { "id": "s2", "text": "has the", "clickable": true, "isError": false },
+    { "id": "s3", "text": "company expanded,", "clickable": true, "isError": false },
+    { "id": "s4", "text": "but it", "clickable": true, "isError": false },
+    { "id": "s5", "text": "also opening", "clickable": true, "isError": true, "correctAnswers": ["is also opening", "also opens"] }
+   ],
+   "explanation": {
+    "text": "This combines <b>negative inversion</b> and <b>parallel structure</b>. The first clause correctly uses inversion ('has the company'). The second clause must maintain a finite verb structure parallel to the first, requiring 'is also opening' or 'also opens', not the participle 'opening' alone.",
+    "topic": "Inversion & Parallelism",
+    "concept": "Correlative conjunctions with inversion",
+    "formula": "Not only + Auxiliary + Subject + Verb, but + Subject + also + Verb",
+    "examples": [
+     "Not only <b>did she</b> sing, but she <b>also danced</b>.",
+     "Not only <b>is he</b> smart, but he <b>is also</b> kind."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 8,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It is", "clickable": true, "isError": false },
+    { "id": "s2", "text": "crucial that", "clickable": true, "isError": false },
+    { "id": "s3", "text": "the committee,", "clickable": true, "isError": false },
+    { "id": "s4", "text": "who is", "clickable": true, "isError": true, "correctAnswers": ["which is", "that is"] },
+    { "id": "s5", "text": "in charge,", "clickable": true, "isError": false },
+    { "id": "s6", "text": "approves", "clickable": true, "isError": true, "correctAnswers": ["approve"] }
+   ],
+   "explanation": {
+    "text": "This combines the <b>mandative subjunctive</b> and <b>relative pronouns</b>. 'Committee' as a collective entity takes 'which' or 'that', not 'who'. Furthermore, the subjunctive 'crucial that' requires the base verb 'approve', regardless of the singular subject.",
+    "topic": "Subjunctive & Relative Clauses",
+    "concept": "Mandative subjunctive with collective noun relative clauses",
+    "formula": "It is + adjective + that + Collective Noun + which/that + Base Verb",
+    "examples": [
+     "It is vital that the team, <b>which</b> leads the project, <b>submit</b> the report.",
+     "It is essential that the board, <b>that</b> governs us, <b>vote</b> today."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 9,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Were I", "clickable": true, "isError": false },
+    { "id": "s2", "text": "to knew", "clickable": true, "isError": true, "correctAnswers": ["to know"] },
+    { "id": "s3", "text": "the answer,", "clickable": true, "isError": false },
+    { "id": "s4", "text": "I would", "clickable": true, "isError": false },
+    { "id": "s5", "text": "tell you.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>conditional inversion</b> and <b>infinitive forms</b>. In the inverted second conditional ('Were I to...'), the verb following 'to' must be in the base form ('know'), not the past tense ('knew').",
+    "topic": "Conditionals & Infinitives",
+    "concept": "Inverted second conditional with infinitive",
+    "formula": "Were + Subject + to + Base Verb, Subject + would + Base Verb",
+    "examples": [
+     "<b>Were</b> he <b>to ask</b>, I would help.",
+     "<b>Were</b> they <b>to arrive</b>, we would start."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 10,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The document", "clickable": true, "isError": false },
+    { "id": "s2", "text": "being signed", "clickable": true, "isError": true, "correctAnswers": ["signed"] },
+    { "id": "s3", "text": "yesterday by", "clickable": true, "isError": false },
+    { "id": "s4", "text": "the manager", "clickable": true, "isError": false },
+    { "id": "s5", "text": "are now", "clickable": true, "isError": true, "correctAnswers": ["is now"] },
+    { "id": "s6", "text": "invalid.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>reduced relative clauses</b> and <b>subject-verb agreement</b>. A completed past action requires the past participle 'signed' (not 'being signed'). The singular subject 'document' requires the singular verb 'is', not 'are'.",
+    "topic": "Participle Clauses & Agreement",
+    "concept": "Reduced passive relative clauses and singular subjects",
+    "formula": "Singular Noun + Past Participle + Singular Verb",
+    "examples": [
+     "The letter <b>sent</b> yesterday <b>is</b> lost.",
+     "The car <b>made</b> in 2020 <b>runs</b> well."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 11,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "This is", "clickable": true, "isError": false },
+    { "id": "s2", "text": "a more", "clickable": true, "isError": false },
+    { "id": "s3", "text": "beautiful red", "clickable": true, "isError": true, "correctAnswers": ["beautiful old"] },
+    { "id": "s4", "text": "old car", "clickable": true, "isError": true, "correctAnswers": ["red car"] },
+    { "id": "s5", "text": "than that", "clickable": true, "isError": false },
+    { "id": "s6", "text": "one.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>adjective order</b> and <b>comparatives</b>. The correct order is Opinion ('beautiful') + Age ('old') + Color ('red'). Thus, 'beautiful red old car' must be corrected to 'beautiful old red car'.",
+    "topic": "Syntax & Comparatives",
+    "concept": "Cumulative adjective order",
+    "formula": "Opinion + Age + Color + Noun",
+    "examples": [
+     "A <b>lovely old blue</b> house.",
+     "A <b>beautiful young tall</b> man."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 12,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He said", "clickable": true, "isError": false },
+    { "id": "s2", "text": "that he", "clickable": true, "isError": false },
+    { "id": "s3", "text": "can come", "clickable": true, "isError": true, "correctAnswers": ["could come"] },
+    { "id": "s4", "text": "tomorrow if", "clickable": true, "isError": false },
+    { "id": "s5", "text": "he will", "clickable": true, "isError": true, "correctAnswers": ["he would"] },
+    { "id": "s6", "text": "finish work.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>reported speech</b> and <b>conditional backshifting</b>. When the reporting verb is in the past ('said'), 'can' shifts to 'could', and the first conditional 'will' shifts to the conditional 'would'.",
+    "topic": "Reported Speech & Conditionals",
+    "concept": "Backshifting tenses in reported conditional sentences",
+    "formula": "Past reporting verb + that + Subject + could/would + Base Verb",
+    "examples": [
+     "She said she <b>could</b> go if she <b>would</b> finish.",
+     "They stated they <b>would</b> help if it <b>would</b> rain."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 13,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She gave", "clickable": true, "isError": false },
+    { "id": "s2", "text": "me a", "clickable": true, "isError": true, "correctAnswers": ["me some", "me"] },
+    { "id": "s3", "text": "good advice", "clickable": true, "isError": false },
+    { "id": "s4", "text": "about the", "clickable": true, "isError": false },
+    { "id": "s5", "text": "informations.", "clickable": true, "isError": true, "correctAnswers": ["information."] }
+   ],
+   "explanation": {
+    "text": "This combines <b>article usage</b> and <b>uncountable nouns</b>. 'Advice' and 'information' are uncountable nouns. 'Advice' cannot take the singular article 'a' (use 'some' or zero article), and 'information' never takes an 's'.",
+    "topic": "Nouns & Articles",
+    "concept": "Uncountable noun quantifiers and pluralization",
+    "formula": "Subject + Verb + Indirect Object + some/zero + Uncountable Noun",
+    "examples": [
+     "He gave me <b>some</b> good <b>news</b>.",
+     "She provided <b>information</b> about the <b>equipment</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 14,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Although it", "clickable": true, "isError": false },
+    { "id": "s2", "text": "was raining,", "clickable": true, "isError": false },
+    { "id": "s3", "text": "but we", "clickable": true, "isError": true, "correctAnswers": ["we"] },
+    { "id": "s4", "text": "went out", "clickable": true, "isError": false },
+    { "id": "s5", "text": "and had", "clickable": true, "isError": false },
+    { "id": "s6", "text": "fun.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>concessive clauses</b> and <b>conjunction rules</b>. In English, 'although' and 'but' cannot be used together to connect two clauses. 'Although' already establishes the contrast, making 'but' redundant.",
+    "topic": "Conjunctions & Clauses",
+    "concept": "Redundant conjunctions in complex sentences",
+    "formula": "Although + Clause, + Main Clause (no 'but')",
+    "examples": [
+     "<b>Although</b> it was cold, we went out.",
+     "It was cold, <b>but</b> we went out."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 15,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He is", "clickable": true, "isError": false },
+    { "id": "s2", "text": "accused for", "clickable": true, "isError": true, "correctAnswers": ["accused of"] },
+    { "id": "s3", "text": "stealing the", "clickable": true, "isError": false },
+    { "id": "s4", "text": "money and", "clickable": true, "isError": false },
+    { "id": "s5", "text": "running away", "clickable": true, "isError": false },
+    { "id": "s6", "text": "with it.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>verb-preposition collocations</b> and <b>parallel gerunds</b>. The correct collocation is 'accused of', not 'accused for'. The gerunds 'stealing' and 'running' are correctly parallel.",
+    "topic": "Collocations & Parallelism",
+    "concept": "Verb + preposition + parallel gerunds",
+    "formula": "Subject + be + accused + of + gerund + and + gerund",
+    "examples": [
+     "She is <b>blamed for</b> <b>lying</b> and <b>cheating</b>.",
+     "He is <b>suspected of</b> <b>taking</b> and <b>hiding</b> it."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 16,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "I do", "clickable": true, "isError": false },
+    { "id": "s2", "text": "not know", "clickable": true, "isError": false },
+    { "id": "s3", "text": "what is", "clickable": true, "isError": true, "correctAnswers": ["what the"] },
+    { "id": "s4", "text": "the problem", "clickable": true, "isError": true, "correctAnswers": ["problem is"] },
+    { "id": "s5", "text": "and how", "clickable": true, "isError": false },
+    { "id": "s6", "text": "can we", "clickable": true, "isError": true, "correctAnswers": ["we can"] },
+    { "id": "s7", "text": "solve it.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>embedded questions</b> and <b>word order</b>. In noun clauses acting as objects, the word order must be Subject + Verb ('what the problem is', 'how we can'), not the interrogative Verb + Subject order.",
+    "topic": "Noun Clauses & Syntax",
+    "concept": "Embedded question word order",
+    "formula": "Question Word + Subject + Verb",
+    "examples": [
+     "I wonder <b>where he is</b>.",
+     "Tell me <b>what you want</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 17,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "I wish", "clickable": true, "isError": false },
+    { "id": "s2", "text": "I have", "clickable": true, "isError": true, "correctAnswers": ["I had"] },
+    { "id": "s3", "text": "studied harder", "clickable": true, "isError": false },
+    { "id": "s4", "text": "for the", "clickable": true, "isError": false },
+    { "id": "s5", "text": "exam last", "clickable": true, "isError": false },
+    { "id": "s6", "text": "week.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>'wish' structures</b> and <b>past time markers</b>. To express regret about a past event ('last week'), 'wish' must be followed by the past perfect ('had studied'), not the present perfect ('have studied').",
+    "topic": "Subjunctive & Tenses",
+    "concept": "'Wish' + past perfect for past regrets",
+    "formula": "Subject + wish + Subject + had + Past Participle + Past Time Marker",
+    "examples": [
+     "I wish I <b>had known</b> yesterday.",
+     "She wishes she <b>had gone</b> last year."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 18,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "It was", "clickable": true, "isError": false },
+    { "id": "s2", "text": "in this", "clickable": true, "isError": false },
+    { "id": "s3", "text": "room where", "clickable": true, "isError": true, "correctAnswers": ["room that"] },
+    { "id": "s4", "text": "we had", "clickable": true, "isError": false },
+    { "id": "s5", "text": "the meeting.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>cleft sentences</b> and <b>relative pronouns</b>. In an 'It is/was...' cleft sentence emphasizing a prepositional phrase ('in this room'), the relative pronoun 'that' must be used, not the relative adverb 'where'.",
+    "topic": "Cleft Sentences & Relative Clauses",
+    "concept": "Relative pronouns in prepositional cleft structures",
+    "formula": "It + was + Prepositional Phrase + that + Clause",
+    "examples": [
+     "It was <b>in Paris that</b> we met.",
+     "It is <b>for this reason that</b> I left."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 19,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "While walking", "clickable": true, "isError": false },
+    { "id": "s2", "text": "down the", "clickable": true, "isError": false },
+    { "id": "s3", "text": "street, the", "clickable": true, "isError": false },
+    { "id": "s4", "text": "rain started", "clickable": true, "isError": true, "correctAnswers": ["I started", "we started"] },
+    { "id": "s5", "text": "to fall", "clickable": true, "isError": false },
+    { "id": "s6", "text": "heavily.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>participle clauses with conjunctions</b> and <b>dangling modifiers</b>. The subject of the main clause must be the one performing the action in the participle clause ('walking'). 'The rain' cannot walk, so the subject must be changed to 'I' or 'we'.",
+    "topic": "Participle Clauses & Syntax",
+    "concept": "Dangling modifiers with conjunctions",
+    "formula": "Conjunction + Participle Phrase, + Subject (doer) + Verb",
+    "examples": [
+     "While <b>cooking</b> dinner, <b>I</b> burned my hand.",
+     "When <b>driving</b> home, <b>she</b> saw an accident."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 20,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Only after", "clickable": true, "isError": false },
+    { "id": "s2", "text": "he had", "clickable": true, "isError": false },
+    { "id": "s3", "text": "left did", "clickable": true, "isError": false },
+    { "id": "s4", "text": "I realized", "clickable": true, "isError": true, "correctAnswers": ["I realize"] },
+    { "id": "s5", "text": "my mistake.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>'only after' inversion</b> and <b>auxiliary verb rules</b>. When a sentence begins with 'Only after', the main clause requires subject-auxiliary inversion ('did I'). The auxiliary 'did' must be followed by the base form of the verb ('realize'), not the past tense ('realized').",
+    "topic": "Inversion & Verbs",
+    "concept": "'Only after' inversion with base verb",
+    "formula": "Only after + Clause, + Auxiliary + Subject + Base Verb",
+    "examples": [
+     "Only after <b>she left</b> <b>did I</b> <b>understand</b>.",
+     "Only when <b>it stopped</b> <b>could we</b> <b>see</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 21,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "The company", "clickable": true, "isError": false },
+    { "id": "s2", "text": "which I", "clickable": true, "isError": false },
+    { "id": "s3", "text": "work for", "clickable": true, "isError": false },
+    { "id": "s4", "text": "it is", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+    { "id": "s5", "text": "expanding rapidly.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>relative clauses</b> and <b>resumptive pronoun errors</b>. The relative pronoun 'which' already acts as the object of 'work for'. Adding the pronoun 'it' creates a double object error and must be removed.",
+    "topic": "Relative Clauses & Syntax",
+    "concept": "Resumptive pronouns in object relative clauses",
+    "formula": "Noun + Relative Pronoun + Subject + Verb (no extra object pronoun)",
+    "examples": [
+     "The book <b>that</b> I read was good.",
+     "The woman <b>whom</b> I met was kind."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 22,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Should you", "clickable": true, "isError": false },
+    { "id": "s2", "text": "requires any", "clickable": true, "isError": true, "correctAnswers": ["require any"] },
+    { "id": "s3", "text": "assistance, please", "clickable": true, "isError": false },
+    { "id": "s4", "text": "do not", "clickable": true, "isError": false },
+    { "id": "s5", "text": "hesitate to", "clickable": true, "isError": false },
+    { "id": "s6", "text": "ask.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>inverted conditionals</b> and <b>modal/auxiliary verb rules</b>. In the inverted conditional 'Should you...', 'Should' acts as the auxiliary, requiring the base form of the main verb ('require'), not the third-person singular 'requires'.",
+    "topic": "Conditionals & Verbs",
+    "concept": "Inverted first conditional with base verb",
+    "formula": "Should + Subject + Base Verb, + Imperative/Modal Clause",
+    "examples": [
+     "<b>Should</b> he <b>need</b> help, call me.",
+     "<b>Should</b> they <b>arrive</b> early, wait for them."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 23,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "He admitted", "clickable": true, "isError": false },
+    { "id": "s2", "text": "to have", "clickable": true, "isError": true, "correctAnswers": ["having"] },
+    { "id": "s3", "text": "been given", "clickable": true, "isError": false },
+    { "id": "s4", "text": "the wrong", "clickable": true, "isError": false },
+    { "id": "s5", "text": "information by", "clickable": true, "isError": false },
+    { "id": "s6", "text": "his boss.", "clickable": true, "isError": false }
+   ],
+   "explanation": {
+    "text": "This combines <b>verb + gerund collocations</b> and <b>perfect passive gerunds</b>. The verb 'admit' is followed directly by a gerund, not an infinitive. To express a past passive action, the perfect passive gerund 'having been given' is required.",
+    "topic": "Gerunds & Passive Voice",
+    "concept": "Verb + perfect passive gerund",
+    "formula": "Subject + admit + having been + Past Participle",
+    "examples": [
+     "She admitted <b>having been</b> <b>told</b> the truth.",
+     "He denied <b>having been</b> <b>seen</b> there."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 24,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "She is", "clickable": true, "isError": false },
+    { "id": "s2", "text": "more capable", "clickable": true, "isError": false },
+    { "id": "s3", "text": "to lead", "clickable": true, "isError": true, "correctAnswers": ["of leading"] },
+    { "id": "s4", "text": "the team", "clickable": true, "isError": false },
+    { "id": "s5", "text": "than him.", "clickable": true, "isError": true, "correctAnswers": ["than he is.", "than he."] }
+   ],
+   "explanation": {
+    "text": "This combines <b>adjective-preposition collocations</b> and <b>comparative ellipsis</b>. 'Capable' requires 'of' + gerund ('of leading'). In formal comparisons, the subject pronoun and auxiliary ('he is') should be used instead of the object pronoun ('him').",
+    "topic": "Collocations & Comparatives",
+    "concept": "Adjective + preposition + gerund with formal comparative ellipsis",
+    "formula": "Subject + be + capable + of + gerund + than + Subject + Auxiliary",
+    "examples": [
+     "He is <b>afraid of</b> <b>flying</b> <b>than she is</b>.",
+     "They are <b>interested in</b> <b>joining</b> <b>than we are</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  },
+  {
+   "id": 25,
+   "type": "correction",
+   "data": {
+    "hint": "Click the incorrect parts and type the correct form. If no error, choose No Error."
+   },
+   "multiErrorSegments": [
+    { "id": "s1", "text": "Had the", "clickable": true, "isError": false },
+    { "id": "s2", "text": "weather not", "clickable": true, "isError": false },
+    { "id": "s3", "text": "been so", "clickable": true, "isError": false },
+    { "id": "s4", "text": "severe, the", "clickable": true, "isError": false },
+    { "id": "s5", "text": "event would", "clickable": true, "isError": false },
+    { "id": "s6", "text": "have proceeded", "clickable": true, "isError": false },
+    { "id": "s7", "text": "as planned.", "clickable": true, "isError": false },
+    { "id": "s8", "text": "No Error", "clickable": true, "isError": false, "correctAnswers": ["No Error"] }
+   ],
+   "explanation": {
+    "text": "This sentence is grammatically correct. It properly combines <b>third conditional inversion</b> ('Had the weather not been') with a <b>reduced passive participle phrase</b> ('as planned'). There are zero errors to correct.",
+    "topic": "Conditionals & Participle Clauses",
+    "concept": "Third conditional inversion with reduced passive participle",
+    "formula": "Had + Subject + not + been + Adjective, Subject + would have + Past Participle + as + Past Participle",
+    "examples": [
+     "<b>Had</b> the <b>plan</b> not <b>been</b> flawed, it <b>would have</b> <b>succeeded</b> <b>as expected</b>.",
+     "<b>Had</b> <b>she</b> not <b>been</b> <b>tired</b>, she <b>would have</b> <b>finished</b> <b>as scheduled</b>."
+    ]
+   },
+   "config": {
+    "show_answer": true,
+    "show_explanation": true,
+    "level": 4,
+    "time_in_seconds": {
+     "fast": 30,
+     "normal": 60,
+     "easy": 90
+    }
+   }
+  }
+ ]
+}

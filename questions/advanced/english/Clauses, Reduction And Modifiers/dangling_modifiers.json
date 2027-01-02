@@ -45,13 +45,16 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "Drafting the new omnibus law,", "clickable": true, "isError": true, "correctAnswers": ["While drafting the new omnibus law,"] },
-        { "id": "s2", "text": "several articles", "clickable": false },
-        { "id": "s3", "text": "was", "clickable": true, "isError": true, "correctAnswers": ["were"] },
-        { "id": "s4", "text": "criticized by civil society organizations.", "clickable": false }
+        { "id": "s1", "text": "Drafting", "clickable": true, "isError": true, "correctAnswers": ["While drafting"] },
+        { "id": "s1", "text": "the new omnibus law, several", "clickable": false },
+        { "id": "s2", "text": "article", "clickable": true, "isError": true, "correctAnswers": ["articles"] },
+        { "id": "s3", "text": "were", "clickable": false },
+        { "id": "s4", "text": "criticized", "clickable": true },
+        { "id": "s4", "text": "by civil society", "clickable": false },
+        { "id": "s4", "text": "organizations.", "clickable": true }
       ],
       "explanation": {
-        "text": "This combines a participle clause with subject-verb agreement. 'Drafting' is a dangling modifier because 'several articles' did not draft the law. Changing it to 'While drafting' creates an elliptical clause, or changing the main subject to 'the government' fixes the dangling modifier. 'Articles' is plural, requiring 'were'.",
+        "text": "<p>When corrected, the full sentence reads: <i>&quot;<b>While drafting</b> the new omnibus law, several <b>articles</b> were criticized by civil society organizations.&quot;</i></p><ul><li><b>&quot;Drafting&quot; → &quot;While drafting&quot;</b>: The introductory participle phrase requires a subordinating conjunction like <b>While</b> to clearly establish the time frame. Without it, the sentence suffers from a dangling modifier, incorrectly implying that the &quot;several articles&quot; were the ones doing the drafting.</li><li><b>&quot;article&quot; → &quot;articles&quot;</b>: The quantifier &quot;several&quot; indicates more than one, which requires a plural noun. Furthermore, the subsequent verb is the plural &quot;were&quot;, making the plural <b>articles</b> necessary for proper subject-verb agreement.</li></ul>",
         "topic": "Dangling Modifiers + Subject-Verb Agreement",
         "concept": "Fixing dangling modifiers and ensuring plural agreement",
         "formula": "While + subject + verb-ing, plural subject + were + past participle",
