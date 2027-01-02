@@ -4,6 +4,7 @@
     "description": "Advanced English grammar topics themed around Music and Artists",
     "info": "This test includes 30 questions focusing on combined C1-C2 level grammar structures, primarily featuring Advanced Relative Clauses paired with other complex topics like inversion, subjunctive mood, conditionals, and more.",
     "author": "Qwen3.7",
+    "verified": true,
     "config": {
       "active": true
     }
@@ -636,8 +637,8 @@
         "question": "The sound engineer, _____ you need any assistance, is the one to _____ you must speak."
       },
       "options": {
-        "A": { "text": "should / whom", "correct": true },
-        "B": { "text": "if / who", "correct": false },
+        "A": { "text": "if / who", "correct": false },
+        "B": { "text": "should / whom", "correct": true },
         "C": { "text": "should / who", "correct": false },
         "D": { "text": "would / whom", "correct": false }
       },
@@ -664,15 +665,18 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The composer, were I", "clickable": false },
-        { "id": "s2", "text": "choosing a", "clickable": true, "isError": true, "correctAnswers": ["to choose a"] },
-        { "id": "s3", "text": " favorite, is", "clickable": false },
-        { "id": "s4", "text": "the one whose", "clickable": false },
-        { "id": "s5", "text": "symphonies I", "clickable": false },
-        { "id": "s6", "text": "admire most.", "clickable": false }
+        { "id": "s1", "text": "The composer,", "clickable": false },
+        { "id": "s2", "text": "was", "clickable": true, "isError": true, "correctAnswers": ["were"] },
+        { "id": "s3", "text": "I", "clickable": false },
+        { "id": "s4", "text": "choosing", "clickable": true, "isError": true, "correctAnswers": ["to choose"] },
+        { "id": "s5", "text": "a favorite, is", "clickable": false },
+        { "id": "s6", "text": "the one", "clickable": false },
+        { "id": "s7", "text": "that", "clickable": false, "isError": true, "correctAnswers": ["whose"] },
+        { "id": "s8", "text": "symphonies I", "clickable": false },
+        { "id": "s9", "text": "admire mostly.", "clickable": true, "isError": true, "correctAnswers": ["admire the most", "admire most"] }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause structure with second conditional inversion. 'Were I' must be followed by the to-infinitive 'to choose', not the gerund 'choosing'.",
+        "text": "<p>When corrected, the full sentence reads: <i>&quot;The composer, <b>were</b> I <b>to choose</b> a favorite, is the one <b>whose</b> symphonies I <b>admire the most</b>.&quot;</i></p><ul><li><b>&quot;was&quot; → &quot;were&quot;</b>: This sentence uses an inverted subjunctive conditional clause. In the English subjunctive mood, <b>were</b> is used for all subjects, including &quot;I&quot;, to express a hypothetical situation.</li><li><b>&quot;choosing&quot; → &quot;to choose&quot;</b>: The correct structure for this inverted conditional is <b>&quot;were&quot; + subject + &quot;to&quot; + base verb</b>. The present participle &quot;choosing&quot; is grammatically incorrect here.</li><li><b>&quot;that&quot; → &quot;whose&quot;</b>: A relative pronoun is needed to connect &quot;the one&quot; to &quot;symphonies&quot;. Because the symphonies belong to the composer, the possessive relative pronoun <b>whose</b> is required.</li><li><b>&quot;mostly&quot; → &quot;the most&quot;</b>: The adverb &quot;mostly&quot; means &quot;mainly&quot; or &quot;usually&quot;. To express the highest degree of admiration, the superlative phrase <b>the most</b> (or simply <b>most</b>) is required.</li></ul>",
         "topic": "Advanced Relative Clauses + Conditional Inversion",
         "concept": "Inversion with 'were' for hypothetical situations",
         "formula": "Noun, were + subject + to + base verb, is the one + whose + noun + subject + verb",
@@ -695,10 +699,10 @@
         "question": "The singer, _____ three platinum albums, who is now retiring, will give a farewell concert."
       },
       "options": {
-        "A": { "text": "having released", "correct": true },
-        "B": { "text": "having been released", "correct": false },
-        "C": { "text": "releasing", "correct": false },
-        "D": { "text": "having release", "correct": false }
+        "A": { "text": "releasing", "correct": false },
+        "B": { "text": "having release", "correct": false },
+        "C": { "text": "having released", "correct": true },
+        "D": { "text": "having been released", "correct": false }
       },
       "explanation": {
         "text": "This combines a perfect participle clause ('having released') indicating an action completed before the main verb, with a non-defining relative clause ('who is now retiring').",
@@ -723,15 +727,18 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The band, which", "clickable": false },
-        { "id": "s2", "text": "is an unique", "clickable": true, "isError": true, "correctAnswers": ["is a unique"] },
-        { "id": "s3", "text": " phenomenon in", "clickable": false },
-        { "id": "s4", "text": "the music industry,", "clickable": false },
-        { "id": "s5", "text": "has won", "clickable": false },
-        { "id": "s6", "text": "a Grammy.", "clickable": false }
+        { "id": "s1", "text": "The band,", "clickable": false },
+        { "id": "s2", "text": "that", "clickable": true, "isError": true, "correctAnswers": ["which"] },
+        { "id": "s3", "text": "is", "clickable": false },
+        { "id": "s4", "text": "an unique", "clickable": true, "isError": true, "correctAnswers": ["a unique"] },
+        { "id": "s5", "text": "phenomenon in", "clickable": false },
+        { "id": "s6", "text": "music", "clickable": true, "isError": true, "correctAnswers": ["the music"] },
+        { "id": "s7", "text": "industry,", "clickable": false },
+        { "id": "s8", "text": "has won", "clickable": true },
+        { "id": "s9", "text": "a Grammy.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with article usage. 'Unique' starts with a consonant sound (/j/), so it correctly takes the indefinite article 'a', not 'an'.",
+        "text": "<p>When corrected, the full sentence reads: <i>&quot;The band, <b>which</b> is <b>a unique</b> phenomenon in <b>the music</b> industry, has won a Grammy.&quot;</i></p><ul><li><b>&quot;that&quot; → &quot;which&quot;</b>: The clause is set off by commas, making it a <b>non-restrictive</b> (non-essential) relative clause. In English grammar, &quot;which&quot; must be used for non-restrictive clauses, while &quot;that&quot; is reserved for restrictive clauses (without commas).</li><li><b>&quot;an unique&quot; → &quot;a unique&quot;</b>: The choice between &quot;a&quot; and &quot;an&quot; depends on the <b>sound</b> that follows, not the letter. &quot;Unique&quot; begins with a consonant &quot;y&quot; sound (/juː/), so it correctly takes the article <b>&quot;a&quot;</b>.</li><li><b>&quot;music&quot; → &quot;the music&quot;</b>: When referring to a specific, well-known sector or field (like the &quot;music industry&quot;), the definite article <b>&quot;the&quot;</b> is required to specify that particular industry.</li></ul>",
         "topic": "Advanced Relative Clauses + Articles",
         "concept": "Indefinite articles before consonant sounds in relative clauses",
         "formula": "Noun, which + is + a + word starting with /j/ sound",
@@ -754,10 +761,10 @@
         "question": "The instrument, without _____ the melody would be incomplete, is the one to _____ the composer was most attached."
       },
       "options": {
-        "A": { "text": "which / which", "correct": true },
-        "B": { "text": "that / that", "correct": false },
-        "C": { "text": "which / that", "correct": false },
-        "D": { "text": "that / which", "correct": false }
+        "A": { "text": "that / that", "correct": false },
+        "B": { "text": "that / which", "correct": false },
+        "C": { "text": "which / which", "correct": true },
+        "D": { "text": "which / that", "correct": false }
       },
       "explanation": {
         "text": "This combines two advanced relative clauses with prepositions. After a preposition ('without', 'to'), 'which' must be used for things, not 'that'.",
@@ -783,15 +790,18 @@
       },
       "multiErrorSegments": [
         { "id": "s1", "text": "What makes", "clickable": false },
-        { "id": "s2", "text": "the artist, who", "clickable": false },
-        { "id": "s3", "text": "everyone knows", "clickable": false },
-        { "id": "s4", "text": "is a genius,", "clickable": false },
-        { "id": "s5", "text": "so compelling are", "clickable": true, "isError": true, "correctAnswers": ["so compelling is"] },
-        { "id": "s6", "text": "his innovative", "clickable": false },
-        { "id": "s7", "text": "lyrics.", "clickable": false }
+        { "id": "s2", "text": "the artist,", "clickable": false },
+        { "id": "s3", "text": "which", "clickable": true, "isError": true, "correctAnswers": ["who"] },
+        { "id": "s4", "text": "everyone", "clickable": false },
+        { "id": "s5", "text": "know are", "clickable": true, "isError": true, "correctAnswers": ["knows is"] },
+        { "id": "s6", "text": "a genius,", "clickable": false },
+        { "id": "s7", "text": "so compelling", "clickable": false },
+        { "id": "s8", "text": "are", "clickable": true, "isError": true, "correctAnswers": ["is"] },
+        { "id": "s9", "text": "his", "clickable": false },
+        { "id": "s10", "text": "innovation lyrics.", "clickable": true, "isError": true, "correctAnswers": ["innovative lyrics."] }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with a noun clause acting as the subject. The subject 'What makes the artist... so compelling' is singular, requiring the singular verb 'is'.",
+        "text": "<p>When corrected, the full sentence reads: <i>&quot;What makes the artist, <b>who</b> everyone <b>knows is</b> a genius, so compelling <b>is</b> his <b>innovative lyrics.</b>&quot;</i></p><ul><li><b>&quot;which&quot; → &quot;who&quot;</b>: The relative pronoun refers to &quot;the artist&quot;, which is a person. <b>Who</b> is the correct relative pronoun for people, whereas &quot;which&quot; is used for things or animals.</li><li><b>&quot;know are&quot; → &quot;knows is&quot;</b>: This segment contains two subject-verb agreement errors. First, the indefinite pronoun &quot;everyone&quot; is grammatically singular and requires the singular verb <b>&quot;knows&quot;</b>. Second, the relative pronoun &quot;who&quot; refers to the singular &quot;artist&quot;, so it requires the singular verb <b>&quot;is&quot;</b>.</li><li><b>&quot;are&quot; → &quot;is&quot;</b>: The main subject of the sentence is the entire noun clause (&quot;What makes the artist... so compelling&quot;). Noun clauses acting as subjects take a singular verb. Therefore, the main verb must be the singular <b>&quot;is&quot;</b>, regardless of the plural complement (&quot;lyrics&quot;) that follows it.</li><li><b>&quot;innovation&quot; → &quot;innovative&quot;</b>: &quot;Innovation&quot; is a noun. To properly modify the noun &quot;lyrics&quot;, the adjective form <b>&quot;innovative&quot;</b> is required.</li></ul>",
         "topic": "Advanced Relative Clauses + Noun Clauses",
         "concept": "Subject-verb agreement with complex noun clause subjects",
         "formula": "What + makes + noun, who + clause, + singular verb + adjective",
@@ -814,10 +824,10 @@
         "question": "The producer, _____ the band looks up to, is the one who came up with the idea."
       },
       "options": {
-        "A": { "text": "whom", "correct": true },
-        "B": { "text": "who", "correct": false },
+        "A": { "text": "who", "correct": false },
+        "B": { "text": "whose", "correct": false },
         "C": { "text": "which", "correct": false },
-        "D": { "text": "whose", "correct": false }
+        "D": { "text": "whom", "correct": true }
       },
       "explanation": {
         "text": "This combines a non-defining relative clause with a phrasal verb ('looks up to'). The relative pronoun is the object of the preposition 'to', requiring the objective case 'whom'.",
@@ -842,16 +852,18 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The musician, who", "clickable": false },
-        { "id": "s2", "text": "if only he had", "clickable": true, "isError": true, "correctAnswers": [", if only he had"] },
-        { "id": "s3", "text": " more time, he", "clickable": true, "isError": true, "correctAnswers": [""] },
-        { "id": "s4", "text": "would compose", "clickable": false },
-        { "id": "s5", "text": "a masterpiece,", "clickable": false },
-        { "id": "s6", "text": "is currently", "clickable": false },
-        { "id": "s7", "text": "on a break.", "clickable": false }
+        { "id": "s1", "text": "The musician,", "clickable": false },
+        { "id": "s2", "text": "who,", "clickable": true },
+        { "id": "s3", "text": "if only", "clickable": false },
+        { "id": "s4", "text": "he had", "clickable": true },
+        { "id": "s5", "text": "more time,", "clickable": false },
+        { "id": "s6", "text": "would", "clickable": true },
+        { "id": "s7", "text": "compose a masterpiece,", "clickable": false },
+        { "id": "s8", "text": "is currently", "clickable": true },
+        { "id": "s9", "text": "on a break.", "clickable": false }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with 'if only' for past regret. The relative pronoun 'who' acts as the subject, so the second 'he' is redundant and must be removed.",
+        "text": "This combines a non-defining relative clause with an embedded 'if only' conditional. The structure requires the past perfect tense ('had') in the 'if only' clause and the modal verb 'would' in the main clause. This sentence is gramatically correct, though it is somewhat formal. The smoother version would be: 'The musician, who would compose a masterpiece if only he had more time, is currently on a break.'",
         "topic": "Advanced Relative Clauses + Wish / If Only",
         "concept": "Embedding 'if only' within relative clauses",
         "formula": "Noun, who, if only + subject + had + past participle, would + verb",
@@ -874,10 +886,10 @@
         "question": "The more famous the artist becomes, the more pressure, _____ is often underestimated, he faces."
       },
       "options": {
-        "A": { "text": "which", "correct": true },
-        "B": { "text": "that", "correct": false },
-        "C": { "text": "what", "correct": false },
-        "D": { "text": "who", "correct": false }
+        "A": { "text": "what", "correct": false },
+        "B": { "text": "who", "correct": false },
+        "C": { "text": "which", "correct": true },
+        "D": { "text": "that", "correct": false }
       },
       "explanation": {
         "text": "This combines a double comparative structure with a non-defining relative clause. 'Which' is the correct relative pronoun for things ('pressure') in a non-defining clause.",
@@ -902,16 +914,19 @@
         "hint": "Click the incorrect parts and type the correct form."
       },
       "multiErrorSegments": [
-        { "id": "s1", "text": "The song, which", "clickable": false },
-        { "id": "s2", "text": "if it had been", "clickable": true, "isError": true, "correctAnswers": [", had it been"] },
-        { "id": "s3", "text": " promoted better,", "clickable": false },
-        { "id": "s4", "text": "it would be", "clickable": true, "isError": true, "correctAnswers": ["would be"] },
-        { "id": "s5", "text": " a hit today,", "clickable": false },
-        { "id": "s6", "text": "was ignored", "clickable": false },
-        { "id": "s7", "text": "by the label.", "clickable": false }
+        { "id": "s1", "text": "The song,", "clickable": false },
+        { "id": "s2", "text": "which,", "clickable": true },
+        { "id": "s3", "text": "if it have been", "clickable": true, "isError": true, "correctAnswers": ["had it been", "if it had been"] },
+        { "id": "s4", "text": "promoted", "clickable": false },
+        { "id": "s5", "text": "best", "clickable": true, "isError": true, "correctAnswers": ["better"] },
+        { "id": "s6", "text": ", would be", "clickable": false },
+        { "id": "s7", "text": "a hit today,", "clickable": false },
+        { "id": "s8", "text": "was ignored", "clickable": true },
+        { "id": "s9", "text": "by", "clickable": false },
+        { "id": "s10", "text": "the label.", "clickable": true }
       ],
       "explanation": {
-        "text": "This combines a non-defining relative clause with a mixed conditional inversion. The relative pronoun 'which' acts as the subject, so 'if it' and the second 'it' are redundant. The correct form is 'which, had it been promoted better, would be a hit today'.",
+        "text": "<p>When corrected, the full sentence reads: <i>&quot;The song, which, <b>had it been</b> (or <b>if it had been</b>) promoted <b>better</b>, would be a hit today, was ignored by the label.&quot;</i></p><ul><li><b>&quot;if it have been&quot; → &quot;had it been&quot; / &quot;if it had been&quot;</b>: This clause describes a hypothetical situation in the past (an unreal past condition). It requires the past perfect tense (<b>&quot;had been&quot;</b>), not the present perfect (&quot;have been&quot;). In formal English, you can also omit &quot;if&quot; and invert the subject and auxiliary verb to create <b>&quot;had it been&quot;</b>.</li><li><b>&quot;best&quot; → &quot;better&quot;</b>: The sentence implies a comparison between the song&apos;s actual past promotion and a hypothetical, improved alternative. Therefore, the comparative adverb <b>&quot;better&quot;</b> is required, not the superlative &quot;best&quot;.</li></ul>",
         "topic": "Advanced Relative Clauses + Mixed Conditionals + Passive",
         "concept": "Embedding inverted mixed conditionals within relative clauses",
         "formula": "Noun, which, had + subject + been + past participle, would + be + noun",
